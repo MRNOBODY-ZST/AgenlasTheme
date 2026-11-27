@@ -1,0 +1,1045 @@
+{
+  "title": "Statements",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet u-mb-5 u-mb-xl-10",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-pt-9 u-pb-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-wrap u-flex-sm-nowrap u-mb-3",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-me-7 u-mb-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px"}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-flex-grow-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-justify-content-between u-align-items-start u-flex-wrap u-mb-2",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-mb-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-900 sc-hover-link u-fs-2 u-fw-bold u-me-1","attrs":{"href":"#"},"children":["Max Smith"]},
+                                {"tag":"a","attrs":{"href":"#"},"children":[{"tag":"icon","icon":"verify","class":"u-fs-1 u-text-primary"}]},
+                                {
+                                  "tag": "a",
+                                  "class": "sc-action sc-small-action sc-button-light-success u-fw-bold u-ms-2 u-fs-8 u-py-1 u-px-3",
+                                  "action": {"kind":"modal","target":"kt_modal_upgrade_plan"},
+                                  "attrs": {"href":"#"},
+                                  "children": ["Upgrade to Pro"]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap u-fw-semibold u-fs-6 u-mb-4 u-pe-2",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"profile-circle","class":"u-fs-4 u-me-1"}," Developer "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"geolocation","class":"u-fs-4 u-me-1"}," SF, Bay Area "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"sms","class":"u-fs-4 u-me-1"}," max@kt.com "]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-my-4",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action sc-button-light u-me-2",
+                              "attrs": {"id":"sec-kt_user_follow_button","href":"#"},
+                              "children": [{"tag":"icon","icon":"check","class":"u-fs-2 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action sc-button-primary u-me-3",
+                              "action": {"kind":"modal","target":"kt_modal_offer_a_deal"},
+                              "attrs": {"href":"#"},
+                              "children": ["Hire Me"]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-me-0",
+                              "children": [
+                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action","action":{"kind":"menu"},"children":[{"tag":"i","class":"u-fs-3"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [{"tag":"div","class":"sc-menu-caption u-text-muted u-pb-2 u-px-3 u-fs-7 u-text-uppercase","children":[" Payments "]}]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Create Invoice "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-menu-link u-flex-stack u-px-3",
+                                          "attrs": {"href":"#"},
+                                          "children": [
+                                            " Create Payment ",
+                                            {
+                                              "tag": "span",
+                                              "class": "u-ms-2",
+                                              "attrs": {"title":"Specify a target name for future usage and reference"},
+                                              "children": [{"tag":"icon","icon":"information","class":"u-fs-6"}]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Generate Bill "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "action": {"kind":"menu"},
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-menu-link u-px-3",
+                                          "attrs": {"href":"#"},
+                                          "children": [{"tag":"span","children":["Subscription"]},{"tag":"span","class":"sc-menu-arrow"}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                          "children": [
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Plans "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Billing "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Statements "]}]},
+                                            {"tag":"div","class":"sc-rule u-my-2"},
+                                            {
+                                              "tag": "div",
+                                              "class": "sc-menu-entry u-px-3",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-menu-caption u-px-3",
+                                                  "children": [
+                                                    {
+                                                      "tag": "label",
+                                                      "class": "sc-check sc-switch sc-inline-check",
+                                                      "children": [
+                                                        {
+                                                          "tag": "input",
+                                                          "class": "sc-check-input u-w-30px u-h-20px",
+                                                          "attrs": {"name":"notifications","value":"1","type":"checkbox","checked":true,"aria-label":"Notifications"}
+                                                        },
+                                                        {"tag":"span","class":"sc-check-label u-text-muted u-fs-6","children":[" Recuring "]}
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3 u-my-1","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Settings "]}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-flex-stack",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-flex-grow-1 u-pe-8",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [{"tag":"icon","icon":"arrow-up","class":"u-fs-2 u-text-success u-me-2"},{"tag":"div","class":"u-fs-2 u-fw-bold","children":["$4,500"]}]
+                                    },
+                                    {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [{"tag":"icon","icon":"arrow-down","class":"u-fs-2 u-text-danger u-me-2"},{"tag":"div","class":"u-fs-2 u-fw-bold","children":["75"]}]
+                                    },
+                                    {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Projects"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [{"tag":"icon","icon":"arrow-up","class":"u-fs-2 u-text-success u-me-2"},{"tag":"div","class":"u-fs-2 u-fw-bold","children":["%60"]}]
+                                    },
+                                    {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Success Rate"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-w-200px u-w-sm-300px u-flex-column u-mt-3",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-between u-w-100 u-mt-auto u-mb-2",
+                              "children": [
+                                {"tag":"span","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Profile Compleation"]},
+                                {"tag":"span","class":"u-fw-bold u-fs-6","children":["50%"]}
+                              ]
+                            },
+                            {"tag":"div","class":"u-h-5px u-mx-3 u-w-100 u-bg-light u-mb-3","children":[{"tag":"div","class":"u-bg-success u-rounded u-h-5px","style":"width:50%"}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "children": [
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-grid u-g-xxl-9",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-col-xxl-8",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xxl-10",
+              "children": [
+                {"tag":"div","class":"sc-sheet-head","children":[{"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","children":["Earnings"]}]}]},
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pb-0",
+                  "children": [
+                    {
+                      "tag": "span",
+                      "class": "u-fs-5 u-fw-semibold u-text-gray-600 u-pb-5 u-d-block",
+                      "children": ["Last 30 day earnings calculated. Apart from arranging the order of topics."]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-justify-content-between u-pb-6",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-wrap",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-border u-border-dashed u-border-gray-300 u-w-125px u-rounded u-my-3 u-p-4 u-me-6",
+                              "children": [
+                                {"tag":"span","class":"u-fs-2x u-fw-bold u-text-gray-800 u-lh-1","children":[{"tag":"span","children":["$6,840"]}]},
+                                {"tag":"span","class":"u-fs-6 u-fw-semibold u-text-gray-500 u-d-block u-lh-1 u-pt-2","children":["Net Earnings"]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-border u-border-dashed u-border-gray-300 u-w-125px u-rounded u-my-3 u-p-4 u-me-6",
+                              "children": [
+                                {"tag":"span","class":"u-fs-2x u-fw-bold u-text-gray-800 u-lh-1","children":[{"tag":"span","children":["80"]},"% "]},
+                                {"tag":"span","class":"u-fs-6 u-fw-semibold u-text-gray-500 u-d-block u-lh-1 u-pt-2","children":["Change"]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-border u-border-dashed u-border-gray-300 u-w-125px u-rounded u-my-3 u-p-4 u-me-6",
+                              "children": [
+                                {"tag":"span","class":"u-fs-2x u-fw-bold u-text-gray-800 u-lh-1","children":[{"tag":"span","children":["$1,240"]}]},
+                                {"tag":"span","class":"u-fs-6 u-fw-semibold u-text-gray-500 u-d-block u-lh-1 u-pt-2","children":["Fees"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"a","class":"sc-action sc-button-primary u-px-6 u-flex-shrink-0 u-align-self-center","attrs":{"href":"#"},"children":["Withdraw Earnings"]}
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xxl-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head",
+                  "children": [{"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","class":"u-text-gray-800","children":["Invoices"]}]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body",
+                  "children": [
+                    {"tag":"span","class":"u-fs-5 u-fw-semibold u-text-gray-600 u-pb-6 u-d-block","children":["Download apart from order of the good awesome invoice topics"]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-self-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-flex-grow-1 u-me-3",
+                          "children": [
+                            {
+                              "tag": "select",
+                              "class": "sc-select sc-solid-field",
+                              "attrs": {"aria-label":"Seller Annual Fee"},
+                              "children": [
+                                {"tag":"option","attrs":{"value":""}},
+                                {"tag":"option","attrs":{"value":"1"},"children":["Individual Seller Account"]},
+                                {"tag":"option","attrs":{"value":"2"},"children":["Variable Closing Fee"]},
+                                {"tag":"option","attrs":{"value":"3"},"children":["Minimum Referral Fee"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-button-primary sc-icon-action u-flex-shrink-0",
+                          "attrs": {"type":"button"},
+                          "children": [{"tag":"icon","icon":"arrow-down","class":"u-fs-1"}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-sheet",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-head",
+          "children": [
+            {"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","class":"u-m-0 u-text-gray-800","children":["Statement"]}]},
+            {
+              "tag": "div",
+              "class": "sc-sheet-tools u-m-0",
+              "children": [
+                {
+                  "tag": "ul",
+                  "class": "sc-nav-list u-fs-5 u-fw-semibold sc-line-tabs",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "class": "sc-nav-entry",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "sc-nav-link sc-active",
+                          "action": {"kind":"tab","target":"kt_referrals_1"},
+                          "attrs": {"id":"sec-kt_referrals_year_tab","href":"#kt_referrals_1"},
+                          "children": [" This Year "]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "li",
+                      "class": "sc-nav-entry",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "sc-nav-link u-me-4",
+                          "action": {"kind":"tab","target":"kt_referrals_2"},
+                          "attrs": {"id":"sec-kt_referrals_2019_tab","href":"#kt_referrals_2"},
+                          "children": [" 2025 "]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "li",
+                      "class": "sc-nav-entry",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "sc-nav-link u-me-4",
+                          "action": {"kind":"tab","target":"kt_referrals_3"},
+                          "attrs": {"id":"sec-kt_referrals_2018_tab","href":"#kt_referrals_3"},
+                          "children": [" 2024 "]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "li",
+                      "class": "sc-nav-entry",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "sc-nav-link u-ms-8",
+                          "action": {"kind":"tab","target":"kt_referrals_4"},
+                          "attrs": {"id":"sec-kt_referrals_2017_tab","href":"#kt_referrals_4"},
+                          "children": [" 2023 "]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "sc-tab-set",
+          "attrs": {"id":"sec-kt_referred_users_tab_content"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet-body u-p-0 sc-tab-panel sc-shown sc-active",
+              "attrs": {"id":"sec-kt_referrals_1"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-scroll-table",
+                  "children": [
+                    {
+                      "tag": "table",
+                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "children": [
+                        {
+                          "tag": "thead",
+                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                          "children": [
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"th","class":"u-min-w-175px u-ps-9","children":["Date"]},
+                                {"tag":"th","class":"u-min-w-150px u-px-0","children":["Order ID"]},
+                                {"tag":"th","class":"u-min-w-350px","children":["Details"]},
+                                {"tag":"th","class":"u-min-w-125px","children":["Amount"]},
+                                {"tag":"th","class":"u-min-w-125px u-text-center","children":["Invoice"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tbody",
+                          "class": "u-fs-6 u-fw-semibold u-text-gray-600",
+                          "children": [
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["102445788"]},
+                                {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$38.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 24, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["423445721"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 08, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["312445984"]},
+                                {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$76.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Sep 15, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["312445984"]},
+                                {"tag":"td","children":["Iphone 12 Pro Mockup Mega Bundle"]},
+                                {"tag":"td","class":"u-text-success","children":["$5.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["May 30, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["523445943"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-1.30"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Apr 22, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["231445943"]},
+                                {"tag":"td","children":["Parcel Shipping / Delivery Service App"]},
+                                {"tag":"td","class":"u-text-success","children":["$204.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Feb 09, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["426445943"]},
+                                {"tag":"td","children":["Visual Design Illustration"]},
+                                {"tag":"td","class":"u-text-success","children":["$31.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["984445943"]},
+                                {"tag":"td","children":["Abstract Vusial Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$52.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Jan 04, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["324442313"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-0.80"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet-body u-p-0 sc-tab-panel",
+              "attrs": {"id":"sec-kt_referrals_2"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-scroll-table",
+                  "children": [
+                    {
+                      "tag": "table",
+                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "children": [
+                        {
+                          "tag": "thead",
+                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                          "children": [
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"th","class":"u-min-w-175px u-ps-9","children":["Date"]},
+                                {"tag":"th","class":"u-min-w-150px u-px-0","children":["Order ID"]},
+                                {"tag":"th","class":"u-min-w-350px","children":["Details"]},
+                                {"tag":"th","class":"u-min-w-125px","children":["Amount"]},
+                                {"tag":"th","class":"u-min-w-125px u-text-center","children":["Invoice"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tbody",
+                          "class": "u-fs-6 u-fw-semibold u-text-gray-600",
+                          "children": [
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["May 30, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["523445943"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-1.30"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Apr 22, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["231445943"]},
+                                {"tag":"td","children":["Parcel Shipping / Delivery Service App"]},
+                                {"tag":"td","class":"u-text-success","children":["$204.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Feb 09, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["426445943"]},
+                                {"tag":"td","children":["Visual Design Illustration"]},
+                                {"tag":"td","class":"u-text-success","children":["$31.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["984445943"]},
+                                {"tag":"td","children":["Abstract Vusial Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$52.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Jan 04, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["324442313"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-0.80"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["102445788"]},
+                                {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$38.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 24, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["423445721"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 08, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["312445984"]},
+                                {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$76.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Sep 15, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["312445984"]},
+                                {"tag":"td","children":["Iphone 12 Pro Mockup Mega Bundle"]},
+                                {"tag":"td","class":"u-text-success","children":["$5.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet-body u-p-0 sc-tab-panel",
+              "attrs": {"id":"sec-kt_referrals_3"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-scroll-table",
+                  "children": [
+                    {
+                      "tag": "table",
+                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "children": [
+                        {
+                          "tag": "thead",
+                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                          "children": [
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"th","class":"u-min-w-175px u-ps-9","children":["Date"]},
+                                {"tag":"th","class":"u-min-w-150px u-px-0","children":["Order ID"]},
+                                {"tag":"th","class":"u-min-w-350px","children":["Details"]},
+                                {"tag":"th","class":"u-min-w-125px","children":["Amount"]},
+                                {"tag":"th","class":"u-min-w-125px u-text-center","children":["Invoice"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tbody",
+                          "class": "u-fs-6 u-fw-semibold u-text-gray-600",
+                          "children": [
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Feb 09, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["426445943"]},
+                                {"tag":"td","children":["Visual Design Illustration"]},
+                                {"tag":"td","class":"u-text-success","children":["$31.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["984445943"]},
+                                {"tag":"td","children":["Abstract Vusial Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$52.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Jan 04, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["324442313"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-0.80"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Sep 15, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["312445984"]},
+                                {"tag":"td","children":["Iphone 12 Pro Mockup Mega Bundle"]},
+                                {"tag":"td","class":"u-text-success","children":["$5.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["102445788"]},
+                                {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$38.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 24, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["423445721"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 08, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["312445984"]},
+                                {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$76.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["May 30, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["523445943"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-1.30"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Apr 22, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["231445943"]},
+                                {"tag":"td","children":["Parcel Shipping / Delivery Service App"]},
+                                {"tag":"td","class":"u-text-success","children":["$204.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet-body u-p-0 sc-tab-panel",
+              "attrs": {"id":"sec-kt_referrals_4"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-scroll-table",
+                  "children": [
+                    {
+                      "tag": "table",
+                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "children": [
+                        {
+                          "tag": "thead",
+                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                          "children": [
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"th","class":"u-min-w-175px u-ps-9","children":["Date"]},
+                                {"tag":"th","class":"u-min-w-150px u-px-0","children":["Order ID"]},
+                                {"tag":"th","class":"u-min-w-350px","children":["Details"]},
+                                {"tag":"th","class":"u-min-w-125px","children":["Amount"]},
+                                {"tag":"th","class":"u-min-w-125px u-text-center","children":["Invoice"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tbody",
+                          "class": "u-fs-6 u-fw-semibold u-text-gray-600",
+                          "children": [
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["102445788"]},
+                                {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$38.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 24, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["423445721"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["102445788"]},
+                                {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$38.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 24, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["423445721"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Feb 09, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["426445943"]},
+                                {"tag":"td","children":["Visual Design Illustration"]},
+                                {"tag":"td","class":"u-text-success","children":["$31.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Nov 01, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["984445943"]},
+                                {"tag":"td","children":["Abstract Vusial Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$52.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Jan 04, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["324442313"]},
+                                {"tag":"td","children":["Seller Fee"]},
+                                {"tag":"td","class":"u-text-danger","children":["$-0.80"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 08, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["312445984"]},
+                                {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$76.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            },
+                            {
+                              "tag": "tr",
+                              "children": [
+                                {"tag":"td","class":"u-ps-9","children":["Oct 08, 2020"]},
+                                {"tag":"td","class":"u-ps-0","children":["312445984"]},
+                                {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
+                                {"tag":"td","class":"u-text-success","children":["$76.00"]},
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_modal_upgrade_plan":"upgrade-plan","kt_modal_offer_a_deal":"offer-a-deal"}
+}

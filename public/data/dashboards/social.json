@@ -1,0 +1,943 @@
+{
+  "title": "Social Dashboard",
+  "layout": [
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "social-0"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "social-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "sm": 6,
+            "xl": 2
+          },
+          "children": [
+            {
+              "card": "social-2"
+            }
+          ]
+        },
+        {
+          "span": {
+            "sm": 6,
+            "xl": 2
+          },
+          "children": [
+            {
+              "card": "social-3"
+            }
+          ]
+        },
+        {
+          "span": {
+            "sm": 6,
+            "xl": 2
+          },
+          "children": [
+            {
+              "card": "social-4"
+            }
+          ]
+        },
+        {
+          "span": {
+            "sm": 6,
+            "xl": 2
+          },
+          "children": [
+            {
+              "card": "social-5"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "social-6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "social-7"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "social-8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "social-9"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "social-10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": {
+    "social-0": {
+      "key": "social-0",
+      "type": "instagram",
+      "title": "Instagram Subscribers",
+      "subtitle": "75% activity growth",
+      "text": [
+        "Instagram Subscribers",
+        "75% activity growth",
+        "Gained",
+        "Lost"
+      ],
+      "chart": {
+        "mode": "diverging",
+        "labels": [
+          "Jan 5",
+          "Jan 7",
+          "Jan 9",
+          "Jan 11",
+          "Jan 13",
+          "Jan 15",
+          "Jan 17",
+          "Jan 19",
+          "Jan 20",
+          "Jan 21",
+          "Jan 23",
+          "Jan 24",
+          "Jan 25",
+          "Jan 26",
+          "Jan 24",
+          "Jan 28",
+          "Jan 29"
+        ],
+        "series": [
+          [
+            20,
+            30,
+            20,
+            40,
+            60,
+            75,
+            65,
+            18,
+            10,
+            5,
+            15,
+            40,
+            60,
+            18,
+            35,
+            55,
+            20
+          ],
+          [
+            -20,
+            -15,
+            -5,
+            -20,
+            -30,
+            -15,
+            -10,
+            -8,
+            -5,
+            -5,
+            -10,
+            -25,
+            -15,
+            -5,
+            -10,
+            -5,
+            -15
+          ]
+        ],
+        "names": [
+          "Subscribed",
+          "Unsubscribed"
+        ],
+        "unit": "K",
+        "colors": [
+          "var(--primary)",
+          "var(--lime)"
+        ],
+        "axis": {
+          "min": -50,
+          "max": 80,
+          "intervals": 6
+        }
+      }
+    },
+    "social-1": {
+      "key": "social-1",
+      "type": "mobile",
+      "title": "Have you tried new Mobile Application ?",
+      "images": [
+        "dashboards/svg/illustrations/easy/1.svg"
+      ],
+      "actions": [
+        {
+          "label": "Try now"
+        },
+        {
+          "label": "Learn more",
+          "path": "pages/user-profile/activity"
+        }
+      ]
+    },
+    "social-2": {
+      "key": "social-2",
+      "type": "follower",
+      "title": "Followers",
+      "text": [
+        "320k",
+        "Followers",
+        "2.1%"
+      ],
+      "images": [
+        "dashboards/svg/brand-logos/instagram-2-1.svg"
+      ],
+      "value": "320k",
+      "change": "2.1%"
+    },
+    "social-3": {
+      "key": "social-3",
+      "type": "follower",
+      "title": "Followers",
+      "text": [
+        "1.5M",
+        "Followers",
+        "0.47%"
+      ],
+      "images": [
+        "dashboards/svg/brand-logos/facebook-3.svg"
+      ],
+      "value": "1.5M",
+      "change": "0.47%"
+    },
+    "social-4": {
+      "key": "social-4",
+      "type": "follower",
+      "title": "Followers",
+      "text": [
+        "84k",
+        "Followers",
+        "0.6%"
+      ],
+      "images": [
+        "dashboards/svg/brand-logos/dribbble-icon-1.svg"
+      ],
+      "value": "84k",
+      "change": "0.6%"
+    },
+    "social-5": {
+      "key": "social-5",
+      "type": "follower",
+      "title": "Followers",
+      "text": [
+        "570k",
+        "Followers",
+        "3%"
+      ],
+      "images": [
+        "dashboards/svg/brand-logos/twitter.svg"
+      ],
+      "value": "570k",
+      "change": "3%"
+    },
+    "social-6": {
+      "key": "social-6",
+      "type": "facebook",
+      "title": "Facebook Campaign",
+      "subtitle": "Active",
+      "text": [
+        "Facebook Campaign",
+        "Active",
+        "$4368",
+        "New Followers",
+        "120,000",
+        "Followers Goal"
+      ],
+      "chart": {
+        "mode": "spark",
+        "labels": [],
+        "series": [
+          [
+            30,
+            75,
+            55,
+            45,
+            30,
+            60,
+            75,
+            50
+          ]
+        ],
+        "names": [
+          "Facebook Campaign"
+        ],
+        "unit": ""
+      }
+    },
+    "social-7": {
+      "key": "social-7",
+      "type": "schedule",
+      "title": "Team Schedule",
+      "subtitle": "49 Acual Tasks",
+      "text": [
+        "Team Schedule",
+        "49 Acual Tasks",
+        "Day",
+        "Week",
+        "Month"
+      ],
+      "tabs": [
+        {
+          "label": "Day"
+        },
+        {
+          "label": "Week"
+        },
+        {
+          "label": "Month"
+        }
+      ]
+    },
+    "social-8": {
+      "key": "social-8",
+      "type": "social-stats",
+      "title": "Key Statistics",
+      "subtitle": "Social activities overview",
+      "tabs": [
+        {
+          "label": "1",
+          "text": [
+            "6.3k",
+            "Avarage",
+            "Likes",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "2",
+          "text": [
+            "2.1k",
+            "Avarage",
+            "Comments",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "3",
+          "text": [
+            "650",
+            "Avarage",
+            "Shares",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "4",
+          "text": [
+            "3.4k",
+            "Avarage",
+            "Comments",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "5",
+          "text": [
+            "7.1k",
+            "Avarage",
+            "Likes",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "6",
+          "text": [
+            "345",
+            "Avarage",
+            "Shares",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "7",
+          "text": [
+            "650",
+            "Avarage",
+            "Shares",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "8",
+          "text": [
+            "3.5k",
+            "Avarage",
+            "Comments",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "9",
+          "text": [
+            "7.5k",
+            "Avarage",
+            "Likes",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "10",
+          "text": [
+            "9.1k",
+            "Avarage",
+            "Likes",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "11",
+          "text": [
+            "4.2k",
+            "Avarage",
+            "Comments",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        },
+        {
+          "label": "12",
+          "text": [
+            "450",
+            "Avarage",
+            "Shares",
+            "Jul 22 - Aug 22",
+            "Jul 24 - Aug 24",
+            "Jul 26 - Aug 29"
+          ]
+        }
+      ]
+    },
+    "social-9": {
+      "key": "social-9",
+      "type": "campaigns",
+      "title": "All Campaigns",
+      "headers": [
+        "Campaign",
+        "Platforms",
+        "Status",
+        "Team",
+        "Date",
+        "Progress",
+        "Action"
+      ],
+      "table": [
+        [
+          {
+            "text": [
+              "Happy Christmas",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 3800
+          },
+          {
+            "text": [
+              "Labor 24 - 35 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/facebook-4.svg",
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/linkedin-2.svg",
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Live Now"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "E",
+              "+0",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-5.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "dashboards/avatars/300-9.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              },
+              {
+                "image": 3
+              },
+              {
+                "label": "E",
+                "tone": "danger"
+              },
+              {
+                "label": "+0",
+                "tone": "dark"
+              }
+            ]
+          },
+          {
+            "text": [
+              "24 Dec 21 - 06 Jan 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Halloween",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 7200
+          },
+          {
+            "text": [
+              "Labor 37 - 52 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg",
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Reviewing"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Team Members"
+            ],
+            "images": [
+              "avatars/300-1.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "dashboards/avatars/300-6.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              }
+            ]
+          },
+          {
+            "text": [
+              "03 Feb 22 - 14 Feb 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Completed"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Cyber Monday",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 14400
+          },
+          {
+            "text": [
+              "Labor 24 - 38 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/facebook-4.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg"
+            ]
+          },
+          {
+            "text": [
+              "Live Now"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "M",
+              "N",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-13.jpg"
+            ],
+            "members": [
+              {
+                "label": "M",
+                "tone": "danger"
+              },
+              {
+                "image": 0
+              },
+              {
+                "label": "N",
+                "tone": "primary"
+              },
+              {
+                "image": 1
+              }
+            ]
+          },
+          {
+            "text": [
+              "19 Mar 22 - 04 Apr 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Thanksgiving",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 6700
+          },
+          {
+            "text": [
+              "Labor 24 - 38 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg",
+              "dashboards/svg/brand-logos/linkedin-2.svg"
+            ]
+          },
+          {
+            "text": [
+              "Paused"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "N",
+              "+0",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "avatars/300-1.jpg",
+              "dashboards/avatars/300-5.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              },
+              {
+                "label": "N",
+                "tone": "primary"
+              },
+              {
+                "image": 3
+              },
+              {
+                "label": "+0",
+                "tone": "dark"
+              }
+            ]
+          },
+          {
+            "text": [
+              "20 Jun 22 - 30 Jun 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Happy Mother's Day",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 2500
+          },
+          {
+            "text": [
+              "Labor 30 - 40 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Paused"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-23.jpg",
+              "dashboards/avatars/300-13.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              }
+            ]
+          },
+          {
+            "text": [
+              "01 Aug 22 - 01 Sep 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Completed"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ]
+      ],
+      "tabs": [
+        {
+          "label": "All Campaigns (47)"
+        },
+        {
+          "label": "Pending (8)"
+        },
+        {
+          "label": "Completed (39)"
+        }
+      ]
+    },
+    "social-10": {
+      "key": "social-10",
+      "type": "networks",
+      "title": "Notable Channels",
+      "subtitle": "Social networks overview",
+      "rows": [
+        {
+          "text": [
+            "Dribbble",
+            "Community",
+            "65%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/dribbble-icon-1.svg"
+          ]
+        },
+        {
+          "text": [
+            "Linked In",
+            "Social Media",
+            "87%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/linkedin-2.svg"
+          ]
+        },
+        {
+          "text": [
+            "Slack",
+            "Messanger",
+            "44%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/slack-icon.svg"
+          ]
+        },
+        {
+          "text": [
+            "Google",
+            "SEO & PPC",
+            "70%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/google-icon.svg"
+          ]
+        },
+        {
+          "text": [
+            "inVision",
+            "Collaboration",
+            "56%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/invision.svg"
+          ]
+        },
+        {
+          "text": [
+            "Facebook",
+            "Social Network",
+            "82%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/facebook-3.svg"
+          ]
+        }
+      ]
+    }
+  }
+}

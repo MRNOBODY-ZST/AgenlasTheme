@@ -1,0 +1,304 @@
+<script setup lang="ts">
+import { defineAsyncComponent, computed, provide, ref, reactive, watch, onMounted, onBeforeUnmount } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import axios from 'axios'
+import { exportTable, insertDialogRow } from './tableActions'
+import { catalogItem, saveCatalogItem, descendants, applyOrderDetails } from './catalog'
+import AppNode from './AppNode.vue'
+const FileManagerPage = defineAsyncComponent(() => import('./FileManagerPage.vue'))
+const AppCalendar = defineAsyncComponent(() => import('./AppCalendar.vue'))
+import ShellDialog from '../../components/ShellDialog.vue'
+import { viewContext, type TableRow } from './context'
+import {
+  plain,
+  readLocal,
+  saveLocal,
+  type ApplicationPage,
+  type Block,
+  type Content,
+  type DialogContent,
+} from './model'
+import { pageIndex } from '../../navigation'
+import './apps.css'
+import './layout.css'
+const props = defineProps<{ path: string }>()
+const route = useRoute(),
+  router = useRouter()
+const data = ref<ApplicationPage>(),
+  error = ref(false),
+  search = ref(''),
+  filters = reactive<Record<string, string>>({})
+const fields = reactive<Record<string, string | boolean>>({}),
+  activePanes = reactive<Record<string, string>>({}),
+  paneGroups: Record<string, string> = {},
+  openSections = reactive<Record<string, boolean>>({})
+const menu = ref(''),
+  menuPosition = ref({ left: 0, top: 0 }),
+  dialog = ref<DialogContent | null>(null),
+  deleting = ref<TableRow | null>(null),
+  toast = ref(''),
+  refresh = ref(0)
+const additions = ref<Record<string, Block[][]>>(readLocal('good.apps.records.v1', {}))
+const dialogId = ref(''),
+  editingRow = ref<TableRow>()
+const dialogNeedsSave = computed(
+  () =>
+    !!dialogId.value &&
+    !!dialog.value &&
+    !descendants(dialog.value.children).some((n) => n.action === 'save') &&
+    /^Add |^Edit |^Update |^Create /i.test(dialog.value.title)
+)
+const itemName = String(route.query.item || ''),
+  storage = 'good.apps.forms.' + props.path + '.' + itemName
+let originalId: string | undefined, originalCells: Block[] | undefined
+let timer: ReturnType<typeof setTimeout>, request: AbortController | undefined
+function notify(text: string) {
+  toast.value = text
+  clearTimeout(timer)
+  timer = setTimeout(() => (toast.value = ''), 2600)
+}
+function index(nodes: Content[], scope: string) {
+  nodes.forEach((n, i) => {
+    if (typeof n === 'string') return
+    if (n.kind === 'collapse' && n.ident) openSections[n.ident] = !!n.initial
+    if (n.kind === 'pane' && n.ident) {
+      paneGroups[n.ident] = scope
+      if (n.initial || !activePanes[scope]) activePanes[scope] = n.ident
+    }
+    if (n.children) index(n.children, scope + '.' + i)
+  })
+}
+async function load() {
+  request?.abort()
+  const req = new AbortController()
+  request = req
+  error.value = false
+  try {
+    const response = await axios.get<ApplicationPage>(
+      import.meta.env.BASE_URL + 'data/' + props.path + '.json',
+      { signal: req.signal, timeout: 12000 }
+    )
+    if (!Array.isArray(response.data.body)) throw new Error()
+    index(response.data.body, 'page')
+    for (const [key, dlg] of Object.entries(response.data.dialogs)) index(dlg.children, 'dialog.' + key)
+    const item = await catalogItem(props.path, itemName, req.signal)
+    originalId = item?.id
+    originalCells = item?.cells
+    Object.assign(fields, item?.fields, readLocal(storage, {}))
+    if (itemName && props.path.includes('edit-product') && !fields.product_name)
+      fields.product_name = itemName
+    if (item && props.path === 'apps/ecommerce/sales/details') applyOrderDetails(response.data, item.fields)
+    data.value = response.data
+  } catch (e) {
+    if (!req.signal.aborted) error.value = true
+  }
+}
+watch(refresh, load, { immediate: true })
+function show(title: string, children: Content[], id = '') {
+  menu.value = ''
+  dialogId.value = id
+  dialog.value = { title, children }
+}
+function clickOutside(event: PointerEvent) {
+  if (!(event.target as Element).closest('.standalone-menu,[aria-label="Options"],button')) menu.value = ''
+}
+function closeOnEscape(e: KeyboardEvent) {
+  if (e.key === 'Escape') menu.value = ''
+}
+onMounted(() => {
+  document.addEventListener('pointerdown', clickOutside)
+  document.addEventListener('keydown', closeOnEscape)
+})
+onBeforeUnmount(() => {
+  request?.abort()
+  clearTimeout(timer)
+  document.removeEventListener('pointerdown', clickOutside)
+  document.removeEventListener('keydown', closeOnEscape)
+})
+async function save(form?: HTMLFormElement | null) {
+  if (form && !form.reportValidity()) return
+  try {
+    // Keep non-sensitive prototype fields on this browser only.
+    const saved = Object.fromEntries(
+      Object.entries(fields).filter(([k]) => !/(pass|secret|token|credit|cvv|card_number|api_key)/i.test(k))
+    )
+    if (dialog.value && data.value) {
+      const id = dialogId.value
+      if (id.includes('export')) {
+        dialog.value = null
+        await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
+        await exportTable(
+          data.value.body,
+          additions.value[props.path] || [],
+          String(saved.format || 'csv'),
+          data.value.title.replace(/[^a-z0-9-]/gi, '-'),
+          search.value
+        )
+        return
+      }
+      const table = descendants(data.value.body).find((node) => node.kind === 'table')
+      const row = table?.headers && insertDialogRow(props.path, id, saved, table.headers)
+      if (row) {
+        if (id.includes('update')) editingRow.value?.remove()
+        additions.value = { ...additions.value, [props.path]: [row, ...(additions.value[props.path] || [])] }
+        saveLocal('good.apps.records.v1', additions.value)
+      } else if (id && Object.keys(saved).length) saveLocal(storage + '.' + id, saved)
+      dialog.value = null
+      notify('Changes saved')
+      return
+    }
+    const target = saveCatalogItem(props.path, originalId, saved, originalCells)
+    if (target) {
+      localStorage.removeItem(storage)
+      void router.push({ path: '/', query: { page: target } })
+      return
+    }
+    saveLocal(storage, saved)
+    notify('Changes saved')
+  } catch (error) {
+    notify(error instanceof Error ? error.message : 'Your browser could not save these changes.')
+  }
+}
+function act(n: Block, scope: string, row?: TableRow) {
+  const title = plain(n) || n.hint || 'Details',
+    target = n.target,
+    policy = n.action
+  if (policy === 'tab' || policy === 'pill') {
+    if (target) activePanes[paneGroups[target]] = target
+    return
+  }
+  if (policy === 'collapse' && target) {
+    openSections[target] = !openSections[target]
+    return
+  }
+  if (policy === 'tooltip') return
+  if (policy === 'modal' && target && data.value?.dialogs[target]) {
+    const d = data.value.dialogs[target]
+    editingRow.value = row
+    for (const node of descendants(d.children)) if (node.name) delete fields[node.name]
+    if (target.includes('update_permission') && row) fields.permission_name = plain(row.cells[0])
+    show(d.title, d.children, target)
+    return
+  }
+  if (/^(delete|remove)$/i.test(title) && row) {
+    deleting.value = row
+    return
+  }
+  if (/^(close|cancel|discard)$/i.test(title) && dialog.value) {
+    dialog.value = null
+    return
+  }
+  if (
+    /^(save|create|submit|add |update|send)/i.test(title) &&
+    (dialog.value || n.ident?.includes('submit'))
+  ) {
+    save()
+    return
+  }
+  if (/print/i.test(title)) {
+    window.print()
+    return
+  }
+  if (/^(apply|reset|clear)$/i.test(title)) {
+    if (!/^apply/i.test(title)) {
+      search.value = ''
+      Object.keys(filters).forEach((k) => delete filters[k])
+    }
+    dialog.value = null
+    return
+  }
+  if (row) {
+    show(
+      title === 'Actions' ? 'Details' : title,
+      row.cells
+        .filter((c) => plain(c) && !plain(c).match(/Actions.*Edit/))
+        .map((c) => ({ kind: 'paragraph', children: [plain(c)] }))
+    )
+    return
+  }
+  if (target) {
+    const el = document.getElementById(target)
+    if (el) {
+      el.scrollIntoView({ block: 'center' })
+      return
+    }
+  }
+  if (title === 'Drawer Chat') {
+    show('Messages', [
+      { kind: 'link', action: 'route', to: 'apps/chat/private', children: ['Open private chat'] },
+    ])
+    return
+  }
+  const parent = document.querySelector('[data-scope="' + scope + '"]')
+  const context = parent?.parentElement?.textContent?.trim()
+  show(title, [
+    { kind: 'paragraph', children: [context && context !== title ? context : data.value?.title || title] },
+  ])
+}
+provide(viewContext, {
+  path: props.path,
+  query: search,
+  filters,
+  fields,
+  activePanes,
+  paneGroups,
+  openSections,
+  menu,
+  menuPosition,
+  contextItem: itemName,
+  get dialogs() {
+    return data.value?.dialogs || {}
+  },
+  navigate: (path, query) => void router.push({ path: '/', query: { page: path, ...query } }),
+  show,
+  confirmRemove: (row) => {
+    deleting.value = row
+  },
+  notify,
+  save,
+  submitAction: act,
+  additions,
+})
+const isCalendar = computed(() => props.path === 'apps/calendar')
+</script>
+<template>
+  <div v-if="error" class="panel load-state" role="alert">
+    <h2>{{ pageIndex.get(path)?.name }}</h2>
+    <p>Page data could not be loaded.</p>
+    <button class="primary-btn" @click="refresh++">Try again</button>
+  </div>
+  <div v-else-if="data" class="app-view" :data-page="path">
+    <FileManagerPage v-if="path.startsWith('apps/file-manager/')" :path="path" :data="data" />
+    <AppCalendar v-else-if="isCalendar" />
+    <AppNode v-else v-for="(n, i) in data.body" :key="i" :node="n" :scope="'page.' + i" />
+    <ShellDialog v-if="dialog" :title="dialog.title" @close="dialog = null"
+      ><div class="app-view embedded-view">
+        <AppNode v-for="(n, i) in dialog.children" :key="i" :node="n" :scope="'dialog.' + i" /><button
+          v-if="dialogNeedsSave"
+          class="primary-btn"
+          @click="save()"
+        >
+          Save changes
+        </button>
+      </div></ShellDialog
+    >
+    <ShellDialog v-if="deleting" title="Remove this record?" @close="deleting = null"
+      ><p>This removes the record from this browser’s list.</p>
+      <div class="confirm-buttons">
+        <button @click="deleting = null">Cancel</button
+        ><button
+          class="primary-btn"
+          @click="() => {
+            deleting?.remove()
+            deleting = null
+            notify('Record removed')
+          }"
+        >
+          Remove
+        </button>
+      </div></ShellDialog
+    >
+    <div v-if="toast" role="status" class="app-toast">{{ toast }}</div>
+  </div>
+  <div v-else class="panel skeleton" aria-busy="true" aria-label="Loading page"><i /><i /></div>
+</template>

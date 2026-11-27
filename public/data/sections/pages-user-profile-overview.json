@@ -1,0 +1,1452 @@
+{
+  "title": "Overview",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet u-mb-5 u-mb-xxl-8",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-pt-9 u-pb-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-wrap u-flex-sm-nowrap u-mb-6",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-me-7 u-mb-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px"}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-flex-grow-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-justify-content-between u-align-items-start u-flex-wrap u-mb-2",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-mb-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-2 u-fw-bold u-me-1","attrs":{"href":"#"},"children":["Brad Muller"]},
+                                {"tag":"a","attrs":{"href":"#"},"children":[{"tag":"icon","icon":"verify","class":"u-fs-1 u-text-primary"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap u-fw-semibold u-fs-6 u-mb-4 u-pe-2",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"address-book","class":"u-fs-4 u-me-1"}," Author "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"geolocation","class":"u-fs-4 u-me-1"}," Westwood, NJ "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"sms","class":"u-fs-4 u-me-1"}," sales@kthemes.io "]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-my-4",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-button-light u-me-3",
+                              "attrs": {"id":"sec-kt_user_follow_button","href":"#"},
+                              "children": [{"tag":"icon","icon":"check","class":"u-fs-2 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-button-primary",
+                              "action": {"kind":"modal","target":"kt_modal_offer_a_deal"},
+                              "attrs": {"href":"#"},
+                              "children": ["Offer a Deal"]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-justify-content-between",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-flex-grow-1 u-pe-8",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["$6,840"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Total Earnings"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-2 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["179"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["New Referals"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["39"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["New Deals"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-w-200px u-w-sm-300px u-flex-column u-mt-3",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-between u-w-100 u-mt-auto u-mb-2",
+                              "children": [{"tag":"span","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Profile Status"]},{"tag":"span","class":"u-fw-bold u-fs-6","children":["68%"]}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-h-5px u-mx-3 u-w-100 u-bg-light u-rounded u-mb-3",
+                              "children": [{"tag":"div","class":"u-bg-primary u-rounded u-h-5px","style":"width:68%"}]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {"tag":"div","class":"sc-rule"},
+            {
+              "tag": "ul",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "children": [
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-grid u-g-5 u-g-xxl-8",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-col-xl-6",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xxl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pb-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-grow-1",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-45px u-me-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-25.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-mb-1 u-fs-6 u-fw-bold","attrs":{"href":"#"},"children":["Brad Dennis"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold","children":["Yestarday at 5:06 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "action": {"kind":"menu"},
+                          "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "action": {"kind":"menu"},
+                              "children": [
+                                {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                  "children": [
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                            {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-caption u-px-3 u-py-3",
+                                  "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-pt-5",
+                      "children": [
+                        {
+                          "tag": "p",
+                          "class": "u-text-gray-800 u-fs-6 u-fw-normal u-mb-3",
+                          "children": [
+                            " Outlines keep you honest. They stop you from indulging in poorly thought-out metaphors about driving and keep you focused on the overall structure of your post "
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 24 "]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"icon","icon":"heart","class":"u-fs-2"}," 75 "]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule u-pt-5 u-mb-3"},
+                    {
+                      "tag": "form",
+                      "class": "u-position-relative u-pb-3",
+                      "children": [
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {
+                          "tag": "div",
+                          "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
+                          "children": [
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xxl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pb-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-grow-1",
+                          "children": [
+                            {"tag":"div","class":"sc-avatar u-symbol-45px u-me-5","children":[{"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-mb-1 u-fs-6 u-fw-bold","attrs":{"href":"#"},"children":["Kristaps Zumman"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold","children":["Yestarday at 3:23 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "action": {"kind":"menu"},
+                          "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [{"tag":"div","class":"sc-menu-caption u-text-muted u-pb-2 u-px-3 u-fs-7 u-text-uppercase","children":[" Payments "]}]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Create Invoice "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-menu-link u-flex-stack u-px-3",
+                                  "attrs": {"href":"#"},
+                                  "children": [
+                                    " Create Payment ",
+                                    {
+                                      "tag": "span",
+                                      "class": "u-ms-2",
+                                      "attrs": {"title":"Specify a target name for future usage and reference"},
+                                      "children": [{"tag":"icon","icon":"information","class":"u-fs-6"}]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Generate Bill "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "action": {"kind":"menu"},
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-menu-link u-px-3",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"span","children":["Subscription"]},{"tag":"span","class":"sc-menu-arrow"}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                  "children": [
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Plans "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Billing "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Statements "]}]},
+                                    {"tag":"div","class":"sc-rule u-my-2"},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-caption u-px-3",
+                                          "children": [
+                                            {
+                                              "tag": "label",
+                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "children": [
+                                                {
+                                                  "tag": "input",
+                                                  "class": "sc-check-input u-w-30px u-h-20px",
+                                                  "attrs": {"name":"notifications","value":"1","type":"checkbox","checked":true,"aria-label":"Notifications"}
+                                                },
+                                                {"tag":"span","class":"sc-check-label u-text-muted u-fs-6","children":[" Recuring "]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3 u-my-1","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Settings "]}]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-pt-5",
+                      "children": [
+                        {"tag":"div","class":"u-bgi-no-repeat u-bgi-size-cover u-rounded u-min-h-250px","background":"media/sections/stock-900x600-20.webp"},
+                        {
+                          "tag": "p",
+                          "class": "u-text-gray-800 u-fs-6 u-fw-normal u-pt-4 u-mb-2",
+                          "children": [
+                            " Outlines keep you honest. They stop you from indulging in poorly thought-out metaphors about driving and keep you focused on the overall structure of your post "
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 24 "]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-text-danger"}," 75 "]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule u-pt-4 u-mb-3"},
+                    {
+                      "tag": "form",
+                      "class": "u-position-relative u-pb-3",
+                      "children": [
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {
+                          "tag": "div",
+                          "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
+                          "children": [
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xxl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pb-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-pb-1",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-pb-4",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-flex-grow-1",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-avatar u-symbol-45px u-me-5",
+                                  "children": [{"tag":"img","image":"media/sections/avatars-300-14.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-column",
+                                  "children": [
+                                    {"tag":"a","class":"u-text-gray-800 sc-hover-link u-mb-1 u-fs-6 u-fw-bold","attrs":{"href":"#"},"children":["Carles Puyol"]},
+                                    {"tag":"span","class":"u-text-gray-500 u-fw-semibold","children":["Yestarday at 5:06 PM"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                              "action": {"kind":"menu"},
+                              "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-menu sc-menu-sub sc-dropdown u-w-250px u-w-md-300px",
+                              "attrs": {"id":"sec-kt_menu_6b096aab5a8d2"},
+                              "children": [
+                                {"tag":"div","class":"u-px-7 u-py-5","children":[{"tag":"div","class":"u-fs-5 u-text-gray-900 u-fw-bold","children":["Filter Options"]}]},
+                                {"tag":"div","class":"sc-rule u-border-gray-200"},
+                                {
+                                  "tag": "div",
+                                  "class": "u-px-7 u-py-5",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-10",
+                                      "children": [
+                                        {"tag":"label","class":"sc-label u-fw-semibold","children":["Status:"]},
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "select",
+                                              "class": "sc-select sc-solid-field",
+                                              "attrs": {"multiple":true,"aria-label":"Select option"},
+                                              "children": [
+                                                {"tag":"option"},
+                                                {"tag":"option","attrs":{"value":"1"},"children":["Approved"]},
+                                                {"tag":"option","attrs":{"value":"2"},"children":["Pending"]},
+                                                {"tag":"option","attrs":{"value":"2"},"children":["In Process"]},
+                                                {"tag":"option","attrs":{"value":"2"},"children":["Rejected"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-10",
+                                      "children": [
+                                        {"tag":"label","class":"sc-label u-fw-semibold","children":["Member Type:"]},
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex",
+                                          "children": [
+                                            {
+                                              "tag": "label",
+                                              "class": "sc-check sc-inline-check u-me-5",
+                                              "children": [{"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox"}},{"tag":"span","class":"sc-check-label","children":[" Author "]}]
+                                            },
+                                            {
+                                              "tag": "label",
+                                              "class": "sc-check sc-inline-check",
+                                              "children": [
+                                                {"tag":"input","class":"sc-check-input","attrs":{"value":"2","type":"checkbox","checked":true,"aria-label":"Author"}},
+                                                {"tag":"span","class":"sc-check-label","children":[" Customer "]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-10",
+                                      "children": [
+                                        {"tag":"label","class":"sc-label u-fw-semibold","children":["Notifications:"]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-check sc-switch sc-inline-check",
+                                          "children": [
+                                            {"tag":"input","class":"sc-check-input","attrs":{"name":"notifications","value":"","type":"checkbox","checked":true,"aria-label":"Notifications:"}},
+                                            {"tag":"label","class":"sc-check-label","children":[" Enabled "]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-justify-content-end",
+                                      "children": [
+                                        {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-2","action":{"kind":"dismiss"},"attrs":{"type":"reset"},"children":["Reset"]},
+                                        {"tag":"button","class":"sc-action sc-small-action sc-button-primary","action":{"kind":"dismiss"},"attrs":{"type":"submit"},"children":["Apply"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "p",
+                              "class": "u-text-gray-800 u-fs-6 u-fw-normal",
+                              "children": [
+                                " Outlines keep you honest. They stop you from indulging in poorly thought-out metaphors about driving and keep you focused on the overall structure of your post "
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-action sc-small-action sc-button-light-primary u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 24 "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"heart","class":"u-fs-2"}," 75 "]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-py-5",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-avatar u-symbol-45px u-me-5",
+                                  "children": [{"tag":"img","image":"media/sections/avatars-300-20.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center u-flex-wrap",
+                                      "children": [
+                                        {"tag":"a","class":"u-text-gray-800 sc-hover-link u-mb-1 u-fw-bold u-pe-6","attrs":{"href":"#"},"children":["Mr. Anderson"]},
+                                        {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-flex-grow-1 u-fs-7","children":["1 Day ago"]},
+                                        {"tag":"a","class":"u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                      ]
+                                    },
+                                    {
+                                      "tag": "span",
+                                      "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                      "children": [" Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write. "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-avatar u-symbol-45px u-me-5",
+                                  "children": [{"tag":"img","image":"media/sections/avatars-300-23.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center u-flex-wrap",
+                                      "children": [
+                                        {"tag":"a","class":"u-text-gray-800 sc-hover-link u-mb-1 u-fw-bold u-pe-6","attrs":{"href":"#"},"children":["Mrs. Anderson"]},
+                                        {"tag":"span","class":"u-text-gray-500 u-fw-normal u-flex-grow-1 u-fs-7","children":["2 Days ago"]},
+                                        {"tag":"a","class":"u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                      ]
+                                    },
+                                    {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":[" Long before you sit down to put digital pen to paper "]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule u-pt-5 u-mb-3"},
+                    {
+                      "tag": "form",
+                      "class": "u-position-relative u-pb-3",
+                      "children": [
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {
+                          "tag": "div",
+                          "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
+                          "children": [
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xxl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pb-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-grow-1",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-45px u-me-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-5.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-mb-1 u-fs-6 u-fw-bold","attrs":{"href":"#"},"children":["Brad Dennis"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold","children":["Yestarday at 5:06 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-small-action sc-icon-action",
+                          "action": {"kind":"menu"},
+                          "attrs": {"type":"button"},
+                          "children": [{"tag":"icon","icon":"category","class":"u-fs-6"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "action": {"kind":"menu"},
+                              "children": [
+                                {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                  "children": [
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                            {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-caption u-px-3 u-py-3",
+                                  "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-pt-5",
+                      "children": [
+                        {
+                          "tag": "p",
+                          "class": "u-text-gray-800 u-fs-6 u-fw-normal u-mb-2",
+                          "children": [
+                            " Outlines keep you honest. They stop you from indulging in poorly thought-out metaphors about driving and keep you focused on the overall structure of your post "
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 24 "]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"icon","icon":"heart","class":"u-fs-2"}," 75 "]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule u-pt-4 u-mb-3"},
+                    {
+                      "tag": "form",
+                      "class": "u-position-relative u-pb-5",
+                      "children": [
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {
+                          "tag": "div",
+                          "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
+                          "children": [
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-d-none",
+              "attrs": {"id":"sec-kt_widget_11"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pb-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-grow-1",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-45px u-me-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-20.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-mb-1 u-fs-6 u-fw-bold","attrs":{"href":"#"},"children":["Nancy Miller"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold","children":["Today at 5:06 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "action": {"kind":"menu"},
+                          "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "action": {"kind":"menu"},
+                              "children": [
+                                {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                  "children": [
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                            {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-caption u-px-3 u-py-3",
+                                  "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-pt-5",
+                      "children": [
+                        {"tag":"div","class":"u-bgi-no-repeat u-bgi-size-cover u-rounded u-min-h-250px","background":"media/sections/stock-900x600-19.webp"},
+                        {
+                          "tag": "p",
+                          "class": "u-text-gray-800 u-fs-6 u-fw-normal u-py-5",
+                          "children": [
+                            " Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write. Outlines keep you honest. They stop you from indulging in poorly thought-out metaphors about driving and keep you focused on the overall structure of your post "
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 56 "]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"icon","icon":"heart","class":"u-fs-2"}," 114 "]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule u-pt-4 u-mb-3"},
+                    {
+                      "tag": "form",
+                      "class": "u-position-relative u-pb-5",
+                      "children": [
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {
+                          "tag": "div",
+                          "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
+                          "children": [
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "class": "sc-action sc-button-primary u-w-100 u-text-center",
+              "attrs": {"id":"sec-kt_widget_11_load_more_btn"},
+              "children": [{"tag":"span","children":[" More Feeds "]}]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-xl-6",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xxl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0",
+                  "children": [
+                    {"tag":"h3","class":"sc-sheet-title u-fw-bold u-text-gray-900","children":["Authors"]},
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "action": {"kind":"menu"},
+                          "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "action": {"kind":"menu"},
+                              "children": [
+                                {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                  "children": [
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                            {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-caption u-px-3 u-py-3",
+                                  "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-me-5",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-flex-grow-1",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Emma Smith"]},
+                            {"tag":"span","class":"u-text-muted u-d-block u-fw-semibold","children":["Project Manager"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-me-5",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-5.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-flex-grow-1",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Sean Bean"]},
+                            {"tag":"span","class":"u-text-muted u-d-block u-fw-semibold","children":["PHP, SQLite, Artisan CLI"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {"tag":"div","class":"sc-avatar u-symbol-50px u-me-5","children":[{"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                        {
+                          "tag": "div",
+                          "class": "u-flex-grow-1",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Brian Cox"]},
+                            {"tag":"span","class":"u-text-muted u-d-block u-fw-semibold","children":["PHP, SQLite, Artisan CLI"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-me-5",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-9.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-flex-grow-1",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Francis Mitcham"]},
+                            {"tag":"span","class":"u-text-muted u-d-block u-fw-semibold","children":["PHP, SQLite, Artisan CLI"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-me-5",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-23.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-flex-grow-1",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Dan Wilson"]},
+                            {"tag":"span","class":"u-text-muted u-d-block u-fw-semibold","children":["PHP, SQLite, Artisan CLI"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xxl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-align-items-center u-border-0 u-mt-5",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "sc-sheet-title u-align-items-start u-flex-column",
+                      "children": [
+                        {"tag":"span","class":"u-fw-bold u-text-gray-900 u-fs-2","children":["Projects Contributions"]},
+                        {"tag":"span","class":"u-text-gray-500 u-mt-2 u-fw-semibold u-fs-6","children":["84 New Tasks & 29 Guides"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "action": {"kind":"menu"},
+                          "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [{"tag":"div","class":"sc-menu-caption u-text-muted u-pb-2 u-px-3 u-fs-7 u-text-uppercase","children":[" Payments "]}]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Create Invoice "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-menu-link u-flex-stack u-px-3",
+                                  "attrs": {"href":"#"},
+                                  "children": [
+                                    " Create Payment ",
+                                    {
+                                      "tag": "span",
+                                      "class": "u-ms-2",
+                                      "attrs": {"title":"Specify a target name for future usage and reference"},
+                                      "children": [{"tag":"icon","icon":"information","class":"u-fs-6"}]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Generate Bill "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "action": {"kind":"menu"},
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-menu-link u-px-3",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"span","children":["Subscription"]},{"tag":"span","class":"sc-menu-arrow"}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                  "children": [
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Plans "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Billing "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Statements "]}]},
+                                    {"tag":"div","class":"sc-rule u-my-2"},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-caption u-px-3",
+                                          "children": [
+                                            {
+                                              "tag": "label",
+                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "children": [
+                                                {
+                                                  "tag": "input",
+                                                  "class": "sc-check-input u-w-30px u-h-20px",
+                                                  "attrs": {"name":"notifications","value":"1","type":"checkbox","checked":true,"aria-label":"Notifications"}
+                                                },
+                                                {"tag":"span","class":"sc-check-label u-text-muted u-fs-6","children":[" Recuring "]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3 u-my-1","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Settings "]}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack u-mb-2 u-px-3 u-py-2 u-ms-n3",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {"tag":"img","class":"u-w-35px u-me-6","image":"media/sections/svg-brand-logos-fox-hub.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {
+                              "tag": "div",
+                              "class": "u-pe-2",
+                              "children": [
+                                {"tag":"a","class":"u-fs-5 u-text-gray-800 sc-hover-link u-fw-bold","attrs":{"href":"#"},"children":["Piper Aerostar"]},
+                                {"tag":"div","class":"u-text-gray-500 u-fw-semibold u-mt-1","children":["piper-aircraft-class.jsp"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"span","class":"u-bg-light u-w-25px u-h-25px u-fs-7 u-fw-bold","children":["0"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack u-mb-2 u-px-3 u-py-2 u-ms-n3",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {"tag":"img","class":"u-w-35px u-me-6","image":"media/sections/svg-brand-logos-leaf.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {
+                              "tag": "div",
+                              "class": "u-pe-2",
+                              "children": [
+                                {"tag":"a","class":"u-fs-5 u-text-gray-800 sc-hover-link u-fw-bold","attrs":{"href":"#"},"children":["Cirrus SR22"]},
+                                {"tag":"div","class":"u-text-gray-500 u-fw-semibold u-mt-1","children":["cirrus-aircraft.jsp"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"span","class":"u-bg-light u-w-25px u-h-25px u-fs-7 u-fw-bold","children":["0"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack u-mb-2 u-px-3 u-py-2 u-ms-n3",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {"tag":"img","class":"u-w-35px u-me-6","image":"media/sections/svg-brand-logos-atica.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {
+                              "tag": "div",
+                              "class": "u-pe-2",
+                              "children": [
+                                {"tag":"a","class":"u-fs-5 u-text-gray-800 sc-hover-link u-fw-bold","attrs":{"href":"#"},"children":["Beachcraft Baron"]},
+                                {"tag":"div","class":"u-text-gray-500 u-fw-semibold u-mt-1","children":["baron-class.pyt"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"span","class":"u-bg-light u-w-25px u-h-25px u-fs-7 u-fw-bold","children":["0"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack u-mb-6 u-px-3 u-py-2 u-ms-n3",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {"tag":"img","class":"u-w-35px u-me-6","image":"media/sections/svg-brand-logos-tower.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {
+                              "tag": "div",
+                              "class": "u-pe-2",
+                              "children": [
+                                {"tag":"a","class":"u-fs-5 u-text-gray-800 sc-hover-link u-fw-bold","attrs":{"href":"#"},"children":["Cessna SF150"]},
+                                {"tag":"div","class":"u-text-gray-500 u-fw-semibold u-mt-1","children":["cessna-aircraft-class.jsp"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"span","class":"u-bg-light u-w-25px u-h-25px u-fs-7 u-fw-bold","children":["0"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-rounded u-border-primary u-bg-light-primary u-border u-border-dashed u-px-6 u-py-5 u-fw-semibold u-fs-4",
+                      "children": [
+                        {"tag":"span","class":"u-text-primary u-me-1","children":["Intive New .NET Collaborators"]},
+                        {"tag":"span","class":"u-text-gray-600","children":["to creating great outstanding business to business .jsp modular class outstanding scripts"]}
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pb-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-column u-justify-content-between u-h-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pt-12",
+                          "children": [
+                            {"tag":"h3","class":"u-text-gray-900 u-text-center u-fs-1 u-fw-bold","children":[" Upgrade to Pro",{"tag":"br"}," Create Limitless Deals "]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-center u-text-gray-600 u-fs-5 u-fw-semibold u-pt-4",
+                              "children": [" Craft a headline that is both informative and will capture",{"tag":"br"}," creating an outline, and checking facts "]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-text-center u-py-7",
+                              "children": [{"tag":"a","class":"sc-action sc-button-primary","action":{"kind":"modal","target":"kt_modal_create_app"},"attrs":{"href":"#"},"children":["Create App"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-flex-grow-1 u-bgi-no-repeat u-bgi-size-contain u-bgi-position-x-center u-bgi-position-y-bottom u-min-h-125px u-h-sm-275px u-mt-sm-10",
+                          "background": "media/sections/illustrations-sketchy-1-3.webp"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_modal_create_app":"create-app","kt_modal_offer_a_deal":"offer-a-deal"}
+}

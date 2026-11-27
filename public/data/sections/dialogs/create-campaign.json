@@ -1,0 +1,929 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head u-py-7 u-d-flex u-justify-content-between",
+      "children": [
+        {"tag":"h2","children":["Create Campaign"]},
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-m-5",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-wizard sc-wizard-links u-d-flex u-flex-column",
+          "attrs": {"id":"sec-kt_modal_create_campaign_stepper"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-wizard-nav u-justify-content-center u-py-2",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-wizard-item u-me-5 u-me-md-15 sc-current",
+                  "attrs": {"data-step":"nav"},
+                  "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Campaign Details "]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-wizard-item u-me-5 u-me-md-15",
+                  "attrs": {"data-step":"nav"},
+                  "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Creative Uploads "]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-wizard-item u-me-5 u-me-md-15",
+                  "attrs": {"data-step":"nav"},
+                  "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Audiences "]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-wizard-item u-me-5 u-me-md-15",
+                  "attrs": {"data-step":"nav"},
+                  "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Budget Estimates "]}]
+                },
+                {"tag":"div","class":"sc-wizard-item","attrs":{"data-step":"nav"},"children":[{"tag":"h3","class":"sc-wizard-title","children":[" Completed "]}]}
+              ]
+            },
+            {
+              "tag": "form",
+              "class": "u-mx-auto u-w-100 u-mw-600px u-pt-15 u-pb-10",
+              "attrs": {"id":"sec-kt_modal_create_campaign_stepper_form"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-current",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-10 u-pb-lg-15",
+                          "children": [
+                            {
+                              "tag": "h2",
+                              "class": "u-fw-bold u-d-flex u-align-items-center u-text-gray-900",
+                              "children": [
+                                " Setup Campaign Details ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Campaign name will be used as reference within your campaign reports"},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-6",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {"tag":"label","class":"sc-required sc-label u-mb-3","children":["Campaign Name"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"campaign_name","placeholder":"","value":"","type":"text","aria-label":"Campaign Name"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-d-block u-fw-semibold u-fs-6 u-mb-5",
+                              "children": [
+                                {"tag":"span","class":"sc-required","children":["Company Logo"]},
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"E.g. Select a logo to represent the company that's running the campaign."},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-image-input",
+                              "children": [
+                                {"tag":"div","class":"sc-image-preview u-w-125px u-h-125px"},
+                                {
+                                  "tag": "label",
+                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                  "attrs": {"title":"Change avatar"},
+                                  "children": [
+                                    {"tag":"icon","icon":"pencil","class":"u-fs-7"},
+                                    {"tag":"input","attrs":{"name":"avatar","accept":".png, .jpg, .jpeg","type":"file","aria-label":"Avatar"}},
+                                    {"tag":"input","attrs":{"name":"avatar_remove","type":"hidden","aria-label":"Avatar Remove"}}
+                                  ]
+                                },
+                                {
+                                  "tag": "span",
+                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                  "action": {"kind":"close"},
+                                  "attrs": {"title":"Cancel avatar","aria-label":"Close"},
+                                  "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
+                                },
+                                {
+                                  "tag": "span",
+                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                  "attrs": {"title":"Remove avatar"},
+                                  "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
+                                }
+                              ]
+                            },
+                            {"tag":"div","children":["Allowed file types: png, jpg, jpeg."]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fw-semibold u-fs-6 u-mb-5","children":["Campaign Goal"]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input u-me-3",
+                                      "attrs": {"id":"sec-kt_modal_update_role_option_0","name":"user_role","value":"0","type":"radio","checked":true}
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label",
+                                      "attrs": {"for":"sec-kt_modal_update_role_option_0"},
+                                      "children": [
+                                        {"tag":"div","class":"u-fw-bold u-text-gray-800","children":["Get more visitors"]},
+                                        {"tag":"div","class":"u-text-gray-600","children":["Increase impression traffic onto the platform"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule sc-dashed-rule u-my-5"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {"tag":"input","class":"sc-check-input u-me-3","attrs":{"id":"sec-kt_modal_update_role_option_1","name":"user_role","value":"1","type":"radio"}},
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label",
+                                      "attrs": {"for":"sec-kt_modal_update_role_option_1"},
+                                      "children": [
+                                        {"tag":"div","class":"u-fw-bold u-text-gray-800","children":["Get more messages on chat"]},
+                                        {"tag":"div","class":"u-text-gray-600","children":["Increase community interaction and communication"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule sc-dashed-rule u-my-5"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {"tag":"input","class":"sc-check-input u-me-3","attrs":{"id":"sec-kt_modal_update_role_option_2","name":"user_role","value":"2","type":"radio"}},
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label",
+                                      "attrs": {"for":"sec-kt_modal_update_role_option_2"},
+                                      "children": [
+                                        {"tag":"div","class":"u-fw-bold u-text-gray-800","children":["Get more calls"]},
+                                        {"tag":"div","class":"u-text-gray-600","children":["Boost telecommunication feedback to provide precise and accurate information"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule sc-dashed-rule u-my-5"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {"tag":"input","class":"sc-check-input u-me-3","attrs":{"id":"sec-kt_modal_update_role_option_3","name":"user_role","value":"3","type":"radio"}},
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label",
+                                      "attrs": {"for":"sec-kt_modal_update_role_option_3"},
+                                      "children": [
+                                        {"tag":"div","class":"u-fw-bold u-text-gray-800","children":["Get more likes"]},
+                                        {"tag":"div","class":"u-text-gray-600","children":["Increase positive interactivity on social media platforms"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule sc-dashed-rule u-my-5"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {"tag":"input","class":"sc-check-input u-me-3","attrs":{"id":"sec-kt_modal_update_role_option_4","name":"user_role","value":"4","type":"radio"}},
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label",
+                                      "attrs": {"for":"sec-kt_modal_update_role_option_4"},
+                                      "children": [
+                                        {"tag":"div","class":"u-fw-bold u-text-gray-800","children":["Lead generation"]},
+                                        {"tag":"div","class":"u-text-gray-600","children":["Collect contact information for potential customers"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-10 u-pb-lg-12",
+                          "children": [
+                            {"tag":"h1","class":"u-fw-bold u-text-gray-900","children":["Upload Files"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-4",
+                              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Campaign Guidelines"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "attrs": {"id":"sec-kt_modal_create_campaign_files_upload"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {"tag":"icon","icon":"file-up","class":"u-text-primary"},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-ms-4",
+                                      "children": [
+                                        {"tag":"h3","class":"u-fw-bold u-text-gray-900 u-mb-1","children":["Drop campaign files here or click to upload."]},
+                                        {"tag":"span","class":"u-fw-semibold u-fs-4 u-text-muted","children":["Upload up to 10 files"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {"tag":"label","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Uploaded File"]},
+                            {
+                              "tag": "div",
+                              "class": "u-mh-300px u-me-n7 u-pe-7",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-py-4 u-border u-border-dashed",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-35px",
+                                          "children": [{"tag":"img","image":"media/sections/svg-files-pdf.svg","attrs":{"alt":"icon","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-ms-6",
+                                          "children": [
+                                            {"tag":"a","class":"u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link u-mb-2","attrs":{"href":"#"},"children":["Product Specifications"]},
+                                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["230kb"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-min-w-100px",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "class": "sc-select sc-solid-field",
+                                          "attrs": {"aria-label":"Edit"},
+                                          "children": [
+                                            {"tag":"option"},
+                                            {"tag":"option","attrs":{"value":"1"},"children":["Remove"]},
+                                            {"tag":"option","attrs":{"value":"2"},"children":["Modify"]},
+                                            {"tag":"option","attrs":{"value":"3"},"children":["Select"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-py-4 u-border u-border-dashed",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-35px",
+                                          "children": [{"tag":"img","image":"media/sections/svg-files-tif.svg","attrs":{"alt":"icon","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-ms-6",
+                                          "children": [
+                                            {"tag":"a","class":"u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link u-mb-2","attrs":{"href":"#"},"children":["Campaign Creative Poster"]},
+                                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["2.4mb"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-min-w-100px",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "class": "sc-select sc-solid-field",
+                                          "attrs": {"aria-label":"Edit"},
+                                          "children": [
+                                            {"tag":"option"},
+                                            {"tag":"option","attrs":{"value":"1"},"children":["Remove"]},
+                                            {"tag":"option","attrs":{"value":"2"},"children":["Modify"]},
+                                            {"tag":"option","attrs":{"value":"3"},"children":["Select"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-py-4 u-border u-border-dashed",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-35px",
+                                          "children": [{"tag":"img","image":"media/sections/svg-files-folder-document.svg","attrs":{"alt":"icon","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-ms-6",
+                                          "children": [
+                                            {"tag":"a","class":"u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link u-mb-2","attrs":{"href":"#"},"children":["Campaign Landing Page Source"]},
+                                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["1.12mb"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-min-w-100px",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "class": "sc-select sc-solid-field",
+                                          "attrs": {"aria-label":"Edit"},
+                                          "children": [
+                                            {"tag":"option"},
+                                            {"tag":"option","attrs":{"value":"1"},"children":["Remove"]},
+                                            {"tag":"option","attrs":{"value":"2"},"children":["Modify"]},
+                                            {"tag":"option","attrs":{"value":"3"},"children":["Select"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-py-4 u-border u-border-dashed",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-35px",
+                                          "children": [{"tag":"img","image":"media/sections/svg-files-css.svg","attrs":{"alt":"icon","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-ms-6",
+                                          "children": [
+                                            {"tag":"a","class":"u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link u-mb-2","attrs":{"href":"#"},"children":["Landing Page Styling"]},
+                                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["85kb"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-min-w-100px",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "class": "sc-select sc-solid-field",
+                                          "attrs": {"aria-label":"Edit"},
+                                          "children": [
+                                            {"tag":"option"},
+                                            {"tag":"option","attrs":{"value":"1"},"children":["Remove"]},
+                                            {"tag":"option","attrs":{"value":"2"},"children":["Modify"]},
+                                            {"tag":"option","attrs":{"value":"3"},"children":["Select"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-py-4 u-border u-border-dashed",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-35px",
+                                          "children": [{"tag":"img","image":"media/sections/svg-files-ai.svg","attrs":{"alt":"icon","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-ms-6",
+                                          "children": [
+                                            {"tag":"a","class":"u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link u-mb-2","attrs":{"href":"#"},"children":["Design Source Files"]},
+                                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["48mb"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-min-w-100px",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "class": "sc-select sc-solid-field",
+                                          "attrs": {"aria-label":"Edit"},
+                                          "children": [
+                                            {"tag":"option"},
+                                            {"tag":"option","attrs":{"value":"1"},"children":["Remove"]},
+                                            {"tag":"option","attrs":{"value":"2"},"children":["Modify"]},
+                                            {"tag":"option","attrs":{"value":"3"},"children":["Select"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-py-4",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-35px",
+                                          "children": [{"tag":"img","image":"media/sections/svg-files-doc.svg","attrs":{"alt":"icon","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-ms-6",
+                                          "children": [
+                                            {"tag":"a","class":"u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link u-mb-2","attrs":{"href":"#"},"children":["Campaign Plan Document"]},
+                                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["27kb"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-min-w-100px",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "class": "sc-select sc-solid-field",
+                                          "attrs": {"aria-label":"Edit"},
+                                          "children": [
+                                            {"tag":"option"},
+                                            {"tag":"option","attrs":{"value":"1"},"children":["Remove"]},
+                                            {"tag":"option","attrs":{"value":"2"},"children":["Modify"]},
+                                            {"tag":"option","attrs":{"value":"3"},"children":["Select"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-10 u-pb-lg-12",
+                          "children": [
+                            {"tag":"h1","class":"u-fw-bold u-text-gray-900","children":["Configure Audiences"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-4",
+                              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Campaign Guidelines"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-fs-6 u-fw-semibold u-mb-2",
+                              "children": [
+                                " Gender ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Show your ads to either men or women, or select 'All' for both"},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-g-9",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-column",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline sc-active u-d-flex u-text-start u-p-6",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"campaign_gender","value":"1","type":"radio","checked":true,"aria-label":"Campaign Gender"}}]
+                                        },
+                                        {"tag":"span","class":"u-ms-5","children":[{"tag":"span","class":"u-fs-4 u-fw-bold u-text-gray-800 u-d-block","children":["All"]}]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-column",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"campaign_gender","value":"2","type":"radio","aria-label":"Campaign Gender"}}]
+                                        },
+                                        {"tag":"span","class":"u-ms-5","children":[{"tag":"span","class":"u-fs-4 u-fw-bold u-text-gray-800 u-d-block","children":["Male"]}]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-column",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"campaign_gender","value":"3","type":"radio","aria-label":"Campaign Gender"}}]
+                                        },
+                                        {"tag":"span","class":"u-ms-5","children":[{"tag":"span","class":"u-fs-4 u-fw-bold u-text-gray-800 u-d-block","children":["Female"]}]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-fs-6 u-fw-semibold u-mb-2",
+                              "children": [
+                                " Age ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Select the minimum and maximum age of the people who will find your ad relevant."},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack",
+                              "children": [
+                                {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","attrs":{"id":"sec-kt_modal_create_campaign_age_min"}},
+                                {"tag":"div","class":"u-w-100 u-ms-5 u-me-8","attrs":{"id":"sec-kt_modal_create_campaign_age_slider"}},
+                                {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","attrs":{"id":"sec-kt_modal_create_campaign_age_max"}}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-fs-6 u-fw-semibold u-mb-2",
+                              "children": [
+                                " Location ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Enter one or more location points for more specific targeting."},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {"tag":"input","class":"sc-field u-d-flex u-align-items-center","attrs":{"id":"sec-kt_modal_create_campaign_location","value":""}}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-10 u-pb-lg-12",
+                          "children": [
+                            {"tag":"h1","class":"u-fw-bold u-text-gray-900","children":["Budget Estimates"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-4",
+                              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Campaign Guidelines"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-fs-6 u-fw-semibold u-mb-2",
+                              "children": [
+                                " Campaign Duration ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Choose how long you want your ad to run for"},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-gap-9 u-mb-7",
+                              "children": [
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-outline sc-active",
+                                  "attrs": {"id":"sec-kt_modal_create_campaign_duration_all","type":"button"},
+                                  "children": [" Continuous duration",{"tag":"br"},{"tag":"span","class":"u-fs-7","children":["Your ad will run continuously for a daily budget."]}]
+                                },
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-outline",
+                                  "attrs": {"id":"sec-kt_modal_create_campaign_duration_fixed","type":"button"},
+                                  "children": [" Fixed duration",{"tag":"br"},{"tag":"span","class":"u-fs-7","children":["Your ad will run on the specified dates only."]}]
+                                }
+                              ]
+                            },
+                            {"tag":"input","class":"sc-field sc-solid-field u-d-none","attrs":{"id":"sec-kt_modal_create_campaign_datepicker","placeholder":"Pick date & time"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-fs-6 u-fw-semibold u-mb-2",
+                              "children": [
+                                " Daily Budget ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Choose the budget allocated for each day. Higher budget will generate better results"},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column u-text-center",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-start u-justify-content-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-bold u-fs-4 u-mt-1 u-me-2","children":["$"]},
+                                    {"tag":"span","class":"u-fw-bold u-fs-3x","attrs":{"id":"sec-kt_modal_create_campaign_budget_label"}},
+                                    {"tag":"span","class":"u-fw-bold u-fs-3x","children":[".00"]}
+                                  ]
+                                },
+                                {"tag":"div","attrs":{"id":"sec-kt_modal_create_campaign_budget_slider"}}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-12 u-text-center",
+                          "children": [
+                            {"tag":"h1","class":"u-fw-bold u-text-gray-900","children":["Campaign Created!"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-muted u-fs-4","children":[" You will receive an email with with the summary of your newly created campaign! "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-center u-pb-20",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-large-action sc-button-light u-me-3",
+                              "attrs": {"id":"sec-kt_modal_create_campaign_create_new","type":"button"},
+                              "children": [" Create New Campaign "]
+                            },
+                            {"tag":"a","class":"sc-action sc-large-action sc-button-primary","attrs":{"title":"Coming Soon","href":"#"},"children":[" View Campaign "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-text-center u-px-4",
+                          "children": [{"tag":"img","class":"u-mh-350px","image":"media/sections/illustrations-sketchy-1-9.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-pt-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-me-2",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-large-action sc-button-light-primary u-me-3",
+                          "action": {"kind":"wizard","value":"previous"},
+                          "attrs": {"type":"button"},
+                          "children": [{"tag":"icon","icon":"arrow-left","class":"u-fs-3 u-me-1"}," Back "]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-large-action sc-button-primary",
+                          "action": {"kind":"wizard","value":"submit"},
+                          "attrs": {"type":"button"},
+                          "children": [{"tag":"span","children":[" Submit ",{"tag":"icon","icon":"arrow-right","class":"u-fs-3 u-ms-2 u-me-0"}]}]
+                        },
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-large-action sc-button-primary",
+                          "action": {"kind":"wizard","value":"next"},
+                          "attrs": {"type":"button"},
+                          "children": [" Continue ",{"tag":"icon","icon":"arrow-right","class":"u-fs-3 u-ms-1 u-me-0"}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

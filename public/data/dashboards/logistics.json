@@ -1,0 +1,800 @@
+{
+  "title": "Logistics",
+  "layout": [
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "logistics-0"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "row": [
+                {
+                  "span": {
+                    "md": 6,
+                    "xl": 6
+                  },
+                  "children": [
+                    {
+                      "card": "logistics-1"
+                    },
+                    {
+                      "card": "logistics-2"
+                    }
+                  ]
+                },
+                {
+                  "span": {
+                    "md": 6,
+                    "xl": 6
+                  },
+                  "children": [
+                    {
+                      "card": "logistics-3"
+                    },
+                    {
+                      "card": "logistics-4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "logistics-5"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "row": [
+                {
+                  "span": {
+                    "xxl": 6
+                  },
+                  "children": [
+                    {
+                      "card": "logistics-6"
+                    }
+                  ]
+                },
+                {
+                  "span": {
+                    "xxl": 6
+                  },
+                  "children": [
+                    {
+                      "card": "logistics-7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row": [
+                {
+                  "card": "logistics-8"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "logistics-9"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "logistics-10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": {
+    "logistics-0": {
+      "key": "logistics-0",
+      "type": "shipment-promo",
+      "title": "Quick form to Bid a New Shipment",
+      "images": [
+        "dashboards/svg/illustrations/easy/3.svg"
+      ],
+      "actions": [
+        {
+          "label": "Start Now"
+        },
+        {
+          "label": "Quick Guide",
+          "path": "apps/invoices/view/invoice-2"
+        }
+      ]
+    },
+    "logistics-1": {
+      "key": "logistics-1",
+      "type": "tonnage",
+      "title": "Total Online Sales",
+      "text": [
+        "47,769,700",
+        "Tons",
+        "Total Online Sales"
+      ],
+      "value": "47,769,700",
+      "chart": {
+        "mode": "spark",
+        "labels": [],
+        "series": [
+          [
+            3.5,
+            5.7,
+            2.8,
+            5.9,
+            4.2,
+            5.6,
+            4.3,
+            4.5,
+            5.9,
+            4.5,
+            5.7,
+            4.8,
+            5.7
+          ]
+        ],
+        "names": [
+          "Total Online Sales"
+        ],
+        "unit": ""
+      }
+    },
+    "logistics-2": {
+      "key": "logistics-2",
+      "type": "earnings",
+      "title": "Expected Earnings This Month",
+      "text": [
+        "69,700",
+        "Expected Earnings This Month",
+        "Used Truck freight",
+        "45%",
+        "Used Ship freight",
+        "21%",
+        "Used Plane freight",
+        "34%"
+      ],
+      "value": "69,700",
+      "rows": [
+        {
+          "text": [
+            "Used Truck freight",
+            "45%"
+          ],
+          "images": [],
+          "share": 4,
+          "color": "var(--primary)"
+        },
+        {
+          "text": [
+            "Used Ship freight",
+            "21%"
+          ],
+          "images": [],
+          "share": 6,
+          "color": "var(--lime)"
+        },
+        {
+          "text": [
+            "Used Plane freight",
+            "34%"
+          ],
+          "images": [],
+          "share": 5,
+          "color": "#e4e6ef"
+        }
+      ]
+    },
+    "logistics-3": {
+      "key": "logistics-3",
+      "type": "shipments",
+      "title": "Total Shipments",
+      "text": [
+        "259,786",
+        "Total Shipments"
+      ],
+      "value": "259,786",
+      "chart": {
+        "mode": "spark",
+        "labels": [],
+        "series": [
+          [
+            1.5,
+            4.5,
+            2,
+            3,
+            2,
+            4,
+            2.5,
+            2,
+            2.5,
+            4,
+            3.5,
+            4.5,
+            2.5
+          ]
+        ],
+        "names": [
+          "Total Shipments"
+        ],
+        "unit": ""
+      }
+    },
+    "logistics-4": {
+      "key": "logistics-4",
+      "type": "heroes",
+      "title": "New Customers This Month",
+      "text": [
+        "604",
+        "New Customers This Month",
+        "Today’s Heroes",
+        "A",
+        "S",
+        "P",
+        "+42"
+      ],
+      "images": [
+        "avatars/300-11.jpg",
+        "avatars/300-2.jpg",
+        "avatars/300-12.jpg"
+      ],
+      "value": "604"
+    },
+    "logistics-5": {
+      "key": "logistics-5",
+      "type": "history",
+      "title": "Shipment History",
+      "subtitle": "59 Active Shipments",
+      "tabs": [
+        {
+          "label": "Notable",
+          "rows": [
+            {
+              "text": [
+                "Ship Freight",
+                "#5635-342808",
+                "Delivered",
+                "Messina Harbor",
+                "Sicily, Italy",
+                "Hektor Container Hotel",
+                "Tallin, EST"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Truck Freight",
+                "#0066-954784",
+                "Shipping",
+                "Haven van Rotterdam",
+                "Rotterdam, Netherlands",
+                "Forest-Midi",
+                "Brussels, Belgium"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Delivery Freight",
+                "#5635-342808",
+                "Delivered",
+                "Mina St - Zayed Port",
+                "Abu Dhabi, UAE",
+                "27 Drydock Boston",
+                "Boston, USA"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Plane Freight",
+                "#5635-342808",
+                "Delayed",
+                "KLM Cargo",
+                "Schipol Airport, Amsterdam",
+                "Singapore Cargo",
+                "Changi Airport, Singapore"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Delivered",
+          "rows": [
+            {
+              "text": [
+                "Plane Freight",
+                "#5635-342808",
+                "Delivered",
+                "KLM Cargo",
+                "Schipol Airport, Amsterdam",
+                "Singapore Cargo",
+                "Changi Airport, Singapore"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Truck Freight",
+                "#0066-954784",
+                "Delivered",
+                "Haven van Rotterdam",
+                "Rotterdam, Netherlands",
+                "Forest-Midi",
+                "Brussels, Belgium"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Ship Freight",
+                "#5635-342808",
+                "Delivered",
+                "Mina St - Zayed Port",
+                "Abu Dhabi, UAE",
+                "27 Drydock Boston",
+                "Boston, USA"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Ship Freight",
+                "#5635-342808",
+                "Delivered",
+                "Messina Harbor",
+                "Sicily, Italy",
+                "Hektor Container Hotel",
+                "Tallin, EST"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Shipping",
+          "rows": [
+            {
+              "text": [
+                "Ship Freight",
+                "#5635-342808",
+                "Shipping",
+                "Mina St - Zayed Port",
+                "Abu Dhabi, UAE",
+                "27 Drydock Boston",
+                "Boston, USA"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Plane Freight",
+                "#5635-342808",
+                "Shipping",
+                "KLM Cargo",
+                "Schipol Airport, Amsterdam",
+                "Singapore Cargo",
+                "Changi Airport, Singapore"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Ship Freight",
+                "#5635-342808",
+                "Shipping",
+                "Messina Harbor",
+                "Sicily, Italy",
+                "Hektor Container Hotel",
+                "Tallin, EST"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "Truck Freight",
+                "#0066-954784",
+                "Shipping",
+                "Haven van Rotterdam",
+                "Rotterdam, Netherlands",
+                "Forest-Midi",
+                "Brussels, Belgium"
+              ],
+              "images": []
+            }
+          ]
+        }
+      ],
+      "initial": 0
+    },
+    "logistics-6": {
+      "key": "logistics-6",
+      "type": "categories",
+      "title": "Top Selling Categories",
+      "subtitle": "8k social visitors",
+      "text": [
+        "Top Selling Categories",
+        "8k social visitors",
+        "View All"
+      ],
+      "chart": {
+        "mode": "horizontal",
+        "labels": [
+          "ECR - 90%",
+          "FGI - 82%",
+          "EOQ - 75%",
+          "FMG - 60%",
+          "PLG - 50%"
+        ],
+        "series": [
+          [
+            15,
+            12,
+            10,
+            8,
+            7
+          ]
+        ],
+        "names": [
+          "Sales"
+        ],
+        "unit": "K"
+      }
+    },
+    "logistics-7": {
+      "key": "logistics-7",
+      "type": "networks",
+      "title": "Visits by Country",
+      "subtitle": "20 countries share 97% visits",
+      "rows": [
+        {
+          "text": [
+            "United States",
+            "Direct link clicks",
+            "9,763",
+            "2.6%"
+          ],
+          "images": [
+            "dashboards/flags/united-states.svg"
+          ]
+        },
+        {
+          "text": [
+            "Brasil",
+            "All Social Channels",
+            "4,062",
+            "0.4%"
+          ],
+          "images": [
+            "dashboards/flags/brazil.svg"
+          ]
+        },
+        {
+          "text": [
+            "Turkey",
+            "Mailchimp Campaigns",
+            "1,680",
+            "0.2%"
+          ],
+          "images": [
+            "dashboards/flags/turkey.svg"
+          ]
+        },
+        {
+          "text": [
+            "France",
+            "Impact Radius visits",
+            "849",
+            "4.1%"
+          ],
+          "images": [
+            "dashboards/flags/france.svg"
+          ]
+        },
+        {
+          "text": [
+            "India",
+            "Many Sources",
+            "604",
+            "8.3%"
+          ],
+          "images": [
+            "dashboards/flags/india.svg"
+          ]
+        },
+        {
+          "text": [
+            "Sweden",
+            "Social Network",
+            "237",
+            "1.9%"
+          ],
+          "images": [
+            "dashboards/flags/sweden.svg"
+          ]
+        }
+      ]
+    },
+    "logistics-8": {
+      "key": "logistics-8",
+      "type": "freight",
+      "title": "Freight Tonnage",
+      "subtitle": "3,567,457 tons",
+      "tabs": [
+        {
+          "label": "Ship",
+          "chart": {
+            "mode": "bars",
+            "labels": [
+              "Metals",
+              "Energy",
+              "Agro",
+              "Machines",
+              "Transport",
+              "Textile",
+              "Wood"
+            ],
+            "series": [
+              [
+                30,
+                18,
+                43,
+                70,
+                13,
+                37,
+                23
+              ]
+            ],
+            "names": [
+              "Tons"
+            ],
+            "unit": "K"
+          }
+        },
+        {
+          "label": "Truck",
+          "chart": {
+            "mode": "bars",
+            "labels": [
+              "Metals",
+              "Energy",
+              "Agro",
+              "Machines",
+              "Transport",
+              "Textile",
+              "Wood"
+            ],
+            "series": [
+              [
+                25,
+                55,
+                35,
+                50,
+                45,
+                20,
+                31
+              ]
+            ],
+            "names": [
+              "Tons"
+            ],
+            "unit": "K"
+          }
+        },
+        {
+          "label": "Plane",
+          "chart": {
+            "mode": "bars",
+            "labels": [
+              "Metals",
+              "Energy",
+              "Agro",
+              "Machines",
+              "Transport",
+              "Textile",
+              "Wood"
+            ],
+            "series": [
+              [
+                45,
+                15,
+                35,
+                70,
+                45,
+                50,
+                21
+              ]
+            ],
+            "names": [
+              "Tons"
+            ],
+            "unit": "K"
+          }
+        },
+        {
+          "label": "Train",
+          "chart": {
+            "mode": "bars",
+            "labels": [
+              "Metals",
+              "Energy",
+              "Agro",
+              "Machines",
+              "Transport",
+              "Textile",
+              "Wood"
+            ],
+            "series": [
+              [
+                15,
+                55,
+                25,
+                50,
+                25,
+                60,
+                31
+              ]
+            ],
+            "names": [
+              "Tons"
+            ],
+            "unit": "K"
+          }
+        }
+      ],
+      "initial": 0,
+      "text": [
+        "Freight Tonnage",
+        "3,567,457 tons",
+        "Loading date range...",
+        "Ship",
+        "Truck",
+        "Plane",
+        "Train"
+      ]
+    },
+    "logistics-9": {
+      "key": "logistics-9",
+      "type": "fleet",
+      "title": "Our Fleet Tonnage",
+      "subtitle": "Total 1,247 vehicles",
+      "rows": [
+        {
+          "text": [
+            "Ships",
+            "234 Ships",
+            "2,345,500",
+            "Tons"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Trucks",
+            "1,460 Trucks",
+            "457,200",
+            "Tons"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Planes",
+            "8 Aircrafts",
+            "1,240",
+            "Tons"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Trains",
+            "36 Trains",
+            "804,300",
+            "Tons"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Add Vehicle"
+          ],
+          "images": []
+        }
+      ]
+    },
+    "logistics-10": {
+      "key": "logistics-10",
+      "type": "sales",
+      "title": "Sales Statistics",
+      "subtitle": "Top Selling Countries",
+      "text": [
+        "Sales Statistics",
+        "Top Selling Countries"
+      ],
+      "chart": {
+        "mode": "bars",
+        "labels": [
+          "US",
+          "UK",
+          "China",
+          "Japan",
+          "Germany",
+          "France",
+          "India",
+          "Spain",
+          "Italy",
+          "Russia",
+          "Norway",
+          "Canada"
+        ],
+        "series": [
+          [
+            725,
+            625,
+            602,
+            509,
+            322,
+            214,
+            204,
+            198,
+            165,
+            130,
+            93,
+            41
+          ]
+        ],
+        "names": [
+          "Sales"
+        ],
+        "unit": ""
+      }
+    }
+  }
+}

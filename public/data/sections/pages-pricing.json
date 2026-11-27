@@ -1,0 +1,405 @@
+{
+  "title": "Pricing",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-px-10 u-px-lg-20 u-pt-17 u-pb-10",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-scroll-table",
+              "children": [
+                {
+                  "tag": "table",
+                  "class": "sc-data-table u-align-middle u-gy-7",
+                  "children": [
+                    {
+                      "tag": "thead",
+                      "class": "u-align-middle",
+                      "children": [
+                        {
+                          "tag": "tr",
+                          "attrs": {"id":"sec-kt_pricing"},
+                          "children": [
+                            {
+                              "tag": "th",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-nav-list u-bg-light u-rounded-pill u-px-3 u-py-2 u-ms-9 u-mb-15 u-w-225px",
+                                  "children": [
+                                    {
+                                      "tag": "button",
+                                      "class": "sc-nav-link sc-active sc-action u-fw-bold u-py-3 u-px-5 u-m-1 u-rounded-pill",
+                                      "action": {"kind":"price","value":"month"},
+                                      "children": [" Monthly "]
+                                    },
+                                    {
+                                      "tag": "button",
+                                      "class": "sc-nav-link sc-action u-fw-bold u-py-3 u-px-5 u-m-1 u-rounded-pill",
+                                      "action": {"kind":"price","value":"annual"},
+                                      "children": [" Annually "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "class": "u-text-center u-min-w-200px",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-min-w-200px u-mb-15",
+                                  "children": [
+                                    {"tag":"div","class":"u-text-primary u-fs-3 u-fw-bold u-mb-7","children":["Free"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fs-5x u-fw-semibold u-d-flex u-justify-content-center u-align-items-start",
+                                      "children": [{"tag":"span","class":"u-align-self-start u-fs-2 u-mt-3","children":["$"]}," 0 "]
+                                    },
+                                    {"tag":"div","class":"u-text-muted u-fw-bold u-mb-7","children":["Monthly"]},
+                                    {"tag":"a","class":"sc-action sc-button-light-primary u-fw-bold u-mx-auto","attrs":{"href":"#"},"children":["Start"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "class": "u-text-center u-min-w-200px",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-min-w-200px u-bg-primary sc-card-radius u-py-12 u-mb-15",
+                                  "children": [
+                                    {"tag":"div","class":"u-text-white u-fs-3 u-fw-bold u-mb-7","children":["Pro"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fs-5x u-text-white u-d-flex u-justify-content-center u-align-items-start",
+                                      "children": [
+                                        {"tag":"span","class":"u-fs-2 u-mt-3","children":["$"]},
+                                        {"tag":"span","class":"u-fw-semibold","attrs":{"data-month":"99","data-year":"399"},"children":[" 99 "]}
+                                      ]
+                                    },
+                                    {"tag":"div","class":"u-text-white u-fw-bold u-mb-7","children":["Monthly"]},
+                                    {"tag":"a","class":"sc-action u-bg-white sc-hover-link u-text-white u-fw-bold u-mx-auto","attrs":{"href":"#"},"children":["Start"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "class": "u-text-center u-min-w-200px",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-min-w-200px u-mb-15",
+                                  "children": [
+                                    {"tag":"div","class":"u-text-primary u-fs-3 u-fw-bold u-mb-7","children":["Lifetime"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fs-5x u-d-flex u-justify-content-center u-align-items-start",
+                                      "children": [
+                                        {"tag":"span","class":"u-fs-2 u-mt-3","children":["$"]},
+                                        {"tag":"span","class":"u-fw-semibold","attrs":{"data-month":"199","data-year":"999"},"children":[" 199 "]}
+                                      ]
+                                    },
+                                    {"tag":"div","class":"u-text-muted u-fw-bold u-mb-7","children":["Monthly"]},
+                                    {"tag":"a","class":"sc-action sc-button-light-primary u-fw-bold u-mx-auto","attrs":{"href":"#"},"children":["Select"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tbody",
+                      "children": [
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Sublicense Visuals"]}]},
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-px-7 u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Free Updates"]}]},
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-px-7 u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Theme Support"]}]},
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-px-7 u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Unlimited Websites"]}]},
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-px-7 u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["DDOS Protection"]}]},
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-px-7 u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Domain Reseller"]}]},
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-px-7 u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "td",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-root u-d-flex u-justify-content-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-block","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"}]},
+                                    {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

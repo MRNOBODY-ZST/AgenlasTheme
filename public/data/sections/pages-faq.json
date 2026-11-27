@@ -1,0 +1,752 @@
+{
+  "title": "FAQ",
+  "content": [
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-column u-flex-xl-row",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet u-bg-body u-mb-9 u-mb-xl-0 u-me-lg-9",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet-body",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-m-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-9",
+                      "children": [
+                        {"tag":"h4","class":"u-fs-2qx u-text-gray-800 u-mb-6","children":[" Admin FAQ "]},
+                        {
+                          "tag": "p",
+                          "class": "u-fs-5 u-fw-semibold u-text-gray-500",
+                          "children": [
+                            " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-12",
+                          "children": [
+                            {"tag":"h3","class":"u-text-gray-800 u-fw-bold u-mb-2","children":[" Good Installation Guide "]},
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_1_1"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" What platforms are compatible? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure sc-shown u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_1_1"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_1_2"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How many people can it support? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_1_2"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_1_3"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How long is the warrianty? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_1_3"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_1_4"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How fast is the installation? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_1_4"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-12",
+                          "children": [
+                            {"tag":"h3","class":"u-text-gray-800 u-fw-bold u-mb-4","children":[" Reports Generation "]},
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_2_1"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" What platforms are compatible? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure sc-shown u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_2_1"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_2_2"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How many people can it support? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_2_2"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_2_3"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How long is the warrianty? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_2_3"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_2_4"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How fast is the installation? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_2_4"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"h3","class":"u-text-gray-800 u-fw-bold u-mb-4","children":[" Do I need a designer to use an Admin Template ? "]},
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_3_1"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" What platforms are compatible? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure sc-shown u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_3_1"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_3_2"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How many people can it support? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_3_2"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_3_3"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How long is the warrianty? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_3_3"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "action": {"kind":"collapse","target":"kt_job_3_4"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                    },
+                                    {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How fast is the installation? "]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure u-fs-6 u-ms-1",
+                                  "attrs": {"id":"sec-kt_job_3_4"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-mb-4 u-text-gray-600 u-fw-semibold u-fs-6 u-ps-10",
+                                      "children": [
+                                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-flex-column u-flex-lg-row-auto u-w-100 u-w-xl-350px",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body u-mb-9",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-7",
+                      "children": [
+                        {"tag":"h2","class":"u-fs-1 u-text-gray-800 u-mb-6","children":["Careers "]},
+                        {
+                          "tag": "p",
+                          "class": "u-fw-semibold u-fs-6 u-text-gray-600",
+                          "children": [
+                            " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-700 u-mb-0","children":[" Requirements "]},
+                            {
+                              "tag": "div",
+                              "class": "u-my-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with JavaScript"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Good time-management skills"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with React"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with HTML / CSS"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-700 u-mb-0","children":[" Our Achievements "]},
+                            {
+                              "tag": "div",
+                              "class": "u-my-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with JavaScript"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Good time-management skills"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with React"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"a","class":"u-link-primary u-fs-6 u-fw-semibold","attrs":{"href":"?page=pages/careers/list"},"children":["Explore More"]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body u-mb-9",
+              "children": [
+                {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-text-gray-800 u-fs-2","children":[" Recent from Blog "]}]},
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-79.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["About Bootstrap Admin"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-19.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["A yellow sofa"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-72.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Our Camra Mega Set"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-50.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Time to cook and eat?"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"a","class":"u-text-primary u-pt-8 u-fs-6 u-fw-semibold u-d-block","attrs":{"href":"?page=pages/blog/home"},"children":[" Explore More "]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body",
+              "children": [
+                {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-fs-2","children":["Stay Connected"]}]},
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-facebook-4.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Facebook"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Github"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-twitter.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Twitter"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-dribbble-icon-1.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Dribbble"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-instagram-2016.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Instagram"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

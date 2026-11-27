@@ -1,0 +1,223 @@
+{
+  "tag": "div",
+  "class": "u-rounded",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-px-10 u-px-lg-15 u-pt-0 u-pb-15",
+      "children": [
+        {
+          "tag": "form",
+          "attrs": {"id":"sec-kt_modal_new_target_form"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-mb-13 u-text-center",
+              "children": [
+                {"tag":"h1","class":"u-mb-3","children":["Set First Target"]},
+                {
+                  "tag": "div",
+                  "class": "u-text-muted u-fw-semibold u-fs-5",
+                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-fw-bold u-link-primary","attrs":{"href":"#"},"children":["Project Guidelines"]},". "]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-column u-mb-8",
+              "children": [
+                {
+                  "tag": "label",
+                  "class": "u-d-flex u-align-items-center u-fs-6 u-fw-semibold u-mb-2",
+                  "children": [
+                    {"tag":"span","class":"sc-required","children":["Target Title"]},
+                    {
+                      "tag": "span",
+                      "class": "u-ms-1",
+                      "attrs": {"title":"Specify a target name for future usage and reference"},
+                      "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "input",
+                  "class": "sc-field sc-solid-field",
+                  "attrs": {"name":"target_title","placeholder":"Enter Target Title","type":"text","aria-label":"Target Title"}
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-grid u-g-9 u-mb-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6",
+                  "children": [
+                    {"tag":"label","class":"sc-required u-fs-6 u-fw-semibold u-mb-2","children":["Assign"]},
+                    {
+                      "tag": "select",
+                      "class": "sc-select sc-solid-field",
+                      "attrs": {"name":"target_assign","aria-label":"Select a Team Member"},
+                      "children": [
+                        {"tag":"option","attrs":{"value":""},"children":["Select user..."]},
+                        {"tag":"option","attrs":{"value":"1"},"children":["Karina Clark"]},
+                        {"tag":"option","attrs":{"value":"2"},"children":["Robert Doe"]},
+                        {"tag":"option","attrs":{"value":"3"},"children":["Niel Owen"]},
+                        {"tag":"option","attrs":{"value":"4"},"children":["Olivia Wild"]},
+                        {"tag":"option","attrs":{"value":"5"},"children":["Sean Bean"]}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6",
+                  "children": [
+                    {"tag":"label","class":"sc-required u-fs-6 u-fw-semibold u-mb-2","children":["Due Date"]},
+                    {
+                      "tag": "div",
+                      "class": "u-position-relative u-d-flex u-align-items-center",
+                      "children": [
+                        {"tag":"icon","icon":"calendar-8","class":"u-fs-2 u-position-absolute u-mx-4"},
+                        {"tag":"input","class":"sc-field sc-solid-field u-ps-12","attrs":{"name":"due_date","placeholder":"Select a date","aria-label":"Due Date"}}
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-column u-mb-8",
+              "children": [
+                {"tag":"label","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Target Details"]},
+                {"tag":"textarea","class":"sc-field sc-solid-field","attrs":{"name":"target_details","placeholder":"Type Target Details","rows":"3"}}
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-column u-mb-8",
+              "children": [
+                {
+                  "tag": "label",
+                  "class": "u-d-flex u-align-items-center u-fs-6 u-fw-semibold u-mb-2",
+                  "children": [
+                    {"tag":"span","class":"sc-required","children":["Tags"]},
+                    {
+                      "tag": "span",
+                      "class": "u-ms-1",
+                      "attrs": {"title":"Specify a target priorty"},
+                      "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                    }
+                  ]
+                },
+                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"tags","value":"Important, Urgent","aria-label":"Tags"}}
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-stack u-mb-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-me-5",
+                  "children": [
+                    {"tag":"label","class":"u-fs-6 u-fw-semibold","children":["Adding Users by Team Members"]},
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["If you need more info, please check budget planning"]}
+                  ]
+                },
+                {
+                  "tag": "label",
+                  "class": "sc-check sc-switch sc-inline-check",
+                  "children": [
+                    {"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox","checked":true}},
+                    {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Allowed "]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-mb-15",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-fw-semibold u-me-5",
+                      "children": [
+                        {"tag":"label","class":"u-fs-6","children":["Notifications"]},
+                        {"tag":"div","class":"u-fs-7 u-text-muted","children":["Allow Notifications by Phone or Email"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "label",
+                          "class": "sc-check sc-inline-check u-me-10",
+                          "children": [
+                            {
+                              "tag": "input",
+                              "class": "sc-check-input u-h-20px u-w-20px",
+                              "attrs": {"name":"communication[]","value":"email","type":"checkbox","checked":true,"aria-label":"Communication[]"}
+                            },
+                            {"tag":"span","class":"sc-check-label u-fw-semibold","children":[" Email "]}
+                          ]
+                        },
+                        {
+                          "tag": "label",
+                          "class": "sc-check sc-inline-check",
+                          "children": [
+                            {"tag":"input","class":"sc-check-input u-h-20px u-w-20px","attrs":{"name":"communication[]","value":"phone","type":"checkbox","aria-label":"Email"}},
+                            {"tag":"span","class":"sc-check-label u-fw-semibold","children":[" Phone "]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-text-center",
+              "children": [
+                {
+                  "tag": "button",
+                  "class": "sc-action sc-button-light u-me-3",
+                  "action": {"kind":"close"},
+                  "attrs": {"id":"sec-kt_modal_new_target_cancel","type":"reset"},
+                  "children": [" Cancel "]
+                },
+                {
+                  "tag": "button",
+                  "class": "sc-action sc-button-primary",
+                  "attrs": {"id":"sec-kt_modal_new_target_submit","type":"submit"},
+                  "children": [{"tag":"span","children":[" Submit "]}]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

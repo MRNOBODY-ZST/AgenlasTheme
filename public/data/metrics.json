@@ -1,0 +1,313 @@
+{
+  "earnings": {
+    "amount": 69700,
+    "change": 2.2,
+    "categories": [
+      {
+        "name": "Shoes",
+        "value": 7660,
+        "share": 26.6666666667,
+        "color": "#f06445"
+      },
+      {
+        "name": "Gaming",
+        "value": 2820,
+        "share": 40,
+        "color": "#4fc9da"
+      },
+      {
+        "name": "Others",
+        "value": 45257,
+        "share": 33.3333333333,
+        "color": "#e4e6ef"
+      }
+    ]
+  },
+  "orders": {
+    "total": 1836,
+    "change": -2.2,
+    "remaining": 1048,
+    "progress": 62
+  },
+  "daily": {
+    "amount": 2420,
+    "change": 2.6,
+    "bars": [
+      {
+        "day": "Feb: 1",
+        "value": 30
+      },
+      {
+        "day": "Feb: 2",
+        "value": 60
+      },
+      {
+        "day": "Feb: 3",
+        "value": 53
+      },
+      {
+        "day": "Feb: 4",
+        "value": 45
+      },
+      {
+        "day": "Feb: 5",
+        "value": 60
+      },
+      {
+        "day": "Feb: 6",
+        "value": 75
+      },
+      {
+        "day": "Feb: 7",
+        "value": 53
+      }
+    ]
+  },
+  "customers": {
+    "total": 6300,
+    "heroes": [
+      {
+        "name": "Alan Warden",
+        "color": "#e9c244"
+      },
+      {
+        "name": "Michael Eberon",
+        "avatar": "media/avatars/300-11.jpg"
+      },
+      {
+        "name": "Susan Redwood",
+        "color": "#4fc9da"
+      },
+      {
+        "name": "Melody Macy",
+        "avatar": "media/avatars/300-2.jpg"
+      },
+      {
+        "name": "Perry Matthew",
+        "color": "#f06445"
+      },
+      {
+        "name": "Barry Walter",
+        "avatar": "media/avatars/300-12.jpg"
+      }
+    ],
+    "additional": [
+      "Olivia Bold",
+      "Karina Clark",
+      "Ana Simmons",
+      "Cody Fisher",
+      "Marie Durant",
+      "Robert Fox",
+      "Arlene McCoy",
+      "Eleanor Pena",
+      "Cameron Ross",
+      "Sydney Lane",
+      "Dan Wilson",
+      "Gabriel Lee",
+      "Kelly Mills",
+      "Arthur Park",
+      "June Pearson",
+      "Riley James",
+      "Jenny Wilson",
+      "Jacob Walton",
+      "Stella Shaw",
+      "Reese Baker",
+      "Jesse Carter",
+      "Theo Hart",
+      "Maya Lynn",
+      "Sophie Miles",
+      "Jordan Wells",
+      "Iris Evans",
+      "Alex Cooper",
+      "Lucy Hall",
+      "Nora Bell",
+      "John King",
+      "Victoria Flynn",
+      "Henry Adams",
+      "Eva Powell",
+      "Aaron Holt",
+      "Oscar Perry",
+      "Ben Walker",
+      "Ava Reed",
+      "Amy Moore",
+      "Chris Allen",
+      "Liam Young",
+      "Grace Quinn",
+      "Emilia Stone"
+    ]
+  },
+  "monthly": {
+    "amount": 14094,
+    "remaining": 48346,
+    "axis": {
+      "min": 10000,
+      "max": 24000,
+      "intervals": 4
+    },
+    "points": [
+      {
+        "date": "2026-04-01",
+        "value": 18000
+      },
+      {
+        "date": "2026-04-02",
+        "value": 18000
+      },
+      {
+        "date": "2026-04-03",
+        "value": 20000
+      },
+      {
+        "date": "2026-04-04",
+        "value": 20000
+      },
+      {
+        "date": "2026-04-05",
+        "value": 18000
+      },
+      {
+        "date": "2026-04-06",
+        "value": 18000
+      },
+      {
+        "date": "2026-04-07",
+        "value": 22000
+      },
+      {
+        "date": "2026-04-08",
+        "value": 22000
+      },
+      {
+        "date": "2026-04-09",
+        "value": 20000
+      },
+      {
+        "date": "2026-04-10",
+        "value": 20000
+      },
+      {
+        "date": "2026-04-11",
+        "value": 18000
+      },
+      {
+        "date": "2026-04-12",
+        "value": 18000
+      },
+      {
+        "date": "2026-04-13",
+        "value": 20000
+      },
+      {
+        "date": "2026-04-14",
+        "value": 20000
+      },
+      {
+        "date": "2026-04-15",
+        "value": 18000
+      },
+      {
+        "date": "2026-04-16",
+        "value": 18000
+      },
+      {
+        "date": "2026-04-17",
+        "value": 20000
+      },
+      {
+        "date": "2026-04-18",
+        "value": 20000
+      },
+      {
+        "date": "2026-04-19",
+        "value": 22000
+      }
+    ]
+  },
+  "discounted": {
+    "amount": 3706,
+    "change": -4.5,
+    "axis": {
+      "min": 330,
+      "max": 363,
+      "intervals": 6
+    },
+    "points": [
+      {
+        "date": "2026-04-01",
+        "value": 345
+      },
+      {
+        "date": "2026-04-02",
+        "value": 345
+      },
+      {
+        "date": "2026-04-03",
+        "value": 350
+      },
+      {
+        "date": "2026-04-04",
+        "value": 350
+      },
+      {
+        "date": "2026-04-05",
+        "value": 355
+      },
+      {
+        "date": "2026-04-06",
+        "value": 355
+      },
+      {
+        "date": "2026-04-07",
+        "value": 350
+      },
+      {
+        "date": "2026-04-08",
+        "value": 350
+      },
+      {
+        "date": "2026-04-09",
+        "value": 355
+      },
+      {
+        "date": "2026-04-10",
+        "value": 355
+      },
+      {
+        "date": "2026-04-11",
+        "value": 350
+      },
+      {
+        "date": "2026-04-12",
+        "value": 350
+      },
+      {
+        "date": "2026-04-13",
+        "value": 345
+      },
+      {
+        "date": "2026-04-14",
+        "value": 345
+      },
+      {
+        "date": "2026-04-15",
+        "value": 350
+      },
+      {
+        "date": "2026-04-18",
+        "value": 350
+      },
+      {
+        "date": "2026-04-19",
+        "value": 355
+      },
+      {
+        "date": "2026-04-20",
+        "value": 355
+      },
+      {
+        "date": "2026-04-21",
+        "value": 350
+      }
+    ]
+  }
+}

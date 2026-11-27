@@ -1,0 +1,581 @@
+{
+  "title": "Documents",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet u-mb-6",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-pt-9 u-pb-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-wrap u-flex-sm-nowrap u-mb-6",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-me-7 u-mb-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px"}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-flex-grow-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-justify-content-between u-align-items-start u-flex-wrap u-mb-2",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-mb-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-2 u-fw-bold u-me-1","attrs":{"href":"#"},"children":["Brad Muller"]},
+                                {"tag":"a","attrs":{"href":"#"},"children":[{"tag":"icon","icon":"verify","class":"u-fs-1 u-text-primary"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap u-fw-semibold u-fs-6 u-mb-4 u-pe-2",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"address-book","class":"u-fs-4 u-me-1"}," Author "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"geolocation","class":"u-fs-4 u-me-1"}," Westwood, NJ "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"sms","class":"u-fs-4 u-me-1"}," sales@kthemes.io "]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-my-4",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-button-light u-me-3",
+                              "attrs": {"id":"sec-kt_user_follow_button","href":"#"},
+                              "children": [{"tag":"icon","icon":"check","class":"u-fs-2 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-button-primary",
+                              "action": {"kind":"modal","target":"kt_modal_offer_a_deal"},
+                              "attrs": {"href":"#"},
+                              "children": ["Offer a Deal"]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-justify-content-between",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-flex-grow-1 u-pe-8",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["$6,840"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Total Earnings"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-2 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["179"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["New Referals"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["39"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["New Deals"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-w-200px u-w-sm-300px u-flex-column u-mt-3",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-between u-w-100 u-mt-auto u-mb-2",
+                              "children": [{"tag":"span","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Profile Status"]},{"tag":"span","class":"u-fw-bold u-fs-6","children":["68%"]}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-h-5px u-mx-3 u-w-100 u-bg-light u-rounded u-mb-3",
+                              "children": [{"tag":"div","class":"u-bg-primary u-rounded u-h-5px","style":"width:68%"}]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {"tag":"div","class":"sc-rule"},
+            {
+              "tag": "ul",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "children": [
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-wrap u-flex-stack u-mb-6",
+      "children": [
+        {
+          "tag": "h3",
+          "class": "u-fw-bold u-my-2",
+          "children": [" My Documents ",{"tag":"span","class":"u-fs-6 u-text-gray-500 u-fw-semibold u-ms-1","children":["100+ resources"]}]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-flex u-my-2",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-align-items-center u-position-relative u-me-4",
+              "children": [
+                {"tag":"icon","icon":"magnifier","class":"u-fs-3 u-position-absolute u-ms-3"},
+                {"tag":"input","class":"sc-field sc-solid-field u-w-150px u-ps-10","attrs":{"id":"sec-kt_filter_search","placeholder":"Search","type":"text"}}
+              ]
+            },
+            {"tag":"a","class":"sc-action sc-button-primary sc-small-action","attrs":{"href":"?page=apps/file-manager/files"},"children":[" File Manager "]}
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-grid u-g-6 u-g-xl-9 u-mb-6 u-mb-xl-9",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-75px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-folder-document.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-folder-document-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" Finance "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 7 files "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-75px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-folder-document.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-folder-document-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" Customers "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 3 files "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-75px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-folder-document.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-folder-document-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" CRM Project "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 25 files "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-grid u-g-6 u-g-xl-9 u-mb-6 u-mb-xl-9",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-pdf.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-pdf-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" Project Reqs.. "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 3 days ago "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-doc.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-doc-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" CRM App Docs.. "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 3 days ago "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-css.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-css-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" User CRUD Styles "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 4 days ago "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-ai.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-ai-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" Product Logo "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 5 days ago "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-sql.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-sql-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" Orders backup "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 1 week ago "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-xml.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-xml-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" UTAIR CRM API Co.. "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 2 weeks ago "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-lg-4 u-col-xl-3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-h-100",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-justify-content-center u-text-center u-flex-column u-p-8",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "u-text-gray-800 sc-hover-link u-d-flex u-flex-column",
+                      "attrs": {"href":"?page=apps/file-manager/files"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-mb-5",
+                          "children": [
+                            {"tag":"img","class":"sc-light-art","image":"media/sections/svg-files-tif.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"sc-dark-art","image":"media/sections/svg-files-tif-dark.svg","attrs":{"alt":"","loading":"lazy"}}
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-5 u-fw-bold u-mb-2","children":[" Tower Hill App.. "]}
+                      ]
+                    },
+                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-gray-500","children":[" 3 weeks ago "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_modal_offer_a_deal":"offer-a-deal"}
+}

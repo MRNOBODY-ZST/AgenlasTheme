@@ -1,0 +1,1230 @@
+{
+  "title": "Followers",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet u-mb-6",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-pt-9 u-pb-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-wrap u-flex-sm-nowrap u-mb-6",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-me-7 u-mb-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px"}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-flex-grow-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-justify-content-between u-align-items-start u-flex-wrap u-mb-2",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-mb-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-2 u-fw-bold u-me-1","attrs":{"href":"#"},"children":["Brad Muller"]},
+                                {"tag":"a","attrs":{"href":"#"},"children":[{"tag":"icon","icon":"verify","class":"u-fs-1 u-text-primary"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap u-fw-semibold u-fs-6 u-mb-4 u-pe-2",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"address-book","class":"u-fs-4 u-me-1"}," Author "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"geolocation","class":"u-fs-4 u-me-1"}," Westwood, NJ "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"sms","class":"u-fs-4 u-me-1"}," sales@kthemes.io "]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-my-4",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-button-light u-me-3",
+                              "attrs": {"id":"sec-kt_user_follow_button","href":"#"},
+                              "children": [{"tag":"icon","icon":"check","class":"u-fs-2 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-button-primary",
+                              "action": {"kind":"modal","target":"kt_modal_offer_a_deal"},
+                              "attrs": {"href":"#"},
+                              "children": ["Offer a Deal"]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-justify-content-between",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-flex-grow-1 u-pe-8",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["$6,840"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Total Earnings"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-2 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["179"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["New Referals"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["39"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["New Deals"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-w-200px u-w-sm-300px u-flex-column u-mt-3",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-between u-w-100 u-mt-auto u-mb-2",
+                              "children": [{"tag":"span","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Profile Status"]},{"tag":"span","class":"u-fw-bold u-fs-6","children":["68%"]}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-h-5px u-mx-3 u-w-100 u-bg-light u-rounded u-mb-3",
+                              "children": [{"tag":"div","class":"u-bg-primary u-rounded u-h-5px","style":"width:68%"}]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {"tag":"div","class":"sc-rule"},
+            {
+              "tag": "ul",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "children": [
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-wrap u-flex-stack u-mb-6",
+      "children": [
+        {
+          "tag": "h3",
+          "class": "u-text-gray-800 u-fw-bold u-my-2",
+          "children": [" My Connections ",{"tag":"span","class":"u-fs-6 u-text-gray-500 u-fw-semibold u-ms-1","children":["(29)"]}]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-flex u-my-2",
+          "children": [
+            {
+              "tag": "select",
+              "class": "sc-select sc-solid-field u-w-125px",
+              "attrs": {"name":"status"},
+              "children": [
+                {"tag":"option","attrs":{"value":"Active","selected":true},"children":["Active"]},
+                {"tag":"option","attrs":{"value":"Approved"},"children":["In Progress"]},
+                {"tag":"option","attrs":{"value":"Declined"},"children":["To Do"]},
+                {"tag":"option","attrs":{"value":"In Progress"},"children":["Completed"]}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-grid u-g-6 u-mb-6 u-g-xl-9 u-mb-xl-9",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Patric Watson"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"image","loading":"lazy"}}]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Olivia Larson"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Seal Inc."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-warning u-bg-light-warning","children":["A"]},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Adam Williams"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["System Arcitect at Wolto Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-info u-bg-light-info","children":["P"]},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Paul Marcus"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [{"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-success u-bg-light-success","children":["N"]}]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Neil Owen"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Accountant at Numbers Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-primary u-bg-light-primary","children":["S"]},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Sean Paul"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Developer at Loop Inc"]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [{"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}}]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Kitona Johnson"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Web Designer at Nextop Ltd."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [{"tag":"img","image":"media/sections/avatars-300-14.webp","attrs":{"alt":"image","loading":"lazy"}}]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Robert Doe"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Marketing Analytic at Avito Ltd."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [{"tag":"img","image":"media/avatars/300-12.jpg","attrs":{"alt":"image","loading":"lazy"}}]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Soul Jacob"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"img","image":"media/sections/avatars-300-7.webp","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Nina Strong"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["CTO at Kilp Ltd."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Patric Watson"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"image","loading":"lazy"}}]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Olivia Larson"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Seal Inc."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-grid u-g-6 u-mb-6 u-g-xl-9 u-mb-xl-9 u-d-none",
+      "attrs": {"id":"sec-kt_followers_show_more_cards"},
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Patric Watson"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"image","loading":"lazy"}}]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Olivia Larson"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Seal Inc."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-warning u-bg-light-warning","children":["A"]},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Adam Williams"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["System Arcitect at Wolto Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-info u-bg-light-info","children":["P"]},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Paul Marcus"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light-primary",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"check","class":"u-fs-3"},{"tag":"icon","icon":"plus","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Following"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [{"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-success u-bg-light-success","children":["N"]}]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Neil Owen"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Accountant at Numbers Co."]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xxl-4",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-py-9 u-px-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                      "children": [
+                        {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-primary u-bg-light-primary","children":["S"]},
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                      ]
+                    },
+                    {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Sean Paul"]},
+                    {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Developer at Loop Inc"]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-center u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-dashed u-rounded u-min-w-90px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-small-action sc-button-light",
+                      "action": {"kind":"follow"},
+                      "children": [{"tag":"icon","icon":"plus","class":"u-fs-3"},{"tag":"icon","icon":"check","class":"u-fs-3 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-center",
+      "children": [
+        {
+          "tag": "button",
+          "class": "sc-action sc-button-primary",
+          "attrs": {"id":"sec-kt_followers_show_more_button"},
+          "children": [{"tag":"span","children":[" Show more"]}]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_modal_offer_a_deal":"offer-a-deal"}
+}

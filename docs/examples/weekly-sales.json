@@ -1,0 +1,19 @@
+{
+  "title": "Weekly Sales",
+  "layout": [{ "card": "weekly-turnover" }],
+  "cards": {
+    "weekly-turnover": {
+      "key": "weekly-turnover",
+      "type": "chart",
+      "title": "Weekly turnover",
+      "subtitle": "Online and store sales",
+      "chart": {
+        "mode": "area",
+        "labels": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+        "names": ["Online", "Store"],
+        "series": [[120, 145, 132, 170, 196], [84, 95, 90, 115, 127]],
+        "unit": "$"
+      }
+    }
+  }
+}

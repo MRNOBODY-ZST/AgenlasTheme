@@ -1,0 +1,1276 @@
+{
+  "title": "Marketing Dashboard",
+  "layout": [
+    {
+      "row": [
+        {
+          "span": {
+            "xxl": 6
+          },
+          "children": [
+            {
+              "row": [
+                {
+                  "span": {
+                    "sm": 6
+                  },
+                  "children": [
+                    {
+                      "card": "marketing-0"
+                    }
+                  ]
+                },
+                {
+                  "span": {
+                    "sm": 6
+                  },
+                  "children": [
+                    {
+                      "card": "marketing-1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "card": "marketing-2"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xxl": 6
+          },
+          "children": [
+            {
+              "card": "marketing-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 12,
+            "xxl": 4
+          },
+          "children": [
+            {
+              "row": [
+                {
+                  "span": {
+                    "md": 6,
+                    "xxl": 12
+                  },
+                  "children": [
+                    {
+                      "card": "marketing-4"
+                    }
+                  ]
+                },
+                {
+                  "span": {
+                    "md": 6,
+                    "xxl": 12
+                  },
+                  "children": [
+                    {
+                      "card": "marketing-5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 12,
+            "xxl": 8
+          },
+          "children": [
+            {
+              "card": "marketing-6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "marketing-7"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "marketing-8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": {
+    "marketing-0": {
+      "key": "marketing-0",
+      "type": "highlights",
+      "title": "Highlights",
+      "subtitle": "Latest social statistics",
+      "rows": [
+        {
+          "text": [
+            "Avg. Client Rating",
+            "7.8",
+            "/10"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Instagram Followers",
+            "730k"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Google Ads CPC",
+            "$2.09"
+          ],
+          "images": []
+        }
+      ]
+    },
+    "marketing-1": {
+      "key": "marketing-1",
+      "type": "links",
+      "title": "External Links",
+      "subtitle": "Most used resources",
+      "rows": [
+        {
+          "text": [
+            "Google Analytics"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Facebook Ads"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Seranking"
+          ],
+          "images": []
+        }
+      ]
+    },
+    "marketing-2": {
+      "key": "marketing-2",
+      "type": "featured-campaigns",
+      "title": "Featured Campaigns",
+      "subtitle": "75% activity growth",
+      "tabs": [
+        {
+          "label": "Beats",
+          "headers": [
+            "EMAIL TITLE",
+            "STATUS",
+            "CONVERSION"
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "Best Rated Headsets of 2022"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "Sent"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "18%(6.4k)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "New Model BS 2000 X"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "In Draft"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "0.01%(1)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "2022 Spring Conference by Beats"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "Sent"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "37%(247)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "Best Headsets Giveaway"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "In Queue"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "0%(0)"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/beats-electronics.svg"
+          ]
+        },
+        {
+          "label": "Amazon",
+          "headers": [
+            "EMAIL TITLE",
+            "STATUS",
+            "CONVERSION"
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "2022 Spring Conference by Beats"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "Sent"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "37%(247)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "Best Headsets Giveaway"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "In Queue"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "0%(0)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "Best Rated Headsets of 2022"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "Sent"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "18%(6.4k)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "New Model BS 2000 X"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "In Draft"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "0.01%(1)"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/amazon.svg"
+          ]
+        },
+        {
+          "label": "BP",
+          "headers": [
+            "EMAIL TITLE",
+            "STATUS",
+            "CONVERSION"
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "New Model BS 2000 X"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "In Draft"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "0.01%(1)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "Best Rated Headsets of 2022"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "Sent"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "18%(6.4k)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "2022 Spring Conference by Beats"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "Sent"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "37%(247)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "Best Headsets Giveaway"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "In Queue"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "0%(0)"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/bp-2.svg"
+          ]
+        },
+        {
+          "label": "Slack",
+          "headers": [
+            "EMAIL TITLE",
+            "STATUS",
+            "CONVERSION"
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "Best Headsets Giveaway"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "In Queue"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "0%(0)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "Best Headsets Giveaway"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "Sent"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "37%(247)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "Best Rated Headsets of 2022"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "Sent"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "18%(6.4k)"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "New Model BS 2000 X"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "In Draft"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "0.01%(1)"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/slack-icon.svg"
+          ]
+        }
+      ],
+      "initial": 0
+    },
+    "marketing-3": {
+      "key": "marketing-3",
+      "type": "performance",
+      "title": "Performance Overview",
+      "subtitle": "Users from all channels",
+      "tabs": [
+        {
+          "label": "Week",
+          "text": [
+            "$",
+            "18,89",
+            "4,8%",
+            "Avarage cost per interaction",
+            "Social Campaigns",
+            "Google Ads",
+            "Email Newsletter",
+            "Courses",
+            "TV Campaign",
+            "Radio"
+          ],
+          "chart": {
+            "mode": "bubble",
+            "labels": [
+              "Social Campaigns",
+              "Google Ads",
+              "Email Newsletter",
+              "Courses",
+              "TV Campaign",
+              "Radio"
+            ],
+            "series": [
+              [
+                100,
+                250,
+                30
+              ],
+              [
+                225,
+                300,
+                35
+              ],
+              [
+                300,
+                350,
+                25
+              ],
+              [
+                350,
+                350,
+                20
+              ],
+              [
+                450,
+                400,
+                25
+              ],
+              [
+                550,
+                350,
+                35
+              ]
+            ],
+            "names": [
+              "Social Campaigns",
+              "Google Ads",
+              "Email Newsletter",
+              "Courses",
+              "TV Campaign",
+              "Radio"
+            ],
+            "unit": ""
+          }
+        },
+        {
+          "label": "Month",
+          "text": [
+            "$",
+            "8,55",
+            "2.2%",
+            "Avarage cost per interaction",
+            "Social Campaigns",
+            "Google Ads",
+            "Email Newsletter",
+            "Courses",
+            "TV Campaign",
+            "Radio"
+          ],
+          "chart": {
+            "mode": "bubble",
+            "labels": [
+              "Social Campaigns",
+              "Google Ads",
+              "Email Newsletter",
+              "Courses",
+              "TV Campaign",
+              "Radio"
+            ],
+            "series": [
+              [
+                125,
+                300,
+                40
+              ],
+              [
+                250,
+                350,
+                35
+              ],
+              [
+                350,
+                450,
+                30
+              ],
+              [
+                450,
+                250,
+                25
+              ],
+              [
+                500,
+                500,
+                30
+              ],
+              [
+                600,
+                250,
+                28
+              ]
+            ],
+            "names": [
+              "Social Campaigns",
+              "Google Ads",
+              "Email Newsletter",
+              "Courses",
+              "TV Campaign",
+              "Radio"
+            ],
+            "unit": ""
+          }
+        }
+      ],
+      "initial": 1
+    },
+    "marketing-4": {
+      "key": "marketing-4",
+      "type": "facebook",
+      "title": "Facebook Campaign",
+      "subtitle": "Active",
+      "text": [
+        "Facebook Campaign",
+        "Active",
+        "$4368",
+        "New Followers",
+        "120,000",
+        "Followers Goal"
+      ],
+      "chart": {
+        "mode": "spark",
+        "labels": [],
+        "series": [
+          [
+            30,
+            75,
+            55,
+            45,
+            30,
+            60,
+            75,
+            50
+          ]
+        ],
+        "names": [
+          "Facebook Campaign"
+        ],
+        "unit": ""
+      }
+    },
+    "marketing-5": {
+      "key": "marketing-5",
+      "type": "networks",
+      "title": "Channels",
+      "subtitle": "Users from all channels",
+      "rows": [
+        {
+          "text": [
+            "Dribbble",
+            "Community",
+            "65%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/dribbble-icon-1.svg"
+          ]
+        },
+        {
+          "text": [
+            "Linked In",
+            "Social Media",
+            "87%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/linkedin-2.svg"
+          ]
+        },
+        {
+          "text": [
+            "Slack",
+            "Messanger",
+            "44%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/slack-icon.svg"
+          ]
+        },
+        {
+          "text": [
+            "Google",
+            "SEO & PPC",
+            "70%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/google-icon.svg"
+          ]
+        }
+      ]
+    },
+    "marketing-6": {
+      "key": "marketing-6",
+      "type": "campaigns",
+      "title": "All Campaigns",
+      "headers": [
+        "Campaign",
+        "Platforms",
+        "Status",
+        "Team",
+        "Date",
+        "Progress",
+        "Action"
+      ],
+      "table": [
+        [
+          {
+            "text": [
+              "Happy Christmas",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 3800
+          },
+          {
+            "text": [
+              "Labor 24 - 35 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/facebook-4.svg",
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/linkedin-2.svg",
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Live Now"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "E",
+              "+0",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-5.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "dashboards/avatars/300-9.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              },
+              {
+                "image": 3
+              },
+              {
+                "label": "E",
+                "tone": "danger"
+              },
+              {
+                "label": "+0",
+                "tone": "dark"
+              }
+            ]
+          },
+          {
+            "text": [
+              "24 Dec 21 - 06 Jan 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Halloween",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 7200
+          },
+          {
+            "text": [
+              "Labor 37 - 52 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg",
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Reviewing"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Team Members"
+            ],
+            "images": [
+              "avatars/300-1.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "dashboards/avatars/300-6.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              }
+            ]
+          },
+          {
+            "text": [
+              "03 Feb 22 - 14 Feb 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Completed"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Cyber Monday",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 14400
+          },
+          {
+            "text": [
+              "Labor 24 - 38 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/facebook-4.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg"
+            ]
+          },
+          {
+            "text": [
+              "Live Now"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "M",
+              "N",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-13.jpg"
+            ],
+            "members": [
+              {
+                "label": "M",
+                "tone": "danger"
+              },
+              {
+                "image": 0
+              },
+              {
+                "label": "N",
+                "tone": "primary"
+              },
+              {
+                "image": 1
+              }
+            ]
+          },
+          {
+            "text": [
+              "19 Mar 22 - 04 Apr 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Thanksgiving",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 6700
+          },
+          {
+            "text": [
+              "Labor 24 - 38 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg",
+              "dashboards/svg/brand-logos/linkedin-2.svg"
+            ]
+          },
+          {
+            "text": [
+              "Paused"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "N",
+              "+0",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "avatars/300-1.jpg",
+              "dashboards/avatars/300-5.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              },
+              {
+                "label": "N",
+                "tone": "primary"
+              },
+              {
+                "image": 3
+              },
+              {
+                "label": "+0",
+                "tone": "dark"
+              }
+            ]
+          },
+          {
+            "text": [
+              "20 Jun 22 - 30 Jun 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Happy Mother's Day",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 2500
+          },
+          {
+            "text": [
+              "Labor 30 - 40 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Paused"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-23.jpg",
+              "dashboards/avatars/300-13.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              }
+            ]
+          },
+          {
+            "text": [
+              "01 Aug 22 - 01 Sep 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Completed"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Team Getaway",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 18500
+          },
+          {
+            "text": [
+              "Labor 24 - 38 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg",
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Live Now"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "N",
+              "A",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-13.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "label": "N",
+                "tone": "primary"
+              },
+              {
+                "label": "A",
+                "tone": "info"
+              }
+            ]
+          },
+          {
+            "text": [
+              "24 Jul 22 - 26 Jul 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Completed"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ]
+      ],
+      "tabs": [
+        {
+          "label": "All Campaigns (47)"
+        },
+        {
+          "label": "Pending (8)"
+        },
+        {
+          "label": "Completed (39)"
+        }
+      ]
+    },
+    "marketing-7": {
+      "key": "marketing-7",
+      "type": "mobile",
+      "title": "Have you tried new Mobile Application ?",
+      "images": [
+        "dashboards/svg/illustrations/easy/1.svg"
+      ],
+      "actions": [
+        {
+          "label": "Try now"
+        },
+        {
+          "label": "Learn more",
+          "path": "pages/user-profile/followers"
+        }
+      ]
+    },
+    "marketing-8": {
+      "key": "marketing-8",
+      "type": "schedule",
+      "title": "Team Schedule",
+      "subtitle": "49 Acual Tasks",
+      "text": [
+        "Team Schedule",
+        "49 Acual Tasks",
+        "Day",
+        "Week",
+        "Month"
+      ],
+      "tabs": [
+        {
+          "label": "Day"
+        },
+        {
+          "label": "Week"
+        },
+        {
+          "label": "Month"
+        }
+      ]
+    }
+  }
+}

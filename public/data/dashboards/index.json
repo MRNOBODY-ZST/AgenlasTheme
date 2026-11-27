@@ -1,0 +1,992 @@
+{
+  "title": "Dashbaord You’ve got 24 New Sales",
+  "layout": [
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 5,
+            "xxl": 4
+          },
+          "children": [
+            {
+              "card": "index-0"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 7,
+            "xxl": 8
+          },
+          "children": [
+            {
+              "card": "index-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "index-2"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "index-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "index-4"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "index-5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "index-6"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "index-7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "index-8"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "index-9"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "index-10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": {
+    "index-0": {
+      "key": "index-0",
+      "type": "earnings",
+      "title": "Expected Earnings",
+      "text": [
+        "$",
+        "69,700",
+        "2.2%",
+        "Expected Earnings",
+        "Shoes",
+        "$7,660",
+        "Gaming",
+        "$2,820",
+        "Others",
+        "$45,257"
+      ],
+      "value": "$69,700",
+      "rows": [
+        {
+          "text": [
+            "Shoes",
+            "$7,660"
+          ],
+          "images": [],
+          "share": 4,
+          "color": "var(--danger)"
+        },
+        {
+          "text": [
+            "Gaming",
+            "$2,820"
+          ],
+          "images": [],
+          "share": 6,
+          "color": "var(--primary)"
+        },
+        {
+          "text": [
+            "Others",
+            "$45,257"
+          ],
+          "images": [],
+          "share": 5,
+          "color": "#e4e6ef"
+        }
+      ]
+    },
+    "index-1": {
+      "key": "index-1",
+      "type": "city",
+      "title": "Build your workspace with Agenlas Lab",
+      "images": [
+        "dashboards/misc/city.png"
+      ],
+      "actions": [
+        {
+          "label": "Create App"
+        }
+      ]
+    },
+    "index-2": {
+      "key": "index-2",
+      "type": "order-value",
+      "title": "Avg order Value",
+      "text": [
+        "$",
+        "47,07",
+        "2.2%",
+        "Avg order Value"
+      ],
+      "value": "$47,07",
+      "chart": {
+        "mode": "area",
+        "labels": [
+          "",
+          "06 Sep",
+          "13 Sep",
+          "20 Sep",
+          "27 Sep",
+          "30 Sep",
+          ""
+        ],
+        "series": [
+          [
+            21,
+            21,
+            26,
+            26,
+            31,
+            31,
+            27
+          ],
+          [
+            12,
+            16,
+            16,
+            21,
+            21,
+            18,
+            18
+          ]
+        ],
+        "names": [
+          "Order",
+          "Revenue"
+        ],
+        "unit": "",
+        "colors": [
+          "var(--chart-neutral)",
+          "var(--primary)"
+        ],
+        "stroke": "var(--chart-neutral)",
+        "fillOpacity": 1,
+        "axis": {
+          "min": 10,
+          "max": 35,
+          "intervals": 5
+        },
+        "tooltipPrefix": "$",
+        "tooltipSuffix": " thousands"
+      }
+    },
+    "index-3": {
+      "key": "index-3",
+      "type": "instagram",
+      "title": "Instagram Subscribers",
+      "subtitle": "75% activity growth",
+      "text": [
+        "Instagram Subscribers",
+        "75% activity growth",
+        "Gained",
+        "Lost"
+      ],
+      "chart": {
+        "mode": "diverging",
+        "labels": [
+          "Jan 5",
+          "Jan 7",
+          "Jan 9",
+          "Jan 11",
+          "Jan 13",
+          "Jan 15",
+          "Jan 17",
+          "Jan 19",
+          "Jan 20",
+          "Jan 21",
+          "Jan 23",
+          "Jan 24",
+          "Jan 25",
+          "Jan 26",
+          "Jan 24",
+          "Jan 28",
+          "Jan 29"
+        ],
+        "series": [
+          [
+            20,
+            30,
+            20,
+            40,
+            60,
+            75,
+            65,
+            18,
+            10,
+            5,
+            15,
+            40,
+            60,
+            18,
+            35,
+            55,
+            20
+          ],
+          [
+            -20,
+            -15,
+            -5,
+            -20,
+            -30,
+            -15,
+            -10,
+            -8,
+            -5,
+            -5,
+            -10,
+            -25,
+            -15,
+            -5,
+            -10,
+            -5,
+            -15
+          ]
+        ],
+        "names": [
+          "Subscribed",
+          "Unsubscribed"
+        ],
+        "unit": "K",
+        "colors": [
+          "var(--primary)",
+          "rgba(150,142,126,.2)"
+        ],
+        "axis": {
+          "min": -50,
+          "max": 80,
+          "intervals": 6
+        }
+      }
+    },
+    "index-4": {
+      "key": "index-4",
+      "type": "networks",
+      "title": "234,456",
+      "subtitle": "Users from all channels",
+      "rows": [
+        {
+          "text": [
+            "Dribbble",
+            "Community",
+            "65%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/dribbble-icon-1.svg"
+          ]
+        },
+        {
+          "text": [
+            "Linked In",
+            "Social Media",
+            "87%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/linkedin-2.svg"
+          ]
+        },
+        {
+          "text": [
+            "Slack",
+            "Messanger",
+            "44%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/slack-icon.svg"
+          ]
+        },
+        {
+          "text": [
+            "Google",
+            "SEO & PPC",
+            "70%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/google-icon.svg"
+          ]
+        },
+        {
+          "text": [
+            "inVision",
+            "Collaboration",
+            "56%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/invision.svg"
+          ]
+        },
+        {
+          "text": [
+            "Facebook",
+            "Social Network",
+            "82%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/facebook-3.svg"
+          ]
+        }
+      ]
+    },
+    "index-5": {
+      "key": "index-5",
+      "type": "campaigns",
+      "title": "All Campaigns",
+      "headers": [
+        "Campaign",
+        "Platforms",
+        "Status",
+        "Team",
+        "Date",
+        "Progress",
+        "Action"
+      ],
+      "table": [
+        [
+          {
+            "text": [
+              "Happy Christmas",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 3800
+          },
+          {
+            "text": [
+              "Labor 24 - 35 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/facebook-4.svg",
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/linkedin-2.svg",
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Live Now"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "E",
+              "+0",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-5.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "dashboards/avatars/300-9.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              },
+              {
+                "image": 3
+              },
+              {
+                "label": "E",
+                "tone": "danger"
+              },
+              {
+                "label": "+0",
+                "tone": "dark"
+              }
+            ]
+          },
+          {
+            "text": [
+              "24 Dec 21 - 06 Jan 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Halloween",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 7200
+          },
+          {
+            "text": [
+              "Labor 37 - 52 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg",
+              "dashboards/svg/brand-logos/youtube-3.svg"
+            ]
+          },
+          {
+            "text": [
+              "Reviewing"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Team Members"
+            ],
+            "images": [
+              "avatars/300-1.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "dashboards/avatars/300-6.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              }
+            ]
+          },
+          {
+            "text": [
+              "03 Feb 22 - 14 Feb 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Completed"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Cyber Monday",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 14400
+          },
+          {
+            "text": [
+              "Labor 24 - 38 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/facebook-4.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg"
+            ]
+          },
+          {
+            "text": [
+              "Live Now"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "M",
+              "N",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-13.jpg"
+            ],
+            "members": [
+              {
+                "label": "M",
+                "tone": "danger"
+              },
+              {
+                "image": 0
+              },
+              {
+                "label": "N",
+                "tone": "primary"
+              },
+              {
+                "image": 1
+              }
+            ]
+          },
+          {
+            "text": [
+              "19 Mar 22 - 04 Apr 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Thanksgiving",
+              "Created on 24 Dec 21"
+            ],
+            "images": [],
+            "budget": 6700
+          },
+          {
+            "text": [
+              "Labor 24 - 38 years"
+            ],
+            "images": [
+              "dashboards/svg/brand-logos/twitter-2.svg",
+              "dashboards/svg/brand-logos/instagram-2-1.svg",
+              "dashboards/svg/brand-logos/linkedin-2.svg"
+            ]
+          },
+          {
+            "text": [
+              "Paused"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "N",
+              "+0",
+              "Team Members"
+            ],
+            "images": [
+              "dashboards/avatars/300-6.jpg",
+              "dashboards/avatars/300-25.jpg",
+              "avatars/300-1.jpg",
+              "dashboards/avatars/300-5.jpg"
+            ],
+            "members": [
+              {
+                "image": 0
+              },
+              {
+                "image": 1
+              },
+              {
+                "image": 2
+              },
+              {
+                "label": "N",
+                "tone": "primary"
+              },
+              {
+                "image": 3
+              },
+              {
+                "label": "+0",
+                "tone": "dark"
+              }
+            ]
+          },
+          {
+            "text": [
+              "20 Jun 22 - 30 Jun 22",
+              "Date range"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ]
+      ],
+      "tabs": [
+        {
+          "label": "All Campaigns (47)"
+        },
+        {
+          "label": "Pending (8)"
+        },
+        {
+          "label": "Completed (39)"
+        }
+      ]
+    },
+    "index-6": {
+      "key": "index-6",
+      "type": "countries",
+      "title": "2,404",
+      "subtitle": "Top 6 Countries by Orders",
+      "rows": [
+        {
+          "text": [
+            "USA",
+            "1,067",
+            "% 5.7"
+          ],
+          "images": [
+            "dashboards/flags/united-states.svg"
+          ]
+        },
+        {
+          "text": [
+            "Brasil",
+            "684",
+            "% 2.1"
+          ],
+          "images": [
+            "dashboards/flags/brazil.svg"
+          ]
+        },
+        {
+          "text": [
+            "Turkey",
+            "557",
+            "% 0.3"
+          ],
+          "images": [
+            "dashboards/flags/turkey.svg"
+          ]
+        },
+        {
+          "text": [
+            "France",
+            "308",
+            "% 1.9"
+          ],
+          "images": [
+            "dashboards/flags/france.svg"
+          ]
+        },
+        {
+          "text": [
+            "India",
+            "184",
+            "% 2.3"
+          ],
+          "images": [
+            "dashboards/flags/india.svg"
+          ]
+        },
+        {
+          "text": [
+            "Sweden",
+            "62",
+            "% 4.8"
+          ],
+          "images": [
+            "dashboards/flags/sweden.svg"
+          ]
+        },
+        {
+          "text": [
+            "Cuba",
+            "45",
+            "% 7.5"
+          ],
+          "images": [
+            "dashboards/flags/cuba.svg"
+          ]
+        }
+      ]
+    },
+    "index-7": {
+      "key": "index-7",
+      "type": "schedule",
+      "title": "Team Schedule",
+      "subtitle": "49 Acual Tasks",
+      "text": [
+        "Team Schedule",
+        "49 Acual Tasks",
+        "Day",
+        "Week",
+        "Month"
+      ],
+      "tabs": [
+        {
+          "label": "Day"
+        },
+        {
+          "label": "Week"
+        },
+        {
+          "label": "Month"
+        }
+      ]
+    },
+    "index-8": {
+      "key": "index-8",
+      "type": "categories",
+      "title": "Top Selling Categories",
+      "subtitle": "8k social visitors",
+      "text": [
+        "Top Selling Categories",
+        "8k social visitors"
+      ],
+      "chart": {
+        "mode": "horizontal",
+        "labels": [
+          "Phones",
+          "Laptops",
+          "Headsets",
+          "Games",
+          "Keyboardsy",
+          "Monitors",
+          "Speakers"
+        ],
+        "series": [
+          [
+            15,
+            12,
+            10,
+            8,
+            7,
+            4,
+            3
+          ]
+        ],
+        "names": [
+          "Sales"
+        ],
+        "unit": "K"
+      }
+    },
+    "index-9": {
+      "key": "index-9",
+      "type": "timeline",
+      "title": "Timeline",
+      "subtitle": "Latest activities",
+      "rows": [
+        {
+          "text": [
+            "08:42",
+            "Outlines keep you honest. Indulging in poorly driving and keep structure"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "10:00",
+            "AEOL meeting with"
+          ],
+          "images": [
+            "avatars/300-1.jpg",
+            "avatars/300-2.jpg"
+          ]
+        },
+        {
+          "text": [
+            "14:37",
+            "Make deposit",
+            "USD 700",
+            ". to ESL"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "16:50",
+            "Outlines keep you honest. Indulging in poorly driving and keep structure keep you honest great"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "21:03",
+            "New order placed",
+            "#XF-2356",
+            "."
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "16:50",
+            "Outlines keep you honest. Indulging in poorly driving and keep structure"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "14:37",
+            "Make deposit",
+            "USD 700",
+            ". to ESL"
+          ],
+          "images": []
+        }
+      ]
+    },
+    "index-10": {
+      "key": "index-10",
+      "type": "products",
+      "title": "PopuLar Products",
+      "subtitle": "Latest bestsellers",
+      "rows": [
+        {
+          "text": [
+            "BlueSky Apartments",
+            "Most Successful Fellas"
+          ],
+          "images": [
+            "dashboards/stock/900x600/20.jpg"
+          ]
+        },
+        {
+          "text": [
+            "Yellow Lines",
+            "Feminine all around"
+          ],
+          "images": [
+            "dashboards/stock/900x600/23.jpg"
+          ]
+        },
+        {
+          "text": [
+            "421 Avenue",
+            "Visually stunning"
+          ],
+          "images": [
+            "dashboards/stock/900x600/22.jpg"
+          ]
+        },
+        {
+          "text": [
+            "Glassbricks",
+            "The will to capture readers"
+          ],
+          "images": [
+            "dashboards/stock/900x600/19.jpg"
+          ]
+        },
+        {
+          "text": [
+            "RollerCoaster",
+            "Food trends & inspirations"
+          ],
+          "images": [
+            "dashboards/stock/900x600/3.jpg"
+          ]
+        }
+      ]
+    }
+  }
+}

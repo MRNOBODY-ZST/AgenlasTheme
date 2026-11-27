@@ -1,0 +1,1545 @@
+{
+  "title": "Projects Dashboard",
+  "layout": [
+    {
+      "row": [
+        {
+          "span": {
+            "md": 6,
+            "lg": 6,
+            "xl": 6,
+            "xxl": 3
+          },
+          "children": [
+            {
+              "card": "projects-0"
+            },
+            {
+              "card": "projects-1"
+            }
+          ]
+        },
+        {
+          "span": {
+            "md": 6,
+            "lg": 6,
+            "xl": 6,
+            "xxl": 3
+          },
+          "children": [
+            {
+              "card": "projects-2"
+            },
+            {
+              "card": "projects-3"
+            }
+          ]
+        },
+        {
+          "span": {
+            "lg": 12,
+            "xl": 12,
+            "xxl": 6
+          },
+          "children": [
+            {
+              "card": "projects-4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xxl": 6
+          },
+          "children": [
+            {
+              "card": "projects-6"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xxl": 6
+          },
+          "children": [
+            {
+              "card": "projects-7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "projects-8"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "projects-9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "projects-10"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "projects-11"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": {
+    "projects-0": {
+      "key": "projects-0",
+      "type": "projects",
+      "title": "Active Projects",
+      "text": [
+        "69",
+        "Active Projects",
+        "43 Pending",
+        "72%"
+      ],
+      "value": "69"
+    },
+    "projects-1": {
+      "key": "projects-1",
+      "type": "heroes",
+      "title": "Professionals",
+      "text": [
+        "357",
+        "Professionals",
+        "Today’s Heroes",
+        "A",
+        "S",
+        "P",
+        "+42"
+      ],
+      "images": [
+        "avatars/300-11.jpg",
+        "avatars/300-2.jpg",
+        "avatars/300-12.jpg"
+      ],
+      "value": "357"
+    },
+    "projects-2": {
+      "key": "projects-2",
+      "type": "earnings",
+      "title": "Projects Earnings in April",
+      "text": [
+        "$",
+        "69,700",
+        "2.2%",
+        "Projects Earnings in April",
+        "Leaf CRM",
+        "$7,660",
+        "Mivy App",
+        "$2,820",
+        "Others",
+        "$45,257"
+      ],
+      "value": "$69,700",
+      "rows": [
+        {
+          "text": [
+            "Leaf CRM",
+            "$7,660"
+          ],
+          "images": [],
+          "share": 4,
+          "color": "var(--primary)"
+        },
+        {
+          "text": [
+            "Mivy App",
+            "$2,820"
+          ],
+          "images": [],
+          "share": 6,
+          "color": "var(--lime)"
+        },
+        {
+          "text": [
+            "Others",
+            "$45,257"
+          ],
+          "images": [],
+          "share": 5,
+          "color": "#e4e6ef"
+        }
+      ]
+    },
+    "projects-3": {
+      "key": "projects-3",
+      "type": "highlights",
+      "title": "Highlights",
+      "rows": [
+        {
+          "text": [
+            "Avg. Client Rating",
+            "7.8",
+            "/10"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Avg. Quotes",
+            "730"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Avg. Agent Earnings",
+            "$2,309"
+          ],
+          "images": []
+        }
+      ]
+    },
+    "projects-4": {
+      "key": "projects-4",
+      "type": "agenda",
+      "title": "What’s up Today",
+      "subtitle": "Total 424,567 deliveries",
+      "tabs": [
+        {
+          "label": "Fr 20",
+          "rows": [
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "Dashboard UI/UX Design Review",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Sa 21",
+          "rows": [
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Su 22",
+          "rows": [
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Tu 23",
+          "rows": [
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "Dashboard UI/UX Design Review",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Tu 24",
+          "rows": [
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "9 Dashboard UI/UX Design Review",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "We 25",
+          "rows": [
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "9 Dashboard UI/UX Design Review",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Th 26",
+          "rows": [
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Dashboard UI/UX Design Review",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Fri 27",
+          "rows": [
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "9 Dashboard UI/UX Design Review",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Sa 28",
+          "rows": [
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Dashboard UI/UX Design Review",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Su 29",
+          "rows": [
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "9 Dashboard UI/UX Design Review",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        },
+        {
+          "label": "Mo 30",
+          "rows": [
+            {
+              "text": [
+                "16:30 - 17:00",
+                "PM",
+                "9 Dashboard UI/UX Design Review",
+                "Lead by",
+                "Lead by Mark Morris",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "10:20 - 11:00",
+                "AM",
+                "Marketing Campaign Discussion",
+                "Lead by",
+                "Peter Marcus",
+                "View"
+              ],
+              "images": []
+            },
+            {
+              "text": [
+                "12:00 - 13:40",
+                "AM",
+                "9 Degree Project Estimation Meeting",
+                "Lead by",
+                "Lead by Bob",
+                "View"
+              ],
+              "images": []
+            }
+          ]
+        }
+      ],
+      "initial": 3
+    },
+    "projects-6": {
+      "key": "projects-6",
+      "type": "featured",
+      "title": "9 Degree",
+      "text": [
+        "Featured",
+        "9 Degree",
+        "In Process",
+        "Manager",
+        "Robert Fox",
+        "Budget",
+        "$64.800",
+        "Flat cartoony illustrations with vivid unblended colors and asymmetrical beautiful purple hair lady",
+        "Feb 6, 2021",
+        "Due Date",
+        "$",
+        "284,900.00",
+        "Budget",
+        "S",
+        "View Project"
+      ],
+      "images": [
+        "dashboards/stock/600x600/img-33.jpg",
+        "dashboards/avatars/300-3.jpg",
+        "avatars/300-2.jpg"
+      ],
+      "actions": [
+        {
+          "label": "View Project",
+          "path": "apps/projects/project"
+        }
+      ]
+    },
+    "projects-7": {
+      "key": "projects-7",
+      "type": "plan",
+      "title": "Upgrade Your Plan",
+      "text": [
+        "Get best offer",
+        "Upgrade Your Plan",
+        "Flat cartoony and illustrations with vivid unblended purple hair lady",
+        "Projects",
+        "Up to 500",
+        "Tasks",
+        "Unlimited",
+        "Upgrade Plan",
+        "Read Guides"
+      ],
+      "images": [
+        "dashboards/svg/illustrations/easy/5.svg"
+      ],
+      "actions": [
+        {
+          "label": "Upgrade Plan"
+        },
+        {
+          "label": "Read Guides"
+        }
+      ]
+    },
+    "projects-8": {
+      "key": "projects-8",
+      "type": "agent",
+      "title": "Avg. Agent Earnings",
+      "tabs": [
+        {
+          "label": "1d",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "2:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "-139.34"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "3:10 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$3,207.03"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+576.24"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "3:55 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$3,274.94"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+124.03"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "10AM",
+              "10.30AM",
+              "11AM",
+              "11.15AM",
+              "11.30AM",
+              "12PM",
+              "1PM",
+              "2PM",
+              "3PM",
+              "4PM",
+              "5PM",
+              "6PM",
+              "7PM",
+              "8PM",
+              "9PM"
+            ],
+            "series": [
+              [
+                2100,
+                3100,
+                3100,
+                2400,
+                2400,
+                1800,
+                1800,
+                2400,
+                2400,
+                3200,
+                3200,
+                2800,
+                2800,
+                3250,
+                3250
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        },
+        {
+          "label": "5d",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "4:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,345.45"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+134.02"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "11:35 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "-124.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "3:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$1,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+144.04"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "Apr 01",
+              "Apr 02",
+              "Apr 03",
+              "Apr 04",
+              "Apr 05",
+              "Apr 06",
+              "Apr 07",
+              "Apr 08",
+              "Apr 09",
+              "Apr 10",
+              "Apr 11",
+              "Apr 12",
+              "Apr 13",
+              "Apr 14",
+              "Apr 15"
+            ],
+            "series": [
+              [
+                2300,
+                2300,
+                2000.0,
+                3200,
+                3200,
+                2800,
+                2400,
+                2400,
+                3100,
+                2900,
+                3200,
+                3200,
+                2600,
+                2600,
+                3200
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        },
+        {
+          "label": "1m",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "3:20 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$3,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+185.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "12:30 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+124.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "4:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "-154.03"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "Apr 02",
+              "Apr 03",
+              "Apr 04",
+              "Apr 05",
+              "Apr 06",
+              "Apr 09",
+              "Apr 10",
+              "Apr 12",
+              "Apr 14",
+              "Apr 17",
+              "Apr 18",
+              "Apr 18",
+              "Apr 20",
+              "Apr 22",
+              "Apr 24"
+            ],
+            "series": [
+              [
+                2600,
+                3200,
+                2300,
+                2300,
+                2000.0,
+                3200,
+                3100,
+                2900,
+                3400,
+                3400,
+                2600,
+                3200,
+                2800,
+                2400,
+                2400
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        },
+        {
+          "label": "6m",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "2:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+124.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "5:30 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$1,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+144.65"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "4:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,085.25"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+154.06"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "Jun 2021",
+              "Jul 2021",
+              "Aug 2021",
+              "Sep 2021",
+              "Oct 2021",
+              "Nov 2021",
+              "Dec 2021",
+              "Jan 2022",
+              "Feb 2022",
+              "Mar 2022",
+              "Apr 2022",
+              "May 2022",
+              "Jun 2022",
+              "Jul 2022",
+              "Aug 2022"
+            ],
+            "series": [
+              [
+                1800,
+                1800,
+                2400,
+                2400,
+                3200,
+                3200,
+                3000.0,
+                2100,
+                3200,
+                3200,
+                2400,
+                2400,
+                3000.0,
+                3200,
+                3100
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        },
+        {
+          "label": "1y",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "2:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,045.04"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+114.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "3:30 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "-124.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "10:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$1.756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+165.86"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "Sep 2021",
+              "Oct 2021",
+              "Nov 2021",
+              "Dec 2021",
+              "Jan 2022",
+              "Feb 2022",
+              "Mar 2022",
+              "Apr 2022",
+              "May 2022",
+              "Jun 2022",
+              "Jul 2022",
+              "Aug 2022",
+              "Sep 2022",
+              "Oct 2022",
+              "Nov 2022"
+            ],
+            "series": [
+              [
+                3200,
+                2100,
+                3200,
+                3200,
+                3200,
+                3500,
+                3000.0,
+                2400,
+                3250,
+                2400,
+                2400,
+                3250,
+                3000.0,
+                2400,
+                2800
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        }
+      ],
+      "initial": 0,
+      "value": "$3,274.94"
+    },
+    "projects-9": {
+      "key": "projects-9",
+      "type": "project-table",
+      "title": "Projects Stats",
+      "subtitle": "Updated 37 minutes ago",
+      "headers": [
+        "ITEM",
+        "BUDGET",
+        "PROGRESS",
+        "STATUS",
+        "CHART",
+        "VIEW"
+      ],
+      "table": [
+        [
+          {
+            "text": [
+              "Mivy App",
+              "Jane Cooper"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-49.jpg"
+            ]
+          },
+          {
+            "text": [
+              "$32,400"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "9.2%"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "In Process"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Avionica",
+              "Esther Howard"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-40.jpg"
+            ]
+          },
+          {
+            "text": [
+              "$256,910"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "0.4%"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "On Hold"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Charto CRM",
+              "Jenny Wilson"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-39.jpg"
+            ]
+          },
+          {
+            "text": [
+              "$8,220"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "9.2%"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "In Process"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Tower Hill",
+              "Cody Fisher"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-47.jpg"
+            ]
+          },
+          {
+            "text": [
+              "$74,000"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "9.2%"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Complated"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "9 Degree",
+              "Savannah Nguyen"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-48.jpg"
+            ]
+          },
+          {
+            "text": [
+              "$183,300"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "0.4%"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "In Process"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    "projects-10": {
+      "key": "projects-10",
+      "type": "invoice",
+      "title": "Have your tried new Invoice Manager?",
+      "images": [
+        "svg/illustrations/easy/2.svg"
+      ],
+      "actions": [
+        {
+          "label": "Try Now"
+        },
+        {
+          "label": "Learn More",
+          "path": "apps/user-management/users/view"
+        }
+      ]
+    },
+    "projects-11": {
+      "key": "projects-11",
+      "type": "schedule",
+      "title": "Active Tasks",
+      "text": [
+        "Active Tasks",
+        "Day",
+        "Week",
+        "Month",
+        "2022"
+      ],
+      "tabs": [
+        {
+          "label": "Day"
+        },
+        {
+          "label": "Week"
+        },
+        {
+          "label": "Month"
+        },
+        {
+          "label": "2022"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1684 @@
+{
+  "title": "Account Settings",
+  "content": [
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-column u-flex-lg-row",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-flex-column u-flex-md-row-auto u-w-100 u-w-lg-250px u-w-xxl-275px",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-6 u-mb-xl-9",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-py-10 u-px-6",
+                  "children": [
+                    {
+                      "tag": "ul",
+                      "class": "sc-nav-list sc-menu sc-menu-column u-fw-semibold u-fs-6 u-mb-2",
+                      "attrs": {"id":"sec-kt_account_settings"},
+                      "children": [
+                        {
+                          "tag": "li",
+                          "class": "sc-menu-entry u-px-3 u-pt-0 u-pb-1",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-menu-link u-px-3 sc-nav-link sc-active",
+                              "attrs": {"href":"#kt_account_settings_overview"},
+                              "children": [{"tag":"span","children":[{"tag":"span","class":"sc-bullet sc-bullet-vertical"}]},{"tag":"span","children":["Overview"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "li",
+                          "class": "sc-menu-entry u-px-3 u-pt-0 u-pb-1",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-menu-link u-px-3 sc-nav-link",
+                              "attrs": {"href":"#kt_account_settings_signin_method"},
+                              "children": [{"tag":"span","children":[{"tag":"span","class":"sc-bullet sc-bullet-vertical"}]},{"tag":"span","children":["Sign-in Method"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "li",
+                          "class": "sc-menu-entry u-px-3 u-pt-0 u-pb-1",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-menu-link u-px-3 sc-nav-link",
+                              "attrs": {"href":"#kt_account_settings_profile_details"},
+                              "children": [{"tag":"span","children":[{"tag":"span","class":"sc-bullet sc-bullet-vertical"}]},{"tag":"span","children":["Profile Details"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "li",
+                          "class": "sc-menu-entry u-px-3 u-pt-0 u-pb-1",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-menu-link u-px-3 sc-nav-link",
+                              "attrs": {"href":"#kt_account_settings_connected_accounts"},
+                              "children": [{"tag":"span","children":[{"tag":"span","class":"sc-bullet sc-bullet-vertical"}]},{"tag":"span","children":["Connected Accounts"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "li",
+                          "class": "sc-menu-entry u-px-3 u-pt-0",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-menu-link u-px-3 sc-nav-link",
+                              "attrs": {"href":"#kt_account_settings_notifications"},
+                              "children": [{"tag":"span","children":[{"tag":"span","class":"sc-bullet sc-bullet-vertical"}]},{"tag":"span","children":["Notifications"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "li",
+                          "class": "sc-menu-entry u-px-3 u-pt-0",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-menu-link u-px-3 sc-nav-link",
+                              "attrs": {"href":"#kt_account_settings_deactivate"},
+                              "children": [{"tag":"span","children":[{"tag":"span","class":"sc-bullet sc-bullet-vertical"}]},{"tag":"span","children":["Deactivate Account"]}]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-flex-md-row-fluid u-ms-lg-12",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xl-10",
+              "attrs": {"id":"sec-kt_account_settings_overview"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-cursor-pointer",
+                  "action": {"kind":"collapse","target":"kt_account_overview"},
+                  "children": [{"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Overview"]}]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-disclosure sc-shown",
+                  "attrs": {"id":"sec-kt_account_settings_overview"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-body u-border-top u-p-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-start u-flex-wrap",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-avatar u-symbol-125px u-mb-7 u-me-7 u-position-relative",
+                                  "children": [{"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-column",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-2 u-fw-bold u-mb-1","children":["Brad Dennis"]},
+                                    {"tag":"a","class":"u-text-gray-500 sc-hover-link u-fs-6 u-fw-semibold u-mb-5","attrs":{"href":"#"},"children":["support@keenthemes.com"]},
+                                    {"tag":"div","class":"sc-tag sc-badge-light-success u-text-success u-fw-bold u-fs-7 u-me-auto u-mb-3 u-px-4 u-py-3","children":["Default"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"a","class":"sc-action sc-button-primary u-ms-auto u-mb-7","attrs":{"href":"?page=pages/user-profile/projects"},"children":["Projects (3)"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-grid u-mb-7",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-col-lg-5 u-text-gray-600 u-fs-4 u-mb-6 u-mb-lg-0",
+                              "children": [
+                                {"tag":"div","class":"u-fw-semibold u-mb-1","children":[{"tag":"span","class":"u-fw-bold u-text-gray-800 u-me-1","children":["$24.99"]}," Per Month"]},
+                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-mb-2","children":["Autopay on Dec 23, 2020"]},
+                                {"tag":"a","class":"u-fw-semibold","attrs":{"href":"?page=account/billing"},"children":["View Billing"]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-col-lg-7",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-text-muted u-fw-bold u-fs-4 u-pb-3",
+                                  "children": [{"tag":"span","class":"u-flex-grow-1 u-text-gray-800","children":["Users"]},{"tag":"span","class":"u-text-gray-800","children":["86 of 100 Used"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-progress u-h-8px u-bg-light-primary u-mb-3",
+                                  "children": [{"tag":"div","class":"sc-progress-fill u-bg-primary","style":"width:86%"}]
+                                },
+                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-muted","children":["14 Users remaining until your plan requires update"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-p-6",
+                          "children": [
+                            {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack u-flex-grow-1",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold",
+                                  "children": [
+                                    {"tag":"h4","class":"u-text-gray-900 u-fw-bold","children":["We need your attention!"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fs-6 u-text-gray-700",
+                                      "children": ["Your payment was declined. To start using tools, please ",{"tag":"a","attrs":{"href":"?page=account/billing"},"children":["Add Payment Method"]}]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xl-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-cursor-pointer",
+                  "action": {"kind":"collapse","target":"kt_account_signin_method"},
+                  "children": [{"tag":"div","class":"sc-sheet-title u-m-0","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Sign-in Method"]}]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-disclosure sc-shown",
+                  "attrs": {"id":"sec-kt_account_settings_signin_method"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-body u-border-top u-p-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-wrap u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "attrs": {"id":"sec-kt_signin_email"},
+                              "children": [
+                                {"tag":"div","class":"u-fs-6 u-fw-bold u-mb-1","children":["Email Address"]},
+                                {"tag":"div","class":"u-fw-semibold u-text-gray-600","children":["support@keenthemes.com"]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-flex-row-fluid u-d-none",
+                              "attrs": {"id":"sec-kt_signin_email_edit"},
+                              "children": [
+                                {
+                                  "tag": "form",
+                                  "attrs": {"id":"sec-kt_signin_change_email"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-grid u-mb-6",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-col-lg-6 u-mb-4 u-mb-lg-0",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-mb-0",
+                                              "children": [
+                                                {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-emailaddress"},"children":["Enter New Email Address"]},
+                                                {
+                                                  "tag": "input",
+                                                  "class": "sc-field sc-solid-field",
+                                                  "attrs": {"id":"sec-emailaddress","name":"emailaddress","placeholder":"Email Address","value":"support@keenthemes.com","type":"email"}
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-col-lg-6",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-mb-0",
+                                              "children": [
+                                                {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-confirmemailpassword"},"children":["Confirm Password"]},
+                                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"id":"sec-confirmemailpassword","name":"confirmemailpassword","type":"password"}}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex",
+                                      "children": [
+                                        {"tag":"button","class":"sc-action sc-button-primary u-me-2 u-px-6","attrs":{"id":"sec-kt_signin_submit","type":"button"},"children":["Update Email"]},
+                                        {"tag":"button","class":"sc-action u-px-6","action":{"kind":"close"},"attrs":{"id":"sec-kt_signin_cancel","type":"button"},"children":["Cancel"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-ms-auto",
+                              "attrs": {"id":"sec-kt_signin_email_button"},
+                              "children": [{"tag":"button","class":"sc-action sc-button-light","children":["Change Email"]}]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule u-my-6"},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-wrap u-align-items-center u-mb-10",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "attrs": {"id":"sec-kt_signin_password"},
+                              "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-mb-1","children":["Password"]},{"tag":"div","class":"u-fw-semibold u-text-gray-600","children":["************"]}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-flex-row-fluid u-d-none",
+                              "attrs": {"id":"sec-kt_signin_password_edit"},
+                              "children": [
+                                {
+                                  "tag": "form",
+                                  "attrs": {"id":"sec-kt_signin_change_password"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-grid u-mb-1",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-col-lg-4",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-mb-0",
+                                              "children": [
+                                                {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-currentpassword"},"children":["Current Password"]},
+                                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"id":"sec-currentpassword","name":"currentpassword","type":"password"}}
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-col-lg-4",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-mb-0",
+                                              "children": [
+                                                {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-newpassword"},"children":["New Password"]},
+                                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"id":"sec-newpassword","name":"newpassword","type":"password"}}
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-col-lg-4",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-mb-0",
+                                              "children": [
+                                                {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-confirmpassword"},"children":["Confirm New Password"]},
+                                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"id":"sec-confirmpassword","name":"confirmpassword","type":"password"}}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"u-mb-5","children":["Password must be at least 8 character and contain symbols"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex",
+                                      "children": [
+                                        {"tag":"button","class":"sc-action sc-button-primary u-me-2 u-px-6","attrs":{"id":"sec-kt_password_submit","type":"button"},"children":["Update Password"]},
+                                        {"tag":"button","class":"sc-action u-px-6","action":{"kind":"close"},"attrs":{"id":"sec-kt_password_cancel","type":"button"},"children":["Cancel"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-ms-auto",
+                              "attrs": {"id":"sec-kt_signin_password_button"},
+                              "children": [{"tag":"button","class":"sc-action sc-button-light","children":["Reset Password"]}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-p-6",
+                          "children": [
+                            {"tag":"icon","icon":"shield-tick","class":"u-text-primary u-me-4"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack u-flex-grow-1 u-flex-wrap u-flex-md-nowrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-mb-3 u-mb-md-0 u-fw-semibold",
+                                  "children": [
+                                    {"tag":"h4","class":"u-text-gray-900 u-fw-bold","children":["Secure Your Account"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fs-6 u-text-gray-700 u-pe-7",
+                                      "children": ["Two-factor authentication adds an extra layer of security to your account. To log in, in addition you'll need to provide a 6 digit code"]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "sc-action sc-button-primary u-px-6 u-align-self-center u-text-nowrap",
+                                  "action": {"kind":"modal","target":"kt_modal_two_factor_authentication"},
+                                  "attrs": {"href":"#"},
+                                  "children": [" Enable "]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xl-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-cursor-pointer",
+                  "action": {"kind":"collapse","target":"kt_account_profile_details"},
+                  "attrs": {"aria-controls":"sec-kt_account_profile_details","aria-expanded":"true"},
+                  "children": [{"tag":"div","class":"sc-sheet-title u-m-0","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Profile Details"]}]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-disclosure sc-shown",
+                  "attrs": {"id":"sec-kt_account_settings_profile_details"},
+                  "children": [
+                    {
+                      "tag": "form",
+                      "attrs": {"id":"sec-kt_account_profile_details_form"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-border-top u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6","children":["Avatar"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-image-input",
+                                      "background": "media/sections/svg-avatars-blank.svg",
+                                      "children": [
+                                        {"tag":"div","class":"sc-image-preview u-w-125px u-h-125px","background":"media/avatars/300-1.jpg"},
+                                        {
+                                          "tag": "label",
+                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                          "attrs": {"title":"Change avatar"},
+                                          "children": [
+                                            {"tag":"icon","icon":"pencil","class":"u-fs-7"},
+                                            {"tag":"input","attrs":{"name":"avatar","accept":".png, .jpg, .jpeg","type":"file","aria-label":"Avatar"}},
+                                            {"tag":"input","attrs":{"name":"avatar_remove","type":"hidden","aria-label":"Avatar Remove"}}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                          "action": {"kind":"close"},
+                                          "attrs": {"title":"Cancel avatar","aria-label":"Close"},
+                                          "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                          "attrs": {"title":"Remove avatar"},
+                                          "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","children":["Allowed file types: png, jpg, jpeg."]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Full Name"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-grid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-col-lg-6",
+                                          "children": [
+                                            {
+                                              "tag": "input",
+                                              "class": "sc-field sc-solid-field u-mb-3 u-mb-lg-0",
+                                              "attrs": {"name":"fname","placeholder":"First name","value":"Max","type":"text","aria-label":"Fname"}
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-col-lg-6",
+                                          "children": [{"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"lname","placeholder":"Last name","value":"Smith","type":"text","aria-label":"Lname"}}]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Company"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-field sc-solid-field",
+                                      "attrs": {"name":"company","placeholder":"Company name","value":"Keenthemes","type":"text","aria-label":"Company"}
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "class": "u-col-lg-4 u-fw-semibold u-fs-6",
+                                  "children": [
+                                    {"tag":"span","class":"sc-required","children":["Contact Phone"]},
+                                    {
+                                      "tag": "span",
+                                      "class": "u-ms-1",
+                                      "attrs": {"title":"Phone number must be active"},
+                                      "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-field sc-solid-field",
+                                      "attrs": {"name":"phone","placeholder":"Phone number","value":"044 3276 454 935","type":"tel","aria-label":"Contact Phone"}
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6","children":["Company Site"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-field sc-solid-field",
+                                      "attrs": {"name":"website","placeholder":"Company website","value":"keenthemes.com","type":"text","aria-label":"Company Site"}
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "class": "u-col-lg-4 u-fw-semibold u-fs-6",
+                                  "children": [
+                                    {"tag":"span","class":"sc-required","children":["Country"]},
+                                    {
+                                      "tag": "span",
+                                      "class": "u-ms-1",
+                                      "attrs": {"title":"Country of origination"},
+                                      "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "select",
+                                      "class": "sc-select sc-solid-field u-fw-semibold",
+                                      "attrs": {"name":"country","aria-label":"Select a Country"},
+                                      "children": [
+                                        {"tag":"option","attrs":{"value":""},"children":["Select a Country..."]},
+                                        {"tag":"option","attrs":{"value":"AF"},"children":["Afghanistan"]},
+                                        {"tag":"option","attrs":{"value":"AX"},"children":["Aland Islands"]},
+                                        {"tag":"option","attrs":{"value":"AL"},"children":["Albania"]},
+                                        {"tag":"option","attrs":{"value":"DZ"},"children":["Algeria"]},
+                                        {"tag":"option","attrs":{"value":"AS"},"children":["American Samoa"]},
+                                        {"tag":"option","attrs":{"value":"AD"},"children":["Andorra"]},
+                                        {"tag":"option","attrs":{"value":"AO"},"children":["Angola"]},
+                                        {"tag":"option","attrs":{"value":"AI"},"children":["Anguilla"]},
+                                        {"tag":"option","attrs":{"value":"AG"},"children":["Antigua and Barbuda"]},
+                                        {"tag":"option","attrs":{"value":"AR"},"children":["Argentina"]},
+                                        {"tag":"option","attrs":{"value":"AM"},"children":["Armenia"]},
+                                        {"tag":"option","attrs":{"value":"AW"},"children":["Aruba"]},
+                                        {"tag":"option","attrs":{"value":"AU"},"children":["Australia"]},
+                                        {"tag":"option","attrs":{"value":"AT"},"children":["Austria"]},
+                                        {"tag":"option","attrs":{"value":"AZ"},"children":["Azerbaijan"]},
+                                        {"tag":"option","attrs":{"value":"BS"},"children":["Bahamas"]},
+                                        {"tag":"option","attrs":{"value":"BH"},"children":["Bahrain"]},
+                                        {"tag":"option","attrs":{"value":"BD"},"children":["Bangladesh"]},
+                                        {"tag":"option","attrs":{"value":"BB"},"children":["Barbados"]},
+                                        {"tag":"option","attrs":{"value":"BY"},"children":["Belarus"]},
+                                        {"tag":"option","attrs":{"value":"BE"},"children":["Belgium"]},
+                                        {"tag":"option","attrs":{"value":"BZ"},"children":["Belize"]},
+                                        {"tag":"option","attrs":{"value":"BJ"},"children":["Benin"]},
+                                        {"tag":"option","attrs":{"value":"BM"},"children":["Bermuda"]},
+                                        {"tag":"option","attrs":{"value":"BT"},"children":["Bhutan"]},
+                                        {"tag":"option","attrs":{"value":"BO"},"children":["Bolivia, Plurinational State of"]},
+                                        {"tag":"option","attrs":{"value":"BQ"},"children":["Bonaire, Sint Eustatius and Saba"]},
+                                        {"tag":"option","attrs":{"value":"BA"},"children":["Bosnia and Herzegovina"]},
+                                        {"tag":"option","attrs":{"value":"BW"},"children":["Botswana"]},
+                                        {"tag":"option","attrs":{"value":"BR"},"children":["Brazil"]},
+                                        {"tag":"option","attrs":{"value":"IO"},"children":["British Indian Ocean Territory"]},
+                                        {"tag":"option","attrs":{"value":"BN"},"children":["Brunei Darussalam"]},
+                                        {"tag":"option","attrs":{"value":"BG"},"children":["Bulgaria"]},
+                                        {"tag":"option","attrs":{"value":"BF"},"children":["Burkina Faso"]},
+                                        {"tag":"option","attrs":{"value":"BI"},"children":["Burundi"]},
+                                        {"tag":"option","attrs":{"value":"KH"},"children":["Cambodia"]},
+                                        {"tag":"option","attrs":{"value":"CM"},"children":["Cameroon"]},
+                                        {"tag":"option","attrs":{"value":"CA"},"children":["Canada"]},
+                                        {"tag":"option","attrs":{"value":"CV"},"children":["Cape Verde"]},
+                                        {"tag":"option","attrs":{"value":"KY"},"children":["Cayman Islands"]},
+                                        {"tag":"option","attrs":{"value":"CF"},"children":["Central African Republic"]},
+                                        {"tag":"option","attrs":{"value":"TD"},"children":["Chad"]},
+                                        {"tag":"option","attrs":{"value":"CL"},"children":["Chile"]},
+                                        {"tag":"option","attrs":{"value":"CN"},"children":["China"]},
+                                        {"tag":"option","attrs":{"value":"CX"},"children":["Christmas Island"]},
+                                        {"tag":"option","attrs":{"value":"CC"},"children":["Cocos (Keeling) Islands"]},
+                                        {"tag":"option","attrs":{"value":"CO"},"children":["Colombia"]},
+                                        {"tag":"option","attrs":{"value":"KM"},"children":["Comoros"]},
+                                        {"tag":"option","attrs":{"value":"CK"},"children":["Cook Islands"]},
+                                        {"tag":"option","attrs":{"value":"CR"},"children":["Costa Rica"]},
+                                        {"tag":"option","attrs":{"value":"CI"},"children":["Côte d'Ivoire"]},
+                                        {"tag":"option","attrs":{"value":"HR"},"children":["Croatia"]},
+                                        {"tag":"option","attrs":{"value":"CU"},"children":["Cuba"]},
+                                        {"tag":"option","attrs":{"value":"CW"},"children":["Curaçao"]},
+                                        {"tag":"option","attrs":{"value":"CZ"},"children":["Czech Republic"]},
+                                        {"tag":"option","attrs":{"value":"DK"},"children":["Denmark"]},
+                                        {"tag":"option","attrs":{"value":"DJ"},"children":["Djibouti"]},
+                                        {"tag":"option","attrs":{"value":"DM"},"children":["Dominica"]},
+                                        {"tag":"option","attrs":{"value":"DO"},"children":["Dominican Republic"]},
+                                        {"tag":"option","attrs":{"value":"EC"},"children":["Ecuador"]},
+                                        {"tag":"option","attrs":{"value":"EG"},"children":["Egypt"]},
+                                        {"tag":"option","attrs":{"value":"SV"},"children":["El Salvador"]},
+                                        {"tag":"option","attrs":{"value":"GQ"},"children":["Equatorial Guinea"]},
+                                        {"tag":"option","attrs":{"value":"ER"},"children":["Eritrea"]},
+                                        {"tag":"option","attrs":{"value":"EE"},"children":["Estonia"]},
+                                        {"tag":"option","attrs":{"value":"ET"},"children":["Ethiopia"]},
+                                        {"tag":"option","attrs":{"value":"FK"},"children":["Falkland Islands (Malvinas)"]},
+                                        {"tag":"option","attrs":{"value":"FJ"},"children":["Fiji"]},
+                                        {"tag":"option","attrs":{"value":"FI"},"children":["Finland"]},
+                                        {"tag":"option","attrs":{"value":"FR"},"children":["France"]},
+                                        {"tag":"option","attrs":{"value":"PF"},"children":["French Polynesia"]},
+                                        {"tag":"option","attrs":{"value":"GA"},"children":["Gabon"]},
+                                        {"tag":"option","attrs":{"value":"GM"},"children":["Gambia"]},
+                                        {"tag":"option","attrs":{"value":"GE"},"children":["Georgia"]},
+                                        {"tag":"option","attrs":{"value":"DE"},"children":["Germany"]},
+                                        {"tag":"option","attrs":{"value":"GH"},"children":["Ghana"]},
+                                        {"tag":"option","attrs":{"value":"GI"},"children":["Gibraltar"]},
+                                        {"tag":"option","attrs":{"value":"GR"},"children":["Greece"]},
+                                        {"tag":"option","attrs":{"value":"GL"},"children":["Greenland"]},
+                                        {"tag":"option","attrs":{"value":"GD"},"children":["Grenada"]},
+                                        {"tag":"option","attrs":{"value":"GU"},"children":["Guam"]},
+                                        {"tag":"option","attrs":{"value":"GT"},"children":["Guatemala"]},
+                                        {"tag":"option","attrs":{"value":"GG"},"children":["Guernsey"]},
+                                        {"tag":"option","attrs":{"value":"GN"},"children":["Guinea"]},
+                                        {"tag":"option","attrs":{"value":"GW"},"children":["Guinea-Bissau"]},
+                                        {"tag":"option","attrs":{"value":"HT"},"children":["Haiti"]},
+                                        {"tag":"option","attrs":{"value":"VA"},"children":["Holy See (Vatican City State)"]},
+                                        {"tag":"option","attrs":{"value":"HN"},"children":["Honduras"]},
+                                        {"tag":"option","attrs":{"value":"HK"},"children":["Hong Kong"]},
+                                        {"tag":"option","attrs":{"value":"HU"},"children":["Hungary"]},
+                                        {"tag":"option","attrs":{"value":"IS"},"children":["Iceland"]},
+                                        {"tag":"option","attrs":{"value":"IN"},"children":["India"]},
+                                        {"tag":"option","attrs":{"value":"ID"},"children":["Indonesia"]},
+                                        {"tag":"option","attrs":{"value":"IR"},"children":["Iran, Islamic Republic of"]},
+                                        {"tag":"option","attrs":{"value":"IQ"},"children":["Iraq"]},
+                                        {"tag":"option","attrs":{"value":"IE"},"children":["Ireland"]},
+                                        {"tag":"option","attrs":{"value":"IM"},"children":["Isle of Man"]},
+                                        {"tag":"option","attrs":{"value":"IL"},"children":["Israel"]},
+                                        {"tag":"option","attrs":{"value":"IT"},"children":["Italy"]},
+                                        {"tag":"option","attrs":{"value":"JM"},"children":["Jamaica"]},
+                                        {"tag":"option","attrs":{"value":"JP"},"children":["Japan"]},
+                                        {"tag":"option","attrs":{"value":"JE"},"children":["Jersey"]},
+                                        {"tag":"option","attrs":{"value":"JO"},"children":["Jordan"]},
+                                        {"tag":"option","attrs":{"value":"KZ"},"children":["Kazakhstan"]},
+                                        {"tag":"option","attrs":{"value":"KE"},"children":["Kenya"]},
+                                        {"tag":"option","attrs":{"value":"KI"},"children":["Kiribati"]},
+                                        {"tag":"option","attrs":{"value":"KP"},"children":["Korea, Democratic People's Republic of"]},
+                                        {"tag":"option","attrs":{"value":"KW"},"children":["Kuwait"]},
+                                        {"tag":"option","attrs":{"value":"KG"},"children":["Kyrgyzstan"]},
+                                        {"tag":"option","attrs":{"value":"LA"},"children":["Lao People's Democratic Republic"]},
+                                        {"tag":"option","attrs":{"value":"LV"},"children":["Latvia"]},
+                                        {"tag":"option","attrs":{"value":"LB"},"children":["Lebanon"]},
+                                        {"tag":"option","attrs":{"value":"LS"},"children":["Lesotho"]},
+                                        {"tag":"option","attrs":{"value":"LR"},"children":["Liberia"]},
+                                        {"tag":"option","attrs":{"value":"LY"},"children":["Libya"]},
+                                        {"tag":"option","attrs":{"value":"LI"},"children":["Liechtenstein"]},
+                                        {"tag":"option","attrs":{"value":"LT"},"children":["Lithuania"]},
+                                        {"tag":"option","attrs":{"value":"LU"},"children":["Luxembourg"]},
+                                        {"tag":"option","attrs":{"value":"MO"},"children":["Macao"]},
+                                        {"tag":"option","attrs":{"value":"MG"},"children":["Madagascar"]},
+                                        {"tag":"option","attrs":{"value":"MW"},"children":["Malawi"]},
+                                        {"tag":"option","attrs":{"value":"MY"},"children":["Malaysia"]},
+                                        {"tag":"option","attrs":{"value":"MV"},"children":["Maldives"]},
+                                        {"tag":"option","attrs":{"value":"ML"},"children":["Mali"]},
+                                        {"tag":"option","attrs":{"value":"MT"},"children":["Malta"]},
+                                        {"tag":"option","attrs":{"value":"MH"},"children":["Marshall Islands"]},
+                                        {"tag":"option","attrs":{"value":"MQ"},"children":["Martinique"]},
+                                        {"tag":"option","attrs":{"value":"MR"},"children":["Mauritania"]},
+                                        {"tag":"option","attrs":{"value":"MU"},"children":["Mauritius"]},
+                                        {"tag":"option","attrs":{"value":"MX"},"children":["Mexico"]},
+                                        {"tag":"option","attrs":{"value":"FM"},"children":["Micronesia, Federated States of"]},
+                                        {"tag":"option","attrs":{"value":"MD"},"children":["Moldova, Republic of"]},
+                                        {"tag":"option","attrs":{"value":"MC"},"children":["Monaco"]},
+                                        {"tag":"option","attrs":{"value":"MN"},"children":["Mongolia"]},
+                                        {"tag":"option","attrs":{"value":"ME"},"children":["Montenegro"]},
+                                        {"tag":"option","attrs":{"value":"MS"},"children":["Montserrat"]},
+                                        {"tag":"option","attrs":{"value":"MA"},"children":["Morocco"]},
+                                        {"tag":"option","attrs":{"value":"MZ"},"children":["Mozambique"]},
+                                        {"tag":"option","attrs":{"value":"MM"},"children":["Myanmar"]},
+                                        {"tag":"option","attrs":{"value":"NA"},"children":["Namibia"]},
+                                        {"tag":"option","attrs":{"value":"NR"},"children":["Nauru"]},
+                                        {"tag":"option","attrs":{"value":"NP"},"children":["Nepal"]},
+                                        {"tag":"option","attrs":{"value":"NL"},"children":["Netherlands"]},
+                                        {"tag":"option","attrs":{"value":"NZ"},"children":["New Zealand"]},
+                                        {"tag":"option","attrs":{"value":"NI"},"children":["Nicaragua"]},
+                                        {"tag":"option","attrs":{"value":"NE"},"children":["Niger"]},
+                                        {"tag":"option","attrs":{"value":"NG"},"children":["Nigeria"]},
+                                        {"tag":"option","attrs":{"value":"NU"},"children":["Niue"]},
+                                        {"tag":"option","attrs":{"value":"NF"},"children":["Norfolk Island"]},
+                                        {"tag":"option","attrs":{"value":"MP"},"children":["Northern Mariana Islands"]},
+                                        {"tag":"option","attrs":{"value":"NO"},"children":["Norway"]},
+                                        {"tag":"option","attrs":{"value":"OM"},"children":["Oman"]},
+                                        {"tag":"option","attrs":{"value":"PK"},"children":["Pakistan"]},
+                                        {"tag":"option","attrs":{"value":"PW"},"children":["Palau"]},
+                                        {"tag":"option","attrs":{"value":"PS"},"children":["Palestinian Territory, Occupied"]},
+                                        {"tag":"option","attrs":{"value":"PA"},"children":["Panama"]},
+                                        {"tag":"option","attrs":{"value":"PG"},"children":["Papua New Guinea"]},
+                                        {"tag":"option","attrs":{"value":"PY"},"children":["Paraguay"]},
+                                        {"tag":"option","attrs":{"value":"PE"},"children":["Peru"]},
+                                        {"tag":"option","attrs":{"value":"PH"},"children":["Philippines"]},
+                                        {"tag":"option","attrs":{"value":"PL"},"children":["Poland"]},
+                                        {"tag":"option","attrs":{"value":"PT"},"children":["Portugal"]},
+                                        {"tag":"option","attrs":{"value":"PR"},"children":["Puerto Rico"]},
+                                        {"tag":"option","attrs":{"value":"QA"},"children":["Qatar"]},
+                                        {"tag":"option","attrs":{"value":"RO"},"children":["Romania"]},
+                                        {"tag":"option","attrs":{"value":"RU"},"children":["Russian Federation"]},
+                                        {"tag":"option","attrs":{"value":"RW"},"children":["Rwanda"]},
+                                        {"tag":"option","attrs":{"value":"BL"},"children":["Saint Barthélemy"]},
+                                        {"tag":"option","attrs":{"value":"KN"},"children":["Saint Kitts and Nevis"]},
+                                        {"tag":"option","attrs":{"value":"LC"},"children":["Saint Lucia"]},
+                                        {"tag":"option","attrs":{"value":"MF"},"children":["Saint Martin (French part)"]},
+                                        {"tag":"option","attrs":{"value":"VC"},"children":["Saint Vincent and the Grenadines"]},
+                                        {"tag":"option","attrs":{"value":"WS"},"children":["Samoa"]},
+                                        {"tag":"option","attrs":{"value":"SM"},"children":["San Marino"]},
+                                        {"tag":"option","attrs":{"value":"ST"},"children":["Sao Tome and Principe"]},
+                                        {"tag":"option","attrs":{"value":"SA"},"children":["Saudi Arabia"]},
+                                        {"tag":"option","attrs":{"value":"SN"},"children":["Senegal"]},
+                                        {"tag":"option","attrs":{"value":"RS"},"children":["Serbia"]},
+                                        {"tag":"option","attrs":{"value":"SC"},"children":["Seychelles"]},
+                                        {"tag":"option","attrs":{"value":"SL"},"children":["Sierra Leone"]},
+                                        {"tag":"option","attrs":{"value":"SG"},"children":["Singapore"]},
+                                        {"tag":"option","attrs":{"value":"SX"},"children":["Sint Maarten (Dutch part)"]},
+                                        {"tag":"option","attrs":{"value":"SK"},"children":["Slovakia"]},
+                                        {"tag":"option","attrs":{"value":"SI"},"children":["Slovenia"]},
+                                        {"tag":"option","attrs":{"value":"SB"},"children":["Solomon Islands"]},
+                                        {"tag":"option","attrs":{"value":"SO"},"children":["Somalia"]},
+                                        {"tag":"option","attrs":{"value":"ZA"},"children":["South Africa"]},
+                                        {"tag":"option","attrs":{"value":"KR"},"children":["South Korea"]},
+                                        {"tag":"option","attrs":{"value":"SS"},"children":["South Sudan"]},
+                                        {"tag":"option","attrs":{"value":"ES"},"children":["Spain"]},
+                                        {"tag":"option","attrs":{"value":"LK"},"children":["Sri Lanka"]},
+                                        {"tag":"option","attrs":{"value":"SD"},"children":["Sudan"]},
+                                        {"tag":"option","attrs":{"value":"SR"},"children":["Suriname"]},
+                                        {"tag":"option","attrs":{"value":"SZ"},"children":["Swaziland"]},
+                                        {"tag":"option","attrs":{"value":"SE"},"children":["Sweden"]},
+                                        {"tag":"option","attrs":{"value":"CH"},"children":["Switzerland"]},
+                                        {"tag":"option","attrs":{"value":"SY"},"children":["Syrian Arab Republic"]},
+                                        {"tag":"option","attrs":{"value":"TW"},"children":["Taiwan, Province of China"]},
+                                        {"tag":"option","attrs":{"value":"TJ"},"children":["Tajikistan"]},
+                                        {"tag":"option","attrs":{"value":"TZ"},"children":["Tanzania, United Republic of"]},
+                                        {"tag":"option","attrs":{"value":"TH"},"children":["Thailand"]},
+                                        {"tag":"option","attrs":{"value":"TG"},"children":["Togo"]},
+                                        {"tag":"option","attrs":{"value":"TK"},"children":["Tokelau"]},
+                                        {"tag":"option","attrs":{"value":"TO"},"children":["Tonga"]},
+                                        {"tag":"option","attrs":{"value":"TT"},"children":["Trinidad and Tobago"]},
+                                        {"tag":"option","attrs":{"value":"TN"},"children":["Tunisia"]},
+                                        {"tag":"option","attrs":{"value":"TR"},"children":["Turkey"]},
+                                        {"tag":"option","attrs":{"value":"TM"},"children":["Turkmenistan"]},
+                                        {"tag":"option","attrs":{"value":"TC"},"children":["Turks and Caicos Islands"]},
+                                        {"tag":"option","attrs":{"value":"TV"},"children":["Tuvalu"]},
+                                        {"tag":"option","attrs":{"value":"UG"},"children":["Uganda"]},
+                                        {"tag":"option","attrs":{"value":"UA"},"children":["Ukraine"]},
+                                        {"tag":"option","attrs":{"value":"AE"},"children":["United Arab Emirates"]},
+                                        {"tag":"option","attrs":{"value":"GB"},"children":["United Kingdom"]},
+                                        {"tag":"option","attrs":{"value":"US"},"children":["United States"]},
+                                        {"tag":"option","attrs":{"value":"UY"},"children":["Uruguay"]},
+                                        {"tag":"option","attrs":{"value":"UZ"},"children":["Uzbekistan"]},
+                                        {"tag":"option","attrs":{"value":"VU"},"children":["Vanuatu"]},
+                                        {"tag":"option","attrs":{"value":"VE"},"children":["Venezuela, Bolivarian Republic of"]},
+                                        {"tag":"option","attrs":{"value":"VN"},"children":["Vietnam"]},
+                                        {"tag":"option","attrs":{"value":"VI"},"children":["Virgin Islands"]},
+                                        {"tag":"option","attrs":{"value":"YE"},"children":["Yemen"]},
+                                        {"tag":"option","attrs":{"value":"ZM"},"children":["Zambia"]},
+                                        {"tag":"option","attrs":{"value":"ZW"},"children":["Zimbabwe"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Language"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "select",
+                                      "class": "sc-select sc-solid-field",
+                                      "attrs": {"name":"language","aria-label":"Select a Language"},
+                                      "children": [
+                                        {"tag":"option","attrs":{"value":""},"children":["Select a Language..."]},
+                                        {"tag":"option","attrs":{"value":"id"},"children":["Bahasa Indonesia - Indonesian"]},
+                                        {"tag":"option","attrs":{"value":"msa"},"children":["Bahasa Melayu - Malay"]},
+                                        {"tag":"option","attrs":{"value":"ca"},"children":["Català - Catalan"]},
+                                        {"tag":"option","attrs":{"value":"cs"},"children":["Čeština - Czech"]},
+                                        {"tag":"option","attrs":{"value":"da"},"children":["Dansk - Danish"]},
+                                        {"tag":"option","attrs":{"value":"de"},"children":["Deutsch - German"]},
+                                        {"tag":"option","attrs":{"value":"en"},"children":["English"]},
+                                        {"tag":"option","attrs":{"value":"en-gb"},"children":["English UK - British English"]},
+                                        {"tag":"option","attrs":{"value":"es"},"children":["Español - Spanish"]},
+                                        {"tag":"option","attrs":{"value":"fil"},"children":["Filipino"]},
+                                        {"tag":"option","attrs":{"value":"fr"},"children":["Français - French"]},
+                                        {"tag":"option","attrs":{"value":"ga"},"children":["Gaeilge - Irish (beta)"]},
+                                        {"tag":"option","attrs":{"value":"gl"},"children":["Galego - Galician (beta)"]},
+                                        {"tag":"option","attrs":{"value":"hr"},"children":["Hrvatski - Croatian"]},
+                                        {"tag":"option","attrs":{"value":"it"},"children":["Italiano - Italian"]},
+                                        {"tag":"option","attrs":{"value":"hu"},"children":["Magyar - Hungarian"]},
+                                        {"tag":"option","attrs":{"value":"nl"},"children":["Nederlands - Dutch"]},
+                                        {"tag":"option","attrs":{"value":"no"},"children":["Norsk - Norwegian"]},
+                                        {"tag":"option","attrs":{"value":"pl"},"children":["Polski - Polish"]},
+                                        {"tag":"option","attrs":{"value":"pt"},"children":["Português - Portuguese"]},
+                                        {"tag":"option","attrs":{"value":"ro"},"children":["Română - Romanian"]},
+                                        {"tag":"option","attrs":{"value":"sk"},"children":["Slovenčina - Slovak"]},
+                                        {"tag":"option","attrs":{"value":"fi"},"children":["Suomi - Finnish"]},
+                                        {"tag":"option","attrs":{"value":"sv"},"children":["Svenska - Swedish"]},
+                                        {"tag":"option","attrs":{"value":"vi"},"children":["Tiếng Việt - Vietnamese"]},
+                                        {"tag":"option","attrs":{"value":"tr"},"children":["Türkçe - Turkish"]},
+                                        {"tag":"option","attrs":{"value":"el"},"children":["Ελληνικά - Greek"]},
+                                        {"tag":"option","attrs":{"value":"bg"},"children":["Български език - Bulgarian"]},
+                                        {"tag":"option","attrs":{"value":"ru"},"children":["Русский - Russian"]},
+                                        {"tag":"option","attrs":{"value":"sr"},"children":["Српски - Serbian"]},
+                                        {"tag":"option","attrs":{"value":"uk"},"children":["Українська мова - Ukrainian"]},
+                                        {"tag":"option","attrs":{"value":"he"},"children":["עִבְרִית - Hebrew"]},
+                                        {"tag":"option","attrs":{"value":"ur"},"children":["اردو - Urdu (beta)"]},
+                                        {"tag":"option","attrs":{"value":"ar"},"children":["العربية - Arabic"]},
+                                        {"tag":"option","attrs":{"value":"fa"},"children":["فارسی - Persian"]},
+                                        {"tag":"option","attrs":{"value":"mr"},"children":["मराठी - Marathi"]},
+                                        {"tag":"option","attrs":{"value":"hi"},"children":["हिन्दी - Hindi"]},
+                                        {"tag":"option","attrs":{"value":"bn"},"children":["বাংলা - Bangla"]},
+                                        {"tag":"option","attrs":{"value":"gu"},"children":["ગુજરાતી - Gujarati"]},
+                                        {"tag":"option","attrs":{"value":"ta"},"children":["தமிழ் - Tamil"]},
+                                        {"tag":"option","attrs":{"value":"kn"},"children":["ಕನ್ನಡ - Kannada"]},
+                                        {"tag":"option","attrs":{"value":"th"},"children":["ภาษาไทย - Thai"]},
+                                        {"tag":"option","attrs":{"value":"ko"},"children":["한국어 - Korean"]},
+                                        {"tag":"option","attrs":{"value":"ja"},"children":["日本語 - Japanese"]},
+                                        {"tag":"option","attrs":{"value":"zh-cn"},"children":["简体中文 - Simplified Chinese"]},
+                                        {"tag":"option","attrs":{"value":"zh-tw"},"children":["繁體中文 - Traditional Chinese"]}
+                                      ]
+                                    },
+                                    {"tag":"div","children":[" Please select a preferred language, including date, time, and number formatting. "]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Time Zone"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "select",
+                                      "class": "sc-select sc-solid-field",
+                                      "attrs": {"name":"timezone","aria-label":"Select a Timezone"},
+                                      "children": [
+                                        {"tag":"option","attrs":{"value":""},"children":["Select a Timezone.."]},
+                                        {"tag":"option","attrs":{"value":"International Date Line West"},"children":["(GMT-11:00) International Date Line West"]},
+                                        {"tag":"option","attrs":{"value":"Midway Island"},"children":["(GMT-11:00) Midway Island"]},
+                                        {"tag":"option","attrs":{"value":"Samoa"},"children":["(GMT-11:00) Samoa"]},
+                                        {"tag":"option","attrs":{"value":"Hawaii"},"children":["(GMT-10:00) Hawaii"]},
+                                        {"tag":"option","attrs":{"value":"Alaska"},"children":["(GMT-08:00) Alaska"]},
+                                        {"tag":"option","attrs":{"value":"Pacific Time (US & Canada)"},"children":["(GMT-07:00) Pacific Time (US & Canada)"]},
+                                        {"tag":"option","attrs":{"value":"Tijuana"},"children":["(GMT-07:00) Tijuana"]},
+                                        {"tag":"option","attrs":{"value":"Arizona"},"children":["(GMT-07:00) Arizona"]},
+                                        {"tag":"option","attrs":{"value":"Mountain Time (US & Canada)"},"children":["(GMT-06:00) Mountain Time (US & Canada)"]},
+                                        {"tag":"option","attrs":{"value":"Chihuahua"},"children":["(GMT-06:00) Chihuahua"]},
+                                        {"tag":"option","attrs":{"value":"Mazatlan"},"children":["(GMT-06:00) Mazatlan"]},
+                                        {"tag":"option","attrs":{"value":"Saskatchewan"},"children":["(GMT-06:00) Saskatchewan"]},
+                                        {"tag":"option","attrs":{"value":"Central America"},"children":["(GMT-06:00) Central America"]},
+                                        {"tag":"option","attrs":{"value":"Central Time (US & Canada)"},"children":["(GMT-05:00) Central Time (US & Canada)"]},
+                                        {"tag":"option","attrs":{"value":"Guadalajara"},"children":["(GMT-05:00) Guadalajara"]},
+                                        {"tag":"option","attrs":{"value":"Mexico City"},"children":["(GMT-05:00) Mexico City"]},
+                                        {"tag":"option","attrs":{"value":"Monterrey"},"children":["(GMT-05:00) Monterrey"]},
+                                        {"tag":"option","attrs":{"value":"Bogota"},"children":["(GMT-05:00) Bogota"]},
+                                        {"tag":"option","attrs":{"value":"Lima"},"children":["(GMT-05:00) Lima"]},
+                                        {"tag":"option","attrs":{"value":"Quito"},"children":["(GMT-05:00) Quito"]},
+                                        {"tag":"option","attrs":{"value":"Eastern Time (US & Canada)"},"children":["(GMT-04:00) Eastern Time (US & Canada)"]},
+                                        {"tag":"option","attrs":{"value":"Indiana (East)"},"children":["(GMT-04:00) Indiana (East)"]},
+                                        {"tag":"option","attrs":{"value":"Caracas"},"children":["(GMT-04:00) Caracas"]},
+                                        {"tag":"option","attrs":{"value":"La Paz"},"children":["(GMT-04:00) La Paz"]},
+                                        {"tag":"option","attrs":{"value":"Georgetown"},"children":["(GMT-04:00) Georgetown"]},
+                                        {"tag":"option","attrs":{"value":"Atlantic Time (Canada)"},"children":["(GMT-03:00) Atlantic Time (Canada)"]},
+                                        {"tag":"option","attrs":{"value":"Santiago"},"children":["(GMT-03:00) Santiago"]},
+                                        {"tag":"option","attrs":{"value":"Brasilia"},"children":["(GMT-03:00) Brasilia"]},
+                                        {"tag":"option","attrs":{"value":"Buenos Aires"},"children":["(GMT-03:00) Buenos Aires"]},
+                                        {"tag":"option","attrs":{"value":"Newfoundland"},"children":["(GMT-02:30) Newfoundland"]},
+                                        {"tag":"option","attrs":{"value":"Greenland"},"children":["(GMT-02:00) Greenland"]},
+                                        {"tag":"option","attrs":{"value":"Mid-Atlantic"},"children":["(GMT-02:00) Mid-Atlantic"]},
+                                        {"tag":"option","attrs":{"value":"Cape Verde Is."},"children":["(GMT-01:00) Cape Verde Is."]},
+                                        {"tag":"option","attrs":{"value":"Azores"},"children":["(GMT) Azores"]},
+                                        {"tag":"option","attrs":{"value":"Monrovia"},"children":["(GMT) Monrovia"]},
+                                        {"tag":"option","attrs":{"value":"UTC"},"children":["(GMT) UTC"]},
+                                        {"tag":"option","attrs":{"value":"Dublin"},"children":["(GMT+01:00) Dublin"]},
+                                        {"tag":"option","attrs":{"value":"Edinburgh"},"children":["(GMT+01:00) Edinburgh"]},
+                                        {"tag":"option","attrs":{"value":"Lisbon"},"children":["(GMT+01:00) Lisbon"]},
+                                        {"tag":"option","attrs":{"value":"London"},"children":["(GMT+01:00) London"]},
+                                        {"tag":"option","attrs":{"value":"Casablanca"},"children":["(GMT+01:00) Casablanca"]},
+                                        {"tag":"option","attrs":{"value":"West Central Africa"},"children":["(GMT+01:00) West Central Africa"]},
+                                        {"tag":"option","attrs":{"value":"Belgrade"},"children":["(GMT+02:00) Belgrade"]},
+                                        {"tag":"option","attrs":{"value":"Bratislava"},"children":["(GMT+02:00) Bratislava"]},
+                                        {"tag":"option","attrs":{"value":"Budapest"},"children":["(GMT+02:00) Budapest"]},
+                                        {"tag":"option","attrs":{"value":"Ljubljana"},"children":["(GMT+02:00) Ljubljana"]},
+                                        {"tag":"option","attrs":{"value":"Prague"},"children":["(GMT+02:00) Prague"]},
+                                        {"tag":"option","attrs":{"value":"Sarajevo"},"children":["(GMT+02:00) Sarajevo"]},
+                                        {"tag":"option","attrs":{"value":"Skopje"},"children":["(GMT+02:00) Skopje"]},
+                                        {"tag":"option","attrs":{"value":"Warsaw"},"children":["(GMT+02:00) Warsaw"]},
+                                        {"tag":"option","attrs":{"value":"Zagreb"},"children":["(GMT+02:00) Zagreb"]},
+                                        {"tag":"option","attrs":{"value":"Brussels"},"children":["(GMT+02:00) Brussels"]},
+                                        {"tag":"option","attrs":{"value":"Copenhagen"},"children":["(GMT+02:00) Copenhagen"]},
+                                        {"tag":"option","attrs":{"value":"Madrid"},"children":["(GMT+02:00) Madrid"]},
+                                        {"tag":"option","attrs":{"value":"Paris"},"children":["(GMT+02:00) Paris"]},
+                                        {"tag":"option","attrs":{"value":"Amsterdam"},"children":["(GMT+02:00) Amsterdam"]},
+                                        {"tag":"option","attrs":{"value":"Berlin"},"children":["(GMT+02:00) Berlin"]},
+                                        {"tag":"option","attrs":{"value":"Bern"},"children":["(GMT+02:00) Bern"]},
+                                        {"tag":"option","attrs":{"value":"Rome"},"children":["(GMT+02:00) Rome"]},
+                                        {"tag":"option","attrs":{"value":"Stockholm"},"children":["(GMT+02:00) Stockholm"]},
+                                        {"tag":"option","attrs":{"value":"Vienna"},"children":["(GMT+02:00) Vienna"]},
+                                        {"tag":"option","attrs":{"value":"Cairo"},"children":["(GMT+02:00) Cairo"]},
+                                        {"tag":"option","attrs":{"value":"Harare"},"children":["(GMT+02:00) Harare"]},
+                                        {"tag":"option","attrs":{"value":"Pretoria"},"children":["(GMT+02:00) Pretoria"]},
+                                        {"tag":"option","attrs":{"value":"Bucharest"},"children":["(GMT+03:00) Bucharest"]},
+                                        {"tag":"option","attrs":{"value":"Helsinki"},"children":["(GMT+03:00) Helsinki"]},
+                                        {"tag":"option","attrs":{"value":"Kiev"},"children":["(GMT+03:00) Kiev"]},
+                                        {"tag":"option","attrs":{"value":"Kyiv"},"children":["(GMT+03:00) Kyiv"]},
+                                        {"tag":"option","attrs":{"value":"Riga"},"children":["(GMT+03:00) Riga"]},
+                                        {"tag":"option","attrs":{"value":"Sofia"},"children":["(GMT+03:00) Sofia"]},
+                                        {"tag":"option","attrs":{"value":"Tallinn"},"children":["(GMT+03:00) Tallinn"]},
+                                        {"tag":"option","attrs":{"value":"Vilnius"},"children":["(GMT+03:00) Vilnius"]},
+                                        {"tag":"option","attrs":{"value":"Athens"},"children":["(GMT+03:00) Athens"]},
+                                        {"tag":"option","attrs":{"value":"Istanbul"},"children":["(GMT+03:00) Istanbul"]},
+                                        {"tag":"option","attrs":{"value":"Minsk"},"children":["(GMT+03:00) Minsk"]},
+                                        {"tag":"option","attrs":{"value":"Jerusalem"},"children":["(GMT+03:00) Jerusalem"]},
+                                        {"tag":"option","attrs":{"value":"Moscow"},"children":["(GMT+03:00) Moscow"]},
+                                        {"tag":"option","attrs":{"value":"St. Petersburg"},"children":["(GMT+03:00) St. Petersburg"]},
+                                        {"tag":"option","attrs":{"value":"Volgograd"},"children":["(GMT+03:00) Volgograd"]},
+                                        {"tag":"option","attrs":{"value":"Kuwait"},"children":["(GMT+03:00) Kuwait"]},
+                                        {"tag":"option","attrs":{"value":"Riyadh"},"children":["(GMT+03:00) Riyadh"]},
+                                        {"tag":"option","attrs":{"value":"Nairobi"},"children":["(GMT+03:00) Nairobi"]},
+                                        {"tag":"option","attrs":{"value":"Baghdad"},"children":["(GMT+03:00) Baghdad"]},
+                                        {"tag":"option","attrs":{"value":"Abu Dhabi"},"children":["(GMT+04:00) Abu Dhabi"]},
+                                        {"tag":"option","attrs":{"value":"Muscat"},"children":["(GMT+04:00) Muscat"]},
+                                        {"tag":"option","attrs":{"value":"Baku"},"children":["(GMT+04:00) Baku"]},
+                                        {"tag":"option","attrs":{"value":"Tbilisi"},"children":["(GMT+04:00) Tbilisi"]},
+                                        {"tag":"option","attrs":{"value":"Yerevan"},"children":["(GMT+04:00) Yerevan"]},
+                                        {"tag":"option","attrs":{"value":"Tehran"},"children":["(GMT+04:30) Tehran"]},
+                                        {"tag":"option","attrs":{"value":"Kabul"},"children":["(GMT+04:30) Kabul"]},
+                                        {"tag":"option","attrs":{"value":"Ekaterinburg"},"children":["(GMT+05:00) Ekaterinburg"]},
+                                        {"tag":"option","attrs":{"value":"Islamabad"},"children":["(GMT+05:00) Islamabad"]},
+                                        {"tag":"option","attrs":{"value":"Karachi"},"children":["(GMT+05:00) Karachi"]},
+                                        {"tag":"option","attrs":{"value":"Tashkent"},"children":["(GMT+05:00) Tashkent"]},
+                                        {"tag":"option","attrs":{"value":"Chennai"},"children":["(GMT+05:30) Chennai"]},
+                                        {"tag":"option","attrs":{"value":"Kolkata"},"children":["(GMT+05:30) Kolkata"]},
+                                        {"tag":"option","attrs":{"value":"Mumbai"},"children":["(GMT+05:30) Mumbai"]},
+                                        {"tag":"option","attrs":{"value":"New Delhi"},"children":["(GMT+05:30) New Delhi"]},
+                                        {"tag":"option","attrs":{"value":"Sri Jayawardenepura"},"children":["(GMT+05:30) Sri Jayawardenepura"]},
+                                        {"tag":"option","attrs":{"value":"Kathmandu"},"children":["(GMT+05:45) Kathmandu"]},
+                                        {"tag":"option","attrs":{"value":"Astana"},"children":["(GMT+06:00) Astana"]},
+                                        {"tag":"option","attrs":{"value":"Dhaka"},"children":["(GMT+06:00) Dhaka"]},
+                                        {"tag":"option","attrs":{"value":"Almaty"},"children":["(GMT+06:00) Almaty"]},
+                                        {"tag":"option","attrs":{"value":"Urumqi"},"children":["(GMT+06:00) Urumqi"]},
+                                        {"tag":"option","attrs":{"value":"Rangoon"},"children":["(GMT+06:30) Rangoon"]},
+                                        {"tag":"option","attrs":{"value":"Novosibirsk"},"children":["(GMT+07:00) Novosibirsk"]},
+                                        {"tag":"option","attrs":{"value":"Bangkok"},"children":["(GMT+07:00) Bangkok"]},
+                                        {"tag":"option","attrs":{"value":"Hanoi"},"children":["(GMT+07:00) Hanoi"]},
+                                        {"tag":"option","attrs":{"value":"Jakarta"},"children":["(GMT+07:00) Jakarta"]},
+                                        {"tag":"option","attrs":{"value":"Krasnoyarsk"},"children":["(GMT+07:00) Krasnoyarsk"]},
+                                        {"tag":"option","attrs":{"value":"Beijing"},"children":["(GMT+08:00) Beijing"]},
+                                        {"tag":"option","attrs":{"value":"Chongqing"},"children":["(GMT+08:00) Chongqing"]},
+                                        {"tag":"option","attrs":{"value":"Hong Kong"},"children":["(GMT+08:00) Hong Kong"]},
+                                        {"tag":"option","attrs":{"value":"Kuala Lumpur"},"children":["(GMT+08:00) Kuala Lumpur"]},
+                                        {"tag":"option","attrs":{"value":"Singapore"},"children":["(GMT+08:00) Singapore"]},
+                                        {"tag":"option","attrs":{"value":"Taipei"},"children":["(GMT+08:00) Taipei"]},
+                                        {"tag":"option","attrs":{"value":"Perth"},"children":["(GMT+08:00) Perth"]},
+                                        {"tag":"option","attrs":{"value":"Irkutsk"},"children":["(GMT+08:00) Irkutsk"]},
+                                        {"tag":"option","attrs":{"value":"Ulaan Bataar"},"children":["(GMT+08:00) Ulaan Bataar"]},
+                                        {"tag":"option","attrs":{"value":"Seoul"},"children":["(GMT+09:00) Seoul"]},
+                                        {"tag":"option","attrs":{"value":"Osaka"},"children":["(GMT+09:00) Osaka"]},
+                                        {"tag":"option","attrs":{"value":"Sapporo"},"children":["(GMT+09:00) Sapporo"]},
+                                        {"tag":"option","attrs":{"value":"Tokyo"},"children":["(GMT+09:00) Tokyo"]},
+                                        {"tag":"option","attrs":{"value":"Yakutsk"},"children":["(GMT+09:00) Yakutsk"]},
+                                        {"tag":"option","attrs":{"value":"Darwin"},"children":["(GMT+09:30) Darwin"]},
+                                        {"tag":"option","attrs":{"value":"Adelaide"},"children":["(GMT+09:30) Adelaide"]},
+                                        {"tag":"option","attrs":{"value":"Canberra"},"children":["(GMT+10:00) Canberra"]},
+                                        {"tag":"option","attrs":{"value":"Melbourne"},"children":["(GMT+10:00) Melbourne"]},
+                                        {"tag":"option","attrs":{"value":"Sydney"},"children":["(GMT+10:00) Sydney"]},
+                                        {"tag":"option","attrs":{"value":"Brisbane"},"children":["(GMT+10:00) Brisbane"]},
+                                        {"tag":"option","attrs":{"value":"Hobart"},"children":["(GMT+10:00) Hobart"]},
+                                        {"tag":"option","attrs":{"value":"Vladivostok"},"children":["(GMT+10:00) Vladivostok"]},
+                                        {"tag":"option","attrs":{"value":"Guam"},"children":["(GMT+10:00) Guam"]},
+                                        {"tag":"option","attrs":{"value":"Port Moresby"},"children":["(GMT+10:00) Port Moresby"]},
+                                        {"tag":"option","attrs":{"value":"Solomon Is."},"children":["(GMT+10:00) Solomon Is."]},
+                                        {"tag":"option","attrs":{"value":"Magadan"},"children":["(GMT+11:00) Magadan"]},
+                                        {"tag":"option","attrs":{"value":"New Caledonia"},"children":["(GMT+11:00) New Caledonia"]},
+                                        {"tag":"option","attrs":{"value":"Fiji"},"children":["(GMT+12:00) Fiji"]},
+                                        {"tag":"option","attrs":{"value":"Kamchatka"},"children":["(GMT+12:00) Kamchatka"]},
+                                        {"tag":"option","attrs":{"value":"Marshall Is."},"children":["(GMT+12:00) Marshall Is."]},
+                                        {"tag":"option","attrs":{"value":"Auckland"},"children":["(GMT+12:00) Auckland"]},
+                                        {"tag":"option","attrs":{"value":"Wellington"},"children":["(GMT+12:00) Wellington"]},
+                                        {"tag":"option","attrs":{"value":"Nuku'alofa"},"children":["(GMT+13:00) Nuku'alofa"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6","children":["Currency"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "select",
+                                      "class": "sc-select sc-solid-field",
+                                      "attrs": {"name":"currnecy","aria-label":"Select a Currency"},
+                                      "children": [
+                                        {"tag":"option","attrs":{"value":""},"children":["Select a currency.."]},
+                                        {"tag":"option","attrs":{"value":"USD"},"children":[{"tag":"b","children":["USD"]}," - USA dollar"]},
+                                        {"tag":"option","attrs":{"value":"GBP"},"children":[{"tag":"b","children":["GBP"]}," - British pound"]},
+                                        {"tag":"option","attrs":{"value":"AUD"},"children":[{"tag":"b","children":["AUD"]}," - Australian dollar"]},
+                                        {"tag":"option","attrs":{"value":"JPY"},"children":[{"tag":"b","children":["JPY"]}," - Japanese yen"]},
+                                        {"tag":"option","attrs":{"value":"SEK"},"children":[{"tag":"b","children":["SEK"]}," - Swedish krona"]},
+                                        {"tag":"option","attrs":{"value":"CAD"},"children":[{"tag":"b","children":["CAD"]}," - Canadian dollar"]},
+                                        {"tag":"option","attrs":{"value":"CHF"},"children":[{"tag":"b","children":["CHF"]}," - Swiss franc"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-6",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Communication"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center u-mt-3",
+                                      "children": [
+                                        {
+                                          "tag": "label",
+                                          "class": "sc-check sc-inline-check u-me-5",
+                                          "children": [
+                                            {"tag":"input","class":"sc-check-input","attrs":{"name":"communication[]","value":"1","type":"checkbox","aria-label":"Communication[]"}},
+                                            {"tag":"span","class":"u-fw-semibold u-ps-2 u-fs-6","children":[" Email "]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "label",
+                                          "class": "sc-check sc-inline-check",
+                                          "children": [
+                                            {"tag":"input","class":"sc-check-input","attrs":{"name":"communication[]","value":"2","type":"checkbox","aria-label":"Email"}},
+                                            {"tag":"span","class":"u-fw-semibold u-ps-2 u-fs-6","children":[" Phone "]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-0",
+                              "children": [
+                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6","children":["Allow Marketing"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-8 u-d-flex u-align-items-center",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-switch sc-inline-check",
+                                      "children": [
+                                        {"tag":"input","class":"sc-check-input u-w-45px u-h-30px","attrs":{"id":"sec-allowmarketing","type":"checkbox","checked":true}},
+                                        {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-allowmarketing"}}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-foot u-d-flex u-justify-content-end u-py-6 u-px-9",
+                          "children": [
+                            {"tag":"button","class":"sc-action sc-button-light u-me-2","attrs":{"type":"reset"},"children":["Discard"]},
+                            {"tag":"button","class":"sc-action sc-button-primary","attrs":{"id":"sec-kt_account_profile_details_submit","type":"submit"},"children":["Save Changes"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xl-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-cursor-pointer",
+                  "action": {"kind":"collapse","target":"kt_account_connected_accounts"},
+                  "attrs": {"aria-controls":"sec-kt_account_connected_accounts","aria-expanded":"true"},
+                  "children": [{"tag":"div","class":"sc-sheet-title u-m-0","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Connected Accounts"]}]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-disclosure sc-shown",
+                  "attrs": {"id":"sec-kt_account_settings_connected_accounts"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-body u-border-top u-p-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-mb-9 u-p-6",
+                          "children": [
+                            {"tag":"icon","icon":"design-1","class":"u-text-primary u-me-4"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack u-flex-grow-1",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fs-6 u-text-gray-700",
+                                      "children": [
+                                        "Two-factor authentication adds an extra layer of security to your account. To log in, in you'll need to provide a 4 digit amazing code. ",
+                                        {"tag":"a","class":"u-fw-bold","attrs":{"href":"#"},"children":["Learn More"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-py-2",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex",
+                                  "children": [
+                                    {"tag":"img","class":"u-w-30px u-me-6","image":"media/sections/svg-brand-logos-google-icon.svg","attrs":{"alt":"","loading":"lazy"}},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column",
+                                      "children": [
+                                        {"tag":"a","class":"u-fs-5 u-text-gray-900 sc-hover-link u-fw-bold","attrs":{"href":"#"},"children":["Google"]},
+                                        {"tag":"div","class":"u-fs-6 u-fw-semibold u-text-gray-500","children":["Plan properly your workflow"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-justify-content-end",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check sc-switch",
+                                      "children": [
+                                        {"tag":"input","class":"sc-check-input u-w-45px u-h-30px","attrs":{"id":"sec-googleswitch","type":"checkbox","checked":true}},
+                                        {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-googleswitch"}}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule sc-dashed-rule u-my-5"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex",
+                                  "children": [
+                                    {"tag":"img","class":"u-w-30px u-me-6","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy"}},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column",
+                                      "children": [
+                                        {"tag":"a","class":"u-fs-5 u-text-gray-900 sc-hover-link u-fw-bold","attrs":{"href":"#"},"children":["Github"]},
+                                        {"tag":"div","class":"u-fs-6 u-fw-semibold u-text-gray-500","children":["Keep eye on on your Repositories"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-justify-content-end",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check sc-switch",
+                                      "children": [
+                                        {"tag":"input","class":"sc-check-input u-w-45px u-h-30px","attrs":{"id":"sec-githubswitch","type":"checkbox","checked":true}},
+                                        {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-githubswitch"}}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule sc-dashed-rule u-my-5"},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex",
+                                  "children": [
+                                    {"tag":"img","class":"u-w-30px u-me-6","image":"media/sections/svg-brand-logos-slack-icon.svg","attrs":{"alt":"","loading":"lazy"}},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column",
+                                      "children": [
+                                        {"tag":"a","class":"u-fs-5 u-text-gray-900 sc-hover-link u-fw-bold","attrs":{"href":"#"},"children":["Slack"]},
+                                        {"tag":"div","class":"u-fs-6 u-fw-semibold u-text-gray-500","children":["Integrate Projects Discussions"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-justify-content-end",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check sc-switch",
+                                      "children": [
+                                        {"tag":"input","class":"sc-check-input u-w-45px u-h-30px","attrs":{"id":"sec-slackswitch","type":"checkbox"}},
+                                        {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-slackswitch"}}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-foot u-d-flex u-justify-content-end u-py-6 u-px-9",
+                      "children": [
+                        {"tag":"button","class":"sc-action sc-button-light u-me-2","children":["Discard"]},
+                        {"tag":"button","class":"sc-action sc-button-primary","children":["Save Changes"]}
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xl-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-cursor-pointer",
+                  "action": {"kind":"collapse","target":"kt_account_notifications"},
+                  "attrs": {"aria-controls":"sec-kt_account_notifications","aria-expanded":"true"},
+                  "children": [{"tag":"div","class":"sc-sheet-title u-m-0","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Notifications"]}]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-disclosure sc-shown",
+                  "attrs": {"id":"sec-kt_account_settings_notifications"},
+                  "children": [
+                    {
+                      "tag": "form",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-border-top u-px-9 u-pt-3 u-pb-4",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-scroll-table",
+                              "children": [
+                                {
+                                  "tag": "table",
+                                  "class": "sc-data-table u-border-gray-300 u-align-middle u-gy-6",
+                                  "children": [
+                                    {
+                                      "tag": "tbody",
+                                      "class": "u-fs-6 u-fw-semibold",
+                                      "children": [
+                                        {
+                                          "tag": "tr",
+                                          "children": [
+                                            {"tag":"td","class":"u-min-w-250px u-fs-4 u-fw-bold","children":["Notifications"]},
+                                            {
+                                              "tag": "td",
+                                              "class": "u-w-125px",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_settings_notification_email","value":"","type":"checkbox","checked":true}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-kt_settings_notification_email"},"children":[" Email "]}
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "td",
+                                              "class": "u-w-125px",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_settings_notification_phone","value":"","type":"checkbox","checked":true}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-kt_settings_notification_phone"},"children":[" Phone "]}
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "tr",
+                                          "children": [
+                                            {"tag":"td","children":["Billing Updates"]},
+                                            {
+                                              "tag": "td",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-billing1","value":"1","type":"checkbox","checked":true}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-billing1"}}
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "td",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-billing2","value":"","type":"checkbox","checked":true}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-billing2"}}
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "tr",
+                                          "children": [
+                                            {"tag":"td","children":["New Team Members"]},
+                                            {
+                                              "tag": "td",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-team1","value":"","type":"checkbox","checked":true}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-team1"}}
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "td",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-team2","value":"","type":"checkbox"}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-team2"}}
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "tr",
+                                          "children": [
+                                            {"tag":"td","children":["Completed Projects"]},
+                                            {
+                                              "tag": "td",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-project1","value":"","type":"checkbox"}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-project1"}}
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "td",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-project2","value":"","type":"checkbox","checked":true}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-project2"}}
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "tr",
+                                          "children": [
+                                            {"tag":"td","class":"u-border-bottom-0","children":["Newsletters"]},
+                                            {
+                                              "tag": "td",
+                                              "class": "u-border-bottom-0",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-newsletter1","value":"","type":"checkbox"}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-newsletter1"}}
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "td",
+                                              "class": "u-border-bottom-0",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-check sc-inline-check",
+                                                  "children": [
+                                                    {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-newsletter2","value":"","type":"checkbox"}},
+                                                    {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-newsletter2"}}
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-foot u-d-flex u-justify-content-end u-py-6 u-px-9",
+                          "children": [
+                            {"tag":"button","class":"sc-action sc-button-light u-me-2","children":["Discard"]},
+                            {"tag":"button","class":"sc-action sc-button-primary u-px-6","children":["Save Changes"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-cursor-pointer",
+                  "action": {"kind":"collapse","target":"kt_account_deactivate"},
+                  "attrs": {"aria-controls":"sec-kt_account_deactivate","aria-expanded":"true"},
+                  "children": [{"tag":"div","class":"sc-sheet-title u-m-0","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Deactivate Account"]}]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-disclosure sc-shown",
+                  "attrs": {"id":"sec-kt_account_settings_deactivate"},
+                  "children": [
+                    {
+                      "tag": "form",
+                      "attrs": {"id":"sec-kt_account_deactivate_form"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-border-top u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-9 u-p-6",
+                              "children": [
+                                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-flex-grow-1",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fw-semibold",
+                                      "children": [
+                                        {"tag":"h4","class":"u-text-gray-900 u-fw-bold","children":["You Are Deactivating Your Account"]},
+                                        {
+                                          "tag": "div",
+                                          "class": "u-fs-6 u-text-gray-700",
+                                          "children": [
+                                            "For extra security, this requires you to confirm your email or phone number when you reset yousignr password. ",
+                                            {"tag":"br"},
+                                            {"tag":"a","class":"u-fw-bold","attrs":{"href":"#"},"children":["Learn more"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-check",
+                              "children": [
+                                {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-deactivate","name":"deactivate","value":"","type":"checkbox"}},
+                                {"tag":"label","class":"sc-check-label u-fw-semibold u-ps-2 u-fs-6","attrs":{"for":"sec-deactivate"},"children":["I confirm my account deactivation"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-foot u-d-flex u-justify-content-end u-py-6 u-px-9",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-button-danger u-fw-semibold",
+                              "attrs": {"id":"sec-kt_account_deactivate_account_submit","type":"submit"},
+                              "children": ["Deactivate Account"]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_modal_two_factor_authentication":"two-factor-authentication"}
+}

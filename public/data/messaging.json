@@ -1,0 +1,477 @@
+{
+  "contacts": [
+    {
+      "name": "Emma Smith",
+      "avatar": "media/apps/avatars/300-6.jpg",
+      "initial": "",
+      "color": "primary",
+      "job": "Art Director",
+      "email": "e.smith@kpmg.com.au"
+    },
+    {
+      "name": "Melody Macy",
+      "avatar": "",
+      "initial": "M",
+      "color": "danger",
+      "job": "Marketing Analytic",
+      "email": "melody@altbox.com",
+      "presence": true,
+      "private": {
+        "time": "3 hrs",
+        "unread": ""
+      },
+      "group": {
+        "time": "5 hrs",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Max Smith",
+      "avatar": "media/avatars/300-1.jpg",
+      "initial": "",
+      "color": "primary",
+      "job": "Software Enginer",
+      "email": "max@kt.com",
+      "presence": false,
+      "private": {
+        "time": "1 day",
+        "unread": ""
+      },
+      "group": {
+        "time": "3 hrs",
+        "unread": "2"
+      }
+    },
+    {
+      "name": "Sean Bean",
+      "avatar": "media/apps/avatars/300-5.jpg",
+      "initial": "",
+      "color": "primary",
+      "job": "Web Developer",
+      "email": "sean@dellito.com",
+      "presence": true,
+      "private": {
+        "time": "1 week",
+        "unread": "2"
+      },
+      "group": {
+        "time": "5 hrs",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Brian Cox",
+      "avatar": "media/apps/avatars/300-25.jpg",
+      "initial": "",
+      "color": "primary",
+      "job": "UI/UX Designer",
+      "email": "brian@exchange.com",
+      "presence": true,
+      "private": {
+        "time": "5 hrs",
+        "unread": ""
+      },
+      "group": {
+        "time": "2 weeks",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Mikaela Collins",
+      "avatar": "",
+      "initial": "C",
+      "color": "warning",
+      "job": "Head Of Marketing",
+      "email": "mik@pex.com",
+      "presence": false,
+      "private": {
+        "time": "20 hrs",
+        "unread": "6"
+      },
+      "group": {
+        "time": "1 day",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Francis Mitcham",
+      "avatar": "media/apps/avatars/300-9.jpg",
+      "initial": "",
+      "color": "primary",
+      "job": "Software Arcitect",
+      "email": "f.mit@kpmg.com",
+      "presence": false,
+      "private": {
+        "time": "2 weeks",
+        "unread": ""
+      },
+      "group": {
+        "time": "3 hrs",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Olivia Wild",
+      "avatar": "",
+      "initial": "O",
+      "color": "danger",
+      "job": "System Admin",
+      "email": "olivia@corpmail.com",
+      "presence": false,
+      "private": {
+        "time": "1 week",
+        "unread": "6"
+      },
+      "group": {
+        "time": "20 hrs",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Neil Owen",
+      "avatar": "",
+      "initial": "N",
+      "color": "primary",
+      "job": "Account Manager",
+      "email": "owen.neil@gmail.com",
+      "presence": true,
+      "private": {
+        "time": "2 weeks",
+        "unread": ""
+      },
+      "group": {
+        "time": "1 week",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Dan Wilson",
+      "avatar": "media/apps/avatars/300-23.jpg",
+      "initial": "",
+      "color": "primary",
+      "job": "Web Desinger",
+      "email": "dam@consilting.com",
+      "presence": false,
+      "private": {
+        "time": "2 weeks",
+        "unread": ""
+      },
+      "group": {
+        "time": "5 hrs",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Emma Bold",
+      "avatar": "",
+      "initial": "E",
+      "color": "danger",
+      "job": "Corporate Finance",
+      "email": "emma@intenso.com",
+      "presence": false,
+      "private": {
+        "time": "20 hrs",
+        "unread": ""
+      },
+      "group": {
+        "time": "1 day",
+        "unread": ""
+      }
+    },
+    {
+      "name": "Ana Crown",
+      "avatar": "media/avatars/300-12.jpg",
+      "initial": "",
+      "color": "primary",
+      "job": "Customer Relationship",
+      "email": "ana.cf@limtel.com"
+    }
+  ],
+  "messages": [
+    {
+      "own": false,
+      "time": "2 mins",
+      "body": "How likely are you to recommend our company to your friends and family ?"
+    },
+    {
+      "own": true,
+      "time": "5 mins",
+      "body": "Hey there, we’re just writing to let you know that you’ve been subscribed to a repository on GitHub."
+    },
+    {
+      "own": false,
+      "time": "1 Hour",
+      "body": "Ok, Understood!"
+    },
+    {
+      "own": true,
+      "time": "2 Hours",
+      "body": "You’ll receive notifications for all issues, pull requests!"
+    },
+    {
+      "own": false,
+      "time": "3 Hours",
+      "body": "You can unwatch this repository immediately by clicking here: Keenthemes.com"
+    },
+    {
+      "own": true,
+      "time": "4 Hours",
+      "body": "Most purchased Business courses during this sale!"
+    },
+    {
+      "own": false,
+      "time": "5 Hours",
+      "body": "Company BBQ to celebrate the last quater achievements and goals. Food and drinks provided"
+    }
+  ],
+  "mail": [
+    {
+      "name": "Melody Macy",
+      "avatar": "",
+      "initial": "M",
+      "color": "danger",
+      "id": "inbox-1",
+      "subject": "Digital PPV Customer Confirmation",
+      "body": "Thank you for ordering UFC 240 Holloway vs Edgar Alternate camera angles...",
+      "time": "8:30 PM",
+      "tags": [
+        {
+          "text": "inbox",
+          "color": "primary"
+        },
+        {
+          "text": "task",
+          "color": "warning"
+        }
+      ],
+      "fromEmail": "melody@altbox.com"
+    },
+    {
+      "name": "Max Smith",
+      "avatar": "media/avatars/300-1.jpg",
+      "initial": "",
+      "color": "primary",
+      "id": "inbox-2",
+      "subject": "Your iBuy.com grocery shopping confirmation",
+      "body": "Please make sure that you have one of the following cards with you when we deliver your order...",
+      "time": "day ago",
+      "tags": [],
+      "fromEmail": "max@kt.com"
+    },
+    {
+      "name": "Sean Bean",
+      "avatar": "media/apps/avatars/300-5.jpg",
+      "initial": "",
+      "color": "primary",
+      "id": "inbox-3",
+      "subject": "Your Order #224820998666029 has been Confirmed",
+      "body": "Your Order #224820998666029 has been placed on Saturday, 29 June",
+      "time": "11:20 PM",
+      "tags": [],
+      "fromEmail": "sean@dellito.com"
+    },
+    {
+      "name": "Brian Cox",
+      "avatar": "media/apps/avatars/300-25.jpg",
+      "initial": "",
+      "color": "primary",
+      "id": "inbox-4",
+      "subject": "Payment Notification DLOP2329KD",
+      "body": "Your payment of 4500USD to AirCar has been authorized and confirmed, thank you your account. This...",
+      "time": "2 days ago",
+      "tags": [
+        {
+          "text": "new",
+          "color": "danger"
+        }
+      ],
+      "fromEmail": "brian@exchange.com"
+    },
+    {
+      "name": "Mikaela Collins",
+      "avatar": "",
+      "initial": "C",
+      "color": "warning",
+      "id": "inbox-5",
+      "subject": "Congratulations on your iRun Coach subscription",
+      "body": "Congratulations on your iRun Coach subscription. You made no space for excuses and you",
+      "time": "July 25",
+      "tags": [],
+      "fromEmail": "mik@pex.com"
+    },
+    {
+      "name": "Francis Mitcham",
+      "avatar": "media/apps/avatars/300-9.jpg",
+      "initial": "",
+      "color": "primary",
+      "id": "inbox-6",
+      "subject": "Pay bills & win up to 600$ Cashback!",
+      "body": "Congratulations on your iRun Coach subscription. You made no space for excuses and you decided on a healthier and happier life...",
+      "time": "July 24",
+      "tags": [],
+      "fromEmail": "f.mit@kpmg.com"
+    },
+    {
+      "name": "Olivia Wild",
+      "avatar": "",
+      "initial": "O",
+      "color": "danger",
+      "id": "inbox-7",
+      "subject": "Activate your LIPO Account today",
+      "body": "Thank you for creating a LIPO Account. Please click the link below to activate your account.",
+      "time": "July 13",
+      "tags": [
+        {
+          "text": "task",
+          "color": "warning"
+        }
+      ],
+      "fromEmail": "olivia@corpmail.com"
+    },
+    {
+      "name": "Neil Owen",
+      "avatar": "",
+      "initial": "N",
+      "color": "primary",
+      "id": "inbox-8",
+      "subject": "About your request for PalmLake",
+      "body": "What you requested can't be arranged ahead of time but PalmLake said they'll do their best to accommodate you upon arrival....",
+      "time": "May 25",
+      "tags": [],
+      "fromEmail": "owen.neil@gmail.com"
+    },
+    {
+      "name": "Dan Wilson",
+      "avatar": "media/apps/avatars/300-23.jpg",
+      "initial": "",
+      "color": "primary",
+      "id": "inbox-9",
+      "subject": "Welcome, Patty",
+      "body": "Discover interesting ideas and unique perspectives. Read, explore and follow your interests. Get personalized recommendations delivered to you....",
+      "time": "April 15",
+      "tags": [],
+      "fromEmail": "dam@consilting.com"
+    },
+    {
+      "name": "Emma Bold",
+      "avatar": "",
+      "initial": "E",
+      "color": "danger",
+      "id": "inbox-10",
+      "subject": "Free Video Marketing Guide",
+      "body": "Video has rolled into every marketing platform or channel, leaving...",
+      "time": "April 3",
+      "tags": [
+        {
+          "text": "project",
+          "color": "success"
+        }
+      ],
+      "fromEmail": "emma@intenso.com"
+    },
+    {
+      "name": "Ana Crown",
+      "avatar": "media/avatars/300-12.jpg",
+      "initial": "",
+      "color": "primary",
+      "id": "inbox-11",
+      "subject": "Your iBuy.com grocery shopping confirmation",
+      "body": "Please make sure that you have one of the following cards with you when we deliver your order...",
+      "time": "March 17",
+      "tags": [],
+      "fromEmail": "ana.cf@limtel.com"
+    },
+    {
+      "name": "Robert Doe",
+      "avatar": "",
+      "initial": "A",
+      "color": "info",
+      "id": "inbox-12",
+      "subject": "Your Order #224820998666029 has been Confirmed",
+      "body": "Your Order #224820998666029 has been placed on Saturday, 07 March",
+      "time": "March 12",
+      "tags": [],
+      "fromEmail": "robert@benko.com"
+    },
+    {
+      "name": "John Miller",
+      "avatar": "media/apps/avatars/300-13.jpg",
+      "initial": "",
+      "color": "primary",
+      "id": "inbox-13",
+      "subject": "Payment Notification DLOP2329KD",
+      "body": "Your payment of 4500USD to AirCar has been authorized and confirmed, thank you your account. This...",
+      "time": "March 11",
+      "tags": [],
+      "fromEmail": "miller@mapple.com"
+    }
+  ],
+  "thread": [
+    {
+      "name": "Emma Smith",
+      "avatar": "media/apps/avatars/300-6.jpg",
+      "initial": "",
+      "color": "primary",
+      "time": "1 day ago",
+      "date": "15 Apr 2026, 6:43 am",
+      "preview": "With resrpect, i must disagree with Mr.Zinsser. We all know the most part of important part....",
+      "body": [
+        "Hi Bob,",
+        "With resrpect, i must disagree with Mr.Zinsser. We all know the most part of important part of any article is the title.Without a compelleing title, your reader won't even get to the first sentence.After the title, however, the first few sentences of your article are certainly the most important part.",
+        "Jornalists call this critical, introductory section the \"Lede,\" and when bridge properly executed, it's the that carries your reader from an headine try at attention-grabbing to the body of your blog post, if you want to get it right on of these 10 clever ways to omen your next blog posr with a bang",
+        "Best regards,",
+        "Jason Muller"
+      ],
+      "details": {
+        "From": "Emma Bold",
+        "Date": "19 Aug 2026, 10:30 am",
+        "Subject": "Trip Reminder. Thank you for flying with us!",
+        "Reply-to": "emma@intenso.com"
+      }
+    },
+    {
+      "name": "Max Smith",
+      "avatar": "media/avatars/300-1.jpg",
+      "initial": "",
+      "color": "primary",
+      "time": "2 days ago",
+      "date": "15 Apr 2026, 10:30 am",
+      "preview": "Jornalists call this critical, introductory section the \"Lede,\" and when bridge properly executed....",
+      "body": [
+        "Hi Bob,",
+        "With resrpect, i must disagree with Mr.Zinsser. We all know the most part of important part of any article is the title.Without a compelleing title, your reader won't even get to the first sentence.After the title, however, the first few sentences of your article are certainly the most important part.",
+        "Jornalists call this critical, introductory section the \"Lede,\" and when bridge properly executed, it's the that carries your reader from an headine try at attention-grabbing to the body of your blog post, if you want to get it right on of these 10 clever ways to omen your next blog posr with a bang",
+        "Best regards,",
+        "Jason Muller"
+      ],
+      "details": {
+        "From": "Emma Bold",
+        "Date": "19 Aug 2026, 5:20 pm",
+        "Subject": "Trip Reminder. Thank you for flying with us!",
+        "Reply-to": "emma@intenso.com"
+      }
+    },
+    {
+      "name": "Sean Bean",
+      "avatar": "media/apps/avatars/300-5.jpg",
+      "initial": "",
+      "color": "primary",
+      "time": "3 days ago",
+      "date": "05 May 2026, 6:43 am",
+      "preview": "Jornalists call this critical, introductory section the \"Lede,\" and when bridge properly executed....",
+      "body": [
+        "Hi Bob,",
+        "With resrpect, i must disagree with Mr.Zinsser. We all know the most part of important part of any article is the title.Without a compelleing title, your reader won't even get to the first sentence.After the title, however, the first few sentences of your article are certainly the most important part.",
+        "Jornalists call this critical, introductory section the \"Lede,\" and when bridge properly executed, it's the that carries your reader from an headine try at attention-grabbing to the body of your blog post, if you want to get it right on of these 10 clever ways to omen your next blog posr with a bang",
+        "Best regards,",
+        "Jason Muller"
+      ],
+      "details": {
+        "From": "Emma Bold",
+        "Date": "05 May 2026, 6:43 am",
+        "Subject": "Trip Reminder. Thank you for flying with us!",
+        "Reply-to": "emma@intenso.com"
+      }
+    }
+  ]
+}

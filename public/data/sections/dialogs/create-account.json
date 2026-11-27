@@ -1,0 +1,759 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head",
+      "children": [
+        {"tag":"h2","children":["Create Business Account"]},
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-m-5",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-wizard sc-wizard-links u-d-flex u-flex-column",
+          "attrs": {"id":"sec-kt_create_account_stepper"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-wizard-nav u-py-5",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-wizard-item sc-current",
+                  "attrs": {"data-step":"nav"},
+                  "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Account Type "]}]
+                },
+                {"tag":"div","class":"sc-wizard-item","attrs":{"data-step":"nav"},"children":[{"tag":"h3","class":"sc-wizard-title","children":[" Account Info "]}]},
+                {"tag":"div","class":"sc-wizard-item","attrs":{"data-step":"nav"},"children":[{"tag":"h3","class":"sc-wizard-title","children":[" Business Details "]}]},
+                {"tag":"div","class":"sc-wizard-item","attrs":{"data-step":"nav"},"children":[{"tag":"h3","class":"sc-wizard-title","children":[" Billing Details "]}]},
+                {"tag":"div","class":"sc-wizard-item","attrs":{"data-step":"nav"},"children":[{"tag":"h3","class":"sc-wizard-title","children":[" Completed "]}]}
+              ]
+            },
+            {
+              "tag": "form",
+              "class": "u-mx-auto u-mw-600px u-w-100 u-py-10",
+              "attrs": {"id":"sec-kt_create_account_form"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-current",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-10 u-pb-lg-15",
+                          "children": [
+                            {
+                              "tag": "h2",
+                              "class": "u-fw-bold u-d-flex u-align-items-center u-text-gray-900",
+                              "children": [
+                                " Choose Account Type ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Billing is issued based on your selected account typ"},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-6",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-grid",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-6",
+                                  "children": [
+                                    {"tag":"input","attrs":{"id":"sec-kt_create_account_form_account_type_personal","name":"account_type","value":"personal","type":"radio","checked":true}},
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-mb-10",
+                                      "attrs": {"for":"sec-kt_create_account_form_account_type_personal"},
+                                      "children": [
+                                        {"tag":"icon","icon":"badge","class":"u-fs-3x u-me-5"},
+                                        {
+                                          "tag": "span",
+                                          "class": "u-d-block u-fw-semibold u-text-start",
+                                          "children": [
+                                            {"tag":"span","class":"u-text-gray-900 u-fw-bold u-d-block u-fs-4 u-mb-2","children":[" Personal Account "]},
+                                            {"tag":"span","class":"u-text-muted u-fw-semibold u-fs-6","children":["If you need more info, please check it out"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-6",
+                                  "children": [
+                                    {"tag":"input","attrs":{"id":"sec-kt_create_account_form_account_type_corporate","name":"account_type","value":"corporate","type":"radio"}},
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center",
+                                      "attrs": {"for":"sec-kt_create_account_form_account_type_corporate"},
+                                      "children": [
+                                        {"tag":"icon","icon":"briefcase","class":"u-fs-3x u-me-5"},
+                                        {
+                                          "tag": "span",
+                                          "class": "u-d-block u-fw-semibold u-text-start",
+                                          "children": [
+                                            {"tag":"span","class":"u-text-gray-900 u-fw-bold u-d-block u-fs-4 u-mb-2","children":["Corporate Account"]},
+                                            {"tag":"span","class":"u-text-muted u-fw-semibold u-fs-6","children":["Create corporate account to mane users"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-10 u-pb-lg-15",
+                          "children": [
+                            {"tag":"h2","class":"u-fw-bold u-text-gray-900","children":["Account Info"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-6",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-d-flex u-align-items-center sc-label u-mb-3",
+                              "children": [
+                                " Specify Team Size ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Provide your team size to help us setup your billing"},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mb-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-column",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-w-100 u-p-4",
+                                      "children": [
+                                        {"tag":"input","attrs":{"name":"account_team_size","value":"1-1","type":"radio","aria-label":"Account Team Size"}},
+                                        {"tag":"span","class":"u-fw-bold u-fs-3","children":["1-1"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-column",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-w-100 u-p-4 sc-active",
+                                      "children": [
+                                        {"tag":"input","attrs":{"name":"account_team_size","value":"2-10","type":"radio","checked":true,"aria-label":"Account Team Size"}},
+                                        {"tag":"span","class":"u-fw-bold u-fs-3","children":["2-10"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-column",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-w-100 u-p-4",
+                                      "children": [
+                                        {"tag":"input","attrs":{"name":"account_team_size","value":"10-50","type":"radio","aria-label":"Account Team Size"}},
+                                        {"tag":"span","class":"u-fw-bold u-fs-3","children":["10-50"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-column",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-w-100 u-p-4",
+                                      "children": [
+                                        {"tag":"input","attrs":{"name":"account_team_size","value":"50+","type":"radio","aria-label":"Account Team Size"}},
+                                        {"tag":"span","class":"u-fw-bold u-fs-3","children":["50+"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","children":[" Customers will see this shortened version of your statement descriptor "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {"tag":"label","class":"sc-label u-mb-3","children":["Team Account Name"]},
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field",
+                              "attrs": {"name":"account_name","placeholder":"","value":"","type":"text","aria-label":"Team Account Name"}
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-0",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-d-flex u-align-items-center sc-label u-mb-5",
+                              "children": [
+                                " Select Account Plan ",
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Monthly billing will be based on your account plan"},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-0",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "class": "u-d-flex u-flex-stack u-mb-5 u-cursor-pointer",
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "class": "u-d-flex u-align-items-center u-me-2",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-avatar u-symbol-50px u-me-6",
+                                          "children": [{"tag":"span","class":"sc-avatar-fill","children":[{"tag":"icon","icon":"bank","class":"u-fs-1 u-text-gray-600"}]}]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-d-flex u-flex-column",
+                                          "children": [
+                                            {"tag":"span","class":"u-fw-bold u-text-gray-800 sc-hover-link u-fs-5","children":["Company Account"]},
+                                            {"tag":"span","class":"u-fs-6 u-fw-semibold u-text-muted","children":["Use images to enhance your post flow"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "span",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"account_plan","value":"1","type":"radio","aria-label":"Account Plan"}}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "label",
+                                  "class": "u-d-flex u-flex-stack u-mb-5 u-cursor-pointer",
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "class": "u-d-flex u-align-items-center u-me-2",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-avatar u-symbol-50px u-me-6",
+                                          "children": [{"tag":"span","class":"sc-avatar-fill","children":[{"tag":"icon","icon":"chart","class":"u-fs-1 u-text-gray-600"}]}]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-d-flex u-flex-column",
+                                          "children": [
+                                            {"tag":"span","class":"u-fw-bold u-text-gray-800 sc-hover-link u-fs-5","children":["Developer Account"]},
+                                            {"tag":"span","class":"u-fs-6 u-fw-semibold u-text-muted","children":["Use images to your post time"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "span",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"account_plan","value":"2","type":"radio","checked":true,"aria-label":"Account Plan"}}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "label",
+                                  "class": "u-d-flex u-flex-stack u-mb-0 u-cursor-pointer",
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "class": "u-d-flex u-align-items-center u-me-2",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-avatar u-symbol-50px u-me-6",
+                                          "children": [{"tag":"span","class":"sc-avatar-fill","children":[{"tag":"icon","icon":"chart-pie-4","class":"u-fs-1 u-text-gray-600"}]}]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-d-flex u-flex-column",
+                                          "children": [
+                                            {"tag":"span","class":"u-fw-bold u-text-gray-800 sc-hover-link u-fs-5","children":["Testing Account"]},
+                                            {"tag":"span","class":"u-fs-6 u-fw-semibold u-text-muted","children":["Use images to enhance time travel rivers"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "span",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"account_plan","value":"3","type":"radio","aria-label":"Account Plan"}}]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-10 u-pb-lg-12",
+                          "children": [
+                            {"tag":"h2","class":"u-fw-bold u-text-gray-900","children":["Business Details"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-6",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {"tag":"label","class":"sc-label sc-required","children":["Business Name"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"business_name","value":"Keenthemes Inc.","aria-label":"Business Name"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-d-flex u-align-items-center sc-label",
+                              "children": [
+                                {"tag":"span","class":"sc-required","children":["Shortened Descriptor"]},
+                                {"tag":"span","class":"u-lh-1 u-ms-1","children":[{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]}
+                              ]
+                            },
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"business_descriptor","value":"KEENTHEMES","aria-label":"Shortened Descriptor"}},
+                            {"tag":"div","children":[" Customers will see this shortened version of your statement descriptor "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {"tag":"label","class":"sc-label sc-required","children":["Corporation Type"]},
+                            {
+                              "tag": "select",
+                              "class": "sc-select sc-solid-field",
+                              "attrs": {"name":"business_type","aria-label":"Select..."},
+                              "children": [
+                                {"tag":"option"},
+                                {"tag":"option","attrs":{"value":"1"},"children":["S Corporation"]},
+                                {"tag":"option","attrs":{"value":"1"},"children":["C Corporation"]},
+                                {"tag":"option","attrs":{"value":"2"},"children":["Sole Proprietorship"]},
+                                {"tag":"option","attrs":{"value":"3"},"children":["Non-profit"]},
+                                {"tag":"option","attrs":{"value":"4"},"children":["Limited Liability"]},
+                                {"tag":"option","attrs":{"value":"5"},"children":["General Partnership"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-10",
+                          "children": [
+                            {"tag":"label","class":"sc-label","children":["Business Description"]},
+                            {"tag":"textarea","class":"sc-field sc-solid-field","attrs":{"name":"business_description","rows":"3"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-0",
+                          "children": [
+                            {"tag":"label","class":"u-fs-6 u-fw-semibold sc-label sc-required","children":["Contact Email"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"business_email","value":"corp@support.com","aria-label":"Contact Email"}}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-10 u-pb-lg-15",
+                          "children": [
+                            {"tag":"h2","class":"u-fw-bold u-text-gray-900","children":["Billing Details"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-6",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-text-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-mb-7",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-d-flex u-align-items-center u-fs-6 u-fw-semibold sc-label u-mb-2",
+                              "children": [
+                                {"tag":"span","class":"sc-required","children":["Name On Card"]},
+                                {
+                                  "tag": "span",
+                                  "class": "u-ms-1",
+                                  "attrs": {"title":"Specify a card holder's name"},
+                                  "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                }
+                              ]
+                            },
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"card_name","placeholder":"","value":"Max Doe","type":"text","aria-label":"Name On Card"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-mb-7",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-6 u-fw-semibold sc-label u-mb-2","children":["Card Number"]},
+                            {
+                              "tag": "div",
+                              "class": "u-position-relative",
+                              "children": [
+                                {
+                                  "tag": "input",
+                                  "class": "sc-field sc-solid-field",
+                                  "attrs": {"name":"card_number","placeholder":"Enter card number","value":"4111 1111 1111 1111","type":"text","aria-label":"Card Number"}
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-absolute u-top-50 u-end-0 u-me-5",
+                                  "children": [
+                                    {"tag":"img","class":"u-h-25px","image":"media/sections/svg-card-logos-visa.svg","attrs":{"alt":"","loading":"lazy"}},
+                                    {"tag":"img","class":"u-h-25px","image":"media/sections/svg-card-logos-mastercard.svg","attrs":{"alt":"","loading":"lazy"}},
+                                    {"tag":"img","class":"u-h-25px","image":"media/sections/svg-card-logos-american-express.svg","attrs":{"alt":"","loading":"lazy"}}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-grid u-mb-10",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-col-md-8",
+                              "children": [
+                                {"tag":"label","class":"sc-required u-fs-6 u-fw-semibold sc-label u-mb-2","children":["Expiration Date"]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-grid",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-col-6",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "class": "sc-select sc-solid-field",
+                                          "attrs": {"name":"card_expiry_month","aria-label":"Month"},
+                                          "children": [
+                                            {"tag":"option"},
+                                            {"tag":"option","attrs":{"value":"1"},"children":["1"]},
+                                            {"tag":"option","attrs":{"value":"2"},"children":["2"]},
+                                            {"tag":"option","attrs":{"value":"3"},"children":["3"]},
+                                            {"tag":"option","attrs":{"value":"4"},"children":["4"]},
+                                            {"tag":"option","attrs":{"value":"5"},"children":["5"]},
+                                            {"tag":"option","attrs":{"value":"6"},"children":["6"]},
+                                            {"tag":"option","attrs":{"value":"7"},"children":["7"]},
+                                            {"tag":"option","attrs":{"value":"8"},"children":["8"]},
+                                            {"tag":"option","attrs":{"value":"9"},"children":["9"]},
+                                            {"tag":"option","attrs":{"value":"10"},"children":["10"]},
+                                            {"tag":"option","attrs":{"value":"11"},"children":["11"]},
+                                            {"tag":"option","attrs":{"value":"12"},"children":["12"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-col-6",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "class": "sc-select sc-solid-field",
+                                          "attrs": {"name":"card_expiry_year","aria-label":"Year"},
+                                          "children": [
+                                            {"tag":"option"},
+                                            {"tag":"option","attrs":{"value":"2026"},"children":["2026"]},
+                                            {"tag":"option","attrs":{"value":"2027"},"children":["2027"]},
+                                            {"tag":"option","attrs":{"value":"2028"},"children":["2028"]},
+                                            {"tag":"option","attrs":{"value":"2029"},"children":["2029"]},
+                                            {"tag":"option","attrs":{"value":"2030"},"children":["2030"]},
+                                            {"tag":"option","attrs":{"value":"2031"},"children":["2031"]},
+                                            {"tag":"option","attrs":{"value":"2032"},"children":["2032"]},
+                                            {"tag":"option","attrs":{"value":"2033"},"children":["2033"]},
+                                            {"tag":"option","attrs":{"value":"2034"},"children":["2034"]},
+                                            {"tag":"option","attrs":{"value":"2035"},"children":["2035"]},
+                                            {"tag":"option","attrs":{"value":"2036"},"children":["2036"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-col-md-4",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "class": "u-d-flex u-align-items-center u-fs-6 u-fw-semibold sc-label u-mb-2",
+                                  "children": [
+                                    {"tag":"span","class":"sc-required","children":["CVV"]},
+                                    {
+                                      "tag": "span",
+                                      "class": "u-ms-1",
+                                      "attrs": {"title":"Enter a card CVV code"},
+                                      "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-relative",
+                                  "children": [
+                                    {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"card_cvv","placeholder":"CVV","maxlength":"4","type":"text","aria-label":"CVV"}},
+                                    {"tag":"div","class":"u-position-absolute u-top-50 u-end-0 u-me-3","children":[{"tag":"icon","icon":"credit-cart","class":""}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-me-5",
+                              "children": [
+                                {"tag":"label","class":"u-fs-6 u-fw-semibold sc-label","children":["Save Card for further billing?"]},
+                                {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["If you need more info, please check budget planning"]}
+                              ]
+                            },
+                            {
+                              "tag": "label",
+                              "class": "sc-check sc-switch sc-inline-check",
+                              "children": [
+                                {"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox","checked":true}},
+                                {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Save Card "]}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-pb-8 u-pb-lg-10",
+                          "children": [
+                            {"tag":"h2","class":"u-fw-bold u-text-gray-900","children":["Your Are Done!"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-6",
+                              "children": [" If you need more info, please ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":[" Sign In "]}," . "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-0",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-fs-6 u-text-gray-600 u-mb-5",
+                              "children": [
+                                " Writing headlines for blog posts is as much an art as it is a science and probably warrants its own post, but for all advise is with what works for your great & amazing audience. "
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-p-6",
+                              "children": [
+                                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-flex-grow-1",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fw-semibold",
+                                      "children": [
+                                        {"tag":"h4","class":"u-text-gray-900 u-fw-bold","children":["We need your attention!"]},
+                                        {
+                                          "tag": "div",
+                                          "class": "u-fs-6 u-text-gray-700",
+                                          "children": [
+                                            "To start using great tools, please, ",
+                                            {"tag":"a","class":"u-fw-bold","attrs":{"href":"?page=utilities/wizards/vertical"},"children":["Create Team Platform"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-pt-15",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-large-action sc-button-light-primary u-me-3",
+                          "action": {"kind":"wizard","value":"previous"},
+                          "attrs": {"type":"button"},
+                          "children": [{"tag":"icon","icon":"arrow-left","class":"u-fs-4 u-me-1"}," Back "]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-large-action sc-button-primary u-me-3",
+                          "action": {"kind":"wizard","value":"submit"},
+                          "attrs": {"type":"button"},
+                          "children": [{"tag":"span","children":[" Submit ",{"tag":"icon","icon":"arrow-right","class":"u-fs-3 u-ms-2 u-me-0"}]}]
+                        },
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-large-action sc-button-primary",
+                          "action": {"kind":"wizard","value":"next"},
+                          "attrs": {"type":"button"},
+                          "children": [" Continue ",{"tag":"icon","icon":"arrow-right","class":"u-fs-4 u-ms-1 u-me-0"}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

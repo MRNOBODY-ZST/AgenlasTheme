@@ -1,0 +1,113 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-pt-0 u-pb-15",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-mw-lg-600px u-mx-auto",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-mb-13 u-text-center",
+              "children": [
+                {"tag":"h1","class":"u-mb-3","children":["Share & Earn"]},
+                {
+                  "tag": "div",
+                  "class": "u-text-muted u-fw-semibold u-fs-5",
+                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Author Commision"]},". "]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-mb-10",
+              "children": [
+                {"tag":"h4","class":"u-fs-5 u-fw-semibold u-text-gray-800","children":["Share my referral link with friends"]},
+                {
+                  "tag": "div",
+                  "class": "u-d-flex",
+                  "children": [
+                    {
+                      "tag": "input",
+                      "class": "sc-field sc-solid-field u-me-3 u-flex-grow-1",
+                      "attrs": {"id":"sec-kt_share_earn_link_input","name":"search","value":"https://keenthemes.com/?ref=skitechnology","type":"text"}
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-button-light u-fw-bold u-flex-shrink-0",
+                      "action": {"kind":"copy","target":"kt_share_earn_link_input"},
+                      "attrs": {"id":"sec-kt_share_earn_link_copy_button"},
+                      "children": ["Copy Link"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex",
+              "children": [
+                {
+                  "tag": "a",
+                  "class": "sc-action sc-button-light u-w-100",
+                  "attrs": {"href":"#"},
+                  "children": [{"tag":"img","class":"u-h-15px u-me-3","image":"media/sections/svg-social-logos-google.svg","attrs":{"alt":"Logo","loading":"lazy"}}," Import Contacts "]
+                },
+                {
+                  "tag": "a",
+                  "class": "sc-action sc-button-light u-w-100 u-mx-6",
+                  "attrs": {"href":"#"},
+                  "children": [{"tag":"img","class":"u-h-20px u-me-3","image":"media/sections/svg-social-logos-facebook.svg","attrs":{"alt":"Logo","loading":"lazy"}}," Facebook "]
+                },
+                {
+                  "tag": "a",
+                  "class": "sc-action sc-button-light u-w-100",
+                  "attrs": {"href":"#"},
+                  "children": [{"tag":"img","class":"u-h-20px u-me-3","image":"media/sections/svg-social-logos-twitter.svg","attrs":{"alt":"Logo","loading":"lazy"}}," Twitter "]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-align-items-center u-mt-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-flex-grow-1",
+                  "children": [
+                    {"tag":"span","class":"u-fs-6 u-fw-semibold u-text-gray-800 u-d-block","children":["Adding Users by Team Members"]},
+                    {"tag":"span","class":"u-fs-7 u-fw-semibold u-text-muted","children":["If you need more info, please check budget planning"]}
+                  ]
+                },
+                {
+                  "tag": "label",
+                  "class": "sc-check sc-switch sc-inline-check",
+                  "children": [
+                    {"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox","checked":true}},
+                    {"tag":"span","class":"sc-check-label","children":[" Allowed "]}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "categories": [
+    {
+      "name": "T-shirt",
+      "icon": "svg/products-categories/t-shirt.svg"
+    },
+    {
+      "name": "Gaming",
+      "icon": "svg/products-categories/gaming.svg"
+    },
+    {
+      "name": "Watch",
+      "icon": "svg/products-categories/watch.svg"
+    },
+    {
+      "name": "Gloves",
+      "icon": "svg/products-categories/gloves.svg"
+    },
+    {
+      "name": "Shoes",
+      "icon": "svg/products-categories/shoes.svg"
+    }
+  ],
+  "recentItems": [
+    {
+      "category": "T-shirt",
+      "name": "Elephant 1802",
+      "id": "#XDG-2347",
+      "quantity": 1,
+      "price": 72.0,
+      "total": 126.0,
+      "image": "stock/ecommerce/210.png"
+    },
+    {
+      "category": "T-shirt",
+      "name": "Red Laga",
+      "id": "#XDG-1321",
+      "quantity": 2,
+      "price": 45.0,
+      "total": 76.0,
+      "image": "stock/ecommerce/215.png"
+    },
+    {
+      "category": "T-shirt",
+      "name": "RiseUP",
+      "id": "#XDG-4312",
+      "quantity": 3,
+      "price": 84.0,
+      "total": 168.0,
+      "image": "stock/ecommerce/209.png"
+    },
+    {
+      "category": "Gaming",
+      "name": "Elephant 1802",
+      "id": "#XDG-4312",
+      "quantity": 1,
+      "price": 32.0,
+      "total": 312.0,
+      "image": "stock/ecommerce/197.png"
+    },
+    {
+      "category": "Gaming",
+      "name": "Red Laga",
+      "id": "#XDG-3122",
+      "quantity": 2,
+      "price": 53.0,
+      "total": 62.0,
+      "image": "stock/ecommerce/178.png"
+    },
+    {
+      "category": "Gaming",
+      "name": "RiseUP",
+      "id": "#XDG-1142",
+      "quantity": 3,
+      "price": 74.0,
+      "total": 139.0,
+      "image": "stock/ecommerce/22.png"
+    },
+    {
+      "category": "Watch",
+      "name": "Elephant 1324",
+      "id": "#XDG-1523",
+      "quantity": 1,
+      "price": 43.0,
+      "total": 231.0,
+      "image": "stock/ecommerce/1.png"
+    },
+    {
+      "category": "Watch",
+      "name": "Red Laga",
+      "id": "#XDG-5314",
+      "quantity": 2,
+      "price": 71.0,
+      "total": 53.0,
+      "image": "stock/ecommerce/24.png"
+    },
+    {
+      "category": "Watch",
+      "name": "RiseUP",
+      "id": "#XDG-4222",
+      "quantity": 3,
+      "price": 23.0,
+      "total": 213.0,
+      "image": "stock/ecommerce/71.png"
+    },
+    {
+      "category": "Gloves",
+      "name": "Elephant 2635",
+      "id": "#XDG-1523",
+      "quantity": 1,
+      "price": 65.0,
+      "total": 163.0,
+      "image": "stock/ecommerce/41.png"
+    },
+    {
+      "category": "Gloves",
+      "name": "Red Laga",
+      "id": "#XDG-2745",
+      "quantity": 2,
+      "price": 64.0,
+      "total": 73.0,
+      "image": "stock/ecommerce/63.png"
+    },
+    {
+      "category": "Gloves",
+      "name": "RiseUP",
+      "id": "#XDG-5173",
+      "quantity": 3,
+      "price": 54.0,
+      "total": 173.0,
+      "image": "stock/ecommerce/59.png"
+    },
+    {
+      "category": "Shoes",
+      "name": "Nike",
+      "id": "#XDG-2163",
+      "quantity": 1,
+      "price": 64.0,
+      "total": 287.0,
+      "image": "stock/ecommerce/10.png"
+    },
+    {
+      "category": "Shoes",
+      "name": "Adidas",
+      "id": "#XDG-2162",
+      "quantity": 2,
+      "price": 76.0,
+      "total": 51.0,
+      "image": "stock/ecommerce/96.png"
+    },
+    {
+      "category": "Shoes",
+      "name": "Puma",
+      "id": "#XDG-1537",
+      "quantity": 3,
+      "price": 27.0,
+      "total": 167.0,
+      "image": "stock/ecommerce/13.png"
+    }
+  ],
+  "orders": [
+    {
+      "id": "#XGY-346",
+      "created": "7 min ago",
+      "customer": "Albert Flores",
+      "total": 630.0,
+      "profit": 86.7,
+      "status": "Pending",
+      "category": "Category A",
+      "items": [
+        {
+          "name": "Elephant 1802",
+          "image": "stock/ecommerce/210.png",
+          "sku": "#XDG-2347",
+          "quantity": 5,
+          "unitPrice": 126.0
+        }
+      ]
+    },
+    {
+      "id": "#YHD-047",
+      "created": "52 min ago",
+      "customer": "Jenny Wilson",
+      "total": 25.0,
+      "profit": 4.2,
+      "status": "Confirmed",
+      "category": "Category B",
+      "items": [
+        {
+          "name": "Red Laga",
+          "image": "stock/ecommerce/215.png",
+          "sku": "#XDG-1321",
+          "quantity": 1,
+          "unitPrice": 25.0
+        }
+      ]
+    },
+    {
+      "id": "#SRR-678",
+      "created": "1 hour ago",
+      "customer": "Robert Fox",
+      "total": 1630.0,
+      "profit": 203.9,
+      "status": "Pending",
+      "category": "Category A",
+      "items": [
+        {
+          "name": "RiseUP",
+          "image": "stock/ecommerce/209.png",
+          "sku": "#XDG-4312",
+          "quantity": 10,
+          "unitPrice": 163.0
+        }
+      ]
+    },
+    {
+      "id": "#PXF-534",
+      "created": "3 hour ago",
+      "customer": "Cody Fisher",
+      "total": 119.0,
+      "profit": 12.0,
+      "status": "Shipped",
+      "category": "Category B",
+      "items": [
+        {
+          "name": "Red Laga",
+          "image": "stock/ecommerce/178.png",
+          "sku": "#XDG-3122",
+          "quantity": 1,
+          "unitPrice": 119.0
+        }
+      ]
+    },
+    {
+      "id": "#XGD-249",
+      "created": "2 day ago",
+      "customer": "Arlene McCoy",
+      "total": 660.0,
+      "profit": 52.26,
+      "status": "Shipped",
+      "category": "Category A",
+      "items": [
+        {
+          "name": "RiseUP",
+          "image": "stock/ecommerce/22.png",
+          "sku": "#XDG-1142",
+          "quantity": 4,
+          "unitPrice": 165.0
+        }
+      ]
+    },
+    {
+      "id": "#SKP-035",
+      "created": "2 day ago",
+      "customer": "Eleanor Pena",
+      "total": 290.0,
+      "profit": 29.0,
+      "status": "Rejected",
+      "category": "Category B",
+      "items": [
+        {
+          "name": "RiseUP",
+          "image": "stock/ecommerce/71.png",
+          "sku": "#XDG-4222",
+          "quantity": 2,
+          "unitPrice": 145.0
+        }
+      ]
+    },
+    {
+      "id": "#SKP-567",
+      "created": "7 min ago",
+      "customer": "Dan Wilson",
+      "total": 590.0,
+      "profit": 50.0,
+      "status": "Shipped",
+      "category": "Category A",
+      "items": [
+        {
+          "name": "Red Laga",
+          "image": "stock/ecommerce/63.png",
+          "sku": "#XDG-2745",
+          "quantity": 5,
+          "unitPrice": 118.0
+        }
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "DLV-1001",
+      "name": "Elephant 1802",
+      "recipient": "Jason Bourne",
+      "image": "stock/ecommerce/210.png",
+      "status": "Delivered"
+    },
+    {
+      "id": "DLV-1002",
+      "name": "RiseUP",
+      "recipient": "Marie Durant",
+      "image": "stock/ecommerce/209.png",
+      "status": "Shipping"
+    },
+    {
+      "id": "DLV-1003",
+      "name": "Yellow Stone",
+      "recipient": "Dan Wilson",
+      "image": "stock/ecommerce/214.png",
+      "status": "Confirmed"
+    },
+    {
+      "id": "DLV-1004",
+      "name": "Elephant 1802",
+      "recipient": "Lebron Wayde",
+      "image": "stock/ecommerce/211.png",
+      "status": "Delivered"
+    },
+    {
+      "id": "DLV-1005",
+      "name": "RiseUP",
+      "recipient": "Ana Simmons",
+      "image": "stock/ecommerce/215.png",
+      "status": "Shipping"
+    },
+    {
+      "id": "DLV-1006",
+      "name": "Yellow Stone",
+      "recipient": "Kevin Leonard",
+      "image": "stock/ecommerce/192.png",
+      "status": "Confirmed"
+    }
+  ],
+  "stock": [
+    {
+      "id": "#XGY-356",
+      "name": "Macbook Air M1",
+      "dateAdded": "02 Apr, 2026",
+      "price": 1230.0,
+      "status": "In Stock",
+      "quantity": 58,
+      "category": "Category A"
+    },
+    {
+      "id": "#YHD-047",
+      "name": "Surface Laptop 4",
+      "dateAdded": "01 Apr, 2026",
+      "price": 1060.0,
+      "status": "Out of Stock",
+      "quantity": 0,
+      "category": "Category B"
+    },
+    {
+      "id": "#SRR-678",
+      "name": "Logitech MX 250",
+      "dateAdded": "24 Mar, 2026",
+      "price": 64.0,
+      "status": "In Stock",
+      "quantity": 290,
+      "category": "Category A"
+    },
+    {
+      "id": "#PXF-578",
+      "name": "AudioEngine HD3",
+      "dateAdded": "24 Mar, 2026",
+      "price": 1060.0,
+      "status": "Out of Stock",
+      "quantity": 46,
+      "category": "Category B"
+    },
+    {
+      "id": "#PXF-778",
+      "name": "HP Hyper LTR",
+      "dateAdded": "16 Jan, 2026",
+      "price": 4500.0,
+      "status": "In Stock",
+      "quantity": 78,
+      "category": "Category A"
+    },
+    {
+      "id": "#XGY-356",
+      "name": "Dell 32 UltraSharp",
+      "dateAdded": "22 Dec, 2026",
+      "price": 1060.0,
+      "status": "Low Stock",
+      "quantity": 8,
+      "category": "Category B"
+    },
+    {
+      "id": "#XVR-425",
+      "name": "Google Pixel 6 Pro",
+      "dateAdded": "27 Dec, 2026",
+      "price": 1060.0,
+      "status": "In Stock",
+      "quantity": 124,
+      "category": "Category A"
+    }
+  ],
+  "stockTotal": 2356
+}

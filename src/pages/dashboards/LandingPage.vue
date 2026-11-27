@@ -1,0 +1,251 @@
+<script setup lang="ts">
+import { onMounted, ref, useTemplateRef } from 'vue'
+import { Check, ChevronRight, Menu, Minus, Star, X } from '@lucide/vue'
+import { localRoute, media } from './types'
+import BrandLogo from '../../components/BrandLogo.vue'
+import { brand, homeUrl } from '../../brand'
+import './dashboards.css'
+import './landing.css'
+const openMenu = ref(false),
+  annual = ref(false),
+  gallery = ref(0)
+const modal = useTemplateRef<HTMLDialogElement>('modal'),
+  popup = ref(''),
+  picture = ref(''),
+  selectedPlan = ref('')
+const asset = (p: string) => media('dashboards/' + p)
+const nav = [
+  ['Home', 'home'],
+  ['How it Works', 'how-it-works'],
+  ['Features', 'features'],
+  ['Pricing', 'pricing'],
+  ['Projects', 'projects'],
+]
+const steps = [
+  ['Create Your Team', 'Hire best developers by using our HR tool to get started with your project.'],
+  [
+    'Setup Your App',
+    'With a few clicks install required stack and database and launch your app with no code.',
+  ],
+  ['Enjoy Nautica App', 'We take care of your app deployment within our cloud services hassle free, fast.'],
+]
+const features = [
+  'This is by far the cleanest template and the most well structured platform',
+  'How to Write a Blog Post, Step: Writing a Great Amazing Headline',
+  'Keep All Your Sentences Short Shorte. Accept That Your Blog Post Will Never Be Perfect',
+  'Make Great Visual Punchlines Topic That Interests YOU',
+]
+const plans = [
+  { name: 'Startup', month: 99, year: 999, count: 2 },
+  { name: 'Business', month: 199, year: 1999, count: 4 },
+  { name: 'Enterprise', month: 999, year: 9999, count: 5 },
+]
+const perks = [
+  'Up to 10 Active Users',
+  'Up to 30 Project Integrations',
+  'Keen Analytics Platform',
+  'Targets Timelines & Files',
+  'Unlimited Projects',
+]
+const projectTabs = ['All Items', 'Web Design', 'Mobile Apps', 'Development'],
+  galleryIds = [
+    [23, 22, 21, 20],
+    [11, 12, 21, 20],
+    [16, 12, 15, 23],
+    [15, 22, 21, 14],
+  ]
+const reviews = [
+  ['Paul Miles', 'Development Lead', 'avatars/300-1.jpg'],
+  ['Janya Clebert', 'Designer', 'avatars/300-2.jpg'],
+  ['Steave Brown', 'Developer', 'dashboards/avatars/300-15.jpg'],
+]
+onMounted(() => {
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView()
+})
+function viewArt(id: number) {
+  picture.value = asset('stock/600x600/img-' + id + '.jpg')
+  popup.value = 'Project preview'
+  modal.value?.showModal()
+}
+function choose(name: string) {
+  selectedPlan.value = name
+  picture.value = ''
+  popup.value = name + ' plan'
+  modal.value?.showModal()
+}
+</script>
+<template>
+  <main class="good-landing" id="home">
+    <header class="land-head">
+      <div class="land-shell">
+        <a :href="homeUrl" :aria-label="brand.name + ' home'"><BrandLogo /></a>
+        <button
+          class="land-menu"
+          aria-label="Toggle navigation"
+          :aria-expanded="openMenu"
+          @click="openMenu = !openMenu"
+        >
+          <Menu />
+        </button>
+        <nav :class="{ open: openMenu }" aria-label="Landing navigation">
+          <a v-for="[name, id] in nav" :key="id" :href="'#' + id" @click="openMenu = false">{{ name }}</a>
+        </nav>
+        <a class="land-btn land-primary" :href="localRoute('index')">Try Demo</a>
+      </div>
+    </header>
+    <section class="land-hero">
+      <div class="land-shell">
+        <div>
+          <h1>Let Your Brand<br />Boost On-board<br />Marketing Assets</h1>
+          <div class="land-buttons">
+            <a :href="localRoute('index')" class="land-btn land-primary">Create a Team</a
+            ><a :href="localRoute('pages/user-profile/projects')" class="land-btn">Take a Tour</a>
+          </div>
+        </div>
+        <a class="land-dashboard-preview" :href="localRoute('index')" aria-label="Open the Agenlas Lab dashboard">
+          <img :src="asset('product/agenlas-dashboard-preview.webp')" alt="Agenlas Lab dashboard with earnings, orders and subscriber trends" width="1200" height="873" />
+        </a>
+      </div>
+    </section>
+    <section id="how-it-works" class="land-section land-shell">
+      <h2>Our 3-Step Guide for How to Setup<br />and Deploy Your App Today</h2>
+      <div class="land-three">
+        <article v-for="([title, body], i) in steps" :key="title">
+          <img
+            class="land-step-art"
+            :src="asset('svg/illustrations/easy-2/' + (i + 1) + '.svg')"
+            alt=""
+            loading="lazy"
+          />
+          <h3>
+            <span class="land-step">{{ i + 1 }}</span
+            >{{ title }}
+          </h3>
+          <p>{{ body }}</p>
+        </article>
+      </div>
+    </section>
+    <section id="features" class="land-section land-shell land-feature">
+      <img :src="asset('product/1.svg')" alt="Product interface overview" loading="lazy" />
+      <div>
+        <h2>Timely Connection to Latest Updates in All Frameworks and Tools</h2>
+        <details v-for="(name, i) in features" :key="name" :open="i === 0">
+          <summary>{{ name }}</summary>
+          <p>
+            The most well thought out design theme I have ever used. The codes are up to standard and the CSS
+            styles are clean.
+          </p>
+          <a :href="localRoute('pages/blog/post')">Read post</a>
+        </details>
+        <a class="land-btn land-primary" :href="localRoute('pages/blog/post')">Get Started Now</a>
+      </div>
+    </section>
+    <section class="land-reviews">
+      <div class="land-shell land-section">
+        <h2>What Users Say</h2>
+        <div class="land-three">
+          <article v-for="[person, role, avatar] in reviews" :key="person">
+            <div class="land-stars"><Star v-for="n in 5" :key="n" :size="16" fill="currentColor" /></div>
+            <h3>This is by far the cleanest template and the most well structured</h3>
+            <p>
+              The most well thought out design theme I have ever used. The codes are up to standard and the
+              CSS styles are very clean.
+            </p>
+            <a class="land-person" :href="localRoute('pages/user-profile/overview')"
+              ><img :src="media(avatar!)" alt="" width="44" height="44" loading="lazy" /><span
+                ><b>{{ person }}</b
+                ><small>{{ role }}</small></span
+              ></a
+            >
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="pricing" class="land-section land-shell">
+      <h2>One Stop Pricing For Your Business<br />Because It’s Strong Quality</h2>
+      <div class="land-switch">
+        <button :aria-pressed="!annual" @click="annual = false">Monthly</button
+        ><button :aria-pressed="annual" @click="annual = true">Annual</button>
+      </div>
+      <div class="land-three">
+        <article v-for="plan in plans" :key="plan.name" class="land-plan">
+          <h3>{{ plan.name }}</h3>
+          <p>Best Settings for {{ plan.name }}</p>
+          <strong
+            >${{ annual ? plan.year : plan.month }}<small> / {{ annual ? 'Ann' : 'Mon' }}</small></strong
+          >
+          <ul>
+            <li v-for="(item, i) in perks" :key="item">
+              {{ item }}<component :is="i < plan.count ? Check : Minus" :size="16" />
+            </li>
+          </ul>
+          <button class="land-btn land-primary" @click="choose(plan.name)">Select</button>
+        </article>
+      </div>
+    </section>
+    <section class="land-section land-shell land-solution">
+      <div>
+        <h2>All-In-One Solution To Design, Build and Deploy Your App Today</h2>
+        <p>The most well thought out design theme I have ever used. The CSS styles are amazingly clean.</p>
+        <div class="land-stats">
+          <div
+            v-for="[v, t] in [
+              ['100%', 'Satisfaction'],
+              ['124K', 'Customers'],
+              ['24K', 'Transactions'],
+            ]"
+            :key="t"
+          >
+            <strong>{{ v }}</strong
+            ><small>{{ t }}</small>
+          </div>
+        </div>
+      </div>
+      <img :src="asset('svg/illustrations/easy-2/4.svg')" alt="" loading="lazy" />
+    </section>
+    <section id="projects" class="land-section land-shell land-projects">
+      <h2>Projects</h2>
+      <div class="land-switch">
+        <button v-for="(v, i) in projectTabs" :key="v" :aria-pressed="gallery === i" @click="gallery = i">
+          {{ v }}
+        </button>
+      </div>
+      <div class="land-gallery">
+        <button
+          v-for="id in galleryIds[gallery]"
+          :key="id"
+          @click="viewArt(id)"
+          :aria-label="'Open project image ' + id"
+        >
+          <img :src="asset('stock/600x600/img-' + id + '.jpg')" alt="" loading="lazy" />
+        </button>
+      </div>
+    </section>
+    <footer class="land-foot">
+      <div class="land-shell">
+        <div class="land-signature">
+          <a :href="homeUrl" :aria-label="brand.name + ' home'"><BrandLogo /></a>
+          <p>© {{ new Date().getFullYear() }} {{ brand.credit }}</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a :href="localRoute('index')">Dashboard</a>
+          <a :href="localRoute('help/documentation')">Documentation</a>
+          <a :href="localRoute('apps/support-center/overview')">Support</a>
+        </nav>
+      </div>
+    </footer>
+    <dialog ref="modal" class="rd-dialog" @click.self="modal?.close()">
+      <article>
+        <header>
+          <h2>{{ popup }}</h2>
+          <button aria-label="Close dialog" class="rd-icon" @click="modal?.close()"><X :size="17" /></button>
+        </header>
+        <img v-if="picture" :src="picture" alt="Selected project design" style="width: 100%" /><template
+          v-else
+          ><p>{{ selectedPlan }} · {{ annual ? 'Annual' : 'Monthly' }} billing</p>
+          <a :href="localRoute('index')" class="land-btn land-primary">Explore the dashboard</a></template
+        >
+      </article>
+    </dialog>
+  </main>
+</template>

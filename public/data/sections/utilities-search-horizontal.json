@@ -1,0 +1,2106 @@
+{
+  "title": "Horizontal",
+  "content": [
+    {
+      "tag": "form",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet u-mb-7",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet-body",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-align-items-center",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-position-relative u-w-md-400px u-me-md-2",
+                      "children": [
+                        {"tag":"icon","icon":"magnifier","class":"u-fs-3 u-text-gray-500 u-position-absolute u-top-50 u-ms-6"},
+                        {"tag":"input","class":"sc-field sc-solid-field u-ps-10","attrs":{"name":"search","placeholder":"Search","value":"","type":"text","aria-label":"Search"}}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {"tag":"button","class":"sc-action sc-button-primary u-me-5","attrs":{"type":"submit"},"children":["Search"]},
+                        {
+                          "tag": "a",
+                          "class": "sc-action",
+                          "action": {"kind":"collapse","target":"kt_advanced_search_form"},
+                          "attrs": {"id":"sec-kt_horizontal_search_advanced_link","href":"#"},
+                          "children": ["Advanced Search"]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-disclosure",
+                  "attrs": {"id":"sec-kt_advanced_search_form"},
+                  "children": [
+                    {"tag":"div","class":"sc-rule sc-dashed-rule u-mt-9 u-mb-6"},
+                    {
+                      "tag": "div",
+                      "class": "sc-grid u-g-8 u-mb-8",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-col-xxl-7",
+                          "children": [
+                            {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Tags"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"tags","value":"products, users, events","type":"text","aria-label":"Tags"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-xxl-5",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-g-8",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-6",
+                                  "children": [
+                                    {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Team Type"]},
+                                    {
+                                      "tag": "select",
+                                      "class": "sc-select sc-solid-field",
+                                      "attrs": {"aria-label":"In Progress"},
+                                      "children": [
+                                        {"tag":"option","attrs":{"value":""}},
+                                        {"tag":"option","attrs":{"value":"1"},"children":["Not started"]},
+                                        {"tag":"option","attrs":{"value":"2","selected":true},"children":["In Progress"]},
+                                        {"tag":"option","attrs":{"value":"3"},"children":["Done"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-6",
+                                  "children": [
+                                    {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Select Group"]},
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "label",
+                                          "children": [
+                                            {"tag":"input","attrs":{"name":"type","value":"has","type":"radio","checked":true,"aria-label":"Type"}},
+                                            {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4","children":[" All "]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "label",
+                                          "children": [
+                                            {"tag":"input","attrs":{"name":"type","value":"users","type":"radio","aria-label":"All"}},
+                                            {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4","children":[" Users "]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "label",
+                                          "children": [
+                                            {"tag":"input","attrs":{"name":"type","value":"orders","type":"radio","aria-label":"Users"}},
+                                            {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4","children":[" Orders "]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-grid u-g-8",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-col-xxl-7",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-g-8",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-4",
+                                  "children": [
+                                    {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Min. Amount"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-position-relative",
+                                      "children": [
+                                        {
+                                          "tag": "button",
+                                          "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0",
+                                          "attrs": {"type":"button"},
+                                          "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}]
+                                        },
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-field sc-solid-field u-border-0 u-ps-12",
+                                          "attrs": {"name":"manageBudget","placeholder":"Amount","value":"$50","type":"text","aria-label":"Min. Amount"}
+                                        },
+                                        {
+                                          "tag": "button",
+                                          "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0",
+                                          "attrs": {"type":"button"},
+                                          "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-4",
+                                  "children": [
+                                    {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Max. Amount"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-position-relative",
+                                      "children": [
+                                        {
+                                          "tag": "button",
+                                          "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0",
+                                          "attrs": {"type":"button"},
+                                          "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}]
+                                        },
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-field sc-solid-field u-border-0 u-ps-12",
+                                          "attrs": {"name":"manageBudget","placeholder":"Amount","value":"$100","type":"text","aria-label":"Max. Amount"}
+                                        },
+                                        {
+                                          "tag": "button",
+                                          "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0",
+                                          "attrs": {"type":"button"},
+                                          "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-4",
+                                  "children": [
+                                    {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Team Size"]},
+                                    {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"city","type":"text","aria-label":"Team Size"}}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-xxl-5",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-g-8",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-6",
+                                  "children": [
+                                    {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Category"]},
+                                    {
+                                      "tag": "select",
+                                      "class": "sc-select sc-solid-field",
+                                      "attrs": {"aria-label":"In Progress"},
+                                      "children": [
+                                        {"tag":"option","attrs":{"value":""}},
+                                        {"tag":"option","attrs":{"value":"1"},"children":["Not started"]},
+                                        {"tag":"option","attrs":{"value":"2","selected":true},"children":["Select"]},
+                                        {"tag":"option","attrs":{"value":"3"},"children":["Done"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-lg-6",
+                                  "children": [
+                                    {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Status"]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-switch sc-inline-check u-mt-1",
+                                      "children": [
+                                        {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-flexSwitchChecked","value":"","type":"checkbox","checked":true}},
+                                        {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-flexSwitchChecked"},"children":[" Active "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-wrap u-flex-stack u-pb-7",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-d-flex u-flex-wrap u-align-items-center u-my-1",
+          "children": [
+            {
+              "tag": "h3",
+              "class": "u-fw-bold u-me-5 u-my-1",
+              "children": [" 57 Items Found ",{"tag":"span","class":"u-text-gray-500 u-fs-6","children":["by Recent Updates ↓"]}]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-flex u-flex-wrap u-my-1",
+          "children": [
+            {
+              "tag": "ul",
+              "class": "sc-nav-list sc-nav-pills u-me-6 u-mb-2 u-mb-sm-0",
+              "children": [
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-m-0",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "sc-action sc-small-action sc-icon-action sc-button-light u-me-3 sc-active",
+                      "action": {"kind":"tab","target":"kt_project_users_card_pane"},
+                      "attrs": {"href":"#kt_project_users_card_pane"},
+                      "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-2"}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-m-0",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "sc-action sc-small-action sc-icon-action sc-button-light",
+                      "action": {"kind":"tab","target":"kt_project_users_table_pane"},
+                      "attrs": {"href":"#kt_project_users_table_pane"},
+                      "children": [{"tag":"icon","icon":"row-horizontal","class":"u-fs-2"}]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-my-0",
+              "children": [
+                {
+                  "tag": "select",
+                  "class": "sc-select sc-solid-field u-w-150px u-me-5",
+                  "attrs": {"name":"status","aria-label":"Filter"},
+                  "children": [
+                    {"tag":"option","attrs":{"value":"1"},"children":["Recently Updated"]},
+                    {"tag":"option","attrs":{"value":"2"},"children":["Last Month"]},
+                    {"tag":"option","attrs":{"value":"3"},"children":["Last Quarter"]},
+                    {"tag":"option","attrs":{"value":"4"},"children":["Last Year"]}
+                  ]
+                },
+                {
+                  "tag": "select",
+                  "class": "sc-select sc-solid-field u-w-100px",
+                  "attrs": {"name":"status","aria-label":"Export"},
+                  "children": [
+                    {"tag":"option","attrs":{"value":"1"},"children":["Excel"]},
+                    {"tag":"option","attrs":{"value":"1"},"children":["PDF"]},
+                    {"tag":"option","attrs":{"value":"2"},"children":["Print"]}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-tab-set",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-tab-panel sc-shown sc-active",
+          "attrs": {"id":"sec-kt_project_users_card_pane"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-grid u-g-6 u-g-xl-9",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [
+                                {"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3"}
+                              ]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Karina Clark"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [
+                                {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-primary u-bg-light-primary","children":["S"]},
+                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3"}
+                              ]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Sean Bean"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Developer at Loop Inc"]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [{"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}}]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Alan Johnson"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Web Designer at Nextop Ltd."]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-14.webp","attrs":{"alt":"image","loading":"lazy"}}]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Robert Doe"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Marketing Analytic at Avito Ltd."]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"image","loading":"lazy"}}]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Olivia Wild"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Seal Inc."]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [
+                                {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-warning u-bg-light-warning","children":["A"]},
+                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3"}
+                              ]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Adam Williams"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["System Arcitect at Wolto Co."]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [
+                                {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-info u-bg-light-info","children":["P"]},
+                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3"}
+                              ]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Peter Marcus"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [{"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-success u-bg-light-success","children":["N"]}]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Neil Owen"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Accountant at Numbers Co."]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-md-6 u-col-xxl-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body u-d-flex u-flex-center u-flex-column u-pt-12 u-p-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
+                              "children": [{"tag":"img","image":"media/avatars/300-12.jpg","attrs":{"alt":"image","loading":"lazy"}}]
+                            },
+                            {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Benjamin Jacob"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500 u-mb-6","children":["Art Director at Novica Co."]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-center u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$14,560"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["23"]},{"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Tasks"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-80px u-py-3 u-px-4 u-mx-2 u-mb-3",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold u-text-gray-700","children":["$236,400"]},
+                                    {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Sales"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-stack u-flex-wrap u-pt-10",
+              "children": [
+                {"tag":"div","class":"u-fs-6 u-fw-semibold u-text-gray-700","children":[" Showing 1 to 10 of 50 entries "]},
+                {
+                  "tag": "ul",
+                  "class": "sc-pagination",
+                  "children": [
+                    {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":[{"tag":"i"}]}]},
+                    {"tag":"li","class":"sc-page-item sc-active","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["1"]}]},
+                    {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["2"]}]},
+                    {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["3"]}]},
+                    {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["4"]}]},
+                    {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["5"]}]},
+                    {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["6"]}]},
+                    {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":[{"tag":"i"}]}]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "sc-tab-panel",
+          "attrs": {"id":"sec-kt_project_users_table_pane"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-scroll-table",
+                      "children": [
+                        {
+                          "tag": "table",
+                          "class": "sc-data-table u-gy-4 u-align-middle u-fw-bold",
+                          "attrs": {"id":"sec-kt_project_users_table"},
+                          "children": [
+                            {
+                              "tag": "thead",
+                              "class": "u-fs-7 u-text-gray-500 u-text-uppercase",
+                              "children": [
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {"tag":"th","class":"u-min-w-250px","children":["Manager"]},
+                                    {"tag":"th","class":"u-min-w-150px","children":["Date"]},
+                                    {"tag":"th","class":"u-min-w-90px","children":["Amount"]},
+                                    {"tag":"th","class":"u-min-w-90px","children":["Status"]},
+                                    {"tag":"th","class":"u-min-w-50px u-text-end","children":["Details"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "tbody",
+                              "class": "u-fs-6",
+                              "children": [
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Emma Smith"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["smith@kpmg.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Dec 20, 2026"]},
+                                    {"tag":"td","children":["$840.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fw-bold u-px-4 u-py-3","children":[" Rejected "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" M "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Melody Macy"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["melody@altbox.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Aug 19, 2026"]},
+                                    {"tag":"td","children":["$789.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-px-4 u-py-3","children":[" Pending "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Max Smith"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["max@kt.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Dec 20, 2026"]},
+                                    {"tag":"td","children":["$849.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-px-4 u-py-3","children":[" Pending "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-5.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Sean Bean"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["sean@dellito.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Sep 22, 2026"]},
+                                    {"tag":"td","children":["$845.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-25.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Brian Cox"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["brian@exchange.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Nov 10, 2026"]},
+                                    {"tag":"td","children":["$573.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fw-bold u-px-4 u-py-3","children":[" Rejected "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-warning u-text-warning u-fw-semibold","children":[" C "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Mikaela Collins"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["mik@pex.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Dec 20, 2026"]},
+                                    {"tag":"td","children":["$960.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fw-bold u-px-4 u-py-3","children":[" Approved "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-9.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Francis Mitcham"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["f.mit@kpmg.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jun 20, 2026"]},
+                                    {"tag":"td","children":["$645.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-px-4 u-py-3","children":[" Pending "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" O "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Olivia Wild"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["olivia@corpmail.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jun 24, 2026"]},
+                                    {"tag":"td","children":["$751.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-primary u-text-primary u-fw-semibold","children":[" N "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Neil Owen"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["owen.neil@gmail.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jul 25, 2026"]},
+                                    {"tag":"td","children":["$974.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-23.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Dan Wilson"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["dam@consilting.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Apr 15, 2026"]},
+                                    {"tag":"td","children":["$777.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fw-bold u-px-4 u-py-3","children":[" Rejected "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" E "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Emma Bold"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["emma@intenso.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Mar 10, 2026"]},
+                                    {"tag":"td","children":["$827.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fw-bold u-px-4 u-py-3","children":[" Approved "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/avatars/300-12.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Ana Crown"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["ana.cf@limtel.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Sep 22, 2026"]},
+                                    {"tag":"td","children":["$752.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fw-bold u-px-4 u-py-3","children":[" Approved "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-info u-text-info u-fw-semibold","children":[" A "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Robert Doe"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["robert@benko.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Apr 15, 2026"]},
+                                    {"tag":"td","children":["$908.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fw-bold u-px-4 u-py-3","children":[" Approved "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-13.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["John Miller"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["miller@mapple.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Sep 22, 2026"]},
+                                    {"tag":"td","children":["$992.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-px-4 u-py-3","children":[" Pending "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-success u-text-success u-fw-semibold","children":[" L "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Lucy Kunic"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["lucy.m@fentech.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jun 20, 2026"]},
+                                    {"tag":"td","children":["$436.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-px-4 u-py-3","children":[" Pending "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-21.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Ethan Wilder"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["ethan@loop.com.au"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Apr 15, 2026"]},
+                                    {"tag":"td","children":["$655.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/avatars/300-12.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Ana Crown"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["ana.cf@limtel.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Aug 19, 2026"]},
+                                    {"tag":"td","children":["$732.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-px-4 u-py-3","children":[" Pending "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-21.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Ethan Wilder"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["ethan@loop.com.au"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Nov 10, 2026"]},
+                                    {"tag":"td","children":["$951.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-px-4 u-py-3","children":[" Pending "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/avatars/300-12.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Ana Crown"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["ana.cf@limtel.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Feb 21, 2026"]},
+                                    {"tag":"td","children":["$480.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fw-bold u-px-4 u-py-3","children":[" Rejected "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Max Smith"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["max@kt.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Dec 20, 2026"]},
+                                    {"tag":"td","children":["$666.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fw-bold u-px-4 u-py-3","children":[" Approved "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" O "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Olivia Wild"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["olivia@corpmail.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jun 24, 2026"]},
+                                    {"tag":"td","children":["$947.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fw-bold u-px-4 u-py-3","children":[" Rejected "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-9.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Francis Mitcham"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["f.mit@kpmg.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Mar 10, 2026"]},
+                                    {"tag":"td","children":["$460.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-info u-text-info u-fw-semibold","children":[" A "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Robert Doe"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["robert@benko.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["May 05, 2026"]},
+                                    {"tag":"td","children":["$1000.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fw-bold u-px-4 u-py-3","children":[" Rejected "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-23.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Dan Wilson"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["dam@consilting.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jul 25, 2026"]},
+                                    {"tag":"td","children":["$630.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-25.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Brian Cox"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["brian@exchange.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jun 24, 2026"]},
+                                    {"tag":"td","children":["$422.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-21.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Ethan Wilder"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["ethan@loop.com.au"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jun 20, 2026"]},
+                                    {"tag":"td","children":["$842.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fw-bold u-px-4 u-py-3","children":[" Approved "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-success u-text-success u-fw-semibold","children":[" L "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Lucy Kunic"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["lucy.m@fentech.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Aug 19, 2026"]},
+                                    {"tag":"td","children":["$922.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Emma Smith"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["smith@kpmg.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Apr 15, 2026"]},
+                                    {"tag":"td","children":["$772.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"img","image":"media/avatars/300-12.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Ana Crown"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["ana.cf@limtel.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Jun 24, 2026"]},
+                                    {"tag":"td","children":["$842.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-px-4 u-py-3","children":[" Pending "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                },
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-me-5 u-position-relative",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                                                  "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" M "]}]
+                                                },
+                                                {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-flex-column u-justify-content-center",
+                                              "children": [
+                                                {"tag":"a","class":"u-mb-1 u-text-gray-800 sc-hover-link","attrs":{"href":"#"},"children":["Melody Macy"]},
+                                                {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["melody@altbox.com"]}
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"td","children":["Feb 21, 2026"]},
+                                    {"tag":"td","children":["$813.00"]},
+                                    {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-px-4 u-py-3","children":[" In progress "]}]},
+                                    {"tag":"td","class":"u-text-end","children":[{"tag":"a","class":"sc-action sc-button-light sc-small-action","attrs":{"href":"#"},"children":["View"]}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

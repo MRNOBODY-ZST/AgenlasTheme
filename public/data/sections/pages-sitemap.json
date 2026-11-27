@@ -1,0 +1,338 @@
+{
+  "title": "Sitemap",
+  "content": [
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-column u-flex-xl-row",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet u-bg-body u-align-self-start u-mb-9 u-mb-xl-0 u-me-lg-9",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet-body",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-mb-15",
+                  "children": [
+                    {"tag":"h1","class":"u-fs-2x u-text-gray-900 u-mb-6","children":["Sitemap"]},
+                    {
+                      "tag": "div",
+                      "class": "u-fs-5 u-text-muted u-fw-semibold",
+                      "children": [
+                        " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-grid u-g-10 u-mb-15",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-col-sm-4",
+                      "children": [
+                        {"tag":"h3","class":"u-fw-bold u-text-gray-900 u-mb-7","children":["Premium Product"]},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-fw-semibold u-fs-4",
+                          "children": [
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Webiste Tempaltes"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Wordpress Templates"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Audio Files"]},
+                            {"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["JS Frameworks"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-sm-4",
+                      "children": [
+                        {"tag":"h3","class":"u-fw-bold u-text-gray-900 u-mb-7","children":["Resources"]},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-fw-semibold u-fs-4",
+                          "children": [
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Our Blog"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Our Tutorials"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Announcements"]},
+                            {"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Our News"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-sm-4",
+                      "children": [
+                        {"tag":"h3","class":"u-fw-bold u-text-gray-900 u-mb-7","children":["Legal Matter"]},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-fw-semibold u-fs-4",
+                          "children": [
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Terms"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Support Policy"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Refund Policy"]},
+                            {"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Privacy"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-grid u-g-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-col-sm-4",
+                      "children": [
+                        {"tag":"h3","class":"u-fw-bold u-text-gray-900 u-mb-7","children":["Free Products"]},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-fw-semibold u-fs-4",
+                          "children": [
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Webiste Tempaltes"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Wordpress Templates"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Audio Files"]},
+                            {"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Free Solutions"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-sm-4",
+                      "children": [
+                        {"tag":"h3","class":"u-fw-bold u-text-gray-900 u-mb-7","children":["About"]},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-fw-semibold u-fs-4",
+                          "children": [
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["About Us"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Our Team"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Careers"]},
+                            {"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Contacts"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-sm-4",
+                      "children": [
+                        {"tag":"h3","class":"u-fw-bold u-text-gray-900 u-mb-7","children":["Studio"]},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-fw-semibold u-fs-4",
+                          "children": [
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Clients"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Oppurtunaties"]},
+                            {"tag":"a","class":"u-link-primary u-mb-6","attrs":{"href":"#"},"children":["Hire Experts"]},
+                            {"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Locations"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-flex-column u-flex-lg-row-auto u-w-100 u-w-xl-350px",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body u-mb-9",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-7",
+                      "children": [
+                        {"tag":"h2","class":"u-fs-1 u-text-gray-800 u-mb-6","children":["Careers "]},
+                        {
+                          "tag": "p",
+                          "class": "u-fw-semibold u-fs-6 u-text-gray-600",
+                          "children": [
+                            " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-700 u-mb-0","children":[" Requirements "]},
+                            {
+                              "tag": "div",
+                              "class": "u-my-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with JavaScript"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Good time-management skills"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with React"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with HTML / CSS"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-700 u-mb-0","children":[" Our Achievements "]},
+                            {
+                              "tag": "div",
+                              "class": "u-my-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with JavaScript"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Good time-management skills"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with React"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"a","class":"u-link-primary u-fs-6 u-fw-semibold","attrs":{"href":"?page=pages/about"},"children":["Explore More"]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body",
+              "children": [
+                {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-fs-2","children":["Stay Connected"]}]},
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-facebook-4.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Facebook"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Github"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-twitter.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Twitter"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-dribbble-icon-1.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Dribbble"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-instagram-2016.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Instagram"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

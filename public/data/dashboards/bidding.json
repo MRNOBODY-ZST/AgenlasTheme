@@ -1,0 +1,1594 @@
+{
+  "title": "Bidding Dashboard",
+  "layout": [
+    {
+      "row": [
+        {
+          "span": {
+            "xxl": 6
+          },
+          "children": [
+            {
+              "card": "bidding-0"
+            }
+          ]
+        },
+        {
+          "span": {
+            "sm": 6,
+            "xxl": 3
+          },
+          "children": [
+            {
+              "card": "bidding-1"
+            }
+          ]
+        },
+        {
+          "span": {
+            "sm": 6,
+            "xxl": 3
+          },
+          "children": [
+            {
+              "card": "bidding-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "bidding-3"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "bidding-4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "bidding-5"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "bidding-6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "bidding-7"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "bidding-8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": {
+    "bidding-0": {
+      "key": "bidding-0",
+      "type": "auction",
+      "title": "California Art",
+      "text": [
+        "NFT ID: 34356776",
+        "California Art",
+        "Creator",
+        "Robert Fox",
+        "Instant Price",
+        "4.2 ETH",
+        "Last Bid",
+        "2.48 ETH",
+        "$6,047.84",
+        "Ending in",
+        "06h 52m 47s",
+        "Place a Bid",
+        "View Item"
+      ],
+      "images": [
+        "dashboards/stock/600x600/img-42.jpg",
+        "dashboards/avatars/300-3.jpg"
+      ],
+      "actions": [
+        {
+          "label": "Place a Bid"
+        },
+        {
+          "label": "View Item"
+        }
+      ]
+    },
+    "bidding-1": {
+      "key": "bidding-1",
+      "type": "nft",
+      "title": "Wavy Curved Art",
+      "text": [
+        "Wavy Curved Art",
+        "Last Bid: 1.07 ETH",
+        "$2,630",
+        "Place a Bid",
+        "View Item"
+      ],
+      "images": [
+        "dashboards/stock/600x600/img-39.jpg"
+      ],
+      "actions": [
+        {
+          "label": "Place a Bid"
+        },
+        {
+          "label": "View Item",
+          "path": "apps/ecommerce/sales/listing"
+        }
+      ]
+    },
+    "bidding-2": {
+      "key": "bidding-2",
+      "type": "nft",
+      "title": "Happy Kitty Art",
+      "text": [
+        "Happy Kitty Art",
+        "Last Bid: 7.83 ETH",
+        "$17,035",
+        "Place a Bid",
+        "View Item"
+      ],
+      "images": [
+        "dashboards/stock/600x600/img-47.jpg"
+      ],
+      "actions": [
+        {
+          "label": "Place a Bid"
+        },
+        {
+          "label": "View Item",
+          "path": "apps/ecommerce/sales/listing"
+        }
+      ]
+    },
+    "bidding-3": {
+      "key": "bidding-3",
+      "type": "agent",
+      "title": "Etherium rate",
+      "tabs": [
+        {
+          "label": "1d",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "2:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "-139.34"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "3:10 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$3,207.03"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+576.24"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "3:55 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$3,274.94"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+124.03"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "10AM",
+              "10.30AM",
+              "11AM",
+              "11.15AM",
+              "11.30AM",
+              "12PM",
+              "1PM",
+              "2PM",
+              "3PM",
+              "4PM",
+              "5PM",
+              "6PM",
+              "7PM",
+              "8PM",
+              "9PM"
+            ],
+            "series": [
+              [
+                2100,
+                3200,
+                3200,
+                2400,
+                2400,
+                1800,
+                1800,
+                2400,
+                2400,
+                3200,
+                3200,
+                3000.0,
+                3000.0,
+                3250,
+                3250
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        },
+        {
+          "label": "5d",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "2:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+231.01"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "2:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+233.07"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "2:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,145.55"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+134.06"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "Apr 01",
+              "Apr 02",
+              "Apr 03",
+              "Apr 04",
+              "Apr 05",
+              "Apr 06",
+              "Apr 07",
+              "Apr 08",
+              "Apr 09",
+              "Apr 10",
+              "Apr 11",
+              "Apr 12",
+              "Apr 13",
+              "Apr 14",
+              "Apr 15"
+            ],
+            "series": [
+              [
+                2300,
+                2300,
+                2000.0,
+                3200,
+                3200,
+                2800,
+                2400,
+                2400,
+                3100,
+                2900,
+                3100,
+                3100,
+                2600,
+                2600,
+                3200
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        },
+        {
+          "label": "1m",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "12:40 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,346.25"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+134.57"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "11:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$1,565.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+155.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "4:25 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+124.03"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "Apr 02",
+              "Apr 03",
+              "Apr 04",
+              "Apr 05",
+              "Apr 06",
+              "Apr 09",
+              "Apr 10",
+              "Apr 12",
+              "Apr 14",
+              "Apr 17",
+              "Apr 18",
+              "Apr 18",
+              "Apr 20",
+              "Apr 22",
+              "Apr 24"
+            ],
+            "series": [
+              [
+                2600,
+                3200,
+                2300,
+                2300,
+                2000.0,
+                3200,
+                3100,
+                2900,
+                3200,
+                3200,
+                2600,
+                3100,
+                2800,
+                2400,
+                2400
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        },
+        {
+          "label": "6m",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "3:20 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$3,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+234.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "10:30 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$1,474.04"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "-134.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "1:30 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+124.03"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "Jun 2021",
+              "Jul 2021",
+              "Aug 2021",
+              "Sep 2021",
+              "Oct 2021",
+              "Nov 2021",
+              "Dec 2021",
+              "Jan 2022",
+              "Feb 2022",
+              "Mar 2022",
+              "Apr 2022",
+              "May 2022",
+              "Jun 2022",
+              "Jul 2022",
+              "Aug 2022"
+            ],
+            "series": [
+              [
+                1800,
+                1800,
+                2400,
+                2400,
+                3200,
+                3200,
+                3000.0,
+                2100,
+                3200,
+                3300,
+                2400,
+                2400,
+                3000.0,
+                3200,
+                3100
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        },
+        {
+          "label": "1y",
+          "rows": [],
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "table": [
+            [
+              {
+                "text": [
+                  "3:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$1,756.25"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+144.04"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "2:30 PM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,756.26"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+124.03"
+                ],
+                "images": []
+              }
+            ],
+            [
+              {
+                "text": [
+                  "12:30 AM"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "$2,034.65"
+                ],
+                "images": []
+              },
+              {
+                "text": [
+                  "+184.05"
+                ],
+                "images": []
+              }
+            ]
+          ],
+          "chart": {
+            "mode": "area",
+            "labels": [
+              "Sep 2021",
+              "Oct 2021",
+              "Nov 2021",
+              "Dec 2021",
+              "Jan 2022",
+              "Feb 2022",
+              "Mar 2022",
+              "Apr 2022",
+              "May 2022",
+              "Jun 2022",
+              "Jul 2022",
+              "Aug 2022",
+              "Sep 2022",
+              "Oct 2022",
+              "Nov 2022"
+            ],
+            "series": [
+              [
+                3000.0,
+                2100,
+                3300,
+                3100,
+                1800,
+                1800,
+                2400,
+                2400,
+                3100,
+                3100,
+                2400,
+                2400,
+                3000.0,
+                2400,
+                2800
+              ]
+            ],
+            "names": [
+              "Value"
+            ],
+            "unit": "$"
+          }
+        }
+      ],
+      "initial": 0,
+      "value": "$3,274.94"
+    },
+    "bidding-4": {
+      "key": "bidding-4",
+      "type": "auctions",
+      "title": "Active Auctions",
+      "subtitle": "Updated 37 minutes ago",
+      "headers": [
+        "ITEM",
+        "OPEN PRICE",
+        "YOUR OFFER",
+        "RECENT OFFER",
+        "TIME LEFT",
+        "VIEW"
+      ],
+      "table": [
+        [
+          {
+            "text": [
+              "The Art",
+              "Jenny Wilson"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-49.jpg"
+            ]
+          },
+          {
+            "text": [
+              "0.054 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "0.089 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "0.089 ETH"
+            ],
+            "images": [
+              "dashboards/avatars/300-13.jpg"
+            ]
+          },
+          {
+            "text": [
+              "1h 43m 52s"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Blue Bubble Art",
+              "Guy Hawkins"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-43.jpg"
+            ]
+          },
+          {
+            "text": [
+              "1.830 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "2.451 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "3.083 ETH"
+            ],
+            "images": [
+              "avatars/300-2.jpg"
+            ]
+          },
+          {
+            "text": [
+              "4h 28m 07s"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Color Face Art",
+              "Wade Warren"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-46.jpg"
+            ]
+          },
+          {
+            "text": [
+              "0.043 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "0.124 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "1.058 ETH"
+            ],
+            "images": [
+              "avatars/300-11.jpg"
+            ]
+          },
+          {
+            "text": [
+              "5h 09m 23s"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Blue to Orange Art",
+              "Jane Cooper"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-54.jpg"
+            ]
+          },
+          {
+            "text": [
+              "0.092 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "0.158 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "0.403 ETH"
+            ],
+            "images": [
+              "dashboards/avatars/300-10.jpg"
+            ]
+          },
+          {
+            "text": [
+              "7h 23m 16s"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Awesome Bird Art",
+              "Jacob Jones"
+            ],
+            "images": [
+              "dashboards/stock/600x600/img-45.jpg"
+            ]
+          },
+          {
+            "text": [
+              "0.824 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "1.072 ETH"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "1.094 ETH"
+            ],
+            "images": [
+              "dashboards/avatars/300-9.jpg"
+            ]
+          },
+          {
+            "text": [
+              "36h 18m 42s"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    "bidding-5": {
+      "key": "bidding-5",
+      "type": "networks",
+      "title": "Lading Teams",
+      "subtitle": "8k social visitors",
+      "rows": [
+        {
+          "text": [
+            "Abstergo Ltd.",
+            "Community",
+            "579",
+            "2.6%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/atica.svg"
+          ]
+        },
+        {
+          "text": [
+            "Binford Ltd.",
+            "Social Media",
+            "2,588",
+            "0.4%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/telegram-2.svg"
+          ]
+        },
+        {
+          "text": [
+            "Barone LLC.",
+            "Messanger",
+            "794",
+            "0.2%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/balloon.svg"
+          ]
+        },
+        {
+          "text": [
+            "Abstergo Ltd.",
+            "Video Channel",
+            "1,578",
+            "4.1%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/kickstarter.svg"
+          ]
+        },
+        {
+          "text": [
+            "Biffco Enterprises",
+            "Social Network",
+            "3,458",
+            "8.3%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/vimeo.svg"
+          ]
+        },
+        {
+          "text": [
+            "Big Kahuna Burger",
+            "Social Network",
+            "2,047",
+            "1.9%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/plurk.svg"
+          ]
+        }
+      ]
+    },
+    "bidding-6": {
+      "key": "bidding-6",
+      "type": "sellers",
+      "title": "Most Popular Sellers",
+      "subtitle": "Total 424,567 deliveries",
+      "headers": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "table": [
+        [
+          {
+            "text": [
+              "Brooklyn Simmons",
+              "Zuid Area"
+            ],
+            "images": [
+              "avatars/300-1.jpg"
+            ]
+          },
+          {
+            "text": [
+              "1,240",
+              "Deliveries"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$5,400",
+              "Earnings"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Rating"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Annette Black",
+              "Zuid Area"
+            ],
+            "images": [
+              "avatars/300-2.jpg"
+            ]
+          },
+          {
+            "text": [
+              "6,074",
+              "Deliveries"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$174,074",
+              "Earnings"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Rating"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Esther Howard",
+              "Zuid Area"
+            ],
+            "images": [
+              "avatars/300-12.jpg"
+            ]
+          },
+          {
+            "text": [
+              "357",
+              "Deliveries"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$2,737",
+              "Earnings"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Rating"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Guy Hawkins",
+              "Zuid Area"
+            ],
+            "images": [
+              "avatars/300-11.jpg"
+            ]
+          },
+          {
+            "text": [
+              "2,954",
+              "Deliveries"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$59,634",
+              "Earnings"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Rating"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "Marvin McKinney",
+              "Zuid Area"
+            ],
+            "images": [
+              "dashboards/avatars/300-3.jpg"
+            ]
+          },
+          {
+            "text": [
+              "822",
+              "Deliveries"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$19,842",
+              "Earnings"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Rating"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    "bidding-7": {
+      "key": "bidding-7",
+      "type": "invoice",
+      "title": "Have your tried new Invoice Manager?",
+      "images": [
+        "svg/illustrations/easy/2.svg"
+      ],
+      "actions": [
+        {
+          "label": "Try Now"
+        },
+        {
+          "label": "Learn More",
+          "path": "account/settings"
+        }
+      ]
+    },
+    "bidding-8": {
+      "key": "bidding-8",
+      "type": "orders",
+      "title": "My Sales in Details",
+      "subtitle": "Avg. 57 orders per day",
+      "headers": [
+        "Order ID",
+        "Created",
+        "Customer",
+        "Total",
+        "Profit",
+        "Status",
+        ""
+      ],
+      "table": [
+        [
+          {
+            "text": [
+              "#XGY-346"
+            ],
+            "images": [],
+            "category": "Category A"
+          },
+          {
+            "text": [
+              "7 min ago"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Albert Flores"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$630.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$86.70"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "#YHD-047"
+            ],
+            "images": [],
+            "category": "Category B"
+          },
+          {
+            "text": [
+              "52 min ago"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Jenny Wilson"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$25.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$4.20"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Confirmed"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "#SRR-678"
+            ],
+            "images": [],
+            "category": "Category A"
+          },
+          {
+            "text": [
+              "1 hour ago"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Robert Fox"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$1,630.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$203.90"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Pending"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "#PXF-534"
+            ],
+            "images": [],
+            "category": "Category B"
+          },
+          {
+            "text": [
+              "3 hour ago"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Cody Fisher"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$119.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$12.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Shipped"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "#XGD-249"
+            ],
+            "images": [],
+            "category": "Category A"
+          },
+          {
+            "text": [
+              "2 day ago"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Arlene McCoy"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$660.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$52.26"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Shipped"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "#SKP-035"
+            ],
+            "images": [],
+            "category": "Category B"
+          },
+          {
+            "text": [
+              "2 day ago"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Eleanor Pena"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$290.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$29.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Rejected"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ],
+        [
+          {
+            "text": [
+              "#SKP-567"
+            ],
+            "images": [],
+            "category": "Category A"
+          },
+          {
+            "text": [
+              "7 min ago"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Dan Wilson"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$590.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "$50.00"
+            ],
+            "images": []
+          },
+          {
+            "text": [
+              "Shipped"
+            ],
+            "images": []
+          },
+          {
+            "text": [],
+            "images": []
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head",
+      "attrs": {"id":"sec-kt_modal_create_api_key_header"},
+      "children": [
+        {"tag":"h2","children":["Create API Key"]},
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "form",
+      "attrs": {"id":"sec-kt_modal_create_api_key_form"},
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-dialog-body u-py-10 u-px-lg-17",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-me-n7 u-pe-7",
+              "attrs": {"id":"sec-kt_modal_create_api_key_scroll"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-10 u-p-6",
+                  "children": [
+                    {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack u-flex-grow-1",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-fw-semibold",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-900 u-fw-bold","children":["Please Note!"]},
+                            {
+                              "tag": "div",
+                              "class": "u-fs-6 u-text-gray-700",
+                              "children": ["Adding new API key may afftect to your ",{"tag":"a","attrs":{"href":"#"},"children":["Affiliate Income"]}]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-mb-5",
+                  "children": [
+                    {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["API Name"]},
+                    {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"name","placeholder":"Your API Name","type":"text","aria-label":"API Name"}}
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-column u-mb-5",
+                  "children": [
+                    {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["Short Description"]},
+                    {"tag":"textarea","class":"sc-field sc-solid-field","attrs":{"name":"description","placeholder":"Describe your API","rows":"3"}}
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-column u-mb-10",
+                  "children": [
+                    {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["Category"]},
+                    {
+                      "tag": "select",
+                      "class": "sc-select sc-solid-field",
+                      "attrs": {"name":"category","aria-label":"Select a Category..."},
+                      "children": [
+                        {"tag":"option","attrs":{"value":""},"children":["Select a Category..."]},
+                        {"tag":"option","attrs":{"value":"1"},"children":["CRM"]},
+                        {"tag":"option","attrs":{"value":"2"},"children":["Project Alice"]},
+                        {"tag":"option","attrs":{"value":"3"},"children":["Keenthemes"]},
+                        {"tag":"option","attrs":{"value":"4"},"children":["General"]}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-mb-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-3",
+                      "children": [
+                        {
+                          "tag": "label",
+                          "class": "u-d-flex u-align-items-center u-fs-5 u-fw-semibold",
+                          "children": [
+                            {"tag":"span","class":"sc-required","children":["Specify Your API Method"]},
+                            {
+                              "tag": "span",
+                              "class": "u-ms-1",
+                              "attrs": {"title":"Your billing numbers will be calculated based on your API method"},
+                              "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["If you need more info, please check budget planning"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-w-100",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "sc-action sc-outline",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"1","type":"radio","aria-label":"Method"}}," Open API "]
+                            },
+                            {
+                              "tag": "label",
+                              "class": "sc-action sc-outline sc-active",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"2","type":"radio","checked":true,"aria-label":"Open API"}}," SQL Call "]
+                            },
+                            {
+                              "tag": "label",
+                              "class": "sc-action sc-outline",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"3","type":"radio","aria-label":"SQL Call"}}," UI/UX "]
+                            },
+                            {
+                              "tag": "label",
+                              "class": "sc-action sc-outline",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"4","type":"radio","aria-label":"UI/UX"}}," Docs "]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "sc-dialog-foot u-flex-center",
+          "children": [
+            {
+              "tag": "button",
+              "class": "sc-action sc-button-light u-me-3",
+              "action": {"kind":"close"},
+              "attrs": {"id":"sec-kt_modal_create_api_key_cancel","type":"reset"},
+              "children": [" Discard "]
+            },
+            {
+              "tag": "button",
+              "class": "sc-action sc-button-primary",
+              "attrs": {"id":"sec-kt_modal_create_api_key_submit","type":"submit"},
+              "children": [{"tag":"span","children":[" Submit "]}]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

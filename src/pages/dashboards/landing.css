@@ -1,0 +1,353 @@
+.good-landing {
+  background: var(--page);
+  color: var(--text);
+  min-height: 100vh;
+  font-size: 15px;
+}
+.land-shell {
+  width: min(100% - 56px, 1180px);
+  margin-inline: auto;
+}
+.land-head {
+  background: var(--page);
+}
+.land-head > .land-shell {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  min-height: 88px;
+}
+.land-head nav {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+.land-head nav a,
+.land-foot a {
+  color: var(--muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+.land-head nav a:hover,
+.land-foot a:hover {
+  color: var(--primary);
+}
+.land-head > .land-shell > .land-btn {
+  margin-left: auto;
+}
+.land-menu {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+.land-btn {
+  font-size: 14px;
+  padding: 13px 19px;
+}
+.land-hero {
+  background: #f8f6f2;
+  color: #211f1c;
+  overflow: hidden;
+}
+.land-hero > .land-shell,
+.land-solution,
+.land-feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.land-hero > .land-shell {
+  min-height: 465px;
+  padding: 32px 0;
+}
+.land-hero h1 {
+  margin: 0 0 32px;
+  font-size: clamp(40px, 4.45vw, 72px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.13;
+}
+.land-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.land-dashboard-preview {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #e5e0d7;
+  border-radius: 14px;
+  box-shadow: 0 14px 40px rgb(64 44 18 / 9%);
+}
+.land-dashboard-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.land-section {
+  padding-block: 76px;
+}
+.land-section h2 {
+  font-size: clamp(28px, 2.5vw, 40px);
+  letter-spacing: -0.035em;
+  line-height: 1.23;
+  text-align: center;
+  margin: 0 0 42px;
+  font-weight: 650;
+}
+.land-three {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+}
+.land-three article {
+  min-width: 0;
+}
+.land-three h3,
+.land-foot h3 {
+  font-size: 20px;
+  margin: 12px 0;
+  letter-spacing: -0.02em;
+}
+.land-three p,
+.land-section p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+.land-three article:has(.land-step-art) {
+  text-align: center;
+}
+.land-step-art {
+  height: 138px;
+  width: min(90%, 190px);
+  object-fit: contain;
+}
+.land-step {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #def5f7;
+  color: #328797;
+  font-size: 13px;
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+.land-feature h2,
+.land-solution h2 {
+  text-align: left;
+  margin-bottom: 24px;
+}
+.land-feature > img,
+.land-solution > img {
+  width: 96%;
+  max-height: 440px;
+  object-fit: contain;
+}
+.land-feature details {
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.land-feature summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.land-feature details a {
+  color: var(--primary);
+}
+.land-feature .land-btn {
+  margin-top: 18px;
+}
+.land-reviews,
+.land-projects {
+  background: var(--soft);
+}
+.land-reviews .land-three article {
+  padding: 25px;
+  background: var(--page);
+  border-radius: 12px;
+}
+.land-stars {
+  display: flex;
+  color: #efc344;
+  gap: 4px;
+}
+.land-person {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 10px;
+  color: var(--text);
+}
+.land-person img {
+  border-radius: 50%;
+}
+.land-person small {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+}
+.land-switch {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0 auto 26px;
+}
+.land-switch button {
+  font-size: 14px;
+}
+.land-plan {
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  padding: 32px;
+  background: var(--card);
+}
+.land-plan h3 {
+  font-size: 26px;
+  margin: 0;
+}
+.land-plan strong {
+  font-size: 38px;
+  letter-spacing: -0.04em;
+}
+.land-plan small {
+  font-size: 13px;
+  color: var(--muted);
+}
+.land-plan ul {
+  padding: 0;
+  margin: 22px 0;
+  list-style: none;
+  text-align: left;
+}
+.land-plan li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 9px 0;
+  color: var(--muted);
+}
+.land-plan li svg {
+  color: var(--primary);
+}
+.land-stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 24px;
+}
+.land-stats strong {
+  display: block;
+  font-size: 32px;
+}
+.land-stats small {
+  color: var(--muted);
+}
+.land-projects {
+  border-radius: 14px;
+  padding: 48px;
+}
+.land-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+.land-gallery button {
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: transparent;
+  border-radius: 9px;
+}
+.land-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.land-foot {
+  margin-top: 66px;
+  background: #211f1c;
+  color: #fff;
+  padding: 34px 0;
+}
+.land-foot > .land-shell, .land-foot nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.land-signature { display: grid; gap: 10px; }
+.land-signature a { width: fit-content; }
+.land-signature p, .land-foot a { color: #d8d0c7; }
+.land-signature p { margin: 0; font-size: 13px; }
+@media (max-width: 767px) {
+  .land-shell {
+    width: calc(100% - 36px);
+  }
+  .land-head > .land-shell {
+    min-height: 68px;
+    gap: 18px;
+    position: relative;
+  }
+  .land-head nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--page);
+    padding: 15px;
+    z-index: 3;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .land-head nav.open {
+    display: flex;
+  }
+  .land-menu {
+    display: block;
+  }
+  .land-hero > .land-shell,
+  .land-solution,
+  .land-feature {
+    grid-template-columns: 1fr;
+  }
+  .land-hero > .land-shell {
+    min-height: 0;
+  }
+  .land-dashboard-preview {
+    width: min(100%, 480px);
+    margin-inline: auto;
+  }
+  .land-section {
+    padding-block: 45px;
+  }
+  .land-three {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .land-feature > img,
+  .land-solution > img {
+    max-height: 240px;
+  }
+  .land-section h2 {
+    margin-bottom: 25px;
+  }
+  .land-projects {
+    padding: 30px 15px;
+  }
+  .land-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .land-foot > .land-shell { align-items: flex-start; }
+}

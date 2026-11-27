@@ -1,0 +1,38 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head",
+      "children": [
+        {"tag":"h2","children":["Select Location"]},
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body",
+      "children": [{"tag":"div","class":"u-w-100 u-rounded","style":"height:450px","attrs":{"id":"sec-kt_modal_select_location_map"}}]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-foot u-d-flex u-justify-content-end",
+      "children": [
+        {"tag":"a","class":"sc-action u-me-5","action":{"kind":"close"},"attrs":{"href":"#"},"children":["Cancel"]},
+        {
+          "tag": "button",
+          "class": "sc-action sc-button-primary",
+          "action": {"kind":"close"},
+          "attrs": {"id":"sec-kt_modal_select_location_button","type":"button"},
+          "children": ["Apply"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head",
+      "children": [
+        {"tag":"h3","attrs":{"id":"sec-exampleModalLabel"},"children":["reCaptcha Verification"]},
+        {
+          "tag": "button",
+          "class": "sc-action sc-small-action sc-icon-action sc-button-light",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"close","class":"u-fs-4 u-text-muted"}]
+        }
+      ]
+    },
+    {"tag":"div","class":"sc-dialog-body","children":[{"tag":"form"}]},
+    {
+      "tag": "div",
+      "class": "sc-dialog-foot",
+      "children": [
+        {"tag":"button","class":"sc-action sc-button-primary u-me-2","attrs":{"id":"sec-kt_layout_builder_verify","type":"button"},"children":["Submit"]},
+        {"tag":"button","class":"sc-action u-fw-semibold","action":{"kind":"close"},"attrs":{"type":"button"},"children":["Close"]}
+      ]
+    }
+  ]
+}

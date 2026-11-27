@@ -1,0 +1,188 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head u-flex-stack",
+      "children": [
+        {"tag":"h2","children":["Choose An Authentication Method"]},
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-pt-10 u-pb-15 u-px-lg-17",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "p",
+              "class": "u-text-muted u-fs-5 u-fw-semibold u-mb-10",
+              "children": [" In addition to your username and password, you’ll have to enter a code (delivered via app or SMS) to log into your account. "]
+            },
+            {
+              "tag": "div",
+              "class": "u-pb-10",
+              "children": [
+                {"tag":"input","attrs":{"id":"sec-kt_modal_two_factor_authentication_option_1","name":"auth_option","value":"apps","type":"radio","checked":true}},
+                {
+                  "tag": "label",
+                  "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-mb-5",
+                  "attrs": {"for":"sec-kt_modal_two_factor_authentication_option_1"},
+                  "children": [
+                    {"tag":"icon","icon":"setting-2","class":"u-fs-4x u-me-4"},
+                    {
+                      "tag": "span",
+                      "class": "u-d-block u-fw-semibold u-text-start",
+                      "children": [
+                        {"tag":"span","class":"u-text-gray-900 u-fw-bold u-d-block u-fs-3","children":["Authenticator Apps"]},
+                        {
+                          "tag": "span",
+                          "class": "u-text-muted u-fw-semibold u-fs-6",
+                          "children": [" Get codes from an app like Google Authenticator, Microsoft Authenticator, Authy or 1Password. "]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {"tag":"input","attrs":{"id":"sec-kt_modal_two_factor_authentication_option_2","name":"auth_option","value":"sms","type":"radio"}},
+                {
+                  "tag": "label",
+                  "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center",
+                  "attrs": {"for":"sec-kt_modal_two_factor_authentication_option_2"},
+                  "children": [
+                    {"tag":"icon","icon":"message-text-2","class":"u-fs-4x u-me-4"},
+                    {
+                      "tag": "span",
+                      "class": "u-d-block u-fw-semibold u-text-start",
+                      "children": [
+                        {"tag":"span","class":"u-text-gray-900 u-fw-bold u-d-block u-fs-3","children":["SMS"]},
+                        {"tag":"span","class":"u-text-muted u-fw-semibold u-fs-6","children":["We will send a code via SMS if you need to use your backup login method."]}
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {"tag":"button","class":"sc-action sc-button-primary u-w-100","children":["Continue"]}
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-none",
+          "children": [
+            {"tag":"h3","class":"u-text-gray-900 u-fw-bold u-mb-7","children":[" Authenticator Apps "]},
+            {
+              "tag": "div",
+              "class": "u-text-gray-500 u-fw-semibold u-fs-6 u-mb-10",
+              "children": [
+                " Using an authenticator app like ",
+                {"tag":"a","attrs":{"href":"https://support.google.com/accounts/answer/1066447?hl=en"},"children":["Google Authenticator"]},
+                ", ",
+                {"tag":"a","attrs":{"href":"https://www.microsoft.com/en-us/account/authenticator"},"children":["Microsoft Authenticator"]},
+                ", ",
+                {"tag":"a","attrs":{"href":"https://authy.com/download/"},"children":["Authy"]},
+                ", or ",
+                {"tag":"a","attrs":{"href":"https://support.1password.com/one-time-passwords/"},"children":["1Password"]},
+                ", scan the QR code. It will generate a 6 digit code for you to enter below. ",
+                {
+                  "tag": "div",
+                  "class": "u-pt-5 u-text-center",
+                  "children": [{"tag":"img","class":"u-mw-150px","image":"media/sections/misc-qr.webp","attrs":{"alt":"","loading":"lazy"}}]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-10 u-p-6",
+              "children": [
+                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-flex-grow-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-fw-semibold",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-fs-6 u-text-gray-700",
+                          "children": [
+                            "If you having trouble using the QR code, select manual entry on your app, and enter your username and the code: ",
+                            {"tag":"div","class":"u-fw-bold u-text-gray-900 u-pt-2","children":["KBSS3QDAAFUMCBY63YCKI5WSSVACUMPN"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "form",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-mb-10",
+                  "children": [{"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"code","placeholder":"Enter authentication code","type":"text","aria-label":"Code"}}]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-center",
+                  "children": [
+                    {"tag":"button","class":"sc-action sc-button-light u-me-3","attrs":{"type":"reset"},"children":[" Cancel "]},
+                    {"tag":"button","class":"sc-action sc-button-primary","attrs":{"type":"submit"},"children":[{"tag":"span","children":[" Submit "]}]}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-none",
+          "children": [
+            {"tag":"h3","class":"u-text-gray-900 u-fw-bold u-fs-3 u-mb-5","children":[" SMS: Verify Your Mobile Number "]},
+            {
+              "tag": "div",
+              "class": "u-text-muted u-fw-semibold u-mb-10",
+              "children": [" Enter your mobile phone number with country code and we will send you a verification code upon request. "]
+            },
+            {
+              "tag": "form",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-mb-10",
+                  "children": [
+                    {
+                      "tag": "input",
+                      "class": "sc-field sc-solid-field",
+                      "attrs": {"name":"mobile","placeholder":"Mobile number with country code...","type":"text","aria-label":"Mobile"}
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-center",
+                  "children": [
+                    {"tag":"button","class":"sc-action sc-button-light u-me-3","attrs":{"type":"reset"},"children":[" Cancel "]},
+                    {"tag":"button","class":"sc-action sc-button-primary","attrs":{"type":"submit"},"children":[{"tag":"span","children":[" Submit "]}]}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

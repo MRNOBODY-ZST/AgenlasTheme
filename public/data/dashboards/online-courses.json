@@ -1,0 +1,425 @@
+{
+  "title": "Online Courses",
+  "layout": [
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "online-courses-0"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "row": [
+                {
+                  "span": {
+                    "xl": 6
+                  },
+                  "children": [
+                    {
+                      "card": "online-courses-1"
+                    }
+                  ]
+                },
+                {
+                  "span": {
+                    "xl": 6
+                  },
+                  "children": [
+                    {
+                      "card": "online-courses-2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "card": "online-courses-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "online-courses-4"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "online-courses-5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "span": {
+            "xl": 4
+          },
+          "children": [
+            {
+              "card": "online-courses-6"
+            }
+          ]
+        },
+        {
+          "span": {
+            "xl": 8
+          },
+          "children": [
+            {
+              "card": "online-courses-7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cards": {
+    "online-courses-0": {
+      "key": "online-courses-0",
+      "type": "tasks",
+      "title": "My Tasks",
+      "subtitle": "You have 4 tasks to comlete",
+      "text": [
+        "My Tasks",
+        "You have",
+        "4 tasks",
+        "to comlete",
+        "37",
+        "Courses",
+        "6",
+        "Certificates",
+        "4,7",
+        "Avg. Score",
+        "822",
+        "Hours Learned"
+      ],
+      "images": [
+        "dashboards/svg/shapes/top-green.png"
+      ]
+    },
+    "online-courses-1": {
+      "key": "online-courses-1",
+      "type": "course",
+      "title": "Today’s Course",
+      "subtitle": "4 lessons, 3 hours 45 minutes",
+      "tabs": [
+        {
+          "label": "Slide 1",
+          "text": [
+            "Ruby on Rails",
+            "3 Topics",
+            "1 Speakers",
+            "50 Min",
+            "72 students",
+            "Skip This",
+            "Continue"
+          ]
+        },
+        {
+          "label": "Slide 2",
+          "text": [
+            "Ruby on Rails",
+            "3 Topics",
+            "1 Speakers",
+            "50 Min",
+            "72 students",
+            "Skip This",
+            "Continue"
+          ]
+        },
+        {
+          "label": "Slide 3",
+          "text": [
+            "Ruby on Rails",
+            "3 Topics",
+            "1 Speakers",
+            "50 Min",
+            "72 students",
+            "Skip This",
+            "Continue"
+          ]
+        }
+      ]
+    },
+    "online-courses-2": {
+      "key": "online-courses-2",
+      "type": "event",
+      "title": "Today’s Events",
+      "subtitle": "24 events on all activities",
+      "tabs": [
+        {
+          "label": "Slide 1",
+          "text": [
+            "Ruby on Rails",
+            "5 Topics",
+            "1 Speakers",
+            "60 Min",
+            "137 students",
+            "Details",
+            "Join Event"
+          ]
+        },
+        {
+          "label": "Slide 2",
+          "text": [
+            "Ruby on Rails",
+            "12 Topics",
+            "1 Speakers",
+            "50 Min",
+            "72 students",
+            "Details",
+            "Join Event"
+          ]
+        },
+        {
+          "label": "Slide 3",
+          "text": [
+            "Ruby on Rails",
+            "3 Topics",
+            "1 Speakers",
+            "50 Min",
+            "72 students",
+            "Details",
+            "Join Event"
+          ]
+        }
+      ]
+    },
+    "online-courses-3": {
+      "key": "online-courses-3",
+      "type": "bonus",
+      "title": "You have got 2300 bonus points.",
+      "text": [
+        "You have got",
+        "2300 bonus",
+        "points.",
+        "Feel free to use them in your lessons",
+        "Get Reward",
+        "How to"
+      ],
+      "images": [
+        "dashboards/illustrations/sigma-1/17-dark.png"
+      ],
+      "actions": [
+        {
+          "label": "Get Reward"
+        },
+        {
+          "label": "How to",
+          "path": "apps/support-center/overview"
+        }
+      ]
+    },
+    "online-courses-4": {
+      "key": "online-courses-4",
+      "type": "recommended",
+      "title": "Recommended for you",
+      "subtitle": "8k social visitors",
+      "rows": [
+        {
+          "text": [
+            "M",
+            "UI/UX Design",
+            "40+ Courses"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "Q",
+            "QA Analysis",
+            "18 Courses"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "W",
+            "Web Development",
+            "120+ Courses"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "M",
+            "Marketing",
+            "50+ Courses."
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "P",
+            "Philosophy",
+            "24+ Courses"
+          ],
+          "images": []
+        },
+        {
+          "text": [
+            "M",
+            "Mathematics",
+            "24+ Courses"
+          ],
+          "images": []
+        }
+      ]
+    },
+    "online-courses-5": {
+      "key": "online-courses-5",
+      "type": "schedule",
+      "title": "Team Schedule",
+      "subtitle": "49 Acual Tasks",
+      "text": [
+        "Team Schedule",
+        "49 Acual Tasks",
+        "Day",
+        "Week",
+        "Month"
+      ],
+      "tabs": [
+        {
+          "label": "Day"
+        },
+        {
+          "label": "Week"
+        },
+        {
+          "label": "Month"
+        }
+      ]
+    },
+    "online-courses-6": {
+      "key": "online-courses-6",
+      "type": "networks",
+      "title": "Active Lessons",
+      "subtitle": "Avg. 72% completed lessons",
+      "rows": [
+        {
+          "text": [
+            "Laravel",
+            "PHP Framework",
+            "65%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/laravel-2.svg"
+          ]
+        },
+        {
+          "text": [
+            "Vue 3",
+            "JS Framework",
+            "87%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/vue-9.svg"
+          ]
+        },
+        {
+          "text": [
+            "Bootstrap 5",
+            "CSS Framework",
+            "44%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/bootstrap5.svg"
+          ]
+        },
+        {
+          "text": [
+            "Angular 16",
+            "JS Framework",
+            "70%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/angular-icon.svg"
+          ]
+        },
+        {
+          "text": [
+            "Spring",
+            "Java Framework",
+            "56%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/spring-3.svg"
+          ]
+        },
+        {
+          "text": [
+            "TypeScript",
+            "Better Tooling",
+            "82%"
+          ],
+          "images": [
+            "dashboards/svg/brand-logos/typescript-1.svg"
+          ]
+        }
+      ]
+    },
+    "online-courses-7": {
+      "key": "online-courses-7",
+      "type": "learn",
+      "title": "Learn Activity",
+      "subtitle": "Hours per course",
+      "text": [
+        "Learn Activity",
+        "Hours per course",
+        "Loading date range..."
+      ],
+      "chart": {
+        "mode": "bars",
+        "labels": [
+          "QA Analysis",
+          "Marketing",
+          "Web Dev",
+          "Maths",
+          "Front-end Dev",
+          "Physics",
+          "Phylosophy"
+        ],
+        "series": [
+          [
+            54,
+            42,
+            75,
+            110,
+            23,
+            87,
+            50
+          ]
+        ],
+        "names": [
+          "Spent time"
+        ],
+        "unit": "H"
+      }
+    }
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "title": "Careers Apply",
+  "content": [
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-column u-flex-xl-row",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet u-bg-body u-me-xl-9 u-mb-9 u-mb-xl-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet-body",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-mb-11",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-9",
+                      "children": [
+                        {"tag":"h3","class":"u-fs-2qx u-fw-bold u-text-gray-900","children":["Join Our Team"]},
+                        {"tag":"span","class":"u-fs-5 u-fw-semibold u-text-gray-500","children":["Save thousands to millions of bucks by using tool great skills"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-overlay u-mb-11",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-325px",
+                          "background": "media/sections/stock-1600x800-img-4.webp"
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-overlay-actions sc-card-radius u-bg-dark",
+                          "children": [
+                            {"tag":"a","class":"sc-action sc-button-primary","attrs":{"href":"?page=pages/about"},"children":["About Us"]},
+                            {"tag":"a","class":"sc-action sc-button-light-primary u-ms-3","attrs":{"href":"?page=pages/careers/apply"},"children":["Join Us"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "form",
+                  "class": "u-mb-15",
+                  "attrs": {"id":"sec-kt_careers_form"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-7",
+                      "children": [
+                        {"tag":"h4","class":"u-fs-1 u-text-gray-800 u-mb-6","children":[" Apply Now "]},
+                        {
+                          "tag": "p",
+                          "class": "u-fw-semibold u-fs-4 u-text-gray-600 u-mb-2",
+                          "children": [
+                            " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute. "
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-grid u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["First Name"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"first_name","placeholder":"","type":"text","aria-label":"First Name"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["Last Name"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"last_name","placeholder":"","type":"text","aria-label":"Last Name"}}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-grid u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["Email"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"email","placeholder":"","type":"email","aria-label":"Email"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {"tag":"label","class":"u-fs-5 u-fw-semibold u-mb-2","children":["Mobile No"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"mobileno","placeholder":"","type":"text","aria-label":"Mobile No"}}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-grid u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["Age"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"age","placeholder":"","type":"text","aria-label":"Age"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["City"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"city","placeholder":"","type":"text","aria-label":"City"}}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-column u-mb-5",
+                      "children": [
+                        {
+                          "tag": "label",
+                          "class": "u-d-flex u-align-items-center u-fs-5 u-fw-semibold u-mb-2",
+                          "children": [
+                            {"tag":"span","class":"sc-required","children":["Position"]},
+                            {
+                              "tag": "span",
+                              "class": "u-ms-2",
+                              "attrs": {"title":"Your payment statements may very based on selected position"},
+                              "children": [{"tag":"icon","icon":"information","class":"u-fs-7"}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "select",
+                          "class": "sc-select sc-solid-field",
+                          "attrs": {"name":"position","aria-label":"Select a position..."},
+                          "children": [
+                            {"tag":"option","attrs":{"value":"Web Developer"},"children":["Web Developer"]},
+                            {"tag":"option","attrs":{"value":"Web Designer"},"children":["Web Designer"]},
+                            {"tag":"option","attrs":{"value":"Art Director"},"children":["Art Director"]},
+                            {"tag":"option","attrs":{"value":"Finance Manager"},"children":["Finance Manager"]},
+                            {"tag":"option","attrs":{"value":"Project Manager"},"children":["Project Manager"]},
+                            {"tag":"option","attrs":{"value":"System Administrator"},"children":["System Administrator"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-grid u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["Expected Salary"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"salary","placeholder":"","type":"text","aria-label":"Expected Salary"}}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":["Srart Date"]},
+                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"start_date","placeholder":"","type":"text","aria-label":"Srart Date"}}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-column u-mb-5",
+                      "children": [
+                        {"tag":"label","class":"u-fs-5 u-fw-semibold u-mb-2","children":["Website (If Any)"]},
+                        {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"website","placeholder":"","aria-label":"Website (If Any)"}}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-column u-mb-5",
+                      "children": [
+                        {"tag":"label","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Experience (Optional)"]},
+                        {"tag":"textarea","class":"sc-field sc-solid-field","attrs":{"name":"experience","placeholder":"","rows":"2"}}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-column u-mb-8",
+                      "children": [
+                        {"tag":"label","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Application"]},
+                        {"tag":"textarea","class":"sc-field sc-solid-field","attrs":{"name":"application","placeholder":"","rows":"4"}}
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule u-mb-8"},
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-button-primary",
+                      "attrs": {"id":"sec-kt_careers_submit_button","type":"submit"},
+                      "children": [{"tag":"span","children":[" Apply Now"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-mb-10 u-mb-lg-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-m-0",
+                      "children": [
+                        {"tag":"h4","class":"u-fs-1 u-text-gray-800 u-mb-6","children":[" Job Details "]},
+                        {
+                          "tag": "p",
+                          "class": "u-fw-semibold u-fs-4 u-text-gray-600 u-mb-2",
+                          "children": [
+                            " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                          "action": {"kind":"collapse","target":"kt_job_3_1"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                              "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                            },
+                            {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" Requirements "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-disclosure sc-shown u-fs-6 u-ms-1",
+                          "attrs": {"id":"sec-kt_job_3_1"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with JavaScript "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Good time-management skills "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with React "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with HTML / CSS "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with REST API "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Git knowledge is a plus "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                          "action": {"kind":"collapse","target":"kt_job_3_2"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                              "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                            },
+                            {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" What is your job role? "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-disclosure u-fs-6 u-ms-1",
+                          "attrs": {"id":"sec-kt_job_3_2"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with JavaScript "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Good time-management skills "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with React "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with HTML / CSS "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with REST API "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Git knowledge is a plus "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                          "action": {"kind":"collapse","target":"kt_job_3_3"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                              "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                            },
+                            {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" Job Candidate Benefits "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-disclosure u-fs-6 u-ms-1",
+                          "attrs": {"id":"sec-kt_job_3_3"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with JavaScript "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Good time-management skills "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with React "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with HTML / CSS "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with REST API "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Git knowledge is a plus "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule"}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                          "action": {"kind":"collapse","target":"kt_job_3_4"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
+                              "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                            },
+                            {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" Application Terms "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-disclosure u-fs-6 u-ms-1",
+                          "attrs": {"id":"sec-kt_job_3_4"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with JavaScript "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Good time-management skills "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with React "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with HTML / CSS "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10 u-mb-n1",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Experience with REST API "]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mb-4",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-ps-10",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":[" Git knowledge is a plus "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-flex-column u-flex-lg-row-auto u-w-100 u-w-xl-350px",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body u-mb-9",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-7",
+                      "children": [
+                        {"tag":"h2","class":"u-fs-1 u-text-gray-800 u-mb-6","children":["About Us "]},
+                        {
+                          "tag": "p",
+                          "class": "u-fw-semibold u-fs-6 u-text-gray-600",
+                          "children": [
+                            " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-700 u-mb-0","children":[" Requirements "]},
+                            {
+                              "tag": "div",
+                              "class": "u-my-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with JavaScript"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Good time-management skills"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with React"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with HTML / CSS"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-700 u-mb-0","children":[" Our Achievements "]},
+                            {
+                              "tag": "div",
+                              "class": "u-my-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with JavaScript"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Good time-management skills"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with React"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"a","class":"u-link-primary u-fs-6 u-fw-semibold","attrs":{"href":"?page=pages/about"},"children":["Explore More"]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body u-mb-9",
+              "children": [
+                {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-text-gray-800 u-fs-2","children":[" Recent from Blog "]}]},
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-79.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["About Bootstrap Admin"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-19.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["A yellow sofa"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-72.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Our Camra Mega Set"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-50.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Time to cook and eat?"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"a","class":"u-text-primary u-pt-8 u-fs-6 u-fw-semibold u-d-block","attrs":{"href":"?page=pages/blog/home"},"children":[" Explore More "]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body",
+              "children": [
+                {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-fs-2","children":["Stay Connected"]}]},
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-facebook-4.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Facebook"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Github"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-twitter.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Twitter"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-dribbble-icon-1.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Dribbble"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-instagram-2016.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Instagram"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

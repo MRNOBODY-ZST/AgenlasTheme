@@ -1,0 +1,603 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-mx-5 u-mx-xl-18 u-pt-0 u-pb-15",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-text-center u-mb-13",
+          "children": [
+            {"tag":"h1","class":"u-mb-3","children":["Browse Users"]},
+            {
+              "tag": "div",
+              "class": "u-text-muted u-fw-semibold u-fs-5",
+              "children": [" If you need more info, please check out our ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Users Directory"]},". "]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-mb-15",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-mh-375px u-me-n7 u-pe-7",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Emma Smith ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Art Director "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["smith@kpmg.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$23,000"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" M "]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Melody Macy ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Marketing Analytic "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["melody@altbox.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$50,500"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Max Smith ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Software Enginer "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["max@kt.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$75,900"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-5.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Sean Bean ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Web Developer "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["sean@dellito.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$10,500"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-25.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Brian Cox ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" UI/UX Designer "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["brian@exchange.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$20,000"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-warning u-text-warning u-fw-semibold","children":[" C "]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Mikaela Collins ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Head Of Marketing "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["mik@pex.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$9,300"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-9.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Francis Mitcham ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Software Arcitect "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["f.mit@kpmg.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$15,000"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" O "]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Olivia Wild ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" System Admin "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["olivia@corpmail.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$23,000"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-primary u-text-primary u-fw-semibold","children":[" N "]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Neil Owen ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Account Manager "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["owen.neil@gmail.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$45,800"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-23.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Dan Wilson ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Web Desinger "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["dam@consilting.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$90,500"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" E "]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Emma Bold ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Corporate Finance "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["emma@intenso.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$5,000"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5 u-border-bottom u-border-gray-300",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"img","image":"media/avatars/300-12.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Ana Crown ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Customer Relationship "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["ana.cf@limtel.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$70,000"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-py-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-info u-text-info u-fw-semibold","children":[" A "]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-ms-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-flex u-align-items-center u-fs-5 u-fw-bold u-text-gray-900 sc-hover-link",
+                              "attrs": {"href":"#"},
+                              "children": [" Robert Doe ",{"tag":"span","class":"sc-tag sc-badge-light u-fs-8 u-fw-semibold u-ms-2","children":[" Marketing Executive "]}]
+                            },
+                            {"tag":"div","class":"u-fw-semibold u-text-muted","children":["robert@benko.com"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-text-end",
+                          "children": [{"tag":"div","class":"u-fs-5 u-fw-bold u-text-gray-900","children":["$45,500"]},{"tag":"div","class":"u-fs-7 u-text-muted","children":["Sales"]}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-flex u-justify-content-between",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-fw-semibold",
+              "children": [
+                {"tag":"label","class":"u-fs-6","children":["Adding Users by Team Members"]},
+                {"tag":"div","class":"u-fs-7 u-text-muted","children":["If you need more info, please check budget planning"]}
+              ]
+            },
+            {
+              "tag": "label",
+              "class": "sc-check sc-switch sc-inline-check",
+              "children": [
+                {"tag":"input","class":"sc-check-input","attrs":{"value":"","type":"checkbox","checked":true}},
+                {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Allowed "]}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

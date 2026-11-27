@@ -1,0 +1,892 @@
+{
+  "title": "Layout Builder",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet u-mb-10",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-d-flex u-align-items-center u-p-5 u-p-lg-8",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-h-50px u-w-50px u-h-lg-80px u-w-lg-80px u-flex-shrink-0 u-flex-center u-position-relative u-align-self-start u-align-self-lg-center u-mt-3 u-mt-lg-0",
+              "children": [{"tag":"icon","icon":"wrench","class":"u-fs-2x u-fs-lg-3x u-text-primary u-position-absolute"}]
+            },
+            {
+              "tag": "div",
+              "class": "u-ms-6",
+              "children": [
+                {
+                  "tag": "p",
+                  "class": "sc-no-list u-text-gray-600 u-fw-semibold u-fs-6 u-p-0 u-m-0",
+                  "children": [
+                    " The layout builder is to assist your set and configure your preferred project layout specifications and preview it in real time and export the HTML template with its includable partials of this demo. The downloaded version does not include the assets folder since the layout builder's main purpose is to help to generate the final HTML code without hassle. "
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-sheet",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-head u-overflow-auto",
+          "children": [
+            {
+              "tag": "ul",
+              "class": "sc-nav-list sc-line-tabs u-fw-semibold u-fs-6 u-flex-nowrap",
+              "attrs": {"id":"sec-kt_layout_builder_tabs"},
+              "children": [
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "sc-nav-link sc-active",
+                      "action": {"kind":"tab","target":"kt_layout_builder_main"},
+                      "attrs": {"href":"#kt_layout_builder_main"},
+                      "children": [" Main "]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "sc-nav-link",
+                      "action": {"kind":"tab","target":"kt_layout_builder_advanced"},
+                      "attrs": {"href":"#kt_layout_builder_advanced"},
+                      "children": [" Advanced "]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "sc-nav-link",
+                      "action": {"kind":"tab","target":"kt_layout_builder_layouts"},
+                      "attrs": {"href":"#kt_layout_builder_layouts"},
+                      "children": [" Layouts "]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "form",
+          "attrs": {"id":"sec-kt_layout_builder_form"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet-body",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-tab-set u-pt-3",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-tab-panel sc-active",
+                      "attrs": {"id":"sec-kt_layout_builder_main"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-6",
+                              "children": [
+                                {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["Theme Feel"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold u-text-muted u-fs-7 u-lh-1",
+                                  "children": [" Unique Warm & Cool modes. ",{"tag":"a","attrs":{"href":"?page=help/documentation"},"children":["See docs"]}]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mw-lg-600px",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-6",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-active",
+                                      "children": [
+                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-warm.webp","attrs":{"alt":"","loading":"lazy"}}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-check sc-inline-check",
+                                          "children": [
+                                            {
+                                              "tag": "input",
+                                              "class": "sc-check-input u-w-20px u-h-20px",
+                                              "attrs": {
+                                                "name": "layout-builder[layout][app][general][theme-preset]",
+                                                "value": "default",
+                                                "type": "radio",
+                                                "checked": true,
+                                                "aria-label": "Layout Builder[Layout][App][General][Theme Preset]"
+                                              }
+                                            },
+                                            {"tag":"div","class":"sc-check-label u-text-gray-700","children":[" Warm "]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-6",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "children": [
+                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-cool.webp","attrs":{"alt":"","loading":"lazy"}}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-check sc-inline-check",
+                                          "children": [
+                                            {
+                                              "tag": "input",
+                                              "class": "sc-check-input u-w-20px u-h-20px",
+                                              "attrs": {
+                                                "name": "layout-builder[layout][app][general][theme-preset]",
+                                                "value": "cool",
+                                                "type": "radio",
+                                                "aria-label": "Layout Builder[Layout][App][General][Theme Preset]"
+                                              }
+                                            },
+                                            {"tag":"div","class":"sc-check-label u-text-gray-700","children":[" Cool "]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule u-my-5"},
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-6",
+                              "children": [
+                                {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["Theme Mode"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold u-text-muted u-fs-7 u-d-block u-lh-1",
+                                  "children": [
+                                    " Enjoy Dark & Light modes. ",
+                                    {"tag":"a","class":"u-fw-semibold","attrs":{"href":"https://preview.keenthemes.com/html/good/docs/getting-started/dark-mode"},"children":["See docs"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-mw-lg-600px",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-6",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-border-gray-200",
+                                          "children": [{"tag":"img","class":"u-mw-100 u-mh-250px","image":"media/sections/preview-light.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-check sc-inline-check",
+                                          "children": [
+                                            {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_layout_builder_theme_mode_light","name":"theme_mode","value":"light","type":"radio"}},
+                                            {"tag":"div","class":"sc-check-label u-text-gray-700","children":[" Light "]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-6",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-border-gray-200",
+                                          "children": [{"tag":"img","class":"u-mw-100 u-mh-250px","image":"media/sections/preview-dark.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-check sc-inline-check",
+                                          "children": [
+                                            {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_layout_builder_theme_mode_dark","name":"theme_mode","value":"dark","type":"radio"}},
+                                            {"tag":"div","class":"sc-check-label u-text-gray-700","children":[" Dark "]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule u-my-6"},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["RTL Mode"]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-fs-7 u-fw-semibold u-text-muted",
+                                  "children": [
+                                    " Change Language Direction. ",
+                                    {"tag":"a","class":"u-fw-semibold","attrs":{"href":"https://preview.keenthemes.com/html/good/docs/getting-started/rtl"},"children":["See docs"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-end",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check sc-switch",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "attrs": {"name":"layout-builder[layout][app][general][rtl]","value":"false","type":"hidden","aria-label":"Layout Builder[Layout][App][General][Rtl]"}
+                                    },
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input u-w-45px u-h-30px",
+                                      "attrs": {"name":"layout-builder[layout][app][general][rtl]","value":"true","type":"checkbox","aria-label":"Layout Builder[Layout][App][General][Rtl]"}
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule u-my-6"},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["Width Mode"]},
+                                {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["Page width options"]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-gap-7",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input",
+                                      "attrs": {"id":"sec-kt_layout_builder_page_width_default","name":"layout-builder[layout][app][general][page-width]","value":"default","type":"radio","checked":true}
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label u-text-gray-700 u-fw-bold u-text-nowrap",
+                                      "attrs": {"for":"sec-kt_layout_builder_page_width_default"},
+                                      "children": [" Default "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input",
+                                      "attrs": {"id":"sec-kt_layout_builder_page_width_fluid","name":"layout-builder[layout][app][general][page-width]","value":"fluid","type":"radio"}
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label u-text-gray-700 u-fw-bold u-text-nowrap",
+                                      "attrs": {"for":"sec-kt_layout_builder_page_width_fluid"},
+                                      "children": [" Fluid "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input",
+                                      "attrs": {"id":"sec-kt_layout_builder_page_width_fixed","name":"layout-builder[layout][app][general][page-width]","value":"fixed","type":"radio"}
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label u-text-gray-700 u-fw-bold u-text-nowrap",
+                                      "attrs": {"for":"sec-kt_layout_builder_page_width_fixed"},
+                                      "children": [" Fixed "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule u-my-6"},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["KeenIcons Style"]},
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {"tag":"span","class":"u-fs-7 u-fw-semibold u-text-muted","children":["Select global UI icons style."]},
+                                    {"tag":"a","class":"u-fw-semibold","attrs":{"href":"https://preview.keenthemes.com/html/good/docs/icons/keenicons"},"children":["Learn more"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack u-gap-3 u-mw-lg-600px",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "class": "u-w-100 sc-active",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4",
+                                      "children": [
+                                        {"tag":"icon","icon":"picture","class":"u-fs-1 u-text-gray-500"},
+                                        {"tag":"span","class":"u-fs-7 u-fw-semibold u-ms-2 u-text-gray-500","children":["Duotone"]}
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "style": "height:0 !important;width:0 !importnat",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {
+                                            "name": "layout-builder[layout][app][general][icons]",
+                                            "value": "duotone",
+                                            "type": "radio",
+                                            "checked": true,
+                                            "aria-label": "Layout Builder[Layout][App][General][Icons]"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "label",
+                                  "class": "u-w-100",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4",
+                                      "children": [
+                                        {"tag":"icon","icon":"picture","class":"u-fs-1 u-text-gray-500"},
+                                        {"tag":"span","class":"u-fs-7 u-fw-semibold u-ms-2 u-text-gray-500","children":["Outline"]}
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "style": "height:0 !important;width:0 !importnat",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {"name":"layout-builder[layout][app][general][icons]","value":"outline","type":"radio","aria-label":"Layout Builder[Layout][App][General][Icons]"}
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "label",
+                                  "class": "u-w-100",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4",
+                                      "children": [
+                                        {"tag":"icon","icon":"picture","class":"u-fs-1 u-text-gray-500"},
+                                        {"tag":"span","class":"u-fs-7 u-fw-semibold u-ms-2 u-text-gray-500","children":["Solid"]}
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "style": "height:0 !important;width:0 !importnat",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {"name":"layout-builder[layout][app][general][icons]","value":"solid","type":"radio","aria-label":"Layout Builder[Layout][App][General][Icons]"}
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule u-my-6"},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["Page Loader"]},
+                                {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["Display page loading indicator"]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-end u-gap-7",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input",
+                                      "attrs": {"id":"sec-kt_builder_page_loader_type_none","name":"layout-builder[layout][app][page-loader][type]","value":"none","type":"radio","checked":true}
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label u-text-gray-700 u-fw-bold u-text-nowrap",
+                                      "attrs": {"for":"sec-kt_builder_page_loader_type_none"},
+                                      "children": [" None "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input",
+                                      "attrs": {"id":"sec-kt_builder_page_loader_type_default","name":"layout-builder[layout][app][page-loader][type]","value":"default","type":"radio"}
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label u-text-gray-700 u-fw-bold u-text-nowrap",
+                                      "attrs": {"for":"sec-kt_builder_page_loader_type_default"},
+                                      "children": [" Default "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input",
+                                      "attrs": {"id":"sec-kt_builder_page_loader_type_spinner-message","name":"layout-builder[layout][app][page-loader][type]","value":"spinner-message","type":"radio"}
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label u-text-gray-700 u-fw-bold u-text-nowrap",
+                                      "attrs": {"for":"sec-kt_builder_page_loader_type_spinner-message"},
+                                      "children": [" Message "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input",
+                                      "attrs": {"id":"sec-kt_builder_page_loader_type_spinner-logo","name":"layout-builder[layout][app][page-loader][type]","value":"spinner-logo","type":"radio"}
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check-label u-text-gray-700 u-fw-bold u-text-nowrap",
+                                      "attrs": {"for":"sec-kt_builder_page_loader_type_spinner-logo"},
+                                      "children": [" Logo "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-tab-panel",
+                      "attrs": {"id":"sec-kt_layout_builder_advanced"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["Fixed Header"]},
+                                {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["Enable fixed header desktop and mobile modes"]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-end",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check sc-switch u-me-10",
+                                  "children": [
+                                    {"tag":"input","attrs":{"name":"layout-builder[layout][app][header][default][fixed][desktop]","value":"false","type":"hidden","aria-label":"Desktop Mode"}},
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input u-w-45px u-h-30px",
+                                      "attrs": {"id":"sec-kt_builder_header_fixed_desktop","name":"layout-builder[layout][app][header][default][fixed][desktop]","value":"true","type":"checkbox"}
+                                    },
+                                    {"tag":"label","class":"sc-check-label u-text-gray-700 u-fw-bold","attrs":{"for":"sec-kt_builder_header_fixed_desktop"},"children":["Desktop Mode"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check sc-switch",
+                                  "children": [
+                                    {"tag":"input","attrs":{"name":"layout-builder[layout][app][header][default][fixed][mobile]","value":"false","type":"hidden","aria-label":"Mobile Mode"}},
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input u-w-45px u-h-30px",
+                                      "attrs": {"id":"sec-kt_builder_header_fixed_mobile","name":"layout-builder[layout][app][header][default][fixed][mobile]","value":"true","type":"checkbox"}
+                                    },
+                                    {"tag":"label","class":"sc-check-label u-text-gray-700 u-fw-bold","attrs":{"for":"sec-kt_builder_header_fixed_mobile"},"children":["Mobile Mode"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {"tag":"div","class":"sc-rule sc-dashed-rule u-my-6"},
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-column",
+                              "children": [
+                                {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["Sticky Toolbar"]},
+                                {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["Enable sticky toolbar mode for better CRUD expereince"]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-end",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check sc-switch",
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "class": "sc-check-input u-w-45px u-h-30px",
+                                      "attrs": {"id":"sec-kt_builder_toolbar_sticky","name":"layout-builder[layout][app][toolbar][sticky][enabled]","value":"true","type":"checkbox"}
+                                    },
+                                    {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-kt_builder_toolbar_sticky"}}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-tab-panel",
+                      "attrs": {"id":"sec-kt_layout_builder_layouts"},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-6",
+                          "children": [
+                            {"tag":"h4","class":"u-fw-bold u-text-gray-900","children":["Layouts"]},
+                            {"tag":"span","class":"u-fw-semibold u-text-muted u-fs-7 u-lh-1","children":[" 6 main layout options. "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-grid u-gy-5",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-col-lg-3",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "class": "sc-active",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-border-gray-200",
+                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-light-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {
+                                            "name": "layout-builder[layout][app][general][layout]",
+                                            "value": "light-sidebar",
+                                            "type": "radio",
+                                            "checked": true,
+                                            "aria-label": "Layout Builder[Layout][App][General][Layout]"
+                                          }
+                                        },
+                                        {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Light Sidebar "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-col-lg-3",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-border-gray-200",
+                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-dark-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {"name":"layout-builder[layout][app][general][layout]","value":"dark-sidebar","type":"radio","aria-label":"Layout Builder[Layout][App][General][Layout]"}
+                                        },
+                                        {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Dark Sidebar "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-col-lg-3",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-border-gray-200",
+                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-light-header.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {"name":"layout-builder[layout][app][general][layout]","value":"light-header","type":"radio","aria-label":"Layout Builder[Layout][App][General][Layout]"}
+                                        },
+                                        {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Light Header "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-col-lg-3",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-border-gray-200",
+                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-dark-header.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {"name":"layout-builder[layout][app][general][layout]","value":"dark-header","type":"radio","aria-label":"Layout Builder[Layout][App][General][Layout]"}
+                                        },
+                                        {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Dark Header "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-col-lg-3",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-border-gray-200",
+                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-mini-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {"name":"layout-builder[layout][app][general][layout]","value":"mini-sidebar","type":"radio","aria-label":"Layout Builder[Layout][App][General][Layout]"}
+                                        },
+                                        {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Mini Sidebar "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-col-lg-3",
+                              "children": [
+                                {
+                                  "tag": "label",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-border-gray-200",
+                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-overlay.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input",
+                                          "attrs": {"name":"layout-builder[layout][app][general][layout]","value":"overlay","type":"radio","aria-label":"Layout Builder[Layout][App][General][Layout]"}
+                                        },
+                                        {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Overlay "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet-foot u-d-flex u-py-8",
+              "children": [
+                {"tag":"input","attrs":{"id":"sec-kt_layout_builder_tab","name":"layout-builder[tab]","value":"","type":"hidden"}},
+                {"tag":"input","attrs":{"id":"sec-kt_layout_builder_action","name":"layout-builder[action]","type":"hidden"}},
+                {
+                  "tag": "button",
+                  "class": "sc-action sc-button-primary u-me-2",
+                  "attrs": {"id":"sec-kt_layout_builder_preview","type":"button"},
+                  "children": [{"tag":"span","children":[" Preview "]}]
+                },
+                {
+                  "tag": "button",
+                  "class": "sc-action sc-button-light u-me-2",
+                  "attrs": {"id":"sec-kt_layout_builder_export","type":"button"},
+                  "children": [{"tag":"span","children":[" Export "]}]
+                },
+                {"tag":"button","class":"sc-action","attrs":{"id":"sec-kt_layout_builder_reset","type":"button"},"children":[{"tag":"span","children":[" Reset "]}]}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_layout_builder_recaptcha_modal":"kt-layout-builder-recaptcha-modal"}
+}

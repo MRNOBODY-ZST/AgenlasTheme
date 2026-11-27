@@ -1,0 +1,1084 @@
+{
+  "title": "Projects",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet u-mb-6",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-pt-9 u-pb-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-wrap u-flex-sm-nowrap u-mb-6",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-me-7 u-mb-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px"}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-flex-grow-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-justify-content-between u-align-items-start u-flex-wrap u-mb-2",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-mb-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-2 u-fw-bold u-me-1","attrs":{"href":"#"},"children":["Brad Muller"]},
+                                {"tag":"a","attrs":{"href":"#"},"children":[{"tag":"icon","icon":"verify","class":"u-fs-1 u-text-primary"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap u-fw-semibold u-fs-6 u-mb-4 u-pe-2",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"address-book","class":"u-fs-4 u-me-1"}," Author "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"geolocation","class":"u-fs-4 u-me-1"}," Westwood, NJ "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"sms","class":"u-fs-4 u-me-1"}," sales@kthemes.io "]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-my-4",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-button-light u-me-3",
+                              "attrs": {"id":"sec-kt_user_follow_button","href":"#"},
+                              "children": [{"tag":"icon","icon":"check","class":"u-fs-2 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-button-primary",
+                              "action": {"kind":"modal","target":"kt_modal_offer_a_deal"},
+                              "attrs": {"href":"#"},
+                              "children": ["Offer a Deal"]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-justify-content-between",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-flex-grow-1 u-pe-8",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["$6,840"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Total Earnings"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-2 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["179"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["New Referals"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [{"tag":"div","class":"u-fs-1 u-fw-bold","children":["39"]},{"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["New Deals"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-w-200px u-w-sm-300px u-flex-column u-mt-3",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-between u-w-100 u-mt-auto u-mb-2",
+                              "children": [{"tag":"span","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Profile Status"]},{"tag":"span","class":"u-fw-bold u-fs-6","children":["68%"]}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-h-5px u-mx-3 u-w-100 u-bg-light u-rounded u-mb-3",
+                              "children": [{"tag":"div","class":"u-bg-primary u-rounded u-h-5px","style":"width:68%"}]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {"tag":"div","class":"sc-rule"},
+            {
+              "tag": "ul",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "children": [
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-wrap u-flex-stack u-mb-6",
+      "children": [
+        {
+          "tag": "h3",
+          "class": "u-fw-bold u-my-2",
+          "children": [" My Projects ",{"tag":"span","class":"u-fs-6 u-text-gray-500 u-fw-semibold u-ms-1","children":["Active"]}]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-flex u-flex-wrap u-my-2",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-me-4",
+              "children": [
+                {
+                  "tag": "select",
+                  "class": "sc-select sc-solid-field u-w-125px",
+                  "attrs": {"name":"status"},
+                  "children": [
+                    {"tag":"option","attrs":{"value":"Active","selected":true},"children":["Active"]},
+                    {"tag":"option","attrs":{"value":"Approved"},"children":["In Progress"]},
+                    {"tag":"option","attrs":{"value":"Declined"},"children":["To Do"]},
+                    {"tag":"option","attrs":{"value":"In Progress"},"children":["Completed"]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "sc-action sc-button-primary sc-small-action",
+              "action": {"kind":"modal","target":"kt_modal_create_project"},
+              "attrs": {"href":"#"},
+              "children": ["New Project"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-grid u-g-6 u-g-xl-9",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-plurk.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [{"tag":"span","class":"sc-tag sc-badge-light-primary u-fw-bold u-me-auto u-px-4 u-py-3","children":["In Progress"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" Fitnes App "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["May 05, 2026"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$284,900.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 50% completed"},
+                      "children": [{"tag":"div","class":"u-bg-primary u-rounded u-h-4px","style":"width:50%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Emma Smith"},
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Rudy Stone"},
+                          "children": [{"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Susan Redwood"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold","children":["S"]}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-disqus.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-sheet-tools","children":[{"tag":"span","class":"sc-tag sc-badge-light u-fw-bold u-me-auto u-px-4 u-py-3","children":["Pending"]}]}
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" Leaf CRM "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["May 10, 2021 "]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$36,400.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 30% completed"},
+                      "children": [{"tag":"div","class":"u-bg-info u-rounded u-h-4px","style":"width:30%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Alan Warden"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold","children":["A"]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Brian Cox"},
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-5.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-figma-1.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [{"tag":"span","class":"sc-tag sc-badge-light-success u-fw-bold u-me-auto u-px-4 u-py-3","children":["Completed"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" Atica Banking "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["Mar 14, 2021 "]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$605,100.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 100% completed"},
+                      "children": [{"tag":"div","class":"u-bg-success u-rounded u-h-4px","style":"width:100%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Mad Macy"},
+                          "children": [{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Cris Willson"},
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-9.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Mike Garcie"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-info u-fw-bold","children":["M"]}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-sentry-3.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-sheet-tools","children":[{"tag":"span","class":"sc-tag sc-badge-light u-fw-bold u-me-auto u-px-4 u-py-3","children":["Pending"]}]}
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" Finance Dispatch "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["Mar 10, 2026"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$284,900.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 60% completed"},
+                      "children": [{"tag":"div","class":"u-bg-info u-rounded u-h-4px","style":"width:60%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Nich Warden"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold","children":["N"]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Rob Otto"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-success u-fw-bold","children":["R"]}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-xing-icon.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [{"tag":"span","class":"sc-tag sc-badge-light-primary u-fw-bold u-me-auto u-px-4 u-py-3","children":["In Progress"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" 9 Degree "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["Sep 22, 2026"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$284,900.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 40% completed"},
+                      "children": [{"tag":"div","class":"u-bg-primary u-rounded u-h-4px","style":"width:40%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Francis Mitcham"},
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-20.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Michelle Swanston"},
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-7.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Susan Redwood"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold","children":["S"]}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-tvit.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [{"tag":"span","class":"sc-tag sc-badge-light-primary u-fw-bold u-me-auto u-px-4 u-py-3","children":["In Progress"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" GoPro App "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["Feb 21, 2026"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$284,900.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 70% completed"},
+                      "children": [{"tag":"div","class":"u-bg-primary u-rounded u-h-4px","style":"width:70%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Melody Macy"},
+                          "children": [{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Robin Watterman"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-success u-fw-bold","children":["R"]}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-aven.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [{"tag":"span","class":"sc-tag sc-badge-light-primary u-fw-bold u-me-auto u-px-4 u-py-3","children":["In Progress"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" Buldozer CRM "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["Dec 20, 2026"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$284,900.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 70% completed"},
+                      "children": [{"tag":"div","class":"u-bg-primary u-rounded u-h-4px","style":"width:70%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Melody Macy"},
+                          "children": [{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"John Mixin"},
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-14.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Emma Smith"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold","children":["S"]}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-treva.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [{"tag":"span","class":"sc-tag sc-badge-light-danger u-fw-bold u-me-auto u-px-4 u-py-3","children":["Overdue"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" Aviasales App "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["Jul 25, 2026"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$284,900.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 10% completed"},
+                      "children": [{"tag":"div","class":"u-bg-danger u-rounded u-h-4px","style":"width:10%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Alan Warden"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold","children":["A"]}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Brian Cox"},
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-5.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-col-md-6 u-col-xl-4",
+          "children": [
+            {
+              "tag": "a",
+              "class": "sc-sheet sc-hover-border",
+              "attrs": {"href":"?page=apps/projects/project"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-9",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-title u-m-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-50px u-w-50px u-bg-light",
+                          "children": [{"tag":"img","class":"u-p-3","image":"media/sections/svg-brand-logos-kanba.svg","attrs":{"alt":"image","loading":"lazy"}}]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [{"tag":"span","class":"sc-tag sc-badge-light-success u-fw-bold u-me-auto u-px-4 u-py-3","children":["Completed"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-p-9",
+                  "children": [
+                    {"tag":"div","class":"u-fs-3 u-fw-bold u-text-gray-900","children":[" Oppo CRM "]},
+                    {"tag":"p","class":"u-text-gray-500 u-fw-semibold u-fs-5 u-mt-1 u-mb-7","children":[" CRM App application to HR efficiency "]},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-7 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["Apr 15, 2026"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Due Date"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-mb-3",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-text-gray-800 u-fw-bold","children":["$284,900.00"]},
+                            {"tag":"div","class":"u-fw-semibold u-text-gray-500","children":["Budget"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-h-4px u-w-100 u-bg-light u-mb-5",
+                      "attrs": {"title":"This project 100% completed"},
+                      "children": [{"tag":"div","class":"u-bg-success u-rounded u-h-4px","style":"width:100%"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar-group",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Nick Macy"},
+                          "children": [{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Sean Paul"},
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-9.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-35px sc-round-avatar",
+                          "attrs": {"title":"Mike Collin"},
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-info u-fw-bold","children":["M"]}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-stack u-flex-wrap u-pt-10",
+      "children": [
+        {"tag":"div","class":"u-fs-6 u-fw-semibold u-text-gray-700","children":[" Showing 1 to 10 of 50 entries "]},
+        {
+          "tag": "ul",
+          "class": "sc-pagination",
+          "children": [
+            {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":[{"tag":"i"}]}]},
+            {"tag":"li","class":"sc-page-item sc-active","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["1"]}]},
+            {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["2"]}]},
+            {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["3"]}]},
+            {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["4"]}]},
+            {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["5"]}]},
+            {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":["6"]}]},
+            {"tag":"li","class":"sc-page-item","children":[{"tag":"a","class":"sc-page-link","attrs":{"href":"#"},"children":[{"tag":"i"}]}]}
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_modal_create_project":"create-project-032e9753","kt_modal_offer_a_deal":"offer-a-deal"}
+}

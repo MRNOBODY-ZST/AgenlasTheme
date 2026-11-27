@@ -1,0 +1,741 @@
+{
+  "title": "The Blog",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-p-lg-10",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-mb-15",
+              "children": [
+                {"tag":"h3","class":"u-text-gray-900 u-mb-7","children":["Latest Articles, News & Updates"]},
+                {"tag":"div","class":"sc-rule sc-dashed-rule u-mb-9"},
+                {
+                  "tag": "div",
+                  "class": "sc-grid u-mb-10 u-mb-lg-18",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-col-xl-6",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-h-100 u-d-flex u-flex-column u-justify-content-between u-pe-xl-6 u-mb-xl-0 u-mb-10",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-overlay u-mt-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-325px",
+                                  "background": "media/sections/stock-600x400-img-80.webp"
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "sc-overlay-actions sc-card-radius u-bg-dark",
+                                  "children": [
+                                    {"tag":"a","class":"sc-action sc-button-primary","attrs":{"href":"?page=pages/about"},"children":["About Us"]},
+                                    {"tag":"a","class":"sc-action sc-button-light-primary u-ms-3","attrs":{"href":"?page=pages/careers/apply"},"children":["Join Us"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-xl-6",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-ps-xl-6",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-7",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-justify-content-between",
+                                  "children": [
+                                    {"tag":"span","class":"u-text-gray-500 u-fw-bold","children":["Apr 27, 2022"]},
+                                    {"tag":"span","class":"sc-tag sc-badge-light-info u-text-uppercase u-fw-bold u-my-2","children":["Blog"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-fw-bold u-text-gray-900 u-mb-3 u-fs-3qx sc-hover-link",
+                                  "attrs": {"href":"#"},
+                                  "children": [" Bootstrap Admin - ",{"tag":"br"}," How To Get Started ",{"tag":"br"}," Tutorial. "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold u-fs-5 u-mt-3 u-text-gray-600",
+                                  "children": [
+                                    " We’ve been focused on making the from v4 to v5 a but we’ve ",
+                                    {"tag":"br"},
+                                    " also not been afraid to step away been focused on from v4 to ",
+                                    {"tag":"br"},
+                                    " v5 speaker approachable making focused "
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-pe-2",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-40px u-me-3",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-20.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-fs-5 u-fw-bold",
+                                      "children": [
+                                        {"tag":"a","class":"u-text-gray-700 sc-hover-link","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Jane Miller"]},
+                                        {"tag":"span","class":"u-text-gray-500","children":["Creative Dept"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-grid u-g-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-me-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block sc-overlay",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"media/sections/stock-600x400-img-78.webp"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                                  "background": "media/sections/stock-600x400-img-78.webp"
+                                },
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"?page=pages/user-profile/overview"},
+                                  "children": [" Bootstrap Admin - How To Started the Dashboard Tutorial "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold u-fs-5 u-text-gray-600 u-my-3",
+                                  "children": [" We’ve been focused on making a the from also not been afraid to and step away "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-justify-content-between u-align-items-center",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold","children":[{"tag":"span","class":"u-text-gray-500","children":["Apr 27, 2022"]}]},
+                                    {"tag":"span","class":"sc-tag sc-badge-light-primary u-fw-bold u-my-2","children":["TUTORIALS"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mx-md-3",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block sc-overlay",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"media/sections/stock-600x400-img-76.webp"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                                  "background": "media/sections/stock-600x400-img-76.webp"
+                                },
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"?page=pages/user-profile/overview"},
+                                  "children": [" React Admin - How To Started the Dashboard Tutorial "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold u-fs-5 u-text-gray-600 u-my-3",
+                                  "children": [" We’ve been focused on making a the from also not been afraid to and step "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-justify-content-between u-align-items-center",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold","children":[{"tag":"span","class":"u-text-gray-500","children":["Feb 02, 2022"]}]},
+                                    {"tag":"span","class":"sc-tag sc-badge-light-info u-fw-bold u-my-2","children":["BLOG"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-ms-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block sc-overlay",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"media/sections/stock-600x400-img-77.webp"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                                  "background": "media/sections/stock-600x400-img-77.webp"
+                                },
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"?page=pages/user-profile/overview"},
+                                  "children": [" Angular Admin - How To Started the Dashboard Tutorial "]
+                                },
+                                {"tag":"div","class":"u-fw-semibold u-fs-5 u-text-gray-600 u-my-3","children":[" We’ve been focused on making a the from great amnd amazing "]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-justify-content-between u-align-items-center",
+                                  "children": [
+                                    {"tag":"div","class":"u-fs-6 u-fw-bold","children":[{"tag":"span","class":"u-text-gray-500","children":["Dec 27, 2021"]}]},
+                                    {"tag":"span","class":"sc-tag sc-badge-light-warning u-fw-bold u-my-2","children":["NEWS"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-mb-17",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-mb-5",
+                  "children": [
+                    {"tag":"h3","class":"u-text-gray-900","children":["Video Tutorials"]},
+                    {"tag":"a","class":"u-fs-6 u-fw-semibold u-link-primary","attrs":{"href":"#"},"children":[" View All Videos "]}
+                  ]
+                },
+                {"tag":"div","class":"sc-rule sc-dashed-rule u-mb-9"},
+                {
+                  "tag": "div",
+                  "class": "sc-grid u-g-5 u-g-lg-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-me-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block u-bgi-no-repeat u-bgi-size-cover u-bgi-position-center sc-card-radius u-position-relative u-min-h-175px u-mb-5",
+                              "background": "media/sections/stock-600x400-img-73.webp",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"https://www.youtube.com/embed/btornGtLwIo"},
+                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"#"},
+                                  "children": [" Admin Panel - How To Started the Dashboard Tutorial "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold u-fs-5 u-text-gray-600 u-my-4",
+                                  "children": [" We’ve been focused on making a the from also not been afraid to and step away been focused create eye "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fs-6 u-fw-bold",
+                                  "children": [
+                                    {"tag":"a","class":"u-text-gray-700 sc-hover-link","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Jane Miller"]},
+                                    {"tag":"span","class":"u-text-gray-500","children":["on Mar 21 2021"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mx-md-3",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block u-bgi-no-repeat u-bgi-size-cover u-bgi-position-center sc-card-radius u-position-relative u-min-h-175px u-mb-5",
+                              "background": "media/sections/stock-600x400-img-74.webp",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"https://www.youtube.com/embed/btornGtLwIo"},
+                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"#"},
+                                  "children": [" Admin Panel - How To Started the Dashboard Tutorial "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold u-fs-5 u-text-gray-600 u-my-4",
+                                  "children": [" We’ve been focused on making the from v4 to v5 but we have also not been afraid to step away been focused "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fs-6 u-fw-bold",
+                                  "children": [
+                                    {"tag":"a","class":"u-text-gray-700 sc-hover-link","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Cris Morgan"]},
+                                    {"tag":"span","class":"u-text-gray-500","children":["on Apr 14 2021"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-ms-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block u-bgi-no-repeat u-bgi-size-cover u-bgi-position-center sc-card-radius u-position-relative u-min-h-175px u-mb-5",
+                              "background": "media/sections/stock-600x400-img-47.webp",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"https://www.youtube.com/embed/btornGtLwIo"},
+                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"#"},
+                                  "children": [" Admin Panel - How To Started the Dashboard Tutorial "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fw-semibold u-fs-5 u-text-gray-600 u-my-4",
+                                  "children": [" We’ve been focused on making the from v4 to v5 but we’ve also not been afraid to step away been focused "]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-fs-6 u-fw-bold",
+                                  "children": [
+                                    {"tag":"a","class":"u-text-gray-700 sc-hover-link","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Carles Nilson"]},
+                                    {"tag":"span","class":"u-text-gray-500","children":["on May 14 2021"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-mb-17",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-mb-5",
+                  "children": [
+                    {"tag":"h3","class":"u-text-gray-900","children":["Hottest Bundles"]},
+                    {"tag":"a","class":"u-fs-6 u-fw-semibold u-link-primary","attrs":{"href":"#"},"children":[" View All Offers "]}
+                  ]
+                },
+                {"tag":"div","class":"sc-rule sc-dashed-rule u-mb-9"},
+                {
+                  "tag": "div",
+                  "class": "sc-grid u-g-5 u-g-lg-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-me-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block sc-overlay",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"media/sections/stock-600x400-img-23.webp"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                                  "background": "media/sections/stock-600x400-img-23.webp"
+                                },
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"#"},
+                                  "children": [" 25 Products Mega Bundle with 50% off discount amazing "]
+                                },
+                                {"tag":"div","class":"u-fw-semibold u-fs-5 u-text-gray-600 u-pt-3","children":[" We’ve been focused on making a the from also not been eye "]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-flex-wrap u-pt-4 u-gap-2",
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "class": "u-rounded u-border u-border-dashed u-fs-2 u-fw-bold u-text-gray-900 u-py-1 u-px-2",
+                                      "children": [{"tag":"span","class":"u-fs-6 u-fw-semibold u-text-gray-500","children":["$"]}," 28 "]
+                                    },
+                                    {"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Purchase"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mx-md-3",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block sc-overlay",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"media/sections/stock-600x600-img-14.webp"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                                  "background": "media/sections/stock-600x600-img-14.webp"
+                                },
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"#"},
+                                  "children": [" 25 Products Mega Bundle with 50% off discount amazing "]
+                                },
+                                {"tag":"div","class":"u-fw-semibold u-fs-5 u-text-gray-600 u-pt-3","children":[" We’ve been focused on making a the from also not been eye "]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-flex-wrap u-pt-4 u-gap-2",
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "class": "u-rounded u-border u-border-dashed u-fs-2 u-fw-bold u-text-gray-900 u-py-1 u-px-2",
+                                      "children": [{"tag":"span","class":"u-fs-6 u-fw-semibold u-text-gray-500","children":["$"]}," 27 "]
+                                    },
+                                    {"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Purchase"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-col-md-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-ms-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "u-d-block sc-overlay",
+                              "action": {"kind":"photo"},
+                              "attrs": {"href":"media/sections/stock-600x400-img-71.webp"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                                  "background": "media/sections/stock-600x400-img-71.webp"
+                                },
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "attrs": {"href":"#"},
+                                  "children": [" 25 Products Mega Bundle with 50% off discount amazing "]
+                                },
+                                {"tag":"div","class":"u-fw-semibold u-fs-5 u-text-gray-600 u-pt-3","children":[" We’ve been focused on making a the from also not been eye "]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-flex-stack u-flex-wrap u-pt-4 u-gap-2",
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "class": "u-rounded u-border u-border-dashed u-fs-2 u-fw-bold u-text-gray-900 u-py-1 u-px-2",
+                                      "children": [{"tag":"span","class":"u-fs-6 u-fw-semibold u-text-gray-500","children":["$"]}," 25 "]
+                                    },
+                                    {"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Purchase"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-m-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack",
+                      "children": [
+                        {"tag":"h3","class":"u-text-gray-900","children":["Latest Instagram Posts"]},
+                        {"tag":"a","class":"u-fs-6 u-fw-semibold u-link-primary","attrs":{"href":"#"},"children":[" View Instagram "]}
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule sc-dashed-rule u-border-gray-300 u-mb-9 u-mt-5"}
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-grid u-g-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-column",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-d-block sc-overlay",
+                          "action": {"kind":"photo"},
+                          "attrs": {"href":"media/sections/stock-600x400-img-72.webp"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                              "background": "media/sections/stock-600x400-img-72.webp"
+                            },
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-column",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-d-block sc-overlay",
+                          "action": {"kind":"photo"},
+                          "attrs": {"href":"media/sections/stock-600x400-img-8.webp"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                              "background": "media/sections/stock-600x400-img-8.webp"
+                            },
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-column",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-d-block sc-overlay",
+                          "action": {"kind":"photo"},
+                          "attrs": {"href":"media/sections/stock-600x400-img-50.webp"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                              "background": "media/sections/stock-600x400-img-50.webp"
+                            },
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-column",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-d-block sc-overlay",
+                          "action": {"kind":"photo"},
+                          "attrs": {"href":"media/sections/stock-600x600-img-13.webp"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                              "background": "media/sections/stock-600x600-img-13.webp"
+                            },
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-column",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-d-block sc-overlay",
+                          "action": {"kind":"photo"},
+                          "attrs": {"href":"media/sections/stock-600x400-img-52.webp"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
+                              "background": "media/sections/stock-600x400-img-52.webp"
+                            },
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

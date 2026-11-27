@@ -1,0 +1,42 @@
+{
+  "title": "Create App",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-text-center u-pt-15 u-pb-15",
+              "children": [
+                {"tag":"h2","class":"u-fs-2x u-fw-bold u-mb-0","children":["Create App Modal Example"]},
+                {
+                  "tag": "p",
+                  "class": "u-text-gray-500 u-fs-4 u-fw-semibold u-py-7",
+                  "children": [" Click on the below buttons to launch ",{"tag":"br"},"create app modal example. "]
+                },
+                {
+                  "tag": "a",
+                  "class": "sc-action sc-button-primary u-fs-6 u-px-8 u-py-4",
+                  "action": {"kind":"modal","target":"kt_modal_create_app"},
+                  "attrs": {"href":"#"},
+                  "children": [" Create App "]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-text-center u-pb-15 u-px-5",
+              "children": [{"tag":"img","class":"u-mw-100 u-h-200px u-h-sm-325px","image":"media/sections/illustrations-sketchy-1-15.webp","attrs":{"alt":"","loading":"lazy"}}]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_modal_create_app":"create-app"}
+}

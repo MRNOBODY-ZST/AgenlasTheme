@@ -1,0 +1,15 @@
+{
+  "title": "Seems there is nothing here",
+  "content": [
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-column u-flex-center u-flex-column-fluid u-p-10",
+      "children": [
+        {"tag":"img","class":"u-mw-100 u-mb-10 u-h-lg-450px","image":"media/sections/illustrations-sketchy-1-18.webp","attrs":{"alt":"","loading":"lazy"}},
+        {"tag":"h1","class":"u-fw-semibold u-mb-10","style":"color:#A3A3C7","children":["Seems there is nothing here"]},
+        {"tag":"a","class":"sc-action sc-button-primary","attrs":{"href":"?page=landing"},"children":["Return Home"]}
+      ]
+    }
+  ],
+  "standalone": true
+}

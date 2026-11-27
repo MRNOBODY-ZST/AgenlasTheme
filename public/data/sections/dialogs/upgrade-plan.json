@@ -1,0 +1,542 @@
+{
+  "tag": "div",
+  "class": "u-rounded",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head u-justify-content-end u-border-0 u-pb-0",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-pt-0 u-pb-15 u-px-5 u-px-xl-20",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-mb-13 u-text-center",
+          "children": [
+            {"tag":"h1","class":"u-mb-3","children":["Upgrade a Plan"]},
+            {
+              "tag": "div",
+              "class": "u-text-muted u-fw-semibold u-fs-5",
+              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Pricing Guidelines"]},". "]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-flex u-flex-column",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-mx-auto",
+              "children": [
+                {"tag":"button","class":"sc-action u-px-6 u-py-3 u-me-2 sc-active","action":{"kind":"price","value":"month"},"children":[" Monthly "]},
+                {"tag":"button","class":"sc-action u-px-6 u-py-3","action":{"kind":"price","value":"annual"},"children":[" Annual "]}
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-grid u-mt-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-col-lg-6 u-mb-10 u-mb-lg-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-nav-list u-flex-column",
+                      "children": [
+                        {
+                          "tag": "label",
+                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 sc-active u-mb-6",
+                          "action": {"kind":"tab","target":"kt_upgrade_plan_startup"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-me-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6",
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"plan","value":"startup","type":"radio","checked":true,"aria-label":"Plan"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-grow-1",
+                                  "children": [
+                                    {"tag":"div","class":"u-d-flex u-align-items-center u-fs-2 u-fw-bold u-flex-wrap","children":[" Startup "]},
+                                    {"tag":"div","class":"u-fw-semibold u-opacity-75","children":[" Best for startups "]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-ms-5",
+                              "children": [
+                                {"tag":"span","class":"u-mb-2","children":["$"]},
+                                {"tag":"span","class":"u-fs-3x u-fw-bold","attrs":{"data-month":"39","data-year":"399"},"children":[" 39 "]},
+                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"]}]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "label",
+                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6",
+                          "action": {"kind":"tab","target":"kt_upgrade_plan_advanced"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-me-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6",
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"plan","value":"advanced","type":"radio","aria-label":"Plan"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-grow-1",
+                                  "children": [
+                                    {"tag":"div","class":"u-d-flex u-align-items-center u-fs-2 u-fw-bold u-flex-wrap","children":[" Advanced "]},
+                                    {"tag":"div","class":"u-fw-semibold u-opacity-75","children":[" Best for 100+ team size "]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-ms-5",
+                              "children": [
+                                {"tag":"span","class":"u-mb-2","children":["$"]},
+                                {"tag":"span","class":"u-fs-3x u-fw-bold","attrs":{"data-month":"339","data-year":"3399"},"children":[" 339 "]},
+                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"]}]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "label",
+                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6",
+                          "action": {"kind":"tab","target":"kt_upgrade_plan_enterprise"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-me-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6",
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"plan","value":"enterprise","type":"radio","aria-label":"Plan"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-grow-1",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center u-fs-2 u-fw-bold u-flex-wrap",
+                                      "children": [" Enterprise ",{"tag":"span","class":"sc-tag sc-badge-light-success u-ms-2 u-py-2 u-px-3 u-fs-7","children":["Popular"]}]
+                                    },
+                                    {"tag":"div","class":"u-fw-semibold u-opacity-75","children":[" Best value for 1000+ team "]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-ms-5",
+                              "children": [
+                                {"tag":"span","class":"u-mb-2","children":["$"]},
+                                {"tag":"span","class":"u-fs-3x u-fw-bold","attrs":{"data-month":"999","data-year":"9999"},"children":[" 999 "]},
+                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"]}]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "label",
+                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6",
+                          "action": {"kind":"tab","target":"kt_upgrade_plan_custom"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-me-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6",
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"plan","value":"custom","type":"radio","aria-label":"Plan"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-grow-1",
+                                  "children": [
+                                    {"tag":"div","class":"u-d-flex u-align-items-center u-fs-2 u-fw-bold u-flex-wrap","children":[" Custom "]},
+                                    {"tag":"div","class":"u-fw-semibold u-opacity-75","children":[" Requet a custom license "]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-ms-5",
+                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-success","attrs":{"href":"#"},"children":["Contact Us"]}]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-col-lg-6",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-tab-set u-rounded u-h-100 u-bg-light u-p-10",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-tab-panel sc-shown sc-active",
+                          "attrs": {"id":"sec-kt_upgrade_plan_startup"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-pb-5",
+                              "children": [
+                                {"tag":"h2","class":"u-fw-bold u-text-gray-900","children":["What’s in Startup Plan?"]},
+                                {"tag":"div","class":"u-text-muted u-fw-semibold","children":[" Optimal for 10+ team size and new startup "]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-pt-1",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Up to 10 Active Users "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Up to 30 Project Integrations "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Analytics Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-muted u-flex-grow-1","children":[" Finance Module "]},
+                                    {"tag":"icon","icon":"cross-circle","class":"u-fs-1"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-muted u-flex-grow-1","children":[" Accounting Module "]},
+                                    {"tag":"icon","icon":"cross-circle","class":"u-fs-1"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-muted u-flex-grow-1","children":[" Network Platform "]},
+                                    {"tag":"icon","icon":"cross-circle","class":"u-fs-1"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-muted u-flex-grow-1","children":[" Unlimited Cloud Space "]},
+                                    {"tag":"icon","icon":"cross-circle","class":"u-fs-1"}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-tab-panel",
+                          "attrs": {"id":"sec-kt_upgrade_plan_advanced"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-pb-5",
+                              "children": [
+                                {"tag":"h2","class":"u-fw-bold u-text-gray-900","children":["What’s in Startup Plan?"]},
+                                {"tag":"div","class":"u-text-muted u-fw-semibold","children":[" Optimal for 100+ team size and grown company "]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-pt-1",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Up to 10 Active Users "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Up to 30 Project Integrations "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Analytics Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Finance Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Accounting Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-muted u-flex-grow-1","children":[" Network Platform "]},
+                                    {"tag":"icon","icon":"cross-circle","class":"u-fs-1"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-muted u-flex-grow-1","children":[" Unlimited Cloud Space "]},
+                                    {"tag":"icon","icon":"cross-circle","class":"u-fs-1"}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-tab-panel",
+                          "attrs": {"id":"sec-kt_upgrade_plan_enterprise"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-pb-5",
+                              "children": [
+                                {"tag":"h2","class":"u-fw-bold u-text-gray-900","children":["What’s in Startup Plan?"]},
+                                {"tag":"div","class":"u-text-muted u-fw-semibold","children":[" Optimal for 1000+ team and enterpise "]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-pt-1",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Up to 10 Active Users "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Up to 30 Project Integrations "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Analytics Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Finance Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Accounting Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Network Platform "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Unlimited Cloud Space "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-tab-panel",
+                          "attrs": {"id":"sec-kt_upgrade_plan_custom"},
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-pb-5",
+                              "children": [
+                                {"tag":"h2","class":"u-fw-bold u-text-gray-900","children":["What’s in Startup Plan?"]},
+                                {"tag":"div","class":"u-text-muted u-fw-semibold","children":[" Optimal for corporations "]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-pt-1",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Unlimited Users "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Unlimited Project Integrations "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Analytics Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Finance Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Accounting Module "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-7",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Network Platform "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [
+                                    {"tag":"span","class":"u-fw-semibold u-fs-5 u-text-gray-700 u-flex-grow-1","children":[" Unlimited Cloud Space "]},
+                                    {"tag":"icon","icon":"check-circle","class":"u-fs-1 u-text-success"}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-flex u-flex-center u-flex-row-fluid u-pt-12",
+          "children": [
+            {"tag":"button","class":"sc-action sc-button-light u-me-3","action":{"kind":"close"},"attrs":{"type":"reset"},"children":[" Cancel "]},
+            {
+              "tag": "button",
+              "class": "sc-action sc-button-primary",
+              "attrs": {"id":"sec-kt_modal_upgrade_plan_btn","type":"submit"},
+              "children": [{"tag":"span","children":[" Upgrade Plan"]}]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

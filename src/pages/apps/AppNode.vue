@@ -1,0 +1,343 @@
+<script setup lang="ts">
+import { computed, inject, ref } from 'vue'
+import {
+  ArrowUpRight,
+  Check,
+  ChevronDown,
+  ChevronRight,
+  Circle,
+  Clock,
+  Download,
+  Ellipsis,
+  File,
+  FileText,
+  Folder,
+  Heart,
+  Mail,
+  MessageSquare,
+  Pencil,
+  Plus,
+  Search,
+  Send,
+  Settings,
+  Star,
+  Trash2,
+  Upload,
+  UserRound,
+  Users,
+  X,
+} from '@lucide/vue'
+import { rowName } from './catalog'
+import ProjectGraphic from './ProjectGraphic.vue'
+import AppTable from './AppTable.vue'
+import { viewContext, type TableRow } from './context'
+import { hasLook, plain, type Block, type Content } from './model'
+const props = defineProps<{ node: Content; scope: string; row?: TableRow }>()
+const ctx = inject(viewContext)!
+const item = computed(() => (typeof props.node === 'string' ? null : props.node))
+const base = import.meta.env.BASE_URL
+const fieldKey = computed(() => item.value?.name || item.value?.ident || props.scope)
+const parentScope = computed(() => props.scope.substring(0, props.scope.lastIndexOf('.')))
+const model = computed({
+  get() {
+    const n = item.value
+    return (
+      ctx.fields[fieldKey.value] ??
+      (n?.field === 'checkbox'
+        ? !!n.checked
+        : n?.field === 'radio'
+          ? n.checked
+            ? n.value || props.scope
+            : ''
+          : (n?.value ?? ''))
+    )
+  },
+  set(value: string | boolean) {
+    const n = item.value
+    if (!n) return
+    ctx.fields[fieldKey.value] = value
+    if (
+      n.field === 'select' &&
+      !props.scope.includes('dialog') &&
+      !n.name &&
+      (n.text === 'Status' ||
+        n.text?.startsWith('Select status') ||
+        (hasLook(n, 'control') && n.options?.some((o) => o.text === 'All')))
+    ) {
+      const opt = n.options?.find((o) => o.value === value)
+      ctx.filters[fieldKey.value] = !opt || /^(all|show all|status|select)/i.test(opt.text) ? '' : opt.text
+    }
+    if ((n.text || '').toLowerCase().includes('search') && n.field !== 'select')
+      ctx.query.value = String(value)
+  },
+})
+const textModel = computed({
+  get: () => String(model.value),
+  set: (v: string) => {
+    model.value = v
+  },
+})
+const tags: Record<string, string> = {
+  paragraph: 'p',
+  inline: 'span',
+  cell: 'span',
+  strong: 'strong',
+  small: 'small',
+  list: 'ul',
+  item: 'li',
+  label: 'label',
+  group: 'div',
+  break: 'br',
+  rule: 'hr',
+  form: 'form',
+  pane: 'section',
+  collapse: 'section',
+}
+const tag = computed(() =>
+  item.value?.kind === 'heading' ? 'h' + item.value.level : tags[item.value?.kind || ''] || 'div'
+)
+const icon = computed(() => {
+  const n = item.value?.text || ''
+  if (n.includes('search') || n.includes('magnifier')) return Search
+  if (n.includes('plus') || n === 'add') return Plus
+  if (n.includes('download')) return Download
+  if (n.includes('down')) return ChevronDown
+  if (n.includes('right')) return ChevronRight
+  if (n.includes('cross') || n === 'close') return X
+  if (n.includes('check') || n.includes('tick')) return Check
+  if (n.includes('pencil') || n.includes('note')) return Pencil
+  if (n.includes('trash')) return Trash2
+  if (n.includes('folder')) return Folder
+  if (n.includes('file')) return FileText
+  if (n.includes('message')) return MessageSquare
+  if (n.includes('sms')) return Mail
+  if (n.includes('send')) return Send
+  if (n.includes('user') || n.includes('profile')) return UserRound
+  if (n.includes('people')) return Users
+  if (n.includes('gear') || n.includes('setting')) return Settings
+  if (n.includes('time') || n.includes('calendar')) return Clock
+  if (n.includes('heart') || n.includes('like')) return Heart
+  if (n.includes('star')) return Star
+  if (n.includes('upload')) return Upload
+  if (n.includes('document')) return File
+  if (n.includes('dots') || n.includes('menu') || n.includes('element')) return Ellipsis
+  if (n.includes('arrow')) return ArrowUpRight
+  return Circle
+})
+const style = computed(() => {
+  const n = item.value
+  return n?.background
+    ? { backgroundImage: 'url("' + base + n.background + '")' }
+    : n?.percent !== undefined
+      ? { width: n.percent + '%' }
+      : undefined
+})
+const shown = computed(() => {
+  const n = item.value
+  if (!n) return true
+  if (n.kind === 'pane') return ctx.activePanes[ctx.paneGroups[n.ident!] || ''] === n.ident
+  if (n.kind === 'collapse') return ctx.openSections[n.ident!] ?? n.initial
+  return true
+})
+const selectedTab = computed(() => {
+  const n = item.value
+  return n?.action === 'tab' || n?.action === 'pill'
+    ? ctx.activePanes[ctx.paneGroups[n.target!] || ''] === n.target
+    : false
+})
+const fileName = ref(''),
+  preview = ref('')
+function fileChanged(e: Event) {
+  const f = (e.target as HTMLInputElement).files?.[0]
+  if (!f) return
+  fileName.value = f.name
+  if (f.type.startsWith('image/')) {
+    const reader = new FileReader()
+    reader.onload = () => {
+      preview.value = String(reader.result)
+    }
+    reader.readAsDataURL(f)
+  }
+}
+function click(e: MouseEvent) {
+  const n = item.value
+  if (!n) return
+  if (n.action === 'menu') {
+    const r = (e.currentTarget as HTMLElement).getBoundingClientRect()
+    ctx.menuPosition.value = {
+      left: Math.min(Math.max(8, r.right - 170), innerWidth - 180),
+      top: Math.max(8, Math.min(innerHeight - 180, r.bottom + 4)),
+    }
+    ctx.menu.value = ctx.menu.value === parentScope.value ? '' : parentScope.value
+    return
+  }
+  ctx.menu.value = ''
+  if (n.action === 'save') {
+    const form = (e.currentTarget as HTMLElement).closest('form')
+    if (form && !form.reportValidity()) return
+    ctx.save(form)
+    return
+  }
+  ctx.submitAction(n, props.scope, props.row)
+}
+</script>
+<template>
+  <template v-if="typeof node === 'string'">{{ node }} </template>
+  <template v-else-if="item">
+    <strong v-if="item.ident === 'kt_ecommerce_edit_order_total_price' && ctx.fields.order_total != null">{{
+      ctx.fields.order_total
+    }}</strong>
+    <AppTable v-else-if="item.kind === 'table'" :node="item" :scope="scope" />
+    <img
+      v-else-if="item.kind === 'image'"
+      :class="item.look"
+      :src="base + item.src"
+      :alt="item.alt || ''"
+      loading="lazy"
+    />
+    <component
+      :is="icon"
+      v-else-if="item.kind === 'icon'"
+      :class="['view-icon', item.look]"
+      :aria-hidden="true"
+    />
+    <span v-else-if="item.kind === 'stars'" class="review-stars" :aria-label="item.rating + ' of 5 stars'"
+      ><Star v-for="i in 5" :key="i" :fill="i <= (item.rating || 0) ? 'currentColor' : 'none'"
+    /></span>
+    <template v-else-if="item.kind === 'field'">
+      <select
+        v-if="item.field === 'select'"
+        v-model="model"
+        :aria-label="item.text || item.name || 'Filter'"
+        :name="fieldKey"
+        :id="item.ident"
+        :class="['control', item.look]"
+        :required="item.required"
+      >
+        <option v-if="item.text && !item.options?.some((o) => o.value === '')" value="">
+          {{ item.text }}
+        </option>
+        <option v-for="(opt, i) in item.options" :key="i" :value="opt.value">{{ opt.text }}</option>
+      </select>
+      <textarea
+        v-else-if="item.field === 'textarea'"
+        v-model="textModel"
+        :id="item.ident"
+        :name="fieldKey"
+        :aria-label="item.text || fieldKey"
+        :placeholder="item.text"
+        :class="['control', item.look]"
+        :required="item.required"
+        rows="4"
+      />
+      <input
+        v-else-if="item.field === 'checkbox'"
+        v-model="model"
+        type="checkbox"
+        :aria-label="item.text || fieldKey"
+        :id="item.ident"
+        :name="fieldKey"
+      />
+      <input
+        v-else-if="item.field === 'radio'"
+        v-model="model"
+        :value="item.value || scope"
+        type="radio"
+        :aria-label="item.text || fieldKey"
+        :id="item.ident"
+        :name="fieldKey"
+      />
+      <label v-else-if="item.field === 'file'" class="file-choice"
+        ><Upload :size="16" />{{ fileName || 'Choose file' }}<input type="file" @change="fileChanged" /><img
+          v-if="preview"
+          :src="preview"
+          alt="Selected file"
+      /></label>
+      <input
+        v-else
+        v-model="model"
+        :type="item.field || 'text'"
+        :name="fieldKey"
+        :id="item.ident"
+        :placeholder="item.text"
+        :aria-label="item.text || fieldKey"
+        :class="['control', item.look]"
+        :required="item.required"
+      />
+    </template>
+    <template v-else-if="item.kind === 'popup'">
+      <Teleport v-if="ctx.menu.value === parentScope" to="body"
+        ><div
+          class="app-view standalone-menu"
+          :style="{ left: ctx.menuPosition.value.left + 'px', top: ctx.menuPosition.value.top + 'px' }"
+          role="group"
+          aria-label="Actions"
+        >
+          <AppNode
+            v-for="(child, i) in item.children"
+            :key="i"
+            :node="child"
+            :scope="scope + '.' + i"
+            :row="row"
+          /></div
+      ></Teleport>
+    </template>
+    <a
+      v-else-if="item.kind === 'link'"
+      :href="
+        '?page=' +
+        item.to?.replace(/\/$/, '') +
+        (row
+          ? '&item=' + encodeURIComponent(rowName(row.cells))
+          : ctx.contextItem && item.to?.includes('/edit-')
+            ? '&item=' + encodeURIComponent(ctx.contextItem)
+            : '')
+      "
+      :class="[item.look, { 'has-art': !!item.background }]"
+      :style="style"
+      ><AppNode
+        v-for="(child, i) in item.children"
+        :key="i"
+        :node="child"
+        :scope="scope + '.' + i"
+        :row="row"
+    /></a>
+    <component
+      :is="item.action === 'tooltip' ? 'span' : 'button'"
+      v-else-if="item.kind === 'action'"
+      :type="item.action === 'tooltip' ? undefined : 'button'"
+      :class="[item.look, { 'is-active': selectedTab, 'has-art': !!item.background }]"
+      :style="style"
+      :title="item.hint"
+      :aria-label="plain(item) || item.hint || 'Options'"
+      @click="click"
+    >
+      <AppNode
+        v-for="(child, i) in item.children"
+        :key="i"
+        :node="child"
+        :scope="scope + '.' + i"
+        :row="row"
+      />
+    </component>
+    <ProjectGraphic v-else-if="item.kind === 'chart'" :name="item.ident" />
+    <component
+      :is="tag"
+      v-else-if="shown"
+      :id="item.ident"
+      :class="[item.look, { 'has-art': !!item.background }]"
+      :style="style"
+      :for="item.forId"
+      :data-scope="scope"
+      @submit="item.kind === 'form' && ($event.preventDefault(), ctx.save($event.target))"
+    >
+      <AppNode
+        v-for="(child, i) in item.children"
+        :key="i"
+        :node="child"
+        :scope="scope + '.' + i"
+        :row="row"
+      />
+    </component>
+  </template>
+</template>

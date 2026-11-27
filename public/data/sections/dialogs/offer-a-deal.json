@@ -1,0 +1,487 @@
+{
+  "tag": "div",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head u-py-7 u-d-flex u-justify-content-between",
+      "children": [
+        {"tag":"h2","children":["Offer a Deal"]},
+        {
+          "tag": "div",
+          "class": "sc-action sc-small-action sc-icon-action",
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close"},
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-m-5",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-wizard sc-wizard-links u-d-flex u-flex-column",
+          "attrs": {"id":"sec-kt_modal_offer_a_deal_stepper"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-wizard-nav u-justify-content-center u-py-2",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-wizard-item u-me-5 u-me-md-15 sc-current",
+                  "attrs": {"data-step":"nav"},
+                  "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Deal Type "]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-wizard-item u-me-5 u-me-md-15",
+                  "attrs": {"data-step":"nav"},
+                  "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Deal Details "]}]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-wizard-item u-me-5 u-me-md-15",
+                  "attrs": {"data-step":"nav"},
+                  "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Finance Settings "]}]
+                },
+                {"tag":"div","class":"sc-wizard-item","attrs":{"data-step":"nav"},"children":[{"tag":"h3","class":"sc-wizard-title","children":[" Completed "]}]}
+              ]
+            },
+            {
+              "tag": "form",
+              "class": "u-mx-auto u-mw-500px u-w-100 u-pt-15 u-pb-10",
+              "attrs": {"id":"sec-kt_modal_offer_a_deal_form"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-current",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-13",
+                          "children": [
+                            {"tag":"h2","class":"u-mb-3","children":["Deal Type"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-5",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-15",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 u-mb-6 sc-active",
+                              "children": [
+                                {"tag":"input","attrs":{"name":"offer_type","value":"1","type":"radio","checked":true,"aria-label":"Offer Type"}},
+                                {
+                                  "tag": "span",
+                                  "class": "u-d-flex",
+                                  "children": [
+                                    {"tag":"icon","icon":"profile-circle","class":""},
+                                    {
+                                      "tag": "span",
+                                      "class": "u-ms-4",
+                                      "children": [
+                                        {"tag":"span","class":"u-fs-3 u-fw-bold u-text-gray-900 u-mb-2 u-d-block","children":["Personal Deal"]},
+                                        {"tag":"span","class":"u-fw-semibold u-fs-4 u-text-muted","children":[" If you need more info, please check it out "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "label",
+                              "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                              "children": [
+                                {"tag":"input","attrs":{"name":"offer_type","value":"2","type":"radio","aria-label":"Personal Deal If you need more info, please check it out"}},
+                                {
+                                  "tag": "span",
+                                  "class": "u-d-flex",
+                                  "children": [
+                                    {"tag":"icon","icon":"element-11","class":""},
+                                    {
+                                      "tag": "span",
+                                      "class": "u-ms-4",
+                                      "children": [
+                                        {"tag":"span","class":"u-fs-3 u-fw-bold u-text-gray-900 u-mb-2 u-d-block","children":["Corporate Deal"]},
+                                        {"tag":"span","class":"u-fw-semibold u-fs-4 u-text-muted","children":[" Create corporate account to manage users "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-justify-content-end",
+                          "children": [
+                            {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Offer Details "]}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-13",
+                          "children": [
+                            {"tag":"h2","class":"u-mb-3","children":["Deal Details"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-5",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-6 u-fw-semibold u-mb-2","children":["Customer"]},
+                            {
+                              "tag": "select",
+                              "class": "sc-select sc-solid-field",
+                              "attrs": {"name":"details_customer","aria-label":"Select an option"},
+                              "children": [
+                                {"tag":"option"},
+                                {"tag":"option","attrs":{"value":"1","selected":true},"children":["Keenthemes"]},
+                                {"tag":"option","attrs":{"value":"2"},"children":["CRM App"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-6 u-fw-semibold u-mb-2","children":["Deal Title"]},
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field",
+                              "attrs": {"name":"details_title","placeholder":"Enter Deal Title","value":"Marketing Campaign","type":"text","aria-label":"Deal Title"}
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"label","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Deal Description"]},
+                            {
+                              "tag": "textarea",
+                              "class": "sc-field sc-solid-field",
+                              "attrs": {"name":"details_description","placeholder":"Enter Deal Description","rows":"3"},
+                              "children": [" Experience share market at your fingertips with TICK PRO stock investment mobile trading app "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"label","class":"sc-required u-fs-6 u-fw-semibold u-mb-2","children":["Activation Date"]},
+                            {
+                              "tag": "div",
+                              "class": "u-position-relative u-d-flex u-align-items-center",
+                              "children": [
+                                {"tag":"icon","icon":"calendar-8","class":"u-fs-2 u-position-absolute u-mx-4"},
+                                {
+                                  "tag": "input",
+                                  "class": "sc-field sc-solid-field u-ps-12",
+                                  "attrs": {"name":"details_activation_date","placeholder":"Pick date range","aria-label":"Activation Date"}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-15",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-me-5",
+                                  "children": [
+                                    {"tag":"label","class":"sc-required u-fs-6 u-fw-semibold","children":["Notifications"]},
+                                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["Allow Notifications by Phone or Email"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check sc-inline-check u-me-10",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input u-h-20px u-w-20px",
+                                          "attrs": {"name":"details_notifications[]","value":"email","type":"checkbox","aria-label":"Details Notifications[]"}
+                                        },
+                                        {"tag":"span","class":"sc-check-label u-fw-semibold","children":[" Email "]}
+                                      ]
+                                    },
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-check sc-inline-check",
+                                      "children": [
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-check-input u-h-20px u-w-20px",
+                                          "attrs": {"name":"details_notifications[]","value":"phone","type":"checkbox","checked":true,"aria-label":"Email"}
+                                        },
+                                        {"tag":"span","class":"sc-check-label u-fw-semibold","children":[" Phone "]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Deal Type "]},
+                            {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Financing "]}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-13",
+                          "children": [
+                            {"tag":"h2","class":"u-mb-3","children":["Finance"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-5",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {
+                              "tag": "label",
+                              "class": "u-d-flex u-align-items-center u-fs-6 u-fw-semibold u-mb-2",
+                              "children": [
+                                {"tag":"span","class":"sc-required","children":["Setup Budget"]},
+                                {"tag":"span","class":"u-lh-1 u-ms-1","children":[{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]}
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-position-relative u-w-lg-250px",
+                              "attrs": {"id":"sec-kt_modal_finance_setup"},
+                              "children": [
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0",
+                                  "attrs": {"type":"button"},
+                                  "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}]
+                                },
+                                {
+                                  "tag": "input",
+                                  "class": "sc-field sc-solid-field u-border-0 u-ps-12",
+                                  "attrs": {"name":"finance_setup","placeholder":"Amount","value":"$50","type":"text","aria-label":"Setup Budget"}
+                                },
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0",
+                                  "attrs": {"type":"button"},
+                                  "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"label","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Budget Usage"]},
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-g-9",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-md-6 u-col-lg-12 u-col-xxl-6",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline sc-active u-d-flex u-text-start u-p-6",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"finance_usage","value":"1","type":"radio","checked":true,"aria-label":"Finance Usage"}}]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-ms-5",
+                                          "children": [
+                                            {"tag":"span","class":"u-fs-4 u-fw-bold u-text-gray-800 u-mb-2 u-d-block","children":["Precise Usage"]},
+                                            {"tag":"span","class":"u-fw-semibold u-fs-7 u-text-gray-600","children":[" Withdraw money to your bank account per transaction under $50,000 budget "]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-md-6 u-col-lg-12 u-col-xxl-6",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"finance_usage","value":"2","type":"radio","aria-label":"Finance Usage"}}]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-ms-5",
+                                          "children": [
+                                            {"tag":"span","class":"u-fs-4 u-fw-bold u-text-gray-800 u-mb-2 u-d-block","children":["Extreme Usage"]},
+                                            {"tag":"span","class":"u-fw-semibold u-fs-7 u-text-gray-600","children":[" Withdraw money to your bank account per transaction under $50,000 budget "]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-15",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-stack",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-me-5",
+                                  "children": [
+                                    {"tag":"label","class":"u-fs-6 u-fw-semibold","children":["Allow Changes in Budget"]},
+                                    {"tag":"div","class":"u-fs-7 u-fw-semibold u-text-muted","children":["If you need more info, please check budget planning"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "label",
+                                  "class": "sc-check sc-switch sc-inline-check",
+                                  "children": [
+                                    {"tag":"input","class":"sc-check-input","attrs":{"name":"finance_allow","value":"1","type":"checkbox","checked":true,"aria-label":"Finance Allow"}},
+                                    {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Allowed "]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-stack",
+                          "children": [
+                            {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Project Settings "]},
+                            {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Build Team "]}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attrs": {"data-step":"content"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-w-100",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-13",
+                          "children": [
+                            {"tag":"h2","class":"u-mb-3","children":["Deal Created!"]},
+                            {
+                              "tag": "div",
+                              "class": "u-text-muted u-fw-semibold u-fs-5",
+                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-center u-pb-20",
+                          "children": [
+                            {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Create New Deal "]},
+                            {"tag":"a","class":"sc-action sc-large-action sc-button-primary","attrs":{"title":"Coming Soon","href":"#"},"children":[" View Deal "]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-text-center u-px-4",
+                          "children": [{"tag":"img","class":"u-mw-100 u-mh-300px","image":"media/sections/illustrations-sketchy-1-20.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

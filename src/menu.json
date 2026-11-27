@@ -1,0 +1,900 @@
+[
+  {
+    "label": "",
+    "groups": [
+      {
+        "name": "Dashboards",
+        "icon": "chart-pie-3",
+        "children": [
+          {
+            "name": "Default",
+            "path": "index"
+          },
+          {
+            "name": "Projects",
+            "path": "dashboards/projects"
+          },
+          {
+            "name": "eCommerce",
+            "path": "dashboards/ecommerce"
+          },
+          {
+            "name": "Marketing",
+            "path": "dashboards/marketing"
+          },
+          {
+            "name": "Social",
+            "path": "dashboards/social"
+          },
+          {
+            "name": "Bidding",
+            "path": "dashboards/bidding"
+          },
+          {
+            "name": "Online Courses",
+            "path": "dashboards/online-courses"
+          },
+          {
+            "name": "Logistics",
+            "path": "dashboards/logistics"
+          },
+          {
+            "name": "Landing",
+            "path": "landing"
+          }
+        ]
+      },
+      {
+        "name": "Layout Options",
+        "icon": "abstract-26",
+        "children": [
+          {
+            "name": "Sidebar - Light",
+            "path": "layouts/light-sidebar"
+          },
+          {
+            "name": "Sidebar - Dark",
+            "path": "layouts/dark-sidebar"
+          },
+          {
+            "name": "Sidebar - Minimized",
+            "path": "layouts/mini-sidebar"
+          },
+          {
+            "name": "Header - Light",
+            "path": "layouts/light-header"
+          },
+          {
+            "name": "Header - Dark",
+            "path": "layouts/dark-header"
+          },
+          {
+            "name": "Header - Overlay",
+            "path": "layouts/overlay"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Pages",
+    "groups": [
+      {
+        "name": "Corporate",
+        "icon": "badge",
+        "children": [
+          {
+            "name": "About",
+            "path": "pages/about"
+          },
+          {
+            "name": "Our Team",
+            "path": "pages/team"
+          },
+          {
+            "name": "FAQ",
+            "path": "pages/faq"
+          },
+          {
+            "name": "Contact Us",
+            "path": "pages/contact"
+          },
+          {
+            "name": "Pricing",
+            "path": "pages/pricing"
+          },
+          {
+            "name": "Licenses",
+            "path": "pages/licenses"
+          },
+          {
+            "name": "Sitemap",
+            "path": "pages/sitemap"
+          }
+        ]
+      },
+      {
+        "name": "User Profile",
+        "icon": "address-book",
+        "children": [
+          {
+            "name": "Overview",
+            "path": "pages/user-profile/overview"
+          },
+          {
+            "name": "Projects",
+            "path": "pages/user-profile/projects"
+          },
+          {
+            "name": "Campaigns",
+            "path": "pages/user-profile/campaigns"
+          },
+          {
+            "name": "Documents",
+            "path": "pages/user-profile/documents"
+          },
+          {
+            "name": "Followers",
+            "path": "pages/user-profile/followers"
+          },
+          {
+            "name": "Activity",
+            "path": "pages/user-profile/activity"
+          }
+        ]
+      },
+      {
+        "name": "Social",
+        "icon": "abstract-39",
+        "children": [
+          {
+            "name": "Feeds",
+            "path": "pages/social/feeds"
+          },
+          {
+            "name": "Activty",
+            "path": "pages/social/activity"
+          },
+          {
+            "name": "Followers",
+            "path": "pages/social/followers"
+          },
+          {
+            "name": "Settings",
+            "path": "pages/social/settings"
+          }
+        ]
+      },
+      {
+        "name": "Blog",
+        "icon": "text-number",
+        "children": [
+          {
+            "name": "Blog Home",
+            "path": "pages/blog/home"
+          },
+          {
+            "name": "Blog Post",
+            "path": "pages/blog/post"
+          }
+        ]
+      },
+      {
+        "name": "Careers",
+        "icon": "call",
+        "children": [
+          {
+            "name": "Careers List",
+            "path": "pages/careers/list"
+          },
+          {
+            "name": "Careers Apply",
+            "path": "pages/careers/apply"
+          }
+        ]
+      },
+      {
+        "name": "Account",
+        "icon": "user",
+        "children": [
+          {
+            "name": "Overview",
+            "path": "account/overview"
+          },
+          {
+            "name": "Settings",
+            "path": "account/settings"
+          },
+          {
+            "name": "Security",
+            "path": "account/security"
+          },
+          {
+            "name": "Activity",
+            "path": "account/activity"
+          },
+          {
+            "name": "Billing",
+            "path": "account/billing"
+          },
+          {
+            "name": "Statements",
+            "path": "account/statements"
+          },
+          {
+            "name": "Referrals",
+            "path": "account/referrals"
+          },
+          {
+            "name": "API Keys",
+            "path": "account/api-keys"
+          },
+          {
+            "name": "Logs",
+            "path": "account/logs"
+          }
+        ]
+      },
+      {
+        "name": "Authentication",
+        "icon": "fingerprint-scanning",
+        "children": [
+          {
+            "name": "Sign In",
+            "children": [
+              {
+                "name": "Basic",
+                "path": "authentication/sign-in/basic"
+              },
+              {
+                "name": "Password Reset",
+                "path": "authentication/sign-in/password-reset"
+              },
+              {
+                "name": "New Password",
+                "path": "authentication/sign-in/new-password"
+              }
+            ]
+          },
+          {
+            "name": "Sign Up",
+            "children": [
+              {
+                "name": "Basic",
+                "path": "authentication/sign-up/basic"
+              },
+              {
+                "name": "Multi-steps",
+                "path": "authentication/sign-up/multi-steps"
+              },
+              {
+                "name": "Free Trial",
+                "path": "authentication/sign-up/free-trial"
+              },
+              {
+                "name": "Coming Soon",
+                "path": "authentication/sign-up/coming-soon"
+              }
+            ]
+          },
+          {
+            "name": "Welcome Message",
+            "path": "authentication/general/welcome"
+          },
+          {
+            "name": "Verify Email",
+            "path": "authentication/general/verify-email"
+          },
+          {
+            "name": "Password Confirmation",
+            "path": "authentication/general/password-confirmation"
+          },
+          {
+            "name": "Account Deactivation",
+            "path": "authentication/general/deactivation"
+          },
+          {
+            "name": "Error 404",
+            "path": "authentication/general/error-404"
+          },
+          {
+            "name": "Error 500",
+            "path": "authentication/general/error-500"
+          },
+          {
+            "name": "Email Templates",
+            "children": [
+              {
+                "name": "Verify Email",
+                "path": "authentication/email/verify-email"
+              },
+              {
+                "name": "Account Invitation",
+                "path": "authentication/email/invitation"
+              },
+              {
+                "name": "Password Reset",
+                "path": "authentication/email/password-reset"
+              },
+              {
+                "name": "Password Changed",
+                "path": "authentication/email/password-change"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Utilities",
+        "icon": "design",
+        "children": [
+          {
+            "name": "Modals",
+            "children": [
+              {
+                "name": "General",
+                "children": [
+                  {
+                    "name": "Invite Friends",
+                    "path": "utilities/modals/general/invite-friends"
+                  },
+                  {
+                    "name": "View Users",
+                    "path": "utilities/modals/general/view-users"
+                  },
+                  {
+                    "name": "Select Users",
+                    "path": "utilities/modals/general/select-users"
+                  },
+                  {
+                    "name": "Upgrade Plan",
+                    "path": "utilities/modals/general/upgrade-plan"
+                  },
+                  {
+                    "name": "Share & Earn",
+                    "path": "utilities/modals/general/share-earn"
+                  }
+                ]
+              },
+              {
+                "name": "Forms",
+                "children": [
+                  {
+                    "name": "New Target",
+                    "path": "utilities/modals/forms/new-target"
+                  },
+                  {
+                    "name": "New Card",
+                    "path": "utilities/modals/forms/new-card"
+                  },
+                  {
+                    "name": "New Address",
+                    "path": "utilities/modals/forms/new-address"
+                  },
+                  {
+                    "name": "Create API Key",
+                    "path": "utilities/modals/forms/create-api-key"
+                  },
+                  {
+                    "name": "Bidding",
+                    "path": "utilities/modals/forms/bidding"
+                  }
+                ]
+              },
+              {
+                "name": "Wizards",
+                "children": [
+                  {
+                    "name": "Create App",
+                    "path": "utilities/modals/wizards/create-app"
+                  },
+                  {
+                    "name": "Create Campaign",
+                    "path": "utilities/modals/wizards/create-campaign"
+                  },
+                  {
+                    "name": "Create Business Acc",
+                    "path": "utilities/modals/wizards/create-account"
+                  },
+                  {
+                    "name": "Create Project",
+                    "path": "utilities/modals/wizards/create-project"
+                  },
+                  {
+                    "name": "Top Up Wallet",
+                    "path": "utilities/modals/wizards/top-up-wallet"
+                  },
+                  {
+                    "name": "Offer a Deal",
+                    "path": "utilities/modals/wizards/offer-a-deal"
+                  },
+                  {
+                    "name": "Two Factor Auth",
+                    "path": "utilities/modals/wizards/two-factor-authentication"
+                  }
+                ]
+              },
+              {
+                "name": "Search",
+                "children": [
+                  {
+                    "name": "Users",
+                    "path": "utilities/modals/search/users"
+                  },
+                  {
+                    "name": "Select Location",
+                    "path": "utilities/modals/search/select-location"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Search",
+            "children": [
+              {
+                "name": "Horizontal",
+                "path": "utilities/search/horizontal"
+              },
+              {
+                "name": "Vertical",
+                "path": "utilities/search/vertical"
+              },
+              {
+                "name": "Users",
+                "path": "utilities/search/users"
+              },
+              {
+                "name": "Location",
+                "path": "utilities/search/select-location"
+              }
+            ]
+          },
+          {
+            "name": "Wizards",
+            "children": [
+              {
+                "name": "Horizontal",
+                "path": "utilities/wizards/horizontal"
+              },
+              {
+                "name": "Vertical",
+                "path": "utilities/wizards/vertical"
+              },
+              {
+                "name": "Two Factor Auth",
+                "path": "utilities/wizards/two-factor-authentication"
+              },
+              {
+                "name": "Create App",
+                "path": "utilities/wizards/create-app"
+              },
+              {
+                "name": "Create Campaign",
+                "path": "utilities/wizards/create-campaign"
+              },
+              {
+                "name": "Create Account",
+                "path": "utilities/wizards/create-account"
+              },
+              {
+                "name": "Create Project",
+                "path": "utilities/wizards/create-project"
+              },
+              {
+                "name": "Top Up Wallet",
+                "path": "utilities/modals/wizards/top-up-wallet"
+              },
+              {
+                "name": "Offer a Deal",
+                "path": "utilities/wizards/offer-a-deal"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Apps",
+    "groups": [
+      {
+        "name": "Projects",
+        "icon": "rocket",
+        "children": [
+          {
+            "name": "My Projects",
+            "path": "apps/projects/list"
+          },
+          {
+            "name": "View Project",
+            "path": "apps/projects/project"
+          },
+          {
+            "name": "Targets",
+            "path": "apps/projects/targets"
+          },
+          {
+            "name": "Budget",
+            "path": "apps/projects/budget"
+          },
+          {
+            "name": "Users",
+            "path": "apps/projects/users"
+          },
+          {
+            "name": "Files",
+            "path": "apps/projects/files"
+          },
+          {
+            "name": "Activity",
+            "path": "apps/projects/activity"
+          },
+          {
+            "name": "Settings",
+            "path": "apps/projects/settings"
+          }
+        ]
+      },
+      {
+        "name": "eCommerce",
+        "icon": "handcart",
+        "children": [
+          {
+            "name": "Catalog",
+            "children": [
+              {
+                "name": "Products",
+                "path": "apps/ecommerce/catalog/products"
+              },
+              {
+                "name": "Categories",
+                "path": "apps/ecommerce/catalog/categories"
+              },
+              {
+                "name": "Add Product",
+                "path": "apps/ecommerce/catalog/add-product"
+              },
+              {
+                "name": "Edit Product",
+                "path": "apps/ecommerce/catalog/edit-product"
+              },
+              {
+                "name": "Add Category",
+                "path": "apps/ecommerce/catalog/add-category"
+              },
+              {
+                "name": "Edit Category",
+                "path": "apps/ecommerce/catalog/edit-category"
+              }
+            ]
+          },
+          {
+            "name": "Sales",
+            "children": [
+              {
+                "name": "Orders Listing",
+                "path": "apps/ecommerce/sales/listing"
+              },
+              {
+                "name": "Order Details",
+                "path": "apps/ecommerce/sales/details"
+              },
+              {
+                "name": "Add Order",
+                "path": "apps/ecommerce/sales/add-order"
+              },
+              {
+                "name": "Edit Order",
+                "path": "apps/ecommerce/sales/edit-order"
+              }
+            ]
+          },
+          {
+            "name": "Customers",
+            "children": [
+              {
+                "name": "Customer Listing",
+                "path": "apps/ecommerce/customers/listing"
+              },
+              {
+                "name": "Customer Details",
+                "path": "apps/ecommerce/customers/details"
+              }
+            ]
+          },
+          {
+            "name": "Reports",
+            "children": [
+              {
+                "name": "Products Viewed",
+                "path": "apps/ecommerce/reports/view"
+              },
+              {
+                "name": "Sales",
+                "path": "apps/ecommerce/reports/sales"
+              },
+              {
+                "name": "Returns",
+                "path": "apps/ecommerce/reports/returns"
+              },
+              {
+                "name": "Customer Orders",
+                "path": "apps/ecommerce/reports/customer-orders"
+              },
+              {
+                "name": "Shipping",
+                "path": "apps/ecommerce/reports/shipping"
+              }
+            ]
+          },
+          {
+            "name": "Settings",
+            "path": "apps/ecommerce/settings"
+          }
+        ]
+      },
+      {
+        "name": "Contacts",
+        "icon": "phone",
+        "children": [
+          {
+            "name": "Getting Started",
+            "path": "apps/contacts/getting-started"
+          },
+          {
+            "name": "Add Contact",
+            "path": "apps/contacts/add-contact"
+          },
+          {
+            "name": "Edit Contact",
+            "path": "apps/contacts/edit-contact"
+          },
+          {
+            "name": "View Contact",
+            "path": "apps/contacts/view-contact"
+          }
+        ]
+      },
+      {
+        "name": "Support Center",
+        "icon": "chart",
+        "children": [
+          {
+            "name": "Overview",
+            "path": "apps/support-center/overview"
+          },
+          {
+            "name": "Tickets",
+            "children": [
+              {
+                "name": "Tickets List",
+                "path": "apps/support-center/tickets/list"
+              },
+              {
+                "name": "View Ticket",
+                "path": "apps/support-center/tickets/view"
+              }
+            ]
+          },
+          {
+            "name": "Tutorials",
+            "children": [
+              {
+                "name": "Tutorials List",
+                "path": "apps/support-center/tutorials/list"
+              },
+              {
+                "name": "Tutorial Post",
+                "path": "apps/support-center/tutorials/post"
+              }
+            ]
+          },
+          {
+            "name": "FAQ",
+            "path": "apps/support-center/faq"
+          },
+          {
+            "name": "Licenses",
+            "path": "apps/support-center/licenses"
+          },
+          {
+            "name": "Contact Us",
+            "path": "apps/support-center/contact"
+          }
+        ]
+      },
+      {
+        "name": "User Management",
+        "icon": "shield-tick",
+        "children": [
+          {
+            "name": "Users",
+            "children": [
+              {
+                "name": "Users List",
+                "path": "apps/user-management/users/list"
+              },
+              {
+                "name": "View User",
+                "path": "apps/user-management/users/view"
+              }
+            ]
+          },
+          {
+            "name": "Roles",
+            "children": [
+              {
+                "name": "Roles List",
+                "path": "apps/user-management/roles/list"
+              },
+              {
+                "name": "View Role",
+                "path": "apps/user-management/roles/view"
+              }
+            ]
+          },
+          {
+            "name": "Permissions",
+            "path": "apps/user-management/permissions"
+          }
+        ]
+      },
+      {
+        "name": "Customers",
+        "icon": "briefcase",
+        "children": [
+          {
+            "name": "Getting Started",
+            "path": "apps/customers/getting-started"
+          },
+          {
+            "name": "Customer Listing",
+            "path": "apps/customers/list"
+          },
+          {
+            "name": "Customer Details",
+            "path": "apps/customers/view"
+          }
+        ]
+      },
+      {
+        "name": "Subscription",
+        "icon": "map",
+        "children": [
+          {
+            "name": "Getting Started",
+            "path": "apps/subscriptions/getting-started"
+          },
+          {
+            "name": "Subscription List",
+            "path": "apps/subscriptions/list"
+          },
+          {
+            "name": "Add Subscription",
+            "path": "apps/subscriptions/add"
+          },
+          {
+            "name": "View Subscription",
+            "path": "apps/subscriptions/view"
+          }
+        ]
+      },
+      {
+        "name": "Invoice Manager",
+        "icon": "credit-cart",
+        "children": [
+          {
+            "name": "View Invoices",
+            "children": [
+              {
+                "name": "Invoice 1",
+                "path": "apps/invoices/view/invoice-1"
+              },
+              {
+                "name": "Invoice 2",
+                "path": "apps/invoices/view/invoice-2"
+              },
+              {
+                "name": "Invoice 3",
+                "path": "apps/invoices/view/invoice-3"
+              }
+            ]
+          },
+          {
+            "name": "Create Invoice",
+            "path": "apps/invoices/create"
+          }
+        ]
+      },
+      {
+        "name": "File Manager",
+        "icon": "file-added",
+        "children": [
+          {
+            "name": "Folders",
+            "path": "apps/file-manager/folders"
+          },
+          {
+            "name": "Files",
+            "path": "apps/file-manager/files"
+          },
+          {
+            "name": "Blank Directory",
+            "path": "apps/file-manager/blank"
+          },
+          {
+            "name": "Settings",
+            "path": "apps/file-manager/settings"
+          }
+        ]
+      },
+      {
+        "name": "Inbox",
+        "icon": "sms",
+        "children": [
+          {
+            "name": "Messages",
+            "path": "apps/inbox/listing"
+          },
+          {
+            "name": "Compose",
+            "path": "apps/inbox/compose"
+          },
+          {
+            "name": "View & Reply",
+            "path": "apps/inbox/reply"
+          }
+        ]
+      },
+      {
+        "name": "Chat",
+        "icon": "message-text-2",
+        "children": [
+          {
+            "name": "Private Chat",
+            "path": "apps/chat/private"
+          },
+          {
+            "name": "Group Chat",
+            "path": "apps/chat/group"
+          },
+          {
+            "name": "Drawer Chat",
+            "path": "apps/chat/drawer"
+          }
+        ]
+      },
+      {
+        "name": "Calendar",
+        "icon": "calendar-8",
+        "path": "apps/calendar"
+      }
+    ]
+  },
+  {
+    "label": "Help",
+    "groups": [
+      {
+        "name": "Layout Builder",
+        "icon": "design-frame",
+        "path": "layout-builder"
+      },
+      {
+        "name": "Components",
+        "icon": "rocket",
+        "path": "help/components"
+      },
+      {
+        "name": "Documentation",
+        "icon": "abstract-26",
+        "path": "help/documentation"
+      },
+      {
+        "name": "Changelog v1.1.4",
+        "icon": "code",
+        "path": "help/changelog"
+      }
+    ]
+  }
+]

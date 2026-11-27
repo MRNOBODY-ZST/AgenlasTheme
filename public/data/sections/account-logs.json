@@ -1,0 +1,573 @@
+{
+  "title": "Logs & Notifcations",
+  "content": [
+    {
+      "tag": "div",
+      "class": "sc-sheet u-mb-5 u-mb-xl-10",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-pt-9 u-pb-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-wrap u-flex-sm-nowrap u-mb-3",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-me-7 u-mb-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "children": [
+                        {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px"}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-flex-grow-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-justify-content-between u-align-items-start u-flex-wrap u-mb-2",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center u-mb-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-900 sc-hover-link u-fs-2 u-fw-bold u-me-1","attrs":{"href":"#"},"children":["Max Smith"]},
+                                {"tag":"a","attrs":{"href":"#"},"children":[{"tag":"icon","icon":"verify","class":"u-fs-1 u-text-primary"}]},
+                                {
+                                  "tag": "a",
+                                  "class": "sc-action sc-small-action sc-button-light-success u-fw-bold u-ms-2 u-fs-8 u-py-1 u-px-3",
+                                  "action": {"kind":"modal","target":"kt_modal_upgrade_plan"},
+                                  "attrs": {"href":"#"},
+                                  "children": ["Upgrade to Pro"]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap u-fw-semibold u-fs-6 u-mb-4 u-pe-2",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"profile-circle","class":"u-fs-4 u-me-1"}," Developer "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-me-5 u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"geolocation","class":"u-fs-4 u-me-1"}," SF, Bay Area "]
+                                },
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-flex u-align-items-center u-text-gray-500 sc-hover-link u-mb-2",
+                                  "attrs": {"href":"#"},
+                                  "children": [{"tag":"icon","icon":"sms","class":"u-fs-4 u-me-1"}," max@kt.com "]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-my-4",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action sc-button-light u-me-2",
+                              "attrs": {"id":"sec-kt_user_follow_button","href":"#"},
+                              "children": [{"tag":"icon","icon":"check","class":"u-fs-2 u-d-none"},{"tag":"span","children":[" Follow"]}]
+                            },
+                            {
+                              "tag": "a",
+                              "class": "sc-action sc-small-action sc-button-primary u-me-3",
+                              "action": {"kind":"modal","target":"kt_modal_offer_a_deal"},
+                              "attrs": {"href":"#"},
+                              "children": ["Hire Me"]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-me-0",
+                              "children": [
+                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action","action":{"kind":"menu"},"children":[{"tag":"i","class":"u-fs-3"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [{"tag":"div","class":"sc-menu-caption u-text-muted u-pb-2 u-px-3 u-fs-7 u-text-uppercase","children":[" Payments "]}]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Create Invoice "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-menu-link u-flex-stack u-px-3",
+                                          "attrs": {"href":"#"},
+                                          "children": [
+                                            " Create Payment ",
+                                            {
+                                              "tag": "span",
+                                              "class": "u-ms-2",
+                                              "attrs": {"title":"Specify a target name for future usage and reference"},
+                                              "children": [{"tag":"icon","icon":"information","class":"u-fs-6"}]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Generate Bill "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "action": {"kind":"menu"},
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-menu-link u-px-3",
+                                          "attrs": {"href":"#"},
+                                          "children": [{"tag":"span","children":["Subscription"]},{"tag":"span","class":"sc-menu-arrow"}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                          "children": [
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Plans "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Billing "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Statements "]}]},
+                                            {"tag":"div","class":"sc-rule u-my-2"},
+                                            {
+                                              "tag": "div",
+                                              "class": "sc-menu-entry u-px-3",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "class": "sc-menu-caption u-px-3",
+                                                  "children": [
+                                                    {
+                                                      "tag": "label",
+                                                      "class": "sc-check sc-switch sc-inline-check",
+                                                      "children": [
+                                                        {
+                                                          "tag": "input",
+                                                          "class": "sc-check-input u-w-30px u-h-20px",
+                                                          "attrs": {"name":"notifications","value":"1","type":"checkbox","checked":true,"aria-label":"Notifications"}
+                                                        },
+                                                        {"tag":"span","class":"sc-check-label u-text-muted u-fs-6","children":[" Recuring "]}
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3 u-my-1","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Settings "]}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-wrap u-flex-stack",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-flex-column u-flex-grow-1 u-pe-8",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-flex-wrap",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [{"tag":"icon","icon":"arrow-up","class":"u-fs-2 u-text-success u-me-2"},{"tag":"div","class":"u-fs-2 u-fw-bold","children":["$4,500"]}]
+                                    },
+                                    {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Earnings"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [{"tag":"icon","icon":"arrow-down","class":"u-fs-2 u-text-danger u-me-2"},{"tag":"div","class":"u-fs-2 u-fw-bold","children":["75"]}]
+                                    },
+                                    {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Projects"]}
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-border u-border-gray-300 u-border-dashed u-rounded u-min-w-125px u-py-3 u-px-4 u-me-6 u-mb-3",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-align-items-center",
+                                      "children": [{"tag":"icon","icon":"arrow-up","class":"u-fs-2 u-text-success u-me-2"},{"tag":"div","class":"u-fs-2 u-fw-bold","children":["%60"]}]
+                                    },
+                                    {"tag":"div","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Success Rate"]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-w-200px u-w-sm-300px u-flex-column u-mt-3",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-justify-content-between u-w-100 u-mt-auto u-mb-2",
+                              "children": [
+                                {"tag":"span","class":"u-fw-semibold u-fs-6 u-text-gray-500","children":["Profile Compleation"]},
+                                {"tag":"span","class":"u-fw-bold u-fs-6","children":["50%"]}
+                              ]
+                            },
+                            {"tag":"div","class":"u-h-5px u-mx-3 u-w-100 u-bg-light u-mb-3","children":[{"tag":"div","class":"u-bg-success u-rounded u-h-5px","style":"width:50%"}]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "children": [
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
+                },
+                {
+                  "tag": "li",
+                  "class": "sc-nav-entry u-mt-2",
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-sheet u-mb-5 u-mb-lg-10",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-head",
+          "children": [
+            {"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","children":["Login Sessions"]}]},
+            {
+              "tag": "div",
+              "class": "sc-sheet-tools",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-my-1 u-me-4",
+                  "children": [
+                    {
+                      "tag": "select",
+                      "class": "sc-select sc-solid-field u-w-125px",
+                      "attrs": {"aria-label":"Select Hours"},
+                      "children": [
+                        {"tag":"option","attrs":{"value":"1","selected":true},"children":["1 Hours"]},
+                        {"tag":"option","attrs":{"value":"2"},"children":["6 Hours"]},
+                        {"tag":"option","attrs":{"value":"3"},"children":["12 Hours"]},
+                        {"tag":"option","attrs":{"value":"4"},"children":["24 Hours"]}
+                      ]
+                    }
+                  ]
+                },
+                {"tag":"a","class":"sc-action sc-small-action sc-button-primary u-my-1","attrs":{"href":"#"},"children":[" View All "]}
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-p-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-scroll-table",
+              "children": [
+                {
+                  "tag": "table",
+                  "class": "sc-data-table u-align-middle u-gy-4",
+                  "children": [
+                    {
+                      "tag": "thead",
+                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                      "children": [
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"th","class":"u-min-w-250px","children":["Location"]},
+                            {"tag":"th","class":"u-min-w-100px","children":["Status"]},
+                            {"tag":"th","class":"u-min-w-150px","children":["Device"]},
+                            {"tag":"th","class":"u-min-w-150px","children":["IP Address"]},
+                            {"tag":"th","class":"u-min-w-150px","children":["Time"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tbody",
+                      "class": "u-fw-semibold u-text-gray-600",
+                      "children": [
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","children":[{"tag":"a","class":"sc-hover-link u-text-gray-600","attrs":{"href":"#"},"children":["USA(5)"]}]},
+                            {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fs-7 u-fw-bold","children":["OK"]}]},
+                            {"tag":"td","children":["Chrome - Windows"]},
+                            {"tag":"td","children":["236.125.56.78"]},
+                            {"tag":"td","children":["2 mins ago"]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","children":[{"tag":"a","class":"sc-hover-link u-text-gray-600","attrs":{"href":"#"},"children":["United Kingdom(10)"]}]},
+                            {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fs-7 u-fw-bold","children":["OK"]}]},
+                            {"tag":"td","children":["Safari - Mac OS"]},
+                            {"tag":"td","children":["236.125.56.78"]},
+                            {"tag":"td","children":["10 mins ago"]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","children":[{"tag":"a","class":"sc-hover-link u-text-gray-600","attrs":{"href":"#"},"children":["Norway(-)"]}]},
+                            {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fs-7 u-fw-bold","children":["ERR"]}]},
+                            {"tag":"td","children":["Firefox - Windows"]},
+                            {"tag":"td","children":["236.125.56.10"]},
+                            {"tag":"td","children":["20 mins ago"]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","children":[{"tag":"a","class":"sc-hover-link u-text-gray-600","attrs":{"href":"#"},"children":["Japan(112)"]}]},
+                            {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fs-7 u-fw-bold","children":["OK"]}]},
+                            {"tag":"td","children":["iOS - iPhone Pro"]},
+                            {"tag":"td","children":["236.125.56.54"]},
+                            {"tag":"td","children":["30 mins ago"]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","children":[{"tag":"a","class":"sc-hover-link u-text-gray-600","attrs":{"href":"#"},"children":["Italy(5)"]}]},
+                            {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-warning u-fs-7 u-fw-bold","children":["WRN"]}]},
+                            {"tag":"td","children":["Samsung Noted 5- Android"]},
+                            {"tag":"td","children":["236.100.56.50"]},
+                            {"tag":"td","children":["40 mins ago"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "sc-sheet u-pt-4",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet-head u-border-0",
+          "children": [
+            {"tag":"div","class":"sc-sheet-title","children":[{"tag":"h2","children":["Logs"]}]},
+            {
+              "tag": "div",
+              "class": "sc-sheet-tools",
+              "children": [
+                {
+                  "tag": "button",
+                  "class": "sc-action sc-small-action sc-button-light-primary",
+                  "attrs": {"type":"button"},
+                  "children": [{"tag":"icon","icon":"cloud-download","class":"u-fs-3"}," Download Report "]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "sc-sheet-body u-py-0",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-scroll-table",
+              "children": [
+                {
+                  "tag": "table",
+                  "class": "sc-data-table u-align-middle u-fw-semibold u-text-gray-600 u-fs-6 u-gy-5",
+                  "attrs": {"id":"sec-kt_table_customers_logs"},
+                  "children": [
+                    {
+                      "tag": "tbody",
+                      "children": [
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-success","children":["200 OK"]}]},
+                            {"tag":"td","children":[" POST /v1/invoices/in_6446_7662/payment "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 22 Sep 2026, 5:30 pm "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-success","children":["200 OK"]}]},
+                            {"tag":"td","children":[" POST /v1/invoices/in_6744_6081/payment "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 24 Jun 2026, 8:43 pm "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-danger","children":["500 ERR"]}]},
+                            {"tag":"td","children":[" POST /v1/invoice/in_8479_2356/invalid "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 25 Oct 2026, 8:43 pm "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-danger","children":["500 ERR"]}]},
+                            {"tag":"td","children":[" POST /v1/invoice/in_8479_2356/invalid "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 05 May 2026, 8:43 pm "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-danger","children":["500 ERR"]}]},
+                            {"tag":"td","children":[" POST /v1/invoice/in_8479_2356/invalid "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 25 Jul 2026, 9:23 pm "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-success","children":["200 OK"]}]},
+                            {"tag":"td","children":[" POST /v1/invoices/in_3592_3590/payment "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 25 Jul 2026, 6:05 pm "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-success","children":["200 OK"]}]},
+                            {"tag":"td","children":[" POST /v1/invoices/in_9382_8657/payment "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 25 Oct 2026, 10:10 pm "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-danger","children":["500 ERR"]}]},
+                            {"tag":"td","children":[" POST /v1/invoice/in_8479_2356/invalid "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 21 Feb 2026, 6:43 am "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-danger","children":["500 ERR"]}]},
+                            {"tag":"td","children":[" POST /v1/invoice/in_5628_5395/invalid "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 10 Mar 2026, 5:30 pm "]}
+                          ]
+                        },
+                        {
+                          "tag": "tr",
+                          "children": [
+                            {"tag":"td","class":"u-min-w-70px","children":[{"tag":"div","class":"sc-tag sc-badge-light-warning","children":["404 WRN"]}]},
+                            {"tag":"td","children":[" POST /v1/customer/c_6b096a55677e0/not_found "]},
+                            {"tag":"td","class":"u-pe-0 u-text-end u-min-w-200px","children":[" 25 Jul 2026, 8:43 pm "]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogs": {"kt_modal_upgrade_plan":"upgrade-plan","kt_modal_offer_a_deal":"offer-a-deal"}
+}

@@ -1,0 +1,2748 @@
+{
+  "title": "Social Feeds",
+  "content": [
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-row",
+      "children": [
+        {
+          "tag": "div",
+          "class": "u-d-lg-flex u-flex-column u-flex-lg-row-auto u-w-lg-325px",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-15 u-px-0",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-column u-text-center u-mb-9 u-px-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-80px u-symbol-lg-150px u-mb-4",
+                          "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-text-center",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-800 u-fw-bold sc-hover-link u-fs-4","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Jerry Kane"]},
+                            {"tag":"span","class":"u-text-muted u-d-block u-fw-semibold","children":["Grade 8, AE3 Student"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-grid u-px-9 u-mb-4",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-4 u-text-center",
+                          "children": [
+                            {"tag":"div","class":"u-text-gray-800 u-fw-bold u-fs-3","children":[{"tag":"span","class":"u-m-0","children":["642"]}]},
+                            {"tag":"span","class":"u-text-gray-500 u-fs-8 u-d-block u-fw-bold","children":["POSTS"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-4 u-text-center",
+                          "children": [
+                            {"tag":"div","class":"u-text-gray-800 u-fw-bold u-fs-3","children":[{"tag":"span","class":"u-m-0","children":["24"]}," K "]},
+                            {"tag":"span","class":"u-text-gray-500 u-fs-8 u-d-block u-fw-bold","children":["FOLLOWERS"]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-4 u-text-center",
+                          "children": [
+                            {"tag":"div","class":"u-text-gray-800 u-fw-bold u-fs-3","children":[{"tag":"span","class":"u-m-0","children":["12"]}," K "]},
+                            {"tag":"span","class":"u-text-gray-500 u-fs-8 u-d-block u-fw-bold","children":["FOLLOWING"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-m-0",
+                      "children": [
+                        {
+                          "tag": "ul",
+                          "class": "sc-nav-list sc-nav-pills u-flex-column u-fs-5 u-fw-bold",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "class": "sc-nav-entry u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0 sc-active",
+                                  "attrs": {"href":"?page=pages/social/feeds"},
+                                  "children": [
+                                    {"tag":"icon","icon":"row-horizontal","class":"u-fs-3 u-text-muted u-me-3"},
+                                    " Feeds ",
+                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end"}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "class": "sc-nav-entry u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0",
+                                  "attrs": {"href":"?page=pages/social/activity"},
+                                  "children": [
+                                    {"tag":"icon","icon":"chart-simple-2","class":"u-fs-3 u-text-muted u-me-3"},
+                                    " Activity ",
+                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end"}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "class": "sc-nav-entry u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0",
+                                  "attrs": {"href":"?page=pages/social/followers"},
+                                  "children": [
+                                    {"tag":"icon","icon":"profile-circle","class":"u-fs-3 u-text-muted u-me-3"},
+                                    " Followers ",
+                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end"}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "class": "sc-nav-entry u-mt-5",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0",
+                                  "attrs": {"href":"?page=pages/social/settings"},
+                                  "children": [
+                                    {"tag":"icon","icon":"setting-2","class":"u-fs-3 u-text-muted u-me-3"},
+                                    " Settings ",
+                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end"}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-pt-5",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "sc-sheet-title u-align-items-start u-flex-column",
+                      "children": [
+                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["Timeline"]},
+                        {"tag":"span","class":"u-text-gray-500 u-pt-2 u-fw-semibold u-fs-6","children":["Latest activities"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-icon-action u-justify-content-end",
+                          "action": {"kind":"menu"},
+                          "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-500 u-me-n1"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "action": {"kind":"menu"},
+                              "children": [
+                                {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                  "children": [
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                            {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-caption u-px-3 u-py-3",
+                                  "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-6",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-timeline-label",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-timeline-entry",
+                          "children": [
+                            {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["08:42"]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {
+                              "tag": "div",
+                              "class": "u-fw-semibold u-text-gray-700 u-ps-3 u-fs-7",
+                              "children": [" Outlines keep you honest. Indulging in poorly driving and keep structure "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-timeline-entry u-d-flex u-align-items-center",
+                          "children": [
+                            {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["10:00"]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center",
+                              "children": [
+                                {"tag":"span","class":"u-fw-bold u-text-gray-800 u-px-3","children":["AEOL meeting with"]},
+                                {"tag":"div","class":"sc-avatar u-symbol-35px u-me-3","children":[{"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                {"tag":"div","class":"sc-avatar u-symbol-35px","children":[{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"","loading":"lazy"}}]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-timeline-entry",
+                          "children": [
+                            {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["14:37"]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-timeline-content u-fw-bold u-text-gray-800 u-ps-3",
+                              "children": [" Make deposit ",{"tag":"a","class":"u-text-primary","attrs":{"href":"#"},"children":["USD 700"]},". to ESL "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-timeline-entry",
+                          "children": [
+                            {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["16:50"]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {
+                              "tag": "div",
+                              "class": "u-fw-semibold u-text-gray-700 u-ps-3 u-fs-7",
+                              "children": [" Outlines keep you honest. Indulging in poorly driving and keep structure keep you honest great "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-timeline-entry",
+                          "children": [
+                            {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["21:03"]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-timeline-content u-fw-semibold u-text-gray-800 u-ps-3",
+                              "children": [" New order placed ",{"tag":"a","class":"u-text-primary","attrs":{"href":"#"},"children":["#XF-2356"]},". "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-timeline-entry",
+                          "children": [
+                            {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["16:50"]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {
+                              "tag": "div",
+                              "class": "u-fw-semibold u-text-gray-700 u-ps-3 u-fs-7",
+                              "children": [" Outlines keep you honest. Indulging in poorly driving and keep structure "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-timeline-entry",
+                          "children": [
+                            {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["14:37"]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-timeline-content u-fw-bold u-text-gray-800 u-ps-3",
+                              "children": [" Make deposit ",{"tag":"a","class":"u-text-primary","attrs":{"href":"#"},"children":["USD 700"]},". to ESL "]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-w-100 u-flex-lg-row-fluid u-mx-lg-13",
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-d-flex u-d-lg-none u-align-items-center u-justify-content-end u-mb-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-align-items-center u-gap-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-action sc-icon-action u-w-30px u-h-30px",
+                      "attrs": {"id":"sec-kt_social_start_sidebar_toggle"},
+                      "children": [{"tag":"icon","icon":"profile-circle","class":"u-fs-1"}]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-action sc-icon-action u-w-30px u-h-30px",
+                      "attrs": {"id":"sec-kt_social_end_sidebar_toggle"},
+                      "children": [{"tag":"icon","icon":"scroll","class":"u-fs-1"}]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-justify-content-start u-align-items-center u-pt-4",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-avatar u-symbol-45px u-me-5",
+                      "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                    },
+                    {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-6","children":["What’s on your mind, Jerry?"]}
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2 u-pb-0",
+                  "children": [
+                    {
+                      "tag": "textarea",
+                      "class": "sc-field u-border-0 u-px-0",
+                      "attrs": {"id":"sec-kt_social_feeds_post_input","name":"message","placeholder":"Type your message...","rows":"1"}
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-foot u-d-flex u-justify-content-end u-pt-0",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "sc-action sc-small-action sc-button-primary",
+                      "attrs": {"id":"sec-kt_social_feeds_post_btn","href":"?page=pages/blog/post"},
+                      "children": [{"tag":"span","children":[" Post"]}]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-mb-10",
+              "attrs": {"id":"sec-kt_social_feeds_posts"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet u-mb-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-head u-pt-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-50px u-me-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-4.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-4 u-fw-bold","attrs":{"href":"#"},"children":["Grace Logan"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-d-block","children":["Yestarday at 5:06 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-tools",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                                    },
+                                    {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "action": {"kind":"menu"},
+                                      "children": [
+                                        {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                          "children": [
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                                    {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-caption u-px-3 u-py-3",
+                                          "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-body",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-fs-6 u-fw-normal u-text-gray-700 u-mb-5",
+                          "children": [
+                            " There are two main approaches you can take to writing amazing blog post headlines. You can either decide on your final headline before outstanding you write the most of the rest of your creative post "
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-grid u-g-7 u-h-250px u-h-md-375px",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-col-6",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "u-d-block sc-card-radius sc-overlay u-h-100",
+                                  "action": {"kind":"photo"},
+                                  "attrs": {"href":"media/sections/stock-600x600-img-23.webp"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-h-100",
+                                      "background": "media/sections/stock-600x600-img-23.webp"
+                                    },
+                                    {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-col-6",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-grid u-g-7 u-h-250px u-h-md-375px",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-col-lg-12",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "u-d-block sc-card-radius sc-overlay u-h-100",
+                                          "action": {"kind":"photo"},
+                                          "attrs": {"href":"media/sections/stock-600x600-img-22.webp"},
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-h-100",
+                                              "background": "media/sections/stock-600x400-img-71.webp"
+                                            },
+                                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-col-lg-12",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "u-d-block sc-card-radius sc-overlay u-h-100",
+                                          "action": {"kind":"photo"},
+                                          "attrs": {"href":"media/sections/stock-600x600-img-21.webp"},
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-h-100",
+                                              "background": "media/sections/stock-600x400-img-79.webp"
+                                            },
+                                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-foot u-pt-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-6",
+                          "children": [
+                            {"tag":"div","class":"sc-rule"},
+                            {
+                              "tag": "ul",
+                              "class": "sc-nav-list u-py-3",
+                              "children": [
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-active",
+                                      "action": {"kind":"collapse","target":"kt_social_feeds_comments_1"},
+                                      "attrs": {"href":"#kt_social_feeds_comments_1"},
+                                      "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 2 Comments "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 47k Likes "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 900 Saves "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-1"},
+                            {
+                              "tag": "div",
+                              "class": "sc-disclosure sc-shown",
+                              "attrs": {"id":"sec-kt_social_feeds_comments_1"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-13.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mr. Anderson"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["1 Day ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                          "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {"tag":"div","class":"sc-avatar u-symbol-45px u-me-5","children":[{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mrs. Anderson"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["2 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":["Long before you sit dow to put digital pen to paper"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-35px u-me-3",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-position-relative u-w-100",
+                              "children": [
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "children": [
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet u-mb-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-head u-pt-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-50px u-me-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-7.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-4 u-fw-bold","attrs":{"href":"#"},"children":["Brooklyn Simmons"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-d-block","children":["Yestarday at 5:06 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-tools",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                                    },
+                                    {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "action": {"kind":"menu"},
+                                      "children": [
+                                        {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                          "children": [
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                                    {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-caption u-px-3 u-py-3",
+                                          "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-body",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-fs-6 u-fw-normal u-text-gray-700",
+                          "children": [" You can either decide on your final headline before outstanding you write the most of the rest of your creative post "]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-foot u-pt-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-6",
+                          "children": [
+                            {"tag":"div","class":"sc-rule"},
+                            {
+                              "tag": "ul",
+                              "class": "sc-nav-list u-py-3",
+                              "children": [
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                      "action": {"kind":"collapse","target":"kt_social_feeds_comments_2"},
+                                      "attrs": {"href":"#kt_social_feeds_comments_2"},
+                                      "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 3 Comments "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 8 Likes "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 47k Saves "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-1"},
+                            {
+                              "tag": "div",
+                              "class": "sc-disclosure",
+                              "attrs": {"id":"sec-kt_social_feeds_comments_2"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-13.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mr. Anderson"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["1 Day ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                          "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {"tag":"div","class":"sc-avatar u-symbol-45px u-me-5","children":[{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mrs. Anderson"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["2 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":["Long before you sit dow to put digital pen to paper"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-20.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Alice Danchik"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["3 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                          "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-35px u-me-3",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-position-relative u-w-100",
+                              "children": [
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "children": [
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet u-mb-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-head u-pt-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-50px u-me-5",
+                              "children": [{"tag":"div","class":"sc-avatar-fill u-fs-2 u-fw-semibold u-bg-light","children":[{"tag":"icon","icon":"file-added","class":"u-fs-2x u-text-primary"}]}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-4 u-fw-bold","attrs":{"href":"#"},"children":["Finance Deprt - Annual Report"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-d-block","children":["Yestarday at 5:06 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-tools",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                                    },
+                                    {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "action": {"kind":"menu"},
+                                      "children": [
+                                        {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                          "children": [
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                                    {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-caption u-px-3 u-py-3",
+                                          "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-body",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-fs-6 u-fw-normal u-text-gray-700 u-mb-5",
+                          "children": [" You can either decide on your final headline before outstanding you write the most of the rest of your creative post "]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "sc-video-poster",
+                              "attrs": {"href":"https://www.youtube.com/watch?v=TWdDZYNqlg4","aria-label":"Play video on YouTube"},
+                              "children": [{"tag":"img","image":"media/sections/feed-video-poster.webp","attrs":{"alt":"","loading":"lazy"}},{"tag":"span","children":["Play video"]}]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-foot u-pt-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-6",
+                          "children": [
+                            {"tag":"div","class":"sc-rule"},
+                            {
+                              "tag": "ul",
+                              "class": "sc-nav-list u-py-3",
+                              "children": [
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                      "action": {"kind":"collapse","target":"kt_social_feeds_comments_3"},
+                                      "attrs": {"href":"#kt_social_feeds_comments_3"},
+                                      "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 4 Comments "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 10k Likes "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 2 Saves "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-1"},
+                            {
+                              "tag": "div",
+                              "class": "sc-disclosure",
+                              "attrs": {"id":"sec-kt_social_feeds_comments_3"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-13.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mr. Anderson"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["1 Day ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                          "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {"tag":"div","class":"sc-avatar u-symbol-45px u-me-5","children":[{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mrs. Anderson"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["2 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":["Long before you sit dow to put digital pen to paper"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-20.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Alice Danchik"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["3 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                          "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Grace Green"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["4 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":["Long before you sit dow to put digital pen to paper"]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-35px u-me-3",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-position-relative u-w-100",
+                              "children": [
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "children": [
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet u-mb-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-head u-pt-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-50px u-me-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-10.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-4 u-fw-bold","attrs":{"href":"#"},"children":["Ana Lee"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-d-block","children":["Yestarday at 5:06 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-tools",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                                    },
+                                    {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "action": {"kind":"menu"},
+                                      "children": [
+                                        {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                          "children": [
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                                    {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-caption u-px-3 u-py-3",
+                                          "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-body",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-fs-6 u-fw-normal u-text-gray-700",
+                          "children": [" You can either decide on your final headline before outstanding you write the most of the rest of your creative post "]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-foot u-pt-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-6",
+                          "children": [
+                            {"tag":"div","class":"sc-rule"},
+                            {
+                              "tag": "ul",
+                              "class": "sc-nav-list u-py-3",
+                              "children": [
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                      "action": {"kind":"collapse","target":"kt_social_feeds_comments_4"},
+                                      "attrs": {"href":"#kt_social_feeds_comments_4"},
+                                      "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 10 Comments "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 10k Likes "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 3k Saves "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-1"},
+                            {
+                              "tag": "div",
+                              "class": "sc-disclosure",
+                              "attrs": {"id":"sec-kt_social_feeds_comments_4"},
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-13.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mr. Anderson"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["1 Day ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                          "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {"tag":"div","class":"sc-avatar u-symbol-45px u-me-5","children":[{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mrs. Anderson"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["2 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":["Long before you sit dow to put digital pen to paper"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-20.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Alice Danchik"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["3 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                          "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-6.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Grace Green"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["4 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":["Long before you sit dow to put digital pen to paper"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-pt-6",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-avatar u-symbol-45px u-me-5",
+                                      "children": [{"tag":"img","image":"media/sections/avatars-300-25.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                          "children": [
+                                            {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mat Dillon"]},
+                                            {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["5 Days ago"]},
+                                            {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                          ]
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                          "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-35px u-me-3",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-position-relative u-w-100",
+                              "children": [
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "children": [
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-none",
+                  "attrs": {"id":"sec-kt_social_feeds_more_posts"},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet u-mb-10",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-head u-pt-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center",
+                              "children": [
+                                {"tag":"div","class":"sc-avatar u-symbol-50px u-me-5","children":[{"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-grow-1",
+                                  "children": [
+                                    {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-4 u-fw-bold","attrs":{"href":"#"},"children":["Stive Strong"]},
+                                    {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-d-block","children":["Yestarday at 3:30 PM"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-sheet-tools",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-m-0",
+                                  "children": [
+                                    {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-entry u-px-3",
+                                          "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                                        },
+                                        {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                                        {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                                        {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-entry u-px-3",
+                                          "action": {"kind":"menu"},
+                                          "children": [
+                                            {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                            {
+                                              "tag": "div",
+                                              "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                              "children": [
+                                                {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                                {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                                {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                                        {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-entry u-px-3",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "sc-menu-caption u-px-3 u-py-3",
+                                              "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body",
+                          "children": [
+                            {"tag":"div","class":"u-fs-6 u-fw-normal u-text-gray-700 u-mb-5","children":[" You can either decide on your final headline before outstanding. "]},
+                            {
+                              "tag": "div",
+                              "class": "sc-grid u-g-3 u-g-lg-6",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-md-6 u-col-lg-4",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-14.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-md-6 u-col-lg-4",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-10.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-md-6 u-col-lg-4",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-18.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-md-6 u-col-lg-4",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-30.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-col-md-6 u-col-lg-4",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-31.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-foot u-pt-0",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-6",
+                              "children": [
+                                {"tag":"div","class":"sc-rule"},
+                                {
+                                  "tag": "ul",
+                                  "class": "sc-nav-list u-py-3",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "class": "sc-nav-entry",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                          "action": {"kind":"collapse","target":"kt_social_feeds_comments_5"},
+                                          "attrs": {"href":"#kt_social_feeds_comments_5"},
+                                          "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 3 Comments "]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "class": "sc-nav-entry",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                          "attrs": {"href":"#"},
+                                          "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 15k Likes "]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "class": "sc-nav-entry",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                          "attrs": {"href":"#"},
+                                          "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 3.8k Saves "]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule u-mb-1"},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure",
+                                  "attrs": {"id":"sec-kt_social_feeds_comments_5"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-pt-6",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-45px u-me-5",
+                                          "children": [{"tag":"img","image":"media/sections/avatars-300-13.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                              "children": [
+                                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mr. Anderson"]},
+                                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["1 Day ago"]},
+                                                {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "span",
+                                              "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                              "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-pt-6",
+                                      "children": [
+                                        {"tag":"div","class":"sc-avatar u-symbol-45px u-me-5","children":[{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                              "children": [
+                                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mrs. Anderson"]},
+                                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["2 Days ago"]},
+                                                {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                              ]
+                                            },
+                                            {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":["Long before you sit dow to put digital pen to paper"]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-pt-6",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-45px u-me-5",
+                                          "children": [{"tag":"img","image":"media/sections/avatars-300-20.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                              "children": [
+                                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Alice Danchik"]},
+                                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["3 Days ago"]},
+                                                {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "span",
+                                              "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                              "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-avatar u-symbol-35px u-me-3",
+                                  "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-relative u-w-100",
+                                  "children": [
+                                    {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                      "children": [
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet u-mb-10",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-head u-pt-9",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center",
+                              "children": [
+                                {"tag":"div","class":"sc-avatar u-symbol-50px u-me-5","children":[{"tag":"img","image":"media/avatars/300-12.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                {
+                                  "tag": "div",
+                                  "class": "u-flex-grow-1",
+                                  "children": [
+                                    {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-4 u-fw-bold","attrs":{"href":"#"},"children":["Lara Nilson"]},
+                                    {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-d-block","children":["Yestarday at 10:10 AM"]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "sc-sheet-tools",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-m-0",
+                                  "children": [
+                                    {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-entry u-px-3",
+                                          "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                                        },
+                                        {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                                        {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                                        {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-entry u-px-3",
+                                          "action": {"kind":"menu"},
+                                          "children": [
+                                            {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                            {
+                                              "tag": "div",
+                                              "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                              "children": [
+                                                {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                                {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                                {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                                        {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-entry u-px-3",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "sc-menu-caption u-px-3 u-py-3",
+                                              "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-body",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-fs-6 u-fw-normal u-text-gray-700",
+                              "children": [" You can either decide on your final headline before outstanding you write the most of the rest of your creative post "]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-foot u-pt-0",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-mb-6",
+                              "children": [
+                                {"tag":"div","class":"sc-rule"},
+                                {
+                                  "tag": "ul",
+                                  "class": "sc-nav-list u-py-3",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "class": "sc-nav-entry",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                          "action": {"kind":"collapse","target":"kt_social_feeds_comments_6"},
+                                          "attrs": {"href":"#kt_social_feeds_comments_6"},
+                                          "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 2 Comments "]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "class": "sc-nav-entry",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                          "attrs": {"href":"#"},
+                                          "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 14k Likes "]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "class": "sc-nav-entry",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                          "attrs": {"href":"#"},
+                                          "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 7.5k Saves "]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {"tag":"div","class":"sc-rule u-mb-1"},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-disclosure",
+                                  "attrs": {"id":"sec-kt_social_feeds_comments_6"},
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-pt-6",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-avatar u-symbol-45px u-me-5",
+                                          "children": [{"tag":"img","image":"media/sections/avatars-300-13.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                              "children": [
+                                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mr. Anderson"]},
+                                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["1 Day ago"]},
+                                                {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                              ]
+                                            },
+                                            {
+                                              "tag": "span",
+                                              "class": "u-text-gray-800 u-fs-7 u-fw-normal u-pt-1",
+                                              "children": ["Long before you sit dow to put digital pen to paper you need to make sure you have to sit down and write."]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "class": "u-d-flex u-pt-6",
+                                      "children": [
+                                        {"tag":"div","class":"sc-avatar u-symbol-45px u-me-5","children":[{"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"","loading":"lazy"}}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "u-d-flex u-flex-column u-flex-row-fluid",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-0",
+                                              "children": [
+                                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fw-bold u-me-6","attrs":{"href":"#"},"children":["Mrs. Anderson"]},
+                                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-fs-7 u-me-5","children":["2 Days ago"]},
+                                                {"tag":"a","class":"u-ms-auto u-text-gray-500 sc-hover-link u-fw-semibold u-fs-7","attrs":{"href":"#"},"children":["Reply"]}
+                                              ]
+                                            },
+                                            {"tag":"span","class":"u-text-gray-800 u-fs-7 u-fw-normal u-pt-1","children":["Long before you sit dow to put digital pen to paper"]}
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-d-flex u-align-items-center",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-avatar u-symbol-35px u-me-3",
+                                  "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-relative u-w-100",
+                                  "children": [
+                                    {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                    {
+                                      "tag": "div",
+                                      "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                      "children": [
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-none",
+              "attrs": {"id":"sec-kt_social_feeds_new_post"},
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet u-mb-10",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-head u-pt-9",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-50px u-me-5",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-4 u-fw-bold","attrs":{"href":"#"},"children":["Jerry Kane"]},
+                                {"tag":"span","class":"u-text-gray-500 u-fw-semibold u-d-block","children":["Yestarday at 5:06 PM"]}
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-sheet-tools",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-m-0",
+                              "children": [
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                                    },
+                                    {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "action": {"kind":"menu"},
+                                      "children": [
+                                        {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                          "children": [
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                                    {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                                    {
+                                      "tag": "div",
+                                      "class": "sc-menu-entry u-px-3",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "class": "sc-menu-caption u-px-3 u-py-3",
+                                          "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-body",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-fs-6 u-fw-normal u-text-gray-700",
+                          "children": [" You can either decide on your final headline before outstanding you write the most of the rest of your creative post "]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-foot u-pt-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-6",
+                          "children": [
+                            {"tag":"div","class":"sc-rule"},
+                            {
+                              "tag": "ul",
+                              "class": "sc-nav-list u-py-3",
+                              "children": [
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                      "action": {"kind":"collapse","target":"kt_social_feeds_comments_2"},
+                                      "attrs": {"href":"#kt_social_feeds_comments_2"},
+                                      "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 0 Comment "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 0 Like "]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "class": "sc-nav-entry",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "attrs": {"href":"#"},
+                                      "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 0 Saves "]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-1"}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-avatar u-symbol-35px u-me-3",
+                              "children": [{"tag":"img","image":"media/sections/avatars-300-3.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "u-position-relative u-w-100",
+                              "children": [
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {
+                                  "tag": "div",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "children": [
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-center",
+              "children": [
+                {
+                  "tag": "a",
+                  "class": "sc-action sc-button-primary u-fw-bold u-px-6",
+                  "attrs": {"id":"sec-kt_social_feeds_more_posts_btn","href":"#"},
+                  "children": [{"tag":"span","children":[" Show more"]}]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-d-lg-flex u-flex-column u-flex-lg-row-auto u-w-lg-325px",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-border-0 u-pt-5",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "sc-sheet-title u-align-items-start u-flex-column",
+                      "children": [
+                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["Suggestions for you"]},
+                        {"tag":"span","class":"u-text-muted u-mt-1 u-fw-semibold u-fs-7","children":["8k social visitors"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "class": "sc-action sc-icon-action u-justify-content-end",
+                          "action": {"kind":"menu"},
+                          "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [{"tag":"div","class":"sc-menu-caption u-fs-6 u-text-gray-900 u-fw-bold u-px-3 u-py-4","children":["Quick Actions"]}]
+                            },
+                            {"tag":"div","class":"sc-rule u-mb-3 u-opacity-75"},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Ticket "]}]},
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Customer "]}]},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "action": {"kind":"menu"},
+                              "children": [
+                                {"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[{"tag":"span","children":["New Group"]},{"tag":"span","class":"sc-menu-arrow"}]},
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-sub sc-dropdown u-w-175px u-py-4",
+                                  "children": [
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Admin Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Staff Group "]}]},
+                                    {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" Member Group "]}]}
+                                  ]
+                                }
+                              ]
+                            },
+                            {"tag":"div","class":"sc-menu-entry u-px-3","children":[{"tag":"a","class":"sc-menu-link u-px-3","attrs":{"href":"#"},"children":[" New Contact "]}]},
+                            {"tag":"div","class":"sc-rule u-mt-3 u-opacity-75"},
+                            {
+                              "tag": "div",
+                              "class": "sc-menu-entry u-px-3",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "sc-menu-caption u-px-3 u-py-3",
+                                  "children": [{"tag":"a","class":"sc-action sc-button-primary sc-small-action u-px-4","attrs":{"href":"#"},"children":[" Generate Reports "]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-5",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-40px u-me-5",
+                          "children": [{"tag":"img","class":"u-h-50 u-align-self-center","image":"media/avatars/300-11.jpg","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-row-fluid u-flex-wrap",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1 u-me-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-6 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Jacob Jones"]},
+                                {"tag":"span","class":"u-text-muted u-fw-semibold u-d-block u-fs-7","children":["Barone LLC."]}
+                              ]
+                            },
+                            {"tag":"a","class":"sc-action sc-small-action sc-button-light u-fs-8 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Follow"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule sc-dashed-rule u-my-4"},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-40px u-me-5",
+                          "children": [{"tag":"img","class":"u-h-50 u-align-self-center","image":"media/avatars/300-2.jpg","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-row-fluid u-flex-wrap",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1 u-me-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-6 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Annette Black"]},
+                                {"tag":"span","class":"u-text-muted u-fw-semibold u-d-block u-fs-7","children":["Binford Ltd."]}
+                              ]
+                            },
+                            {"tag":"a","class":"sc-action sc-small-action sc-button-light u-fs-8 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Follow"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule sc-dashed-rule u-my-4"},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-40px u-me-5",
+                          "children": [{"tag":"img","class":"u-h-50 u-align-self-center","image":"media/sections/avatars-300-7.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-row-fluid u-flex-wrap",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1 u-me-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-6 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Devon Lane"]},
+                                {"tag":"span","class":"u-text-muted u-fw-semibold u-d-block u-fs-7","children":["Acme Co."]}
+                              ]
+                            },
+                            {"tag":"a","class":"sc-action sc-small-action sc-button-light u-fs-8 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Follow"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule sc-dashed-rule u-my-4"},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-40px u-me-5",
+                          "children": [{"tag":"img","class":"u-h-50 u-align-self-center","image":"media/sections/avatars-300-9.webp","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-row-fluid u-flex-wrap",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1 u-me-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-6 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Kristin Watson"]},
+                                {"tag":"span","class":"u-text-muted u-fw-semibold u-d-block u-fs-7","children":["Biffco Enterprises Ltd."]}
+                              ]
+                            },
+                            {"tag":"a","class":"sc-action sc-small-action sc-button-light u-fs-8 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Follow"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"div","class":"sc-rule sc-dashed-rule u-my-4"},
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-flex-stack",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-40px u-me-5",
+                          "children": [{"tag":"img","class":"u-h-50 u-align-self-center","image":"media/avatars/300-12.jpg","attrs":{"alt":"","loading":"lazy"}}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-d-flex u-align-items-center u-flex-row-fluid u-flex-wrap",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "u-flex-grow-1 u-me-2",
+                              "children": [
+                                {"tag":"a","class":"u-text-gray-800 sc-hover-link u-fs-6 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Eleanor Pena"]},
+                                {"tag":"span","class":"u-text-muted u-fw-semibold u-d-block u-fs-7","children":["Abstergo Ltd."]}
+                              ]
+                            },
+                            {"tag":"a","class":"sc-action sc-small-action sc-button-light u-fs-8 u-fw-bold","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Follow"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-mb-5 u-mb-xl-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-head u-pt-5",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "sc-sheet-title u-align-items-start u-flex-column",
+                      "children": [
+                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["Trending Feeds"]},
+                        {"tag":"span","class":"u-text-muted u-mt-1 u-fw-semibold u-fs-7","children":["8k social visitors"]}
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "sc-sheet-tools",
+                      "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"?page=pages/social/activity"},"children":["View All"]}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "sc-grid u-g-3 u-g-lg-6",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-33.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-26.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-25.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-col-md-6",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "attrs": {"href":"#"},
+                              "children": [{"tag":"img","class":"u-rounded u-w-100","image":"media/sections/stock-600x600-img-35.webp","attrs":{"alt":"","loading":"lazy"}}]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

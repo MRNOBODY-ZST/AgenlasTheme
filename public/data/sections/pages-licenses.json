@@ -1,0 +1,484 @@
+{
+  "title": "Licenses",
+  "content": [
+    {
+      "tag": "div",
+      "class": "u-d-flex u-flex-column u-flex-xl-row",
+      "children": [
+        {
+          "tag": "div",
+          "class": "sc-sheet u-bg-body u-align-self-start u-mb-9 u-mb-xl-0 u-me-lg-9",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet-body",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-10",
+                      "children": [
+                        {"tag":"h1","class":"u-fs-2x u-text-gray-900 u-mb-7","children":["License Comparision"]},
+                        {
+                          "tag": "div",
+                          "class": "u-fs-5 u-text-gray-600 u-fw-semibold",
+                          "children": [
+                            " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-8",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-scroll-table",
+                          "children": [
+                            {
+                              "tag": "table",
+                              "class": "sc-data-table u-align-middle u-gy-4",
+                              "children": [
+                                {
+                                  "tag": "thead",
+                                  "children": [
+                                    {
+                                      "tag": "tr",
+                                      "class": "u-fw-bold u-fs-6 u-text-gray-800 u-text-center u-border-0 u-bg-light",
+                                      "children": [
+                                        {"tag":"th","class":"u-min-w-200px sc-rounded-start"},
+                                        {"tag":"th","class":"u-min-w-140px","children":["Regular"]},
+                                        {"tag":"th","class":"u-min-w-120px","children":["Multiple"]},
+                                        {"tag":"th","class":"u-min-w-100px sc-rounded-end","children":["Extended"]}
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "tbody",
+                                  "class": "u-border-bottom u-border-dashed",
+                                  "children": [
+                                    {
+                                      "tag": "tr",
+                                      "class": "u-fw-semibold u-fs-6 u-text-gray-800 u-text-center",
+                                      "children": [
+                                        {"tag":"td","class":"u-text-start u-ps-6 u-fs-4","children":["Number of end products or domains"]},
+                                        {"tag":"td","children":["1"]},
+                                        {"tag":"td","children":["Unlimited"]},
+                                        {"tag":"td","children":["1"]}
+                                      ]
+                                    },
+                                    {
+                                      "tag": "tr",
+                                      "class": "u-text-center",
+                                      "children": [
+                                        {"tag":"td","class":"u-text-start u-ps-6","children":[{"tag":"div","class":"u-fw-semibold u-fs-4 u-text-gray-800","children":[" Free end product "]}]},
+                                        {"tag":"td","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]},
+                                        {"tag":"td","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]},
+                                        {"tag":"td","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]}
+                                      ]
+                                    },
+                                    {
+                                      "tag": "tr",
+                                      "class": "u-text-center",
+                                      "children": [
+                                        {
+                                          "tag": "td",
+                                          "class": "u-text-start u-ps-6",
+                                          "children": [{"tag":"div","class":"u-fw-semibold u-fs-4 u-text-gray-800","children":[" End product with paid services "]}]
+                                        },
+                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
+                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
+                                        {"tag":"td","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]}
+                                      ]
+                                    },
+                                    {
+                                      "tag": "tr",
+                                      "class": "u-text-center",
+                                      "children": [
+                                        {
+                                          "tag": "td",
+                                          "class": "u-text-start u-ps-6",
+                                          "children": [{"tag":"div","class":"u-fw-semibold u-fs-4 u-text-gray-800","children":[" Use in derivative themes or “generators” "]}]
+                                        },
+                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
+                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
+                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {"tag":"h2","class":"u-fw-bold u-text-gray-900 u-mb-8","children":["Regular License:"]},
+                        {
+                          "tag": "ul",
+                          "class": "u-fs-4 u-fw-semibold u-mb-6",
+                          "children": [
+                            {"tag":"li","children":[{"tag":"span","class":"u-text-gray-700","children":["E-commerce site"]}]},
+                            {"tag":"li","class":"u-my-2","children":[{"tag":"span","class":"u-text-gray-700","children":["Company business activity dashboard"]}]},
+                            {"tag":"li","children":[{"tag":"span","class":"u-text-gray-700","children":["Customer support center"]}]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-fs-4 u-fw-semibold u-text-gray-700 u-mb-10",
+                          "children": [
+                            " If users can free browse and use your website or Admin Panel is used only as interface(eCommerce site) to sell other's products you can use Regular license. ",
+                            {"tag":"br"},
+                            " If you are going to use the item on one domain and multiple subdomains, you only require one Licence.(ex: www. ",
+                            {"tag":"span","class":"u-text-gray-900","children":["domain.com"]},
+                            " /site1 – site2. ",
+                            {"tag":"span","class":"u-text-gray-900","children":["domain.com"]},
+                            " – site.3. ",
+                            {"tag":"span","class":"u-text-gray-900","children":["domain.com"]},
+                            "). "
+                          ]
+                        },
+                        {"tag":"h2","class":"u-fw-bold u-text-gray-900 u-mb-7","children":["Multisite License:"]},
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "children": [
+                                {
+                                  "tag": "span",
+                                  "class": "u-fs-4 u-fw-semibold u-text-gray-700",
+                                  "children": ["It works the same as the Standard License, but you can use it in unlimited count of projects."]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-fs-4 u-fw-semibold u-text-gray-700 u-mb-10",
+                          "children": [
+                            " If users can free browse and use your website is used only as interface(eCommerce site) to sell other's products you can use Regular license. if you are going to use the item on multiple domains, then you will need to purchase a Licence for each domain or buy Multisite License. ",
+                            {"tag":"br"},
+                            " (ex: www.domain-site- ",
+                            {"tag":"span","class":"u-text-gray-900","children":["one.com"]},
+                            " – www.domain-site. ",
+                            {"tag":"span","class":"u-text-gray-900","children":["two.com"]},
+                            " – www.site-three- ",
+                            {"tag":"span","class":"u-text-gray-900","children":["domain.com"]},
+                            "). "
+                          ]
+                        },
+                        {"tag":"h2","class":"u-fw-bold u-text-gray-900 u-mb-8","children":["Extended License:"]},
+                        {
+                          "tag": "ul",
+                          "class": "u-fs-4 u-fw-semibold u-mb-6",
+                          "children": [
+                            {"tag":"li","children":[{"tag":"span","class":"u-text-gray-700","children":["SaaS projects"]}]},
+                            {"tag":"li","class":"u-my-2","children":[{"tag":"span","class":"u-text-gray-700","children":["Photo stock with PRO subscription"]}]},
+                            {"tag":"li","children":[{"tag":"span","class":"u-text-gray-700","children":["Cloud service with paid plans"]}]}
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-fs-4 u-fw-semibold u-text-gray-700",
+                          "children": [
+                            " E-commerce site Company business activity dashboard Customer support center If users can free browse and use your website is used only as interface(eCommerce site) to sell other's products you can use Regular license. If you are going to use the item on one domain and multiple subdomains, you only require one Licence . (ex: www.domain.com/site1 – site2.domain.com – site.3.domain.com). "
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "u-flex-column u-flex-lg-row-auto u-w-100 u-w-xl-350px",
+          "children": [
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body u-mb-9",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-7",
+                      "children": [
+                        {"tag":"h2","class":"u-fs-1 u-text-gray-800 u-mb-6","children":["Careers "]},
+                        {
+                          "tag": "p",
+                          "class": "u-fw-semibold u-fs-6 u-text-gray-600",
+                          "children": [
+                            " First, a disclaimer – the entire process of writing a blog post often takes more than a couple of hours, even if you can type eighty words as per minute and your writing skills are sharp. "
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-0",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-700 u-mb-0","children":[" Requirements "]},
+                            {
+                              "tag": "div",
+                              "class": "u-my-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with JavaScript"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Good time-management skills"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with React"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with HTML / CSS"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-mb-8",
+                          "children": [
+                            {"tag":"h4","class":"u-text-gray-700 u-mb-0","children":[" Our Achievements "]},
+                            {
+                              "tag": "div",
+                              "class": "u-my-2",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with JavaScript"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center u-mb-3",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Good time-management skills"]}]
+                                },
+                                {
+                                  "tag": "div",
+                                  "class": "u-d-flex u-align-items-center",
+                                  "children": [{"tag":"span","class":"sc-bullet u-me-3"},{"tag":"div","class":"u-text-gray-600 u-fw-semibold u-fs-6","children":["Experience with React"]}]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"a","class":"u-link-primary u-fs-6 u-fw-semibold","attrs":{"href":"?page=pages/careers/list"},"children":["Explore More"]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body u-mb-9",
+              "children": [
+                {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-text-gray-800 u-fs-2","children":[" Recent from Blog "]}]},
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-79.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["About Bootstrap Admin"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-19.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["A yellow sofa"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center u-mb-7",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-72.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Our Camra Mega Set"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-d-flex u-align-items-center",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-50.webp"}]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "u-m-0",
+                          "children": [
+                            {"tag":"a","class":"u-text-gray-900 u-fw-bold sc-hover-link u-fs-6","attrs":{"href":"#"},"children":["Time to cook and eat?"]},
+                            {"tag":"span","class":"u-text-gray-600 u-fw-semibold u-d-block u-pt-1 u-fs-8","children":["We’ve been a focused on making a the sky"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {"tag":"a","class":"u-text-primary u-pt-8 u-fs-6 u-fw-semibold u-d-block","attrs":{"href":"?page=pages/blog/home"},"children":[" Explore More "]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "sc-sheet u-bg-body",
+              "children": [
+                {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-fs-2","children":["Stay Connected"]}]},
+                {
+                  "tag": "div",
+                  "class": "sc-sheet-body u-pt-2",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-facebook-4.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Facebook"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Github"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-twitter.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Twitter"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "u-mb-6",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-dribbble-icon-1.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Dribbble"]}
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "class": "u-mb-6",
+                          "attrs": {"href":"#"},
+                          "children": [
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-instagram-2016.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Instagram"]}
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

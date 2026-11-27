@@ -1,0 +1,171 @@
+{
+  "tag": "div",
+  "class": "u-rounded",
+  "children": [
+    {
+      "tag": "div",
+      "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
+      "children": [{"tag":"div","class":"sc-action sc-small-action sc-icon-action","children":[{"tag":"icon","icon":"cross","class":"u-fs-1"}]}]
+    },
+    {
+      "tag": "div",
+      "class": "sc-dialog-body u-px-10 u-px-lg-15 u-pt-0 u-pb-15",
+      "children": [
+        {
+          "tag": "form",
+          "attrs": {"id":"sec-kt_modal_bidding_form"},
+          "children": [
+            {
+              "tag": "div",
+              "class": "u-mb-13 u-text-center",
+              "children": [
+                {"tag":"h1","class":"u-mb-3","children":["Place your bids"]},
+                {
+                  "tag": "div",
+                  "class": "u-text-muted u-fw-semibold u-fs-5",
+                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-fw-bold u-link-primary","attrs":{"href":"#"},"children":["Bidding Guidelines"]},". "]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-flex-column u-mb-8",
+              "children": [
+                {
+                  "tag": "label",
+                  "class": "u-d-flex u-align-items-center u-fs-6 u-fw-semibold u-mb-2",
+                  "children": [
+                    {"tag":"span","class":"sc-required","children":["Bid Amount"]},
+                    {
+                      "tag": "span",
+                      "class": "u-ms-1",
+                      "attrs": {"title":"Specify the bid amount to place in."},
+                      "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-gap-5 u-mb-3",
+                  "children": [
+                    {"tag":"button","class":"sc-action sc-button-light-primary u-w-100","attrs":{"type":"button"},"children":["10"]},
+                    {"tag":"button","class":"sc-action sc-button-light-primary u-w-100","attrs":{"type":"button"},"children":["50"]},
+                    {"tag":"button","class":"sc-action sc-button-light-primary u-w-100","attrs":{"type":"button"},"children":["100"]}
+                  ]
+                },
+                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"bid_amount","placeholder":"Enter Bid Amount","type":"text","aria-label":"Bid Amount"}}
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-mb-8",
+              "children": [
+                {
+                  "tag": "label",
+                  "class": "u-d-flex u-align-items-center u-fs-6 u-fw-semibold u-mb-2",
+                  "children": [
+                    {"tag":"span","class":"sc-required","children":["Currency Type"]},
+                    {
+                      "tag": "span",
+                      "class": "u-ms-1",
+                      "attrs": {"title":"Select the currency type."},
+                      "children": [{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]
+                    }
+                  ]
+                },
+                {
+                  "tag": "select",
+                  "class": "sc-select sc-solid-field",
+                  "attrs": {"name":"currency_type","aria-label":"Select a Currency Type"},
+                  "children": [
+                    {"tag":"option","attrs":{"value":""}},
+                    {"tag":"option","attrs":{"value":"dollar","selected":true},"children":["Dollar"]},
+                    {"tag":"option","attrs":{"value":"crypto"},"children":["Crypto"]}
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-mb-8",
+              "children": [
+                {"tag":"label","class":"u-d-flex u-align-items-center u-fs-6 u-fw-semibold u-mb-2","children":[{"tag":"span","children":["Currency"]}]},
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "select",
+                      "class": "sc-select sc-solid-field",
+                      "attrs": {"name":"currency_dollar","aria-label":"Select a Currency"},
+                      "children": [
+                        {"tag":"option","attrs":{"value":"USD","selected":true},"children":[{"tag":"b","children":["USD"]}," - USA dollar"]},
+                        {"tag":"option","attrs":{"value":"GBP"},"children":[{"tag":"b","children":["GBP"]}," - British pound"]},
+                        {"tag":"option","attrs":{"value":"AUD"},"children":[{"tag":"b","children":["AUD"]}," - Australian dollar"]},
+                        {"tag":"option","attrs":{"value":"JPY"},"children":[{"tag":"b","children":["JPY"]}," - Japanese yen"]},
+                        {"tag":"option","attrs":{"value":"SEK"},"children":[{"tag":"b","children":["SEK"]}," - Swedish krona"]},
+                        {"tag":"option","attrs":{"value":"CAD"},"children":[{"tag":"b","children":["CAD"]}," - Canadian dollar"]},
+                        {"tag":"option","attrs":{"value":"CHF"},"children":[{"tag":"b","children":["CHF"]}," - Swiss franc"]}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "u-d-none",
+                  "children": [
+                    {
+                      "tag": "select",
+                      "class": "sc-select sc-solid-field",
+                      "attrs": {"name":"currency_crypto","aria-label":"Select a Coin"},
+                      "children": [
+                        {"tag":"option","attrs":{"value":"1","selected":true},"children":["Bitcoin"]},
+                        {"tag":"option","attrs":{"value":"2"},"children":["Binance"]},
+                        {"tag":"option","attrs":{"value":"3"},"children":["Chainlink"]},
+                        {"tag":"option","attrs":{"value":"4"},"children":["Coin"]},
+                        {"tag":"option","attrs":{"value":"5"},"children":["Ethereum"]},
+                        {"tag":"option","attrs":{"value":"6"},"children":["Filecoin"]}
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-mb-9 u-p-6",
+              "children": [
+                {"tag":"icon","icon":"wallet","class":"u-text-primary u-me-4"},
+                {
+                  "tag": "div",
+                  "class": "u-d-flex u-flex-stack u-flex-grow-1",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "u-fw-semibold",
+                      "children": [
+                        {"tag":"h4","class":"u-text-gray-900 u-fw-bold","children":["Top up funds"]},
+                        {
+                          "tag": "div",
+                          "class": "u-fs-6 u-text-gray-700",
+                          "children": [" Not enough funds in your wallet? ",{"tag":"a","attrs":{"href":"?page=utilities/modals/wizards/top-up-wallet"},"children":["Top up wallet"]},"."]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "u-text-center",
+              "children": [
+                {"tag":"button","class":"sc-action sc-button-light u-me-3","attrs":{"type":"reset"},"children":[" Cancel "]},
+                {"tag":"button","class":"sc-action sc-button-primary","attrs":{"type":"submit"},"children":[{"tag":"span","children":[" Submit "]}]}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

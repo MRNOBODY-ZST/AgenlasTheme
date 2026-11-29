@@ -6,7 +6,7 @@
       "class": "u-d-flex u-flex-row",
       "children": [
         {
-          "tag": "div",
+          "tag": "social-drawer",
           "class": "u-d-lg-flex u-flex-column u-flex-lg-row-auto u-w-lg-325px",
           "children": [
             {
@@ -72,7 +72,7 @@
                       "children": [
                         {
                           "tag": "ul",
-                          "class": "sc-nav-list sc-nav-pills u-flex-column u-fs-5 u-fw-bold",
+                          "class": "sc-nav-list sc-nav-pills u-flex-column u-fs-5 u-fw-bold sc-nav-pills-custom sc-border-transparent",
                           "children": [
                             {
                               "tag": "li",
@@ -80,12 +80,12 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0 sc-active",
+                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0 sc-active sc-text-active-primary",
                                   "attrs": {"href":"?page=pages/social/feeds"},
                                   "children": [
                                     {"tag":"icon","icon":"row-horizontal","class":"u-fs-3 u-text-muted u-me-3"},
                                     " Feeds ",
-                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end"}
+                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end sc-bullet-custom"}
                                   ]
                                 }
                               ]
@@ -96,12 +96,12 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0",
+                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0 sc-text-active-primary",
                                   "attrs": {"href":"?page=pages/social/activity"},
                                   "children": [
                                     {"tag":"icon","icon":"chart-simple-2","class":"u-fs-3 u-text-muted u-me-3"},
                                     " Activity ",
-                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end"}
+                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end sc-bullet-custom"}
                                   ]
                                 }
                               ]
@@ -112,12 +112,12 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0",
+                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0 sc-text-active-primary",
                                   "attrs": {"href":"?page=pages/social/followers"},
                                   "children": [
                                     {"tag":"icon","icon":"profile-circle","class":"u-fs-3 u-text-muted u-me-3"},
                                     " Followers ",
-                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end"}
+                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end sc-bullet-custom"}
                                   ]
                                 }
                               ]
@@ -128,12 +128,12 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0",
+                                  "class": "sc-nav-link u-text-muted u-ms-0 u-py-0 u-me-10 u-ps-9 u-border-0 sc-text-active-primary",
                                   "attrs": {"href":"?page=pages/social/settings"},
                                   "children": [
                                     {"tag":"icon","icon":"setting-2","class":"u-fs-3 u-text-muted u-me-3"},
                                     " Settings ",
-                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end"}
+                                    {"tag":"span","class":"u-position-absolute u-start-0 u-top-0 u-w-3px u-h-100 u-bg-primary sc-rounded-end sc-bullet-custom"}
                                   ]
                                 }
                               ]
@@ -148,7 +148,7 @@
             },
             {
               "tag": "div",
-              "class": "sc-sheet",
+              "class": "sc-sheet sc-card-flush",
               "children": [
                 {
                   "tag": "div",
@@ -158,7 +158,7 @@
                       "tag": "h3",
                       "class": "sc-sheet-title u-align-items-start u-flex-column",
                       "children": [
-                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["Timeline"]},
+                        {"tag":"span","class":"u-fw-bold u-text-gray-900 sc-card-label","children":["Timeline"]},
                         {"tag":"span","class":"u-text-gray-500 u-pt-2 u-fw-semibold u-fs-6","children":["Latest activities"]}
                       ]
                     },
@@ -168,7 +168,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-icon-action u-justify-content-end",
+                          "class": "sc-action sc-icon-action u-justify-content-end sc-btn-color-gray-500 sc-btn-active-color-primary",
                           "action": {"kind":"menu"},
                           "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-500 u-me-n1"}]
                         },
@@ -233,7 +233,7 @@
                           "class": "sc-timeline-entry",
                           "children": [
                             {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["08:42"]},
-                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}],"class":"sc-timeline-badge"},
                             {
                               "tag": "div",
                               "class": "u-fw-semibold u-text-gray-700 u-ps-3 u-fs-7",
@@ -246,7 +246,7 @@
                           "class": "sc-timeline-entry u-d-flex u-align-items-center",
                           "children": [
                             {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["10:00"]},
-                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}],"class":"sc-timeline-badge"},
                             {
                               "tag": "div",
                               "class": "u-d-flex u-align-items-center",
@@ -263,7 +263,7 @@
                           "class": "sc-timeline-entry",
                           "children": [
                             {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["14:37"]},
-                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}],"class":"sc-timeline-badge"},
                             {
                               "tag": "div",
                               "class": "sc-timeline-content u-fw-bold u-text-gray-800 u-ps-3",
@@ -276,7 +276,7 @@
                           "class": "sc-timeline-entry",
                           "children": [
                             {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["16:50"]},
-                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}],"class":"sc-timeline-badge"},
                             {
                               "tag": "div",
                               "class": "u-fw-semibold u-text-gray-700 u-ps-3 u-fs-7",
@@ -289,7 +289,7 @@
                           "class": "sc-timeline-entry",
                           "children": [
                             {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["21:03"]},
-                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}],"class":"sc-timeline-badge"},
                             {
                               "tag": "div",
                               "class": "sc-timeline-content u-fw-semibold u-text-gray-800 u-ps-3",
@@ -302,7 +302,7 @@
                           "class": "sc-timeline-entry",
                           "children": [
                             {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["16:50"]},
-                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}],"class":"sc-timeline-badge"},
                             {
                               "tag": "div",
                               "class": "u-fw-semibold u-text-gray-700 u-ps-3 u-fs-7",
@@ -315,7 +315,7 @@
                           "class": "sc-timeline-entry",
                           "children": [
                             {"tag":"div","class":"sc-timeline-label u-fw-bold u-text-gray-800 u-fs-6","children":["14:37"]},
-                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}]},
+                            {"tag":"div","children":[{"tag":"icon","icon":"abstract-8","class":"u-text-gray-600 u-fs-3"}],"class":"sc-timeline-badge"},
                             {
                               "tag": "div",
                               "class": "sc-timeline-content u-fw-bold u-text-gray-800 u-ps-3",
@@ -329,7 +329,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "attrs": {"data-side":"start"}
         },
         {
           "tag": "div",
@@ -345,15 +346,17 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-action sc-icon-action u-w-30px u-h-30px",
-                      "attrs": {"id":"sec-kt_social_start_sidebar_toggle"},
-                      "children": [{"tag":"icon","icon":"profile-circle","class":"u-fs-1"}]
+                      "class": "sc-action sc-icon-action u-w-30px u-h-30px sc-btn-active-color-primary",
+                      "attrs": {"id":"sec-kt_social_start_sidebar_toggle","aria-label":"Open profile navigation","aria-haspopup":"dialog","aria-controls":"sec-social-drawer-start"},
+                      "children": [{"tag":"icon","icon":"profile-circle","class":"u-fs-1"}],
+                      "action": {"kind":"social-drawer","target":"social-drawer-start"}
                     },
                     {
                       "tag": "div",
-                      "class": "sc-action sc-icon-action u-w-30px u-h-30px",
-                      "attrs": {"id":"sec-kt_social_end_sidebar_toggle"},
-                      "children": [{"tag":"icon","icon":"scroll","class":"u-fs-1"}]
+                      "class": "sc-action sc-icon-action u-w-30px u-h-30px sc-btn-active-color-primary",
+                      "attrs": {"id":"sec-kt_social_end_sidebar_toggle","aria-label":"Open social suggestions","aria-haspopup":"dialog","aria-controls":"sec-social-drawer-end"},
+                      "children": [{"tag":"icon","icon":"scroll","class":"u-fs-1"}],
+                      "action": {"kind":"social-drawer","target":"social-drawer-end"}
                     }
                   ]
                 }
@@ -361,7 +364,7 @@
             },
             {
               "tag": "div",
-              "class": "sc-sheet u-mb-10",
+              "class": "sc-sheet u-mb-10 sc-card-flush",
               "children": [
                 {
                   "tag": "div",
@@ -381,7 +384,7 @@
                   "children": [
                     {
                       "tag": "textarea",
-                      "class": "sc-field u-border-0 u-px-0",
+                      "class": "sc-field u-border-0 u-px-0 sc-bg-transparent sc-autosize",
                       "attrs": {"id":"sec-kt_social_feeds_post_input","name":"message","placeholder":"Type your message...","rows":"1"}
                     }
                   ]
@@ -407,7 +410,7 @@
               "children": [
                 {
                   "tag": "div",
-                  "class": "sc-sheet u-mb-10",
+                  "class": "sc-sheet u-mb-10 sc-card-flush",
                   "children": [
                     {
                       "tag": "div",
@@ -440,7 +443,7 @@
                               "tag": "div",
                               "class": "u-m-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4 sc-btn-color-gray-500 sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
@@ -521,7 +524,7 @@
                                       "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-h-100",
                                       "background": "media/sections/stock-600x600-img-23.webp"
                                     },
-                                    {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                    {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
                                   ]
                                 }
                               ]
@@ -549,7 +552,7 @@
                                               "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-h-100",
                                               "background": "media/sections/stock-600x400-img-71.webp"
                                             },
-                                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
                                           ]
                                         }
                                       ]
@@ -569,7 +572,7 @@
                                               "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-h-100",
                                               "background": "media/sections/stock-600x400-img-79.webp"
                                             },
-                                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
                                           ]
                                         }
                                       ]
@@ -601,7 +604,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-active",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-active sc-btn-color-gray-600 sc-btn-active-color-primary sc-btn-active-light-primary",
                                       "action": {"kind":"collapse","target":"kt_social_feeds_comments_1"},
                                       "attrs": {"href":"#kt_social_feeds_comments_1"},
                                       "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 2 Comments "]
@@ -614,7 +617,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 47k Likes "]
                                     }
@@ -626,7 +629,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 900 Saves "]
                                     }
@@ -711,15 +714,15 @@
                               "tag": "div",
                               "class": "u-position-relative u-w-100",
                               "children": [
-                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5 sc-autosize","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
                                 {
                                   "tag": "div",
-                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14 sc-translate-middle-x",
                                   "children": [
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
                                   ]
                                 }
                               ]
@@ -732,7 +735,7 @@
                 },
                 {
                   "tag": "div",
-                  "class": "sc-sheet u-mb-10",
+                  "class": "sc-sheet u-mb-10 sc-card-flush",
                   "children": [
                     {
                       "tag": "div",
@@ -765,7 +768,7 @@
                               "tag": "div",
                               "class": "u-m-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4 sc-btn-color-gray-500 sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
@@ -846,7 +849,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-btn-color-gray-600 sc-btn-active-color-primary sc-btn-active-light-primary",
                                       "action": {"kind":"collapse","target":"kt_social_feeds_comments_2"},
                                       "attrs": {"href":"#kt_social_feeds_comments_2"},
                                       "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 3 Comments "]
@@ -859,7 +862,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 8 Likes "]
                                     }
@@ -871,7 +874,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 47k Saves "]
                                     }
@@ -987,15 +990,15 @@
                               "tag": "div",
                               "class": "u-position-relative u-w-100",
                               "children": [
-                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5 sc-autosize","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
                                 {
                                   "tag": "div",
-                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14 sc-translate-middle-x",
                                   "children": [
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
                                   ]
                                 }
                               ]
@@ -1008,7 +1011,7 @@
                 },
                 {
                   "tag": "div",
-                  "class": "sc-sheet u-mb-10",
+                  "class": "sc-sheet u-mb-10 sc-card-flush",
                   "children": [
                     {
                       "tag": "div",
@@ -1021,7 +1024,7 @@
                             {
                               "tag": "div",
                               "class": "sc-avatar u-symbol-50px u-me-5",
-                              "children": [{"tag":"div","class":"sc-avatar-fill u-fs-2 u-fw-semibold u-bg-light","children":[{"tag":"icon","icon":"file-added","class":"u-fs-2x u-text-primary"}]}]
+                              "children": [{"tag":"div","class":"sc-avatar-fill u-fs-2 u-fw-semibold u-bg-light sc-text-inverse-success","children":[{"tag":"icon","icon":"file-added","class":"u-fs-2x u-text-primary"}]}]
                             },
                             {
                               "tag": "div",
@@ -1041,7 +1044,7 @@
                               "tag": "div",
                               "class": "u-m-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4 sc-btn-color-gray-500 sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
@@ -1134,7 +1137,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-btn-color-gray-600 sc-btn-active-color-primary sc-btn-active-light-primary",
                                       "action": {"kind":"collapse","target":"kt_social_feeds_comments_3"},
                                       "attrs": {"href":"#kt_social_feeds_comments_3"},
                                       "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 4 Comments "]
@@ -1147,7 +1150,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 10k Likes "]
                                     }
@@ -1159,7 +1162,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 2 Saves "]
                                     }
@@ -1302,15 +1305,15 @@
                               "tag": "div",
                               "class": "u-position-relative u-w-100",
                               "children": [
-                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5 sc-autosize","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
                                 {
                                   "tag": "div",
-                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14 sc-translate-middle-x",
                                   "children": [
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
                                   ]
                                 }
                               ]
@@ -1323,7 +1326,7 @@
                 },
                 {
                   "tag": "div",
-                  "class": "sc-sheet u-mb-10",
+                  "class": "sc-sheet u-mb-10 sc-card-flush",
                   "children": [
                     {
                       "tag": "div",
@@ -1356,7 +1359,7 @@
                               "tag": "div",
                               "class": "u-m-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4 sc-btn-color-gray-500 sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
@@ -1437,7 +1440,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-btn-color-gray-600 sc-btn-active-color-primary sc-btn-active-light-primary",
                                       "action": {"kind":"collapse","target":"kt_social_feeds_comments_4"},
                                       "attrs": {"href":"#kt_social_feeds_comments_4"},
                                       "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 10 Comments "]
@@ -1450,7 +1453,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 10k Likes "]
                                     }
@@ -1462,7 +1465,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 3k Saves "]
                                     }
@@ -1636,15 +1639,15 @@
                               "tag": "div",
                               "class": "u-position-relative u-w-100",
                               "children": [
-                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5 sc-autosize","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
                                 {
                                   "tag": "div",
-                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14 sc-translate-middle-x",
                                   "children": [
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
                                   ]
                                 }
                               ]
@@ -1662,7 +1665,7 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-sheet u-mb-10",
+                      "class": "sc-sheet u-mb-10 sc-card-flush",
                       "children": [
                         {
                           "tag": "div",
@@ -1691,7 +1694,7 @@
                                   "tag": "div",
                                   "class": "u-m-0",
                                   "children": [
-                                    {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action u-me-n4 sc-btn-color-gray-500 sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
                                     {
                                       "tag": "div",
                                       "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
@@ -1829,7 +1832,7 @@
                                       "children": [
                                         {
                                           "tag": "a",
-                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-btn-color-gray-600 sc-btn-active-color-primary sc-btn-active-light-primary",
                                           "action": {"kind":"collapse","target":"kt_social_feeds_comments_5"},
                                           "attrs": {"href":"#kt_social_feeds_comments_5"},
                                           "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 3 Comments "]
@@ -1842,7 +1845,7 @@
                                       "children": [
                                         {
                                           "tag": "a",
-                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                           "attrs": {"href":"#"},
                                           "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 15k Likes "]
                                         }
@@ -1854,7 +1857,7 @@
                                       "children": [
                                         {
                                           "tag": "a",
-                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                           "attrs": {"href":"#"},
                                           "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 3.8k Saves "]
                                         }
@@ -1970,15 +1973,15 @@
                                   "tag": "div",
                                   "class": "u-position-relative u-w-100",
                                   "children": [
-                                    {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                    {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5 sc-autosize","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
                                     {
                                       "tag": "div",
-                                      "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                      "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14 sc-translate-middle-x",
                                       "children": [
-                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
-                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
-                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
-                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
                                       ]
                                     }
                                   ]
@@ -1991,7 +1994,7 @@
                     },
                     {
                       "tag": "div",
-                      "class": "sc-sheet u-mb-10",
+                      "class": "sc-sheet u-mb-10 sc-card-flush",
                       "children": [
                         {
                           "tag": "div",
@@ -2020,7 +2023,7 @@
                                   "tag": "div",
                                   "class": "u-m-0",
                                   "children": [
-                                    {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action u-me-n4 sc-btn-color-gray-500 sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
                                     {
                                       "tag": "div",
                                       "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
@@ -2101,7 +2104,7 @@
                                       "children": [
                                         {
                                           "tag": "a",
-                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-btn-color-gray-600 sc-btn-active-color-primary sc-btn-active-light-primary",
                                           "action": {"kind":"collapse","target":"kt_social_feeds_comments_6"},
                                           "attrs": {"href":"#kt_social_feeds_comments_6"},
                                           "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 2 Comments "]
@@ -2114,7 +2117,7 @@
                                       "children": [
                                         {
                                           "tag": "a",
-                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                           "attrs": {"href":"#"},
                                           "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 14k Likes "]
                                         }
@@ -2126,7 +2129,7 @@
                                       "children": [
                                         {
                                           "tag": "a",
-                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                          "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                           "attrs": {"href":"#"},
                                           "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 7.5k Saves "]
                                         }
@@ -2211,15 +2214,15 @@
                                   "tag": "div",
                                   "class": "u-position-relative u-w-100",
                                   "children": [
-                                    {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                    {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5 sc-autosize","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
                                     {
                                       "tag": "div",
-                                      "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                      "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14 sc-translate-middle-x",
                                       "children": [
-                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
-                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
-                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
-                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                        {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
                                       ]
                                     }
                                   ]
@@ -2241,7 +2244,7 @@
               "children": [
                 {
                   "tag": "div",
-                  "class": "sc-sheet u-mb-10",
+                  "class": "sc-sheet u-mb-10 sc-card-flush",
                   "children": [
                     {
                       "tag": "div",
@@ -2274,7 +2277,7 @@
                               "tag": "div",
                               "class": "u-m-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
+                                {"tag":"button","class":"sc-action sc-icon-action u-me-n4 sc-btn-color-gray-500 sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px",
@@ -2355,7 +2358,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-disclosure-trigger sc-btn-color-gray-600 sc-btn-active-color-primary sc-btn-active-light-primary",
                                       "action": {"kind":"collapse","target":"kt_social_feeds_comments_2"},
                                       "attrs": {"href":"#kt_social_feeds_comments_2"},
                                       "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2 u-me-1"}," 0 Comment "]
@@ -2368,7 +2371,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 u-me-1 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-me-1"}," 0 Like "]
                                     }
@@ -2380,7 +2383,7 @@
                                   "children": [
                                     {
                                       "tag": "a",
-                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4",
+                                      "class": "sc-nav-link sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-gray-600 sc-btn-active-color-primary",
                                       "attrs": {"href":"#"},
                                       "children": [{"tag":"icon","icon":"bookmark","class":"u-fs-2 u-me-1"}," 0 Saves "]
                                     }
@@ -2404,15 +2407,15 @@
                               "tag": "div",
                               "class": "u-position-relative u-w-100",
                               "children": [
-                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
+                                {"tag":"textarea","class":"sc-field sc-solid-field u-border u-ps-5 sc-autosize","attrs":{"name":"search","placeholder":"Write your comment..","rows":"1","value":""}},
                                 {
                                   "tag": "div",
-                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14",
+                                  "class": "u-position-absolute u-top-0 u-end-0 u-mt-1 u-me-n14 sc-translate-middle-x",
                                   "children": [
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
-                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"like","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"badge","class":"u-fs-2"}]},
+                                    {"tag":"button","class":"sc-action sc-icon-action sc-small-action u-w-25px u-p-0 sc-btn-color-gray-500 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2"}]}
                                   ]
                                 }
                               ]
@@ -2440,7 +2443,7 @@
           ]
         },
         {
-          "tag": "div",
+          "tag": "social-drawer",
           "class": "u-d-lg-flex u-flex-column u-flex-lg-row-auto u-w-lg-325px",
           "children": [
             {
@@ -2455,7 +2458,7 @@
                       "tag": "h3",
                       "class": "sc-sheet-title u-align-items-start u-flex-column",
                       "children": [
-                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["Suggestions for you"]},
+                        {"tag":"span","class":"u-fw-bold u-text-gray-900 sc-card-label","children":["Suggestions for you"]},
                         {"tag":"span","class":"u-text-muted u-mt-1 u-fw-semibold u-fs-7","children":["8k social visitors"]}
                       ]
                     },
@@ -2465,7 +2468,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-icon-action u-justify-content-end",
+                          "class": "sc-action sc-icon-action u-justify-content-end sc-btn-color-gray-500 sc-btn-active-color-primary",
                           "action": {"kind":"menu"},
                           "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1"}]
                         },
@@ -2661,7 +2664,7 @@
             },
             {
               "tag": "div",
-              "class": "sc-sheet u-mb-5 u-mb-xl-8",
+              "class": "sc-sheet u-mb-5 u-mb-xl-8 sc-card-flush",
               "children": [
                 {
                   "tag": "div",
@@ -2671,7 +2674,7 @@
                       "tag": "h3",
                       "class": "sc-sheet-title u-align-items-start u-flex-column",
                       "children": [
-                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["Trending Feeds"]},
+                        {"tag":"span","class":"u-fw-bold u-text-gray-900 sc-card-label","children":["Trending Feeds"]},
                         {"tag":"span","class":"u-text-muted u-mt-1 u-fw-semibold u-fs-7","children":["8k social visitors"]}
                       ]
                     },
@@ -2740,7 +2743,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "attrs": {"data-side":"end"}
         }
       ]
     }

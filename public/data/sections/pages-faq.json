@@ -46,13 +46,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle",
                                   "action": {"kind":"collapse","target":"kt_job_1_1"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" What platforms are compatible? "]}
                                   ]
@@ -80,13 +80,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_1_2"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How many people can it support? "]}
                                   ]
@@ -114,13 +114,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_1_3"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How long is the warrianty? "]}
                                   ]
@@ -148,13 +148,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_1_4"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How fast is the installation? "]}
                                   ]
@@ -188,13 +188,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle",
                                   "action": {"kind":"collapse","target":"kt_job_2_1"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" What platforms are compatible? "]}
                                   ]
@@ -222,13 +222,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_2_2"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How many people can it support? "]}
                                   ]
@@ -256,13 +256,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_2_3"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How long is the warrianty? "]}
                                   ]
@@ -290,13 +290,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_2_4"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How fast is the installation? "]}
                                   ]
@@ -330,13 +330,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle",
                                   "action": {"kind":"collapse","target":"kt_job_3_1"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" What platforms are compatible? "]}
                                   ]
@@ -364,13 +364,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_3_2"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How many people can it support? "]}
                                   ]
@@ -398,13 +398,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_3_3"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How long is the warrianty? "]}
                                   ]
@@ -432,13 +432,13 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0",
+                                  "class": "u-d-flex u-align-items-center sc-disclosure-trigger u-py-3 u-mb-0 sc-toggle sc-collapsed",
                                   "action": {"kind":"collapse","target":"kt_job_3_4"},
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5",
-                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1"},{"tag":"icon","icon":"plus-square","class":"u-fs-1"}]
+                                      "class": "sc-action sc-small-action sc-icon-action u-mw-20px u-me-5 sc-btn-active-color-primary",
+                                      "children": [{"tag":"icon","icon":"minus-square","class":"u-text-primary u-fs-1 sc-toggle-on"},{"tag":"icon","icon":"plus-square","class":"u-fs-1 sc-toggle-off"}]
                                     },
                                     {"tag":"h4","class":"u-text-gray-700 u-fw-bold u-cursor-pointer u-mb-0","children":[" How fast is the installation? "]}
                                   ]
@@ -475,7 +475,7 @@
           "children": [
             {
               "tag": "div",
-              "class": "sc-sheet u-bg-body u-mb-9",
+              "class": "sc-sheet u-bg-body u-mb-9 sc-card-flush",
               "children": [
                 {
                   "tag": "div",
@@ -569,7 +569,7 @@
             },
             {
               "tag": "div",
-              "class": "sc-sheet u-bg-body u-mb-9",
+              "class": "sc-sheet u-bg-body u-mb-9 sc-card-flush",
               "children": [
                 {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-text-gray-800 u-fs-2","children":[" Recent from Blog "]}]},
                 {
@@ -582,7 +582,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "class": "sc-avatar u-symbol-60px u-me-4 sc-symbol-2by3",
                           "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-79.webp"}]
                         },
                         {
@@ -601,7 +601,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "class": "sc-avatar u-symbol-60px u-me-4 sc-symbol-2by3",
                           "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-19.webp"}]
                         },
                         {
@@ -620,7 +620,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "class": "sc-avatar u-symbol-60px u-me-4 sc-symbol-2by3",
                           "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-72.webp"}]
                         },
                         {
@@ -639,7 +639,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "class": "sc-avatar u-symbol-60px u-me-4 sc-symbol-2by3",
                           "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-50.webp"}]
                         },
                         {
@@ -659,7 +659,7 @@
             },
             {
               "tag": "div",
-              "class": "sc-sheet u-bg-body",
+              "class": "sc-sheet u-bg-body sc-card-flush",
               "children": [
                 {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-fs-2","children":["Stay Connected"]}]},
                 {

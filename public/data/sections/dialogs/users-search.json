@@ -7,7 +7,7 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-action sc-small-action sc-icon-action",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
           "attrs": {"aria-label":"Close"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
@@ -16,7 +16,7 @@
     },
     {
       "tag": "div",
-      "class": "sc-dialog-body u-mx-5 u-mx-xl-18 u-pt-0 u-pb-15",
+      "class": "sc-dialog-body u-mx-5 u-mx-xl-18 u-pt-0 u-pb-15 sc-scroll-y",
       "children": [
         {
           "tag": "div",
@@ -35,16 +35,16 @@
               "class": "u-w-100 u-position-relative u-mb-5",
               "children": [
                 {"tag":"input","attrs":{"type":"hidden"}},
-                {"tag":"icon","icon":"magnifier","class":"u-fs-2 u-fs-lg-1 u-text-gray-500 u-position-absolute u-top-50 u-ms-5"},
+                {"tag":"icon","icon":"magnifier","class":"u-fs-2 u-fs-lg-1 u-text-gray-500 u-position-absolute u-top-50 u-ms-5 sc-translate-middle-y"},
                 {
                   "tag": "input",
-                  "class": "sc-field sc-solid-field u-px-15",
+                  "class": "sc-field sc-solid-field u-px-15 sc-form-control-lg",
                   "attrs": {"name":"search","placeholder":"Search by username, full name or email...","value":"","type":"text","aria-label":"Search"}
                 },
-                {"tag":"span","class":"u-position-absolute u-top-50 u-end-0 u-d-none u-me-5"},
+                {"tag":"span","class":"u-position-absolute u-top-50 u-end-0 u-d-none u-me-5 sc-translate-middle-y"},
                 {
                   "tag": "span",
-                  "class": "sc-action u-position-absolute u-top-50 u-end-0 u-me-5 u-d-none",
+                  "class": "sc-action u-position-absolute u-top-50 u-end-0 u-me-5 u-d-none sc-btn-active-color-primary sc-translate-middle-y",
                   "children": [{"tag":"icon","icon":"cross","class":"u-fs-2 u-fs-lg-1 u-me-0"}]
                 }
               ]
@@ -59,7 +59,7 @@
                     {"tag":"h3","class":"u-fw-semibold u-mb-5","children":["Recently searched:"]},
                     {
                       "tag": "div",
-                      "class": "u-mh-375px u-me-n7 u-pe-7",
+                      "class": "u-mh-375px u-me-n7 u-pe-7 sc-scroll-y",
                       "children": [
                         {
                           "tag": "a",
@@ -171,7 +171,7 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "u-mh-375px u-me-n7 u-pe-7",
+                      "class": "u-mh-375px u-me-n7 u-pe-7 sc-scroll-y",
                       "children": [
                         {
                           "tag": "div",
@@ -183,7 +183,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"0","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -207,7 +207,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -218,7 +218,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -229,7 +229,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"1","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -253,7 +253,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1","selected":true},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -264,7 +264,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -275,7 +275,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"2","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -299,7 +299,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -310,7 +310,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -321,7 +321,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"3","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -345,7 +345,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -356,7 +356,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -367,7 +367,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"4","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -391,7 +391,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -402,7 +402,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -413,7 +413,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"5","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -437,7 +437,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -448,7 +448,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -459,7 +459,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"6","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -483,7 +483,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -494,7 +494,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -505,7 +505,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"7","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -529,7 +529,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -540,7 +540,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -551,7 +551,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"8","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -575,7 +575,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1","selected":true},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -586,7 +586,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -597,7 +597,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"9","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -621,7 +621,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -632,7 +632,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -643,7 +643,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"10","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -667,7 +667,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -678,7 +678,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -689,7 +689,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"11","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -713,7 +713,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1","selected":true},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -724,7 +724,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -735,7 +735,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"12","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -759,7 +759,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -770,7 +770,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -781,7 +781,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"13","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -805,7 +805,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -816,7 +816,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -827,7 +827,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"14","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -851,7 +851,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -862,7 +862,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -873,7 +873,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"15","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -897,7 +897,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1","selected":true},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -908,7 +908,7 @@
                             }
                           ]
                         },
-                        {"tag":"div","class":"u-border-bottom u-border-gray-300"},
+                        {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
                           "tag": "div",
                           "class": "u-rounded u-d-flex u-flex-stack u-p-4",
@@ -919,7 +919,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-inline-check u-me-5",
+                                  "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"16","type":"checkbox","aria-label":"Users"}}]
                                 },
                                 {
@@ -943,7 +943,7 @@
                               "children": [
                                 {
                                   "tag": "select",
-                                  "class": "sc-select sc-solid-field",
+                                  "class": "sc-select sc-solid-field sc-form-select-sm",
                                   "children": [
                                     {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                     {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},

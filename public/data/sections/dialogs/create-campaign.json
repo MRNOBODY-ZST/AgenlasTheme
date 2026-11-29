@@ -8,7 +8,7 @@
         {"tag":"h2","children":["Create Campaign"]},
         {
           "tag": "div",
-          "class": "sc-action sc-small-action sc-icon-action",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
           "attrs": {"aria-label":"Close"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
@@ -17,7 +17,7 @@
     },
     {
       "tag": "div",
-      "class": "sc-dialog-body u-m-5",
+      "class": "sc-dialog-body u-m-5 sc-scroll-y",
       "children": [
         {
           "tag": "div",
@@ -98,7 +98,7 @@
                           "class": "u-mb-10",
                           "children": [
                             {"tag":"label","class":"sc-required sc-label u-mb-3","children":["Campaign Name"]},
-                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"campaign_name","placeholder":"","value":"","type":"text","aria-label":"Campaign Name"}}
+                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"campaign_name","placeholder":"","value":"","type":"text","aria-label":"Campaign Name"}}
                           ]
                         },
                         {
@@ -120,12 +120,12 @@
                             },
                             {
                               "tag": "div",
-                              "class": "sc-image-input",
+                              "class": "sc-image-input sc-image-input-empty sc-image-input-outline sc-image-input-placeholder",
                               "children": [
                                 {"tag":"div","class":"sc-image-preview u-w-125px u-h-125px"},
                                 {
                                   "tag": "label",
-                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
                                   "attrs": {"title":"Change avatar"},
                                   "children": [
                                     {"tag":"icon","icon":"pencil","class":"u-fs-7"},
@@ -135,20 +135,20 @@
                                 },
                                 {
                                   "tag": "span",
-                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
                                   "action": {"kind":"close"},
                                   "attrs": {"title":"Cancel avatar","aria-label":"Close"},
                                   "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
                                 },
                                 {
                                   "tag": "span",
-                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
                                   "attrs": {"title":"Remove avatar"},
                                   "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
                                 }
                               ]
                             },
-                            {"tag":"div","children":["Allowed file types: png, jpg, jpeg."]}
+                            {"tag":"div","children":["Allowed file types: png, jpg, jpeg."],"class":"sc-form-text"}
                           ]
                         },
                         {
@@ -162,7 +162,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -189,7 +189,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {"tag":"input","class":"sc-check-input u-me-3","attrs":{"id":"sec-kt_modal_update_role_option_1","name":"user_role","value":"1","type":"radio"}},
                                     {
@@ -212,7 +212,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {"tag":"input","class":"sc-check-input u-me-3","attrs":{"id":"sec-kt_modal_update_role_option_2","name":"user_role","value":"2","type":"radio"}},
                                     {
@@ -235,7 +235,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {"tag":"input","class":"sc-check-input u-me-3","attrs":{"id":"sec-kt_modal_update_role_option_3","name":"user_role","value":"3","type":"radio"}},
                                     {
@@ -258,7 +258,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {"tag":"input","class":"sc-check-input u-me-3","attrs":{"id":"sec-kt_modal_update_role_option_4","name":"user_role","value":"4","type":"radio"}},
                                     {
@@ -311,7 +311,7 @@
                                 {
                                   "tag": "div",
                                   "children": [
-                                    {"tag":"icon","icon":"file-up","class":"u-text-primary"},
+                                    {"tag":"icon","icon":"file-up","class":"u-text-primary sc-fs-3hx"},
                                     {
                                       "tag": "div",
                                       "class": "u-ms-4",
@@ -333,7 +333,7 @@
                             {"tag":"label","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Uploaded File"]},
                             {
                               "tag": "div",
-                              "class": "u-mh-300px u-me-n7 u-pe-7",
+                              "class": "u-mh-300px u-me-n7 u-pe-7 sc-scroll-y",
                               "children": [
                                 {
                                   "tag": "div",
@@ -364,7 +364,7 @@
                                       "children": [
                                         {
                                           "tag": "select",
-                                          "class": "sc-select sc-solid-field",
+                                          "class": "sc-select sc-solid-field sc-form-select-sm",
                                           "attrs": {"aria-label":"Edit"},
                                           "children": [
                                             {"tag":"option"},
@@ -406,7 +406,7 @@
                                       "children": [
                                         {
                                           "tag": "select",
-                                          "class": "sc-select sc-solid-field",
+                                          "class": "sc-select sc-solid-field sc-form-select-sm",
                                           "attrs": {"aria-label":"Edit"},
                                           "children": [
                                             {"tag":"option"},
@@ -448,7 +448,7 @@
                                       "children": [
                                         {
                                           "tag": "select",
-                                          "class": "sc-select sc-solid-field",
+                                          "class": "sc-select sc-solid-field sc-form-select-sm",
                                           "attrs": {"aria-label":"Edit"},
                                           "children": [
                                             {"tag":"option"},
@@ -490,7 +490,7 @@
                                       "children": [
                                         {
                                           "tag": "select",
-                                          "class": "sc-select sc-solid-field",
+                                          "class": "sc-select sc-solid-field sc-form-select-sm",
                                           "attrs": {"aria-label":"Edit"},
                                           "children": [
                                             {"tag":"option"},
@@ -532,7 +532,7 @@
                                       "children": [
                                         {
                                           "tag": "select",
-                                          "class": "sc-select sc-solid-field",
+                                          "class": "sc-select sc-solid-field sc-form-select-sm",
                                           "attrs": {"aria-label":"Edit"},
                                           "children": [
                                             {"tag":"option"},
@@ -574,7 +574,7 @@
                                       "children": [
                                         {
                                           "tag": "select",
-                                          "class": "sc-select sc-solid-field",
+                                          "class": "sc-select sc-solid-field sc-form-select-sm",
                                           "attrs": {"aria-label":"Edit"},
                                           "children": [
                                             {"tag":"option"},
@@ -642,11 +642,11 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline sc-active u-d-flex u-text-start u-p-6",
+                                      "class": "sc-action sc-outline sc-active u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
                                         {
                                           "tag": "span",
-                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1 sc-form-check-custom sc-form-check-solid sc-form-check-sm",
                                           "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"campaign_gender","value":"1","type":"radio","checked":true,"aria-label":"Campaign Gender"}}]
                                         },
                                         {"tag":"span","class":"u-ms-5","children":[{"tag":"span","class":"u-fs-4 u-fw-bold u-text-gray-800 u-d-block","children":["All"]}]}
@@ -660,11 +660,11 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
                                         {
                                           "tag": "span",
-                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1 sc-form-check-custom sc-form-check-solid sc-form-check-sm",
                                           "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"campaign_gender","value":"2","type":"radio","aria-label":"Campaign Gender"}}]
                                         },
                                         {"tag":"span","class":"u-ms-5","children":[{"tag":"span","class":"u-fs-4 u-fw-bold u-text-gray-800 u-d-block","children":["Male"]}]}
@@ -678,11 +678,11 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
                                         {
                                           "tag": "span",
-                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1 sc-form-check-custom sc-form-check-solid sc-form-check-sm",
                                           "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"campaign_gender","value":"3","type":"radio","aria-label":"Campaign Gender"}}]
                                         },
                                         {"tag":"span","class":"u-ms-5","children":[{"tag":"span","class":"u-fs-4 u-fw-bold u-text-gray-800 u-d-block","children":["Female"]}]}
@@ -789,13 +789,13 @@
                               "children": [
                                 {
                                   "tag": "button",
-                                  "class": "sc-action sc-outline sc-active",
+                                  "class": "sc-action sc-outline sc-active sc-btn-outline-dashed sc-btn-active-light-primary",
                                   "attrs": {"id":"sec-kt_modal_create_campaign_duration_all","type":"button"},
                                   "children": [" Continuous duration",{"tag":"br"},{"tag":"span","class":"u-fs-7","children":["Your ad will run continuously for a daily budget."]}]
                                 },
                                 {
                                   "tag": "button",
-                                  "class": "sc-action sc-outline",
+                                  "class": "sc-action sc-outline sc-btn-outline-dashed sc-btn-active-light-primary",
                                   "attrs": {"id":"sec-kt_modal_create_campaign_duration_fixed","type":"button"},
                                   "children": [" Fixed duration",{"tag":"br"},{"tag":"span","class":"u-fs-7","children":["Your ad will run on the specified dates only."]}]
                                 }

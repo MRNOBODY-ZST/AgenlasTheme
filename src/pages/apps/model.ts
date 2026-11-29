@@ -1,4 +1,7 @@
+import type { ChartData } from '../dashboards/types'
+
 export type Content = string | Block
+export interface CodeSample { language: string; code: string }
 export type Cell = Block
 export interface Block {
   kind: string
@@ -28,6 +31,18 @@ export interface Block {
   headers?: Cell[]
   rows?: Cell[][]
   interactive?: boolean
+  pageSize?: number
+  scrollBodyHeight?: number
+  selectedNames?: string[]
+  samples?: CodeSample[]
+  chart?: ChartData
+}
+export interface OrderProduct { name: string; sku: string; price: number; image?: string }
+export function orderProducts(value: string | boolean | undefined): OrderProduct[] {
+  try {
+    const parsed: unknown = JSON.parse(String(value || '[]'))
+    return Array.isArray(parsed) ? parsed.filter((p) => p && typeof p.name === 'string' && Number.isFinite(p.price)) : []
+  } catch { return [] }
 }
 export interface DialogContent {
   title: string

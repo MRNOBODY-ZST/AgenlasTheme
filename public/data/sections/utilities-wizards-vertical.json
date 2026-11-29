@@ -39,7 +39,8 @@
                                 {"tag":"div","class":"sc-wizard-hint u-fw-semibold","children":[" Setup Your Account Details "]}
                               ]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         },
                         {"tag":"div","class":"sc-wizard-line u-h-40px"}
                       ]
@@ -65,7 +66,8 @@
                                 {"tag":"div","class":"sc-wizard-hint u-fw-semibold","children":[" Setup Your Account Settings "]}
                               ]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         },
                         {"tag":"div","class":"sc-wizard-line u-h-40px"}
                       ]
@@ -91,7 +93,8 @@
                                 {"tag":"div","class":"sc-wizard-hint u-fw-semibold","children":[" Your Business Related Info "]}
                               ]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         },
                         {"tag":"div","class":"sc-wizard-line u-h-40px"}
                       ]
@@ -117,7 +120,8 @@
                                 {"tag":"div","class":"sc-wizard-hint u-fw-semibold","children":[" Set Your Payment Methods "]}
                               ]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         },
                         {"tag":"div","class":"sc-wizard-line u-h-40px"}
                       ]
@@ -140,7 +144,8 @@
                               "class": "sc-wizard-label",
                               "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Completed "]},{"tag":"div","class":"sc-wizard-hint u-fw-semibold","children":[" Woah, we are here "]}]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         }
                       ]
                     }
@@ -203,10 +208,10 @@
                                   "tag": "div",
                                   "class": "u-col-lg-6",
                                   "children": [
-                                    {"tag":"input","attrs":{"id":"sec-kt_create_account_form_account_type_personal","name":"account_type","value":"personal","type":"radio","checked":true}},
+                                    {"tag":"input","attrs":{"id":"sec-kt_create_account_form_account_type_personal","name":"account_type","value":"personal","type":"radio","checked":true},"class":"sc-btn-check"},
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-mb-10",
+                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-mb-10 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "attrs": {"for":"sec-kt_create_account_form_account_type_personal"},
                                       "children": [
                                         {"tag":"icon","icon":"badge","class":"u-fs-3x u-me-5"},
@@ -226,10 +231,10 @@
                                   "tag": "div",
                                   "class": "u-col-lg-6",
                                   "children": [
-                                    {"tag":"input","attrs":{"id":"sec-kt_create_account_form_account_type_corporate","name":"account_type","value":"corporate","type":"radio"}},
+                                    {"tag":"input","attrs":{"id":"sec-kt_create_account_form_account_type_corporate","name":"account_type","value":"corporate","type":"radio"},"class":"sc-btn-check"},
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center",
+                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "attrs": {"for":"sec-kt_create_account_form_account_type_corporate"},
                                       "children": [
                                         {"tag":"icon","icon":"briefcase","class":"u-fs-3x u-me-5"},
@@ -300,9 +305,9 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-w-100 u-p-4",
+                                      "class": "sc-action sc-outline u-w-100 u-p-4 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
-                                        {"tag":"input","attrs":{"name":"account_team_size","value":"1-1","type":"radio","aria-label":"Account Team Size"}},
+                                        {"tag":"input","attrs":{"name":"account_team_size","value":"1-1","type":"radio","aria-label":"Account Team Size"},"class":"sc-btn-check"},
                                         {"tag":"span","class":"u-fw-bold u-fs-3","children":["1-1"]}
                                       ]
                                     }
@@ -314,9 +319,9 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-w-100 u-p-4 sc-active",
+                                      "class": "sc-action sc-outline u-w-100 u-p-4 sc-active sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
-                                        {"tag":"input","attrs":{"name":"account_team_size","value":"2-10","type":"radio","checked":true,"aria-label":"Account Team Size"}},
+                                        {"tag":"input","attrs":{"name":"account_team_size","value":"2-10","type":"radio","checked":true,"aria-label":"Account Team Size"},"class":"sc-btn-check"},
                                         {"tag":"span","class":"u-fw-bold u-fs-3","children":["2-10"]}
                                       ]
                                     }
@@ -328,9 +333,9 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-w-100 u-p-4",
+                                      "class": "sc-action sc-outline u-w-100 u-p-4 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
-                                        {"tag":"input","attrs":{"name":"account_team_size","value":"10-50","type":"radio","aria-label":"Account Team Size"}},
+                                        {"tag":"input","attrs":{"name":"account_team_size","value":"10-50","type":"radio","aria-label":"Account Team Size"},"class":"sc-btn-check"},
                                         {"tag":"span","class":"u-fw-bold u-fs-3","children":["10-50"]}
                                       ]
                                     }
@@ -342,9 +347,9 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-w-100 u-p-4",
+                                      "class": "sc-action sc-outline u-w-100 u-p-4 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
-                                        {"tag":"input","attrs":{"name":"account_team_size","value":"50+","type":"radio","aria-label":"Account Team Size"}},
+                                        {"tag":"input","attrs":{"name":"account_team_size","value":"50+","type":"radio","aria-label":"Account Team Size"},"class":"sc-btn-check"},
                                         {"tag":"span","class":"u-fw-bold u-fs-3","children":["50+"]}
                                       ]
                                     }
@@ -352,7 +357,7 @@
                                 }
                               ]
                             },
-                            {"tag":"div","children":[" Customers will see this shortened version of your statement descriptor "]}
+                            {"tag":"div","children":[" Customers will see this shortened version of your statement descriptor "],"class":"sc-form-text"}
                           ]
                         },
                         {
@@ -362,7 +367,7 @@
                             {"tag":"label","class":"sc-label u-mb-3","children":["Team Account Name"]},
                             {
                               "tag": "input",
-                              "class": "sc-field sc-solid-field",
+                              "class": "sc-field sc-solid-field sc-form-control-lg",
                               "attrs": {"name":"account_name","placeholder":"","value":"","type":"text","aria-label":"Team Account Name"}
                             }
                           ]
@@ -413,7 +418,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"account_plan","value":"1","type":"radio","aria-label":"Account Plan"}}]
                                     }
                                   ]
@@ -443,7 +448,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"account_plan","value":"2","type":"radio","checked":true,"aria-label":"Account Plan"}}]
                                     }
                                   ]
@@ -473,7 +478,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"account_plan","value":"3","type":"radio","aria-label":"Account Plan"}}]
                                     }
                                   ]
@@ -511,7 +516,7 @@
                           "class": "u-mb-10",
                           "children": [
                             {"tag":"label","class":"sc-label sc-required","children":["Business Name"]},
-                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"business_name","value":"Keenthemes Inc.","aria-label":"Business Name"}}
+                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"business_name","value":"Keenthemes Inc.","aria-label":"Business Name"}}
                           ]
                         },
                         {
@@ -526,8 +531,8 @@
                                 {"tag":"span","class":"u-lh-1 u-ms-1","children":[{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]}
                               ]
                             },
-                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"business_descriptor","value":"KEENTHEMES","aria-label":"Shortened Descriptor"}},
-                            {"tag":"div","children":[" Customers will see this shortened version of your statement descriptor "]}
+                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"business_descriptor","value":"KEENTHEMES","aria-label":"Shortened Descriptor"}},
+                            {"tag":"div","children":[" Customers will see this shortened version of your statement descriptor "],"class":"sc-form-text"}
                           ]
                         },
                         {
@@ -537,7 +542,7 @@
                             {"tag":"label","class":"sc-label sc-required","children":["Corporation Type"]},
                             {
                               "tag": "select",
-                              "class": "sc-select sc-solid-field",
+                              "class": "sc-select sc-solid-field sc-form-select-lg",
                               "attrs": {"name":"business_type","aria-label":"Select..."},
                               "children": [
                                 {"tag":"option"},
@@ -556,7 +561,7 @@
                           "class": "u-mb-10",
                           "children": [
                             {"tag":"label","class":"sc-label","children":["Business Description"]},
-                            {"tag":"textarea","class":"sc-field sc-solid-field","attrs":{"name":"business_description","rows":"3"}}
+                            {"tag":"textarea","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"business_description","rows":"3"}}
                           ]
                         },
                         {
@@ -564,7 +569,7 @@
                           "class": "u-mb-0",
                           "children": [
                             {"tag":"label","class":"u-fs-6 u-fw-semibold sc-label sc-required","children":["Contact Email"]},
-                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"business_email","value":"corp@support.com","aria-label":"Contact Email"}}
+                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"business_email","value":"corp@support.com","aria-label":"Contact Email"}}
                           ]
                         }
                       ]
@@ -627,7 +632,7 @@
                                 },
                                 {
                                   "tag": "div",
-                                  "class": "u-position-absolute u-top-50 u-end-0 u-me-5",
+                                  "class": "u-position-absolute u-top-50 u-end-0 u-me-5 sc-translate-middle-y",
                                   "children": [
                                     {"tag":"img","class":"u-h-25px","image":"media/sections/svg-card-logos-visa.svg","attrs":{"alt":"","loading":"lazy"}},
                                     {"tag":"img","class":"u-h-25px","image":"media/sections/svg-card-logos-mastercard.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -728,7 +733,7 @@
                                   "class": "u-position-relative",
                                   "children": [
                                     {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"card_cvv","placeholder":"CVV","maxlength":"4","type":"text","aria-label":"CVV"}},
-                                    {"tag":"div","class":"u-position-absolute u-top-50 u-end-0 u-me-3","children":[{"tag":"icon","icon":"credit-cart","class":""}]}
+                                    {"tag":"div","class":"u-position-absolute u-top-50 u-end-0 u-me-3 sc-translate-middle-y","children":[{"tag":"icon","icon":"credit-cart","class":"sc-fs-2hx"}]}
                                   ]
                                 }
                               ]
@@ -749,7 +754,7 @@
                             },
                             {
                               "tag": "label",
-                              "class": "sc-check sc-switch sc-inline-check",
+                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                               "children": [
                                 {"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox","checked":true}},
                                 {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Save Card "]}
@@ -794,9 +799,9 @@
                             },
                             {
                               "tag": "div",
-                              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-p-6",
+                              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-p-6 sc-callout",
                               "children": [
-                                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4 sc-fs-2tx"},
                                 {
                                   "tag": "div",
                                   "class": "u-d-flex u-flex-stack u-flex-grow-1",

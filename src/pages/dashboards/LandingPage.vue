@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref, useTemplateRef } from 'vue'
-import { Check, ChevronRight, Menu, Minus, Star, X } from '@lucide/vue'
+import { BookOpen, Check, FileText, Menu, Minus, MousePointer2, Star, X } from '@lucide/vue'
 import { localRoute, media } from './types'
 import BrandLogo from '../../components/BrandLogo.vue'
 import { brand, homeUrl } from '../../brand'
@@ -23,17 +23,13 @@ const nav = [
 ]
 const steps = [
   ['Create Your Team', 'Hire best developers by using our HR tool to get started with your project.'],
-  [
-    'Setup Your App',
-    'With a few clicks install required stack and database and launch your app with no code.',
-  ],
+  ['Setup Your App', 'With a few clicks install required stack and database and launch your app with no code.'],
   ['Enjoy Nautica App', 'We take care of your app deployment within our cloud services hassle free, fast.'],
 ]
 const features = [
   'This is by far the cleanest template and the most well structured platform',
   'How to Write a Blog Post, Step: Writing a Great Amazing Headline',
   'Keep All Your Sentences Short Shorte. Accept That Your Blog Post Will Never Be Perfect',
-  'Make Great Visual Punchlines Topic That Interests YOU',
 ]
 const plans = [
   { name: 'Startup', month: 99, year: 999, count: 2 },
@@ -75,7 +71,14 @@ function choose(name: string) {
 }
 </script>
 <template>
-  <main class="good-landing" id="home">
+  <main
+    class="good-landing"
+    id="home"
+    :style="{
+      '--land-shape': 'url(' + asset('svg/layout/1.svg') + ')',
+      '--feature-shape': 'url(' + asset('svg/layout/3.svg') + ')',
+    }"
+  >
     <header class="land-head">
       <div class="land-shell">
         <a :href="homeUrl" :aria-label="brand.name + ' home'"><BrandLogo /></a>
@@ -102,8 +105,17 @@ function choose(name: string) {
             ><a :href="localRoute('pages/user-profile/projects')" class="land-btn">Take a Tour</a>
           </div>
         </div>
-        <a class="land-dashboard-preview" :href="localRoute('index')" aria-label="Open the Agenlas Lab dashboard">
-          <img :src="asset('product/agenlas-dashboard-preview.webp')" alt="Agenlas Lab dashboard with earnings, orders and subscriber trends" width="1200" height="873" />
+        <a
+          class="land-dashboard-preview"
+          :href="localRoute('index')"
+          aria-label="Open the Agenlas Lab dashboard"
+        >
+          <img
+            :src="asset('product/agenlas-dashboard-preview.webp')"
+            alt="Agenlas Lab dashboard with earnings, orders and subscriber trends"
+            width="1200"
+            height="873"
+          />
         </a>
       </div>
     </section>
@@ -126,30 +138,48 @@ function choose(name: string) {
       </div>
     </section>
     <section id="features" class="land-section land-shell land-feature">
-      <img :src="asset('product/1.svg')" alt="Product interface overview" loading="lazy" />
-      <div>
-        <h2>Timely Connection to Latest Updates in All Frameworks and Tools</h2>
-        <details v-for="(name, i) in features" :key="name" :open="i === 0">
-          <summary>{{ name }}</summary>
-          <p>
-            The most well thought out design theme I have ever used. The codes are up to standard and the CSS
-            styles are clean.
-          </p>
-          <a :href="localRoute('pages/blog/post')">Read post</a>
-        </details>
-        <a class="land-btn land-primary" :href="localRoute('pages/blog/post')">Get Started Now</a>
+      <h2>Timely Connection to Latest Updates<br />in All Frameworks and Tools</h2>
+      <div class="land-feature-grid">
+        <div class="land-interface-art" aria-hidden="true">
+          <img :src="asset('product/2.svg')" alt="" loading="lazy" /><img
+            :src="asset('product/1.svg')"
+            alt=""
+            loading="lazy"
+          />
+        </div>
+        <div class="land-feature-list">
+          <article v-for="(name, i) in features" :key="name">
+            <span class="land-feature-icon"
+              ><component :is="[MousePointer2, BookOpen, FileText][i]" :size="23"
+            /></span>
+            <div>
+              <h3>
+                <a :href="localRoute('pages/blog/post')">{{ name }}</a>
+              </h3>
+              <p>
+                The most well thought out design theme I have ever used.<br />The codes are up to standard and
+                the CSS styles are clean.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="land-feature-banner">
+        <h3>Make Great Visual Punchlines<br />Topic That Interests YOU</h3>
+        <a class="land-btn" :href="localRoute('pages/blog/post')">Get Started Now</a>
+        <img :src="asset('product/3.svg')" alt="" loading="lazy" />
       </div>
     </section>
     <section class="land-reviews">
       <div class="land-shell land-section">
-        <h2>What Users Say</h2>
+        <h2>{{ brand.name }} Rated a Very Strong 5 Star by Users<br />Because It’s Strong Quality</h2>
         <div class="land-three">
           <article v-for="[person, role, avatar] in reviews" :key="person">
             <div class="land-stars"><Star v-for="n in 5" :key="n" :size="16" fill="currentColor" /></div>
             <h3>This is by far the cleanest template and the most well structured</h3>
             <p>
-              The most well thought out design theme I have ever used. The codes are up to standard and the
-              CSS styles are very clean.
+              The most well thought out design theme I have ever used. The codes are up to standard and the CSS
+              styles are very clean. In fact, the cleanest and the most up to standard I have ever seen.
             </p>
             <a class="land-person" :href="localRoute('pages/user-profile/overview')"
               ><img :src="media(avatar!)" alt="" width="44" height="44" loading="lazy" /><span
@@ -170,7 +200,7 @@ function choose(name: string) {
       <div class="land-three">
         <article v-for="plan in plans" :key="plan.name" class="land-plan">
           <h3>{{ plan.name }}</h3>
-          <p>Best Settings for {{ plan.name }}</p>
+          <p>Best Settings for {{ plan.name === 'Startup' ? 'Startups' : plan.name }}</p>
           <strong
             >${{ annual ? plan.year : plan.month }}<small> / {{ annual ? 'Ann' : 'Mon' }}</small></strong
           >
@@ -185,8 +215,11 @@ function choose(name: string) {
     </section>
     <section class="land-section land-shell land-solution">
       <div>
-        <h2>All-In-One Solution To Design, Build and Deploy Your App Today</h2>
-        <p>The most well thought out design theme I have ever used. The CSS styles are amazingly clean.</p>
+        <h2>All-In-One Solution To Design,<br />Build and Deploy Your App Today</h2>
+        <p>
+          The most well thought out design theme I have ever used. The codes are up to standard. The CSS styles
+          are amazingly clean. In fact, the cleanest and the most up to standard I have ever seen.
+        </p>
         <div class="land-stats">
           <div
             v-for="[v, t] in [
@@ -210,7 +243,7 @@ function choose(name: string) {
           {{ v }}
         </button>
       </div>
-      <div class="land-gallery">
+      <div class="land-gallery" :class="{ reverse: gallery === 2 }">
         <button
           v-for="id in galleryIds[gallery]"
           :key="id"
@@ -240,8 +273,7 @@ function choose(name: string) {
           <h2>{{ popup }}</h2>
           <button aria-label="Close dialog" class="rd-icon" @click="modal?.close()"><X :size="17" /></button>
         </header>
-        <img v-if="picture" :src="picture" alt="Selected project design" style="width: 100%" /><template
-          v-else
+        <img v-if="picture" :src="picture" alt="Selected project design" style="width: 100%" /><template v-else
           ><p>{{ selectedPlan }} · {{ annual ? 'Annual' : 'Monthly' }} billing</p>
           <a :href="localRoute('index')" class="land-btn land-primary">Explore the dashboard</a></template
         >

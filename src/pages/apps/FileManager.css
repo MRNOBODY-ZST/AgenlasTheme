@@ -170,6 +170,10 @@
 .fm-table-wrap td {
   color: var(--muted);
 }
+.fm-table-wrap thead th { height: 58px; }
+.fm-table-wrap tbody td { height: 68px; }
+.fm-folder-scroll { max-height: 758px; }
+.fm-folder-scroll thead { position: sticky; top: 0; z-index: 1; background: var(--card); }
 .fm-table-wrap input[type='checkbox'] {
   accent-color: var(--primary);
 }
@@ -187,9 +191,12 @@
 }
 .fm-empty {
   color: var(--muted);
-  padding: 40px 0;
+  padding: 36px 0;
   text-align: center;
 }
+.fm-empty img { max-width: 100%; height: auto; }
+.fm-empty h3 { margin: 12px 0 6px; color: var(--text); font-size: 22px; }
+.fm-empty p { margin: 0; }
 .fm-dialog {
   box-sizing: border-box;
   width: min(460px, calc(100% - 32px));

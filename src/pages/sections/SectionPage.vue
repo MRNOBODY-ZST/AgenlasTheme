@@ -233,6 +233,10 @@ function onClick(event: MouseEvent) {
   const label = (el.textContent ?? '').trim().replace(/\s+/g, ' ')
   if (kind || el.getAttribute('href') === '#') event.preventDefault()
   if (kind !== 'menu') dismissMenu()
+  if (kind === 'social-drawer' && target instanceof HTMLDialogElement) {
+    target.showModal()
+    return
+  }
   if (el.id === 'sec-kt_modal_select_location_button') {
     event.preventDefault()
     const coordinate = modal.value?.querySelector('.map-coordinate')?.textContent?.trim()
@@ -443,6 +447,7 @@ function keyHandler(event: KeyboardEvent) {
   <section
     ref="surface"
     class="section-view"
+    :data-section-path="path"
     :class="{
       'sc-auth': path.startsWith('authentication/'),
       'sc-auth-email': path.startsWith('authentication/email/'),

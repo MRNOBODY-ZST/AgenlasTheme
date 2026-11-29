@@ -16,6 +16,7 @@ import {
 } from '@lucide/vue'
 import { brand, homeUrl } from './brand'
 import LayoutMenu from './components/LayoutMenu.vue'
+import LayoutRail from './components/LayoutRail.vue'
 import { LayoutGrid, List } from '@lucide/vue'
 import SidebarNav from './components/SidebarNav.vue'
 import DashboardHeader from './components/DashboardHeader.vue'
@@ -48,7 +49,8 @@ const expandMini = ref(false)
 const isCompact = computed(() => prefs.compact || (current.value === 'layouts/mini-sidebar' && !expandMini.value))
 function expandSidebar() { prefs.compact = false; expandMini.value = true }
 const nonSidebar = computed(() => ['layouts/light-header', 'layouts/dark-header'].includes(current.value))
-const standalone = computed(() => current.value === 'landing' || current.value.startsWith('authentication/'))
+const hasRail = computed(() => ['layouts/mini-sidebar', 'layouts/overlay'].includes(current.value))
+const standalone = computed(() => current.value === 'landing' || current.value.startsWith('authentication/') || current.value.startsWith('help/'))
 const pageType = computed(() =>
   current.value.startsWith('apps/')
     ? 'apps'
@@ -202,7 +204,8 @@ onUnmounted(() => {
 
 <template>
   <LandingPage v-if="current === 'landing'" />
-  <SectionPage v-else-if="standalone" :key="current" :path="current" />
+  <HelpPage v-else-if="pageType === 'help' && menuEntry" :path="current" />
+  <SectionPage v-else-if="standalone && pageType !== 'help'" :key="current" :path="current" />
   <div
     v-else
     class="app-shell"
@@ -216,6 +219,7 @@ onUnmounted(() => {
     ]"
   >
     <a class="skip-nav" href="#dashboard-content">Skip to dashboard</a>
+    <LayoutRail v-if="hasRail" />
     <SidebarNav
       :compact="isCompact"
       @expand="expandSidebar"
@@ -229,6 +233,7 @@ onUnmounted(() => {
       <div class="content-width">
         <DashboardHeader
           :header-logo="nonSidebar"
+          :show-profile="nonSidebar || hasRail"
           :subtitle="
             isLayout
               ? current === 'layouts/overlay'
@@ -287,7 +292,6 @@ onUnmounted(() => {
           <ConversationPage v-else-if="current.startsWith('apps/chat/')" :path="current" />
           <MailboxPage v-else-if="current.startsWith('apps/inbox/')" :path="current" />
           <AppsPage v-else-if="pageType === 'apps'" :key="route.fullPath" :path="current" />
-          <HelpPage v-else-if="pageType === 'help'" :key="current" :path="current" />
           <SectionPage v-else-if="!isEcom" :key="current" :path="current" />
           <div v-else-if="failure" class="panel load-state" role="alert">
             <h2>Dashboard unavailable</h2>

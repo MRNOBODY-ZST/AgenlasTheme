@@ -11,7 +11,7 @@
           "children": [
             {
               "tag": "div",
-              "class": "u-text-center u-pt-15 u-pb-15",
+              "class": "u-text-center u-pt-15 u-pb-15 sc-card-px",
               "children": [
                 {"tag":"h2","class":"u-fs-2x u-fw-bold u-mb-0","children":["Create App Modal Example"]},
                 {

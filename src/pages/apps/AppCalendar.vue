@@ -245,6 +245,7 @@ const weeks = computed(() =>
       days,
       spans: spans.filter((s) => s.lane < 3),
       overflow: busy.map((lanes) => lanes.filter((l) => l >= 3).length),
+      counts: busy.map((lanes) => lanes.length),
     };
   }),
 );
@@ -421,11 +422,14 @@ function showDay(day: string) {
             </button>
             <button
               v-if="week.overflow[i]"
-              class="day-more"
+              class="day-more expanded-count"
               :aria-label="'Show all events on ' + day"
               @click="more = day"
             >
               +{{ week.overflow[i] }} more
+            </button>
+            <button v-if="week.counts[i]" class="day-more compact-count" :aria-label="'Show all events on ' + day" @click="more = day">
+              +{{ week.counts[i] }} more
             </button>
           </div>
           <div class="month-events">
@@ -843,6 +847,13 @@ function showDay(day: string) {
 }
 .day-more:hover {
   text-decoration: underline;
+}
+.day-more.compact-count { display: none; }
+@media (max-width: 575px) {
+  .good-calendar .month-grid { min-height: 270px; }
+  .good-calendar .month-events,
+  .good-calendar .expanded-count { display: none; }
+  .good-calendar .day-more.compact-count { display: block; top: 21px; }
 }
 .calendar-timeline,
 .agenda-list {

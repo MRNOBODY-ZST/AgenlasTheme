@@ -1,93 +1,93 @@
 .app-view .u-btn-primary{background-color:var(--primary);color:#fff}
-.app-view .u-fs-2{font-size:19.5px}
+.app-view .u-fs-2{font-size:calc(19.5px * var(--app-scale, 1))}
 .app-view .u-d-flex{display:flex}
-.app-view .u-mb-6{margin-bottom:19.5px}
-.app-view .u-my-2{margin-block:6.5px}
-.app-view .u-fs-6{font-size:13.975px}
-.app-view .u-ms-1{margin-inline-start:3.25px}
+.app-view .u-mb-6{margin-bottom:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-my-2{margin-block:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-fs-6{font-size:calc(13.975px * var(--app-scale, 1))}
+.app-view .u-ms-1{margin-inline-start:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-w-125px{width:125px}
-.app-view .u-g-6{gap:19.5px}
+.app-view .u-g-6{gap:calc(19.5px * var(--app-scale, 1))}
 .app-view .u-flex-column{flex-direction:column}
-.app-view .u-p-9{padding:29.25px}
-.app-view .u-mb-5{margin-bottom:16.25px}
+.app-view .u-p-9{padding:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-mb-5{margin-bottom:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-symbol-75px{--avatar:75px}
-.app-view .u-fs-4{font-size:16.25px}
+.app-view .u-fs-4{font-size:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-text-gray-800{color:var(--text)}
 .app-view .u-mb-0{margin-bottom:0px}
 .app-view .u-text-gray-500{color:var(--muted)}
 .app-view .u-min-w-125px{min-width:125px}
-.app-view .u-py-3{padding-block:9.75px}
-.app-view .u-px-4{padding-inline:13px}
-.app-view .u-mx-3{margin-inline:9.75px}
-.app-view .u-mb-3{margin-bottom:9.75px}
+.app-view .u-py-3{padding-block:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-px-4{padding-inline:calc(13px * var(--app-scale, 1))}
+.app-view .u-mx-3{margin-inline:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-mb-3{margin-bottom:calc(9.75px * var(--app-scale, 1))}
 .app-view .u-text-gray-700{color:var(--muted)}
 .app-view .u-btn-light-primary{background-color:color-mix(in srgb,var(--primary) 14%,var(--page));color:var(--primary)}
 .app-view .u-bg-light-danger{background-color:color-mix(in srgb,var(--danger) 14%,var(--page))}
 .app-view .u-text-danger{color:var(--danger)}
-.app-view .u-fs-5{font-size:15px}
+.app-view .u-fs-5{font-size:calc(15px * var(--app-scale, 1))}
 .app-view .u-bg-success{background-color:var(--lime)}
 .app-view .u-h-15px{height:15px}
 .app-view .u-w-15px{width:15px}
-.app-view .u-ms-n3{margin-inline-start:-9.75px}
-.app-view .u-mt-n3{margin-top:-9.75px}
+.app-view .u-ms-n3{margin-inline-start:calc(-9.75px * var(--app-scale, 1))}
+.app-view .u-mt-n3{margin-top:calc(-9.75px * var(--app-scale, 1))}
 .app-view .u-bg-light-warning{background-color:color-mix(in srgb,#e9b839 14%,var(--page))}
 .app-view .u-text-warning{color:#e9b839}
 .app-view .u-bg-light-primary{background-color:color-mix(in srgb,var(--primary) 14%,var(--page))}
 .app-view .u-text-primary{color:var(--primary)}
-.app-view .u-pt-10{padding-top:32.5px}
+.app-view .u-pt-10{padding-top:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-w-100{width:100%}
-.app-view .u-mb-10{margin-bottom:32.5px}
-.app-view .u-pt-7{padding-top:22.75px}
-.app-view .u-fs-3{font-size:17.5px}
-.app-view .u-ms-5{margin-inline-start:16.25px}
-.app-view .u-px-13{padding-inline:42px}
-.app-view .u-pt-5{padding-top:16.25px}
-.app-view .u-me-n5{margin-inline-end:-16.25px}
-.app-view .u-pe-5{padding-inline-end:16.25px}
+.app-view .u-mb-10{margin-bottom:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-pt-7{padding-top:calc(22.75px * var(--app-scale, 1))}
+.app-view .u-fs-3{font-size:calc(17.5px * var(--app-scale, 1))}
+.app-view .u-ms-5{margin-inline-start:calc(16.25px * var(--app-scale, 1))}
+.app-view .u-px-13{padding-inline:calc(42px * var(--app-scale, 1))}
+.app-view .u-pt-5{padding-top:calc(16.25px * var(--app-scale, 1))}
+.app-view .u-me-n5{margin-inline-end:calc(-16.25px * var(--app-scale, 1))}
+.app-view .u-pe-5{padding-inline-end:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-h-200px{height:200px}
-.app-view .u-py-4{padding-block:13px}
+.app-view .u-py-4{padding-block:calc(13px * var(--app-scale, 1))}
 .app-view .u-symbol-45px{--avatar:45px}
 .app-view .u-text-gray-900{color:var(--text)}
-.app-view .u-mb-2{margin-bottom:6.5px}
+.app-view .u-mb-2{margin-bottom:calc(6.5px * var(--app-scale, 1))}
 .app-view .u-text-muted{color:var(--muted)}
-.app-view .u-ms-2{margin-inline-start:6.5px}
-.app-view .u-fs-7{font-size:12.35px}
-.app-view .u-mb-1{margin-bottom:3.25px}
+.app-view .u-ms-2{margin-inline-start:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-fs-7{font-size:calc(12.35px * var(--app-scale, 1))}
+.app-view .u-mb-1{margin-bottom:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-d-none{display:none}
 .app-view .u-badge-light-success{background-color:color-mix(in srgb,var(--lime) 14%,var(--page));color:var(--lime)}
 .app-view .u-h-8px{height:8px}
 .app-view .u-w-8px{width:8px}
-.app-view .u-ms-n2{margin-inline-start:-6.5px}
-.app-view .u-mt-n2{margin-top:-6.5px}
+.app-view .u-ms-n2{margin-inline-start:calc(-6.5px * var(--app-scale, 1))}
+.app-view .u-mt-n2{margin-top:calc(-6.5px * var(--app-scale, 1))}
 .app-view .u-symbol-35px{--avatar:35px}
-.app-view .u-fs-8{font-size:11px}
-.app-view .u-me-n3{margin-inline-end:-9.75px}
+.app-view .u-fs-8{font-size:calc(11px * var(--app-scale, 1))}
+.app-view .u-me-n3{margin-inline-end:calc(-9.75px * var(--app-scale, 1))}
 .app-view .u-w-200px{width:200px}
-.app-view .u-px-3{padding-inline:9.75px}
-.app-view .u-pb-2{padding-bottom:6.5px}
+.app-view .u-px-3{padding-inline:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-pb-2{padding-bottom:calc(6.5px * var(--app-scale, 1))}
 .app-view .u-w-175px{width:175px}
-.app-view .u-my-1{margin-block:3.25px}
+.app-view .u-my-1{margin-block:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-h-300px{height:300px}
-.app-view .u-ms-3{margin-inline-start:9.75px}
-.app-view .u-me-1{margin-inline-end:3.25px}
-.app-view .u-p-5{padding:16.25px}
+.app-view .u-ms-3{margin-inline-start:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-me-1{margin-inline-end:calc(3.25px * var(--app-scale, 1))}
+.app-view .u-p-5{padding:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-bg-light-info{background-color:color-mix(in srgb,#9277e4 14%,var(--page))}
-.app-view .u-me-3{margin-inline-end:9.75px}
-.app-view .u-pt-4{padding-top:13px}
-.app-view .u-me-2{margin-inline-end:6.5px}
-.app-view .u-mb-13{margin-bottom:42px}
-.app-view .u-mb-15{margin-bottom:49px}
+.app-view .u-me-3{margin-inline-end:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-pt-4{padding-top:calc(13px * var(--app-scale, 1))}
+.app-view .u-me-2{margin-inline-end:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-mb-13{margin-bottom:calc(42px * var(--app-scale, 1))}
+.app-view .u-mb-15{margin-bottom:calc(49px * var(--app-scale, 1))}
 .app-view .u-mh-375px{max-height:375px}
-.app-view .u-me-n7{margin-inline-end:-22.75px}
-.app-view .u-pe-7{padding-inline-end:22.75px}
-.app-view .u-py-5{padding-block:16.25px}
-.app-view .u-ms-6{margin-inline-start:19.5px}
+.app-view .u-me-n7{margin-inline-end:calc(-22.75px * var(--app-scale, 1))}
+.app-view .u-pe-7{padding-inline-end:calc(22.75px * var(--app-scale, 1))}
+.app-view .u-py-5{padding-block:calc(16.25px * var(--app-scale, 1))}
+.app-view .u-ms-6{margin-inline-start:calc(19.5px * var(--app-scale, 1))}
 .app-view .u-badge-light{background-color:var(--soft);color:var(--text)}
 .app-view .u-text-info{color:#9277e4}
-.app-view .u-px-15{padding-inline:49px}
-.app-view .u-me-5{margin-inline-end:16.25px}
-.app-view .u-p-3{padding:9.75px}
-.app-view .u-mb-8{margin-bottom:26px}
+.app-view .u-px-15{padding-inline:calc(49px * var(--app-scale, 1))}
+.app-view .u-me-5{margin-inline-end:calc(16.25px * var(--app-scale, 1))}
+.app-view .u-p-3{padding:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-mb-8{margin-bottom:calc(26px * var(--app-scale, 1))}
 .app-view .u-h-20px{height:20px}
 .app-view .u-mh-300px{max-height:300px}
 .app-view .u-w-100px{width:100px}
@@ -96,109 +96,109 @@
 .app-view .u-badge-success{background-color:var(--lime);color:#fff}
 .app-view .u-w-10px{width:10px}
 .app-view .u-h-10px{height:10px}
-.app-view .u-g-7{gap:22.75px}
-.app-view .u-gap-5{gap:16.25px}
+.app-view .u-g-7{gap:calc(22.75px * var(--app-scale, 1))}
+.app-view .u-gap-5{gap:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-badge-light-primary{background-color:color-mix(in srgb,var(--primary) 14%,var(--page));color:var(--primary)}
 .app-view .u-badge-light-danger{background-color:color-mix(in srgb,var(--danger) 14%,var(--page));color:var(--danger)}
-.app-view .u-my-7{margin-block:22.75px}
+.app-view .u-my-7{margin-block:calc(22.75px * var(--app-scale, 1))}
 .app-view .u-btn-light{background-color:var(--soft);color:var(--text)}
 .app-view .u-m-0{margin:0px}
-.app-view .u-ps-13{padding-inline-start:42px}
+.app-view .u-ps-13{padding-inline-start:calc(42px * var(--app-scale, 1))}
 .app-view .u-symbol-40px{--avatar:40px}
-.app-view .u-ms-4{margin-inline-start:13px}
-.app-view .u-fs-1{font-size:22px}
-.app-view .u-mb-7{margin-bottom:22.75px}
-.app-view .u-mt-1{margin-top:3.25px}
+.app-view .u-ms-4{margin-inline-start:calc(13px * var(--app-scale, 1))}
+.app-view .u-fs-1{font-size:calc(22px * var(--app-scale, 1))}
+.app-view .u-mb-7{margin-bottom:calc(22.75px * var(--app-scale, 1))}
+.app-view .u-mt-1{margin-top:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-h-100px{height:100px}
 .app-view .u-w-25px{width:25px}
 .app-view .u-h-25px{height:25px}
-.app-view .u-mt-3{margin-top:9.75px}
+.app-view .u-mt-3{margin-top:calc(9.75px * var(--app-scale, 1))}
 .app-view .u-p-0{padding:0px}
-.app-view .u-py-20{padding-block:65px}
-.app-view .u-my-10{margin-block:32.5px}
-.app-view .u-fs-2x{font-size:26px}
+.app-view .u-py-20{padding-block:calc(65px * var(--app-scale, 1))}
+.app-view .u-my-10{margin-block:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-fs-2x{font-size:calc(26px * var(--app-scale, 1))}
 .app-view .u-mw-100{max-width:100%}
-.app-view .u-gap-3{gap:9.75px}
-.app-view .u-gap-7{gap:22.75px}
+.app-view .u-gap-3{gap:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-gap-7{gap:calc(22.75px * var(--app-scale, 1))}
 .app-view .u-symbol-100px{--avatar:100px}
-.app-view .u-gap-2{gap:6.5px}
-.app-view .u-mt-6{margin-top:19.5px}
-.app-view .u-pb-4{padding-bottom:13px}
-.app-view .u-mt-7{margin-top:22.75px}
-.app-view .u-gap-1{gap:3.25px}
+.app-view .u-gap-2{gap:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-mt-6{margin-top:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-pb-4{padding-bottom:calc(13px * var(--app-scale, 1))}
+.app-view .u-mt-7{margin-top:calc(22.75px * var(--app-scale, 1))}
+.app-view .u-gap-1{gap:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-min-w-45px{min-width:45px}
-.app-view .u-my-6{margin-block:19.5px}
+.app-view .u-my-6{margin-block:calc(19.5px * var(--app-scale, 1))}
 .app-view .u-w-4px{width:4px}
 .app-view .u-bg-warning{background-color:#e9b839}
 .app-view .u-text-gray-600{color:var(--muted)}
 .app-view .u-bg-danger{background-color:var(--danger)}
 .app-view .u-bg-primary{background-color:var(--primary)}
 .app-view .u-bg-info{background-color:#9277e4}
-.app-view .u-ps-3{padding-inline-start:9.75px}
-.app-view .u-g-9{gap:29.25px}
-.app-view .u-pt-6{padding-top:19.5px}
+.app-view .u-ps-3{padding-inline-start:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-g-9{gap:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-pt-6{padding-top:calc(19.5px * var(--app-scale, 1))}
 .app-view .u-w-250px{width:250px}
-.app-view .u-ps-12{padding-inline-start:39px}
+.app-view .u-ps-12{padding-inline-start:calc(39px * var(--app-scale, 1))}
 .app-view .u-w-300px{width:300px}
-.app-view .u-px-7{padding-inline:22.75px}
+.app-view .u-px-7{padding-inline:calc(22.75px * var(--app-scale, 1))}
 .app-view .u-pt-0{padding-top:0px}
-.app-view .u-gy-5{row-gap:16.25px}
-.app-view .u-pe-2{padding-inline-end:6.5px}
+.app-view .u-gy-5{row-gap:calc(16.25px * var(--app-scale, 1))}
+.app-view .u-pe-2{padding-inline-end:calc(6.5px * var(--app-scale, 1))}
 .app-view .u-min-w-70px{min-width:70px}
 .app-view .u-w-35px{width:35px}
-.app-view .u-pt-15{padding-top:49px}
+.app-view .u-pt-15{padding-top:calc(49px * var(--app-scale, 1))}
 .app-view .u-w-75px{width:75px}
-.app-view .u-mx-4{margin-inline:13px}
+.app-view .u-mx-4{margin-inline:calc(13px * var(--app-scale, 1))}
 .app-view .u-w-50px{width:50px}
-.app-view .u-my-3{margin-block:9.75px}
+.app-view .u-my-3{margin-block:calc(9.75px * var(--app-scale, 1))}
 .app-view .u-badge-light-info{background-color:color-mix(in srgb,#9277e4 14%,var(--page));color:#9277e4}
-.app-view .u-mt-5{margin-top:16.25px}
-.app-view .u-pt-2{padding-top:6.5px}
-.app-view .u-mb-9{margin-bottom:29.25px}
-.app-view .u-p-6{padding:19.5px}
-.app-view .u-me-4{margin-inline-end:13px}
-.app-view .u-py-2{padding-block:6.5px}
+.app-view .u-mt-5{margin-top:calc(16.25px * var(--app-scale, 1))}
+.app-view .u-pt-2{padding-top:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-mb-9{margin-bottom:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-p-6{padding:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-me-4{margin-inline-end:calc(13px * var(--app-scale, 1))}
+.app-view .u-py-2{padding-block:calc(6.5px * var(--app-scale, 1))}
 .app-view .u-w-30px{width:30px}
-.app-view .u-me-6{margin-inline-end:19.5px}
-.app-view .u-my-5{margin-block:16.25px}
+.app-view .u-me-6{margin-inline-end:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-my-5{margin-block:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-ms-auto{margin-inline-start:auto}
-.app-view .u-ps-7{padding-inline-start:22.75px}
+.app-view .u-ps-7{padding-inline-start:calc(22.75px * var(--app-scale, 1))}
 .app-view .u-me-0{margin-inline-end:0px}
-.app-view .u-px-5{padding-inline:16.25px}
-.app-view .u-pb-5{padding-bottom:16.25px}
+.app-view .u-px-5{padding-inline:calc(16.25px * var(--app-scale, 1))}
+.app-view .u-pb-5{padding-bottom:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-min-w-100px{min-width:100px}
-.app-view .u-pe-4{padding-inline-end:13px}
+.app-view .u-pe-4{padding-inline-end:calc(13px * var(--app-scale, 1))}
 .app-view .u-pe-0{padding-inline-end:0px}
 .app-view .u-badge-light-warning{background-color:color-mix(in srgb,#e9b839 14%,var(--page));color:#e9b839}
 .app-view .u-py-0{padding-block:0px}
 .app-view .u-w-40px{width:40px}
-.app-view .u-ms-9{margin-inline-start:29.25px}
+.app-view .u-ms-9{margin-inline-start:calc(29.25px * var(--app-scale, 1))}
 .app-view .u-h-30px{height:30px}
 .app-view .u-w-150px{width:150px}
-.app-view .u-ps-10{padding-inline-start:32.5px}
-.app-view .u-gy-1{row-gap:3.25px}
+.app-view .u-ps-10{padding-inline-start:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-gy-1{row-gap:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-min-w-200px{min-width:200px}
 .app-view .u-min-w-400px{min-width:400px}
-.app-view .u-mb-4{margin-bottom:13px}
-.app-view .u-p-4{padding:13px}
+.app-view .u-mb-4{margin-bottom:calc(13px * var(--app-scale, 1))}
+.app-view .u-p-4{padding:calc(13px * var(--app-scale, 1))}
 .app-view .u-d-block{display:block}
-.app-view .u-gy-4{row-gap:13px}
+.app-view .u-gy-4{row-gap:calc(13px * var(--app-scale, 1))}
 .app-view .u-h-125px{height:125px}
 .app-view .u-col-6{grid-column:span 6}
 .app-view .u-w-50{width:50%}
-.app-view .u-mx-2{margin-inline:6.5px}
+.app-view .u-mx-2{margin-inline:calc(6.5px * var(--app-scale, 1))}
 .app-view .u-h-150px{height:150px}
-.app-view .u-mt-10{margin-top:32.5px}
+.app-view .u-mt-10{margin-top:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-min-h-200px{min-height:200px}
 .app-view .u-min-h-100px{min-height:100px}
-.app-view .u-mb-n2{margin-bottom:-6.5px}
-.app-view .u-fs-3x{font-size:39px}
+.app-view .u-mb-n2{margin-bottom:calc(-6.5px * var(--app-scale, 1))}
+.app-view .u-fs-3x{font-size:calc(39px * var(--app-scale, 1))}
 .app-view .u-btn-light-danger{background-color:color-mix(in srgb,var(--danger) 14%,var(--page));color:var(--danger)}
 .app-view .u-min-w-250px{min-width:250px}
 .app-view .u-min-w-150px{min-width:150px}
 .app-view .u-symbol-50px{--avatar:50px}
-.app-view .u-ms-n1{margin-inline-start:-3.25px}
-.app-view .u-pt-1{padding-top:3.25px}
+.app-view .u-ms-n1{margin-inline-start:calc(-3.25px * var(--app-scale, 1))}
+.app-view .u-pt-1{padding-top:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-px-0{padding-inline:0px}
 .app-view .u-pb-0{padding-bottom:0px}
 .app-view .u-my-0{margin-block:0px}
@@ -207,134 +207,134 @@
 .app-view .u-mw-150px{max-width:150px}
 .app-view .u-symbol-150px{--avatar:150px}
 .app-view .u-text-white{color:white}
-.app-view .u-ps-9{padding-inline-start:29.25px}
-.app-view .u-me-n2{margin-inline-end:-6.5px}
+.app-view .u-ps-9{padding-inline-start:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-me-n2{margin-inline-end:calc(-6.5px * var(--app-scale, 1))}
 .app-view .u-bg-secondary{background-color:var(--icon-soft)}
 .app-view .u-h-5px{height:5px}
 .app-view .u-mw-250px{max-width:250px}
 .app-view .u-min-w-75px{min-width:75px}
-.app-view .u-me-7{margin-inline-end:22.75px}
-.app-view .u-gap-10{gap:32.5px}
-.app-view .u-pt-3{padding-top:9.75px}
-.app-view .u-pb-1{padding-bottom:3.25px}
-.app-view .u-px-2{padding-inline:6.5px}
-.app-view .u-mb-n7{margin-bottom:-22.75px}
+.app-view .u-me-7{margin-inline-end:calc(22.75px * var(--app-scale, 1))}
+.app-view .u-gap-10{gap:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-pt-3{padding-top:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-pb-1{padding-bottom:calc(3.25px * var(--app-scale, 1))}
+.app-view .u-px-2{padding-inline:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-mb-n7{margin-bottom:calc(-22.75px * var(--app-scale, 1))}
 .app-view .u-me-auto{margin-inline-end:auto}
 .app-view .u-btn-success{background-color:var(--lime);color:#fff}
 .app-view .u-min-w-300px{min-width:300px}
 .app-view .u-bg-white{background-color:white}
-.app-view .u-mb-16{margin-bottom:52px}
+.app-view .u-mb-16{margin-bottom:calc(52px * var(--app-scale, 1))}
 .app-view .u-h-55px{height:55px}
-.app-view .u-pt-8{padding-top:26px}
-.app-view .u-ps-15{padding-inline-start:49px}
-.app-view .u-mx-1{margin-inline:3.25px}
+.app-view .u-pt-8{padding-top:calc(26px * var(--app-scale, 1))}
+.app-view .u-ps-15{padding-inline-start:calc(49px * var(--app-scale, 1))}
+.app-view .u-mx-1{margin-inline:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-badge-primary{background-color:var(--primary);color:#fff}
 .app-view .u-min-w-10px{min-width:10px}
 .app-view .u-mt-0{margin-top:0px}
 .app-view .u-bg-gray-300{background-color:var(--soft)}
-.app-view .u-mt-12{margin-top:39px}
-.app-view .u-mt-2{margin-top:6.5px}
-.app-view .u-me-10{margin-inline-end:32.5px}
-.app-view .u-px-8{padding-inline:26px}
+.app-view .u-mt-12{margin-top:calc(39px * var(--app-scale, 1))}
+.app-view .u-mt-2{margin-top:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-me-10{margin-inline-end:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-px-8{padding-inline:calc(26px * var(--app-scale, 1))}
 .app-view .u-min-h-50px{min-height:50px}
-.app-view .u-ps-8{padding-inline-start:26px}
+.app-view .u-ps-8{padding-inline-start:calc(26px * var(--app-scale, 1))}
 .app-view .u-min-h-45px{min-height:45px}
 .app-view .u-h-350px{height:350px}
-.app-view .u-px-6{padding-inline:19.5px}
-.app-view .u-ps-11{padding-inline-start:36px}
+.app-view .u-px-6{padding-inline:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-ps-11{padding-inline-start:calc(36px * var(--app-scale, 1))}
 .app-view .u-min-w-80px{min-width:80px}
 .app-view .u-h-35px{height:35px}
-.app-view .u-pe-9{padding-inline-end:29.25px}
+.app-view .u-pe-9{padding-inline-end:calc(29.25px * var(--app-scale, 1))}
 .app-view .u-symbol-50{--avatar:50px}
 .app-view .u-mw-450px{max-width:450px}
 .app-view .u-h-250px{height:250px}
-.app-view .u-p-12{padding:39px}
-.app-view .u-gx-10{column-gap:32.5px}
-.app-view .u-g-5{gap:16.25px}
+.app-view .u-p-12{padding:calc(39px * var(--app-scale, 1))}
+.app-view .u-gx-10{column-gap:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-g-5{gap:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-w-475px{width:475px}
 .app-view .u-ps-0{padding-inline-start:0px}
-.app-view .u-p-10{padding:32.5px}
+.app-view .u-p-10{padding:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-ms-0{margin-inline-start:0px}
-.app-view .u-mt-n1{margin-top:-3.25px}
-.app-view .u-pb-10{padding-bottom:32.5px}
-.app-view .u-mb-11{margin-bottom:36px}
-.app-view .u-mb-12{margin-bottom:39px}
+.app-view .u-mt-n1{margin-top:calc(-3.25px * var(--app-scale, 1))}
+.app-view .u-pb-10{padding-bottom:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-mb-11{margin-bottom:calc(36px * var(--app-scale, 1))}
+.app-view .u-mb-12{margin-bottom:calc(39px * var(--app-scale, 1))}
 .app-view .u-mw-300px{max-width:300px}
-.app-view .u-pe-10{padding-inline-end:32.5px}
-.app-view .u-ps-1{padding-inline-start:3.25px}
+.app-view .u-pe-10{padding-inline-end:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-ps-1{padding-inline-start:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-mx-auto{margin-inline:auto}
-.app-view .u-mb-19{margin-bottom:62px}
-.app-view .u-pb-7{padding-bottom:22.75px}
-.app-view .u-pb-12{padding-bottom:39px}
-.app-view .u-mb-14{margin-bottom:45.5px}
-.app-view .u-pb-9{padding-bottom:29.25px}
-.app-view .u-pt-11{padding-top:36px}
+.app-view .u-mb-19{margin-bottom:calc(62px * var(--app-scale, 1))}
+.app-view .u-pb-7{padding-bottom:calc(22.75px * var(--app-scale, 1))}
+.app-view .u-pb-12{padding-bottom:calc(39px * var(--app-scale, 1))}
+.app-view .u-mb-14{margin-bottom:calc(45.5px * var(--app-scale, 1))}
+.app-view .u-pb-9{padding-bottom:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-pt-11{padding-top:calc(36px * var(--app-scale, 1))}
 .app-view .u-mh-450px{max-height:450px}
-.app-view .u-mx-9{margin-inline:29.25px}
-.app-view .u-pt-13{padding-top:42px}
-.app-view .u-me-12{margin-inline-end:39px}
+.app-view .u-mx-9{margin-inline:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-pt-13{padding-top:calc(42px * var(--app-scale, 1))}
+.app-view .u-me-12{margin-inline-end:calc(39px * var(--app-scale, 1))}
 .app-view .u-btn-light-success{background-color:color-mix(in srgb,var(--lime) 14%,var(--page));color:var(--lime)}
-.app-view .u-pt-9{padding-top:29.25px}
+.app-view .u-pt-9{padding-top:calc(29.25px * var(--app-scale, 1))}
 .app-view .u-bg-light{background-color:var(--soft)}
 .app-view .u-mw-50px{max-width:50px}
 .app-view .u-bg-dark{background-color:var(--text)}
-.app-view .u-pe-3{padding-inline-end:9.75px}
+.app-view .u-pe-3{padding-inline-end:calc(9.75px * var(--app-scale, 1))}
 .app-view .u-min-w-750px{min-width:750px}
 .app-view .u-w-375px{width:375px}
 .app-view .u-min-w-700px{min-width:700px}
-.app-view .u-p-7{padding:22.75px}
+.app-view .u-p-7{padding:calc(22.75px * var(--app-scale, 1))}
 .app-view .u-w-20px{width:20px}
-.app-view .u-me-9{margin-inline-end:29.25px}
-.app-view .u-py-6{padding-block:19.5px}
-.app-view .u-p-8{padding:26px}
+.app-view .u-me-9{margin-inline-end:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-py-6{padding-block:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-p-8{padding:calc(26px * var(--app-scale, 1))}
 .app-view .u-symbol-60px{--avatar:60px}
-.app-view .u-gx-6{column-gap:19.5px}
-.app-view .u-pe-11{padding-inline-end:36px}
-.app-view .u-my-4{margin-block:13px}
-.app-view .u-mt-4{margin-top:13px}
+.app-view .u-gx-6{column-gap:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-pe-11{padding-inline-end:calc(36px * var(--app-scale, 1))}
+.app-view .u-my-4{margin-block:calc(13px * var(--app-scale, 1))}
+.app-view .u-mt-4{margin-top:calc(13px * var(--app-scale, 1))}
 .app-view .u-text-gray-300{color:var(--soft)}
 .app-view .u-h-4px{height:4px}
 .app-view .u-h-175px{height:175px}
-.app-view .u-me-15{margin-inline-end:49px}
-.app-view .u-mt-8{margin-top:26px}
+.app-view .u-me-15{margin-inline-end:calc(49px * var(--app-scale, 1))}
+.app-view .u-mt-8{margin-top:calc(26px * var(--app-scale, 1))}
 .app-view .u-symbol-30px{--avatar:30px}
 .app-view .u-min-w-90px{min-width:90px}
 .app-view .u-min-w-50px{min-width:50px}
-.app-view .u-px-9{padding-inline:29.25px}
-.app-view .u-pb-8{padding-bottom:26px}
+.app-view .u-px-9{padding-inline:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-pb-8{padding-bottom:calc(26px * var(--app-scale, 1))}
 .app-view .u-h-3px{height:3px}
-.app-view .u-pt-12{padding-top:39px}
+.app-view .u-pt-12{padding-top:calc(39px * var(--app-scale, 1))}
 .app-view .u-symbol-65px{--avatar:65px}
-.app-view .u-py-1{padding-block:3.25px}
+.app-view .u-py-1{padding-block:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-mh-200px{max-height:200px}
-.app-view .u-gy-2{row-gap:6.5px}
-.app-view .u-gx-2{column-gap:6.5px}
-.app-view .u-ms-8{margin-inline-start:26px}
-.app-view .u-ps-14{padding-inline-start:45.5px}
+.app-view .u-gy-2{row-gap:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-gx-2{column-gap:calc(6.5px * var(--app-scale, 1))}
+.app-view .u-ms-8{margin-inline-start:calc(26px * var(--app-scale, 1))}
+.app-view .u-ps-14{padding-inline-start:calc(45.5px * var(--app-scale, 1))}
 .app-view .u-mw-500px{max-width:500px}
 .app-view .u-mh-125px{max-height:125px}
-.app-view .u-py-12{padding-block:39px}
+.app-view .u-py-12{padding-block:calc(39px * var(--app-scale, 1))}
 .app-view .u-symbol-20px{--avatar:20px}
 .app-view .u-mw-20px{max-width:20px}
-.app-view .u-mb-17{margin-bottom:55px}
-.app-view .u-g-10{gap:32.5px}
+.app-view .u-mb-17{margin-bottom:calc(55px * var(--app-scale, 1))}
+.app-view .u-g-10{gap:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-min-h-175px{min-height:175px}
 .app-view .u-min-w-140px{min-width:140px}
 .app-view .u-min-w-120px{min-width:120px}
-.app-view .u-ps-6{padding-inline-start:19.5px}
-.app-view .u-mb-20{margin-bottom:65px}
+.app-view .u-ps-6{padding-inline-start:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-mb-20{margin-bottom:calc(65px * var(--app-scale, 1))}
 .app-view .u-gy-0{row-gap:0px}
-.app-view .u-ms-10{margin-inline-start:32.5px}
+.app-view .u-ms-10{margin-inline-start:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-h-275px{height:275px}
-.app-view .u-mt-n20{margin-top:-65px}
-.app-view .u-mt-n5{margin-top:-16.25px}
-.app-view .u-ms-n6{margin-inline-start:-19.5px}
-.app-view .u-mt-17{margin-top:55px}
-.app-view .u-p-2{padding:6.5px}
+.app-view .u-mt-n20{margin-top:calc(-65px * var(--app-scale, 1))}
+.app-view .u-mt-n5{margin-top:calc(-16.25px * var(--app-scale, 1))}
+.app-view .u-ms-n6{margin-inline-start:calc(-19.5px * var(--app-scale, 1))}
+.app-view .u-mt-17{margin-top:calc(55px * var(--app-scale, 1))}
+.app-view .u-p-2{padding:calc(6.5px * var(--app-scale, 1))}
 .app-view .u-min-h-350px{min-height:350px}
-.app-view .u-pe-1{padding-inline-end:3.25px}
+.app-view .u-pe-1{padding-inline-end:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-symbol-70px{--avatar:70px}
-.app-view .u-m-1{margin:3.25px}
+.app-view .u-m-1{margin:calc(3.25px * var(--app-scale, 1))}
 .app-view .u-mh-150px{max-height:150px}
 .app-view .u-min-w-40px{min-width:40px}
 @media(min-width:576px){
@@ -351,9 +351,9 @@
 .app-view .u-col-md-8{grid-column:span 8}
 .app-view .u-col-md-4{grid-column:span 4}
 .app-view .u-w-md-200px{width:200px}
-.app-view .u-gap-md-5{gap:16.25px}
+.app-view .u-gap-md-5{gap:calc(16.25px * var(--app-scale, 1))}
 .app-view .u-mb-md-0{margin-bottom:0px}
-.app-view .u-gap-md-7{gap:22.75px}
+.app-view .u-gap-md-7{gap:calc(22.75px * var(--app-scale, 1))}
 .app-view .u-flex-md-row{flex-direction:row}
 .app-view .u-col-md-9{grid-column:span 9}
 .app-view .u-col-md-3{grid-column:span 3}
@@ -361,104 +361,157 @@
 .app-view .u-min-w-md-350px{min-width:350px}
 .app-view .u-mw-md-300px{max-width:300px}
 .app-view .u-d-md-block{display:block}
-.app-view .u-gap-md-10{gap:32.5px}
+.app-view .u-gap-md-10{gap:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-w-md-300px{width:300px}
-.app-view .u-pe-md-10{padding-inline-end:32.5px}
-.app-view .u-ps-md-10{padding-inline-start:32.5px}
-.app-view .u-me-md-6{margin-inline-end:19.5px}
-.app-view .u-mx-md-3{margin-inline:9.75px}
-.app-view .u-ms-md-6{margin-inline-start:19.5px}
+.app-view .u-pe-md-10{padding-inline-end:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-ps-md-10{padding-inline-start:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-me-md-6{margin-inline-end:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-mx-md-3{margin-inline:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-ms-md-6{margin-inline-start:calc(19.5px * var(--app-scale, 1))}
 .app-view .u-mt-md-0{margin-top:0px}
 }
 @media(min-width:992px){
 .app-view .u-flex-lg-row{flex-direction:row}
 .app-view .u-w-lg-300px{width:300px}
 .app-view .u-mb-lg-0{margin-bottom:0px}
-.app-view .u-ms-lg-7{margin-inline-start:22.75px}
+.app-view .u-ms-lg-7{margin-inline-start:calc(22.75px * var(--app-scale, 1))}
 .app-view .u-mw-lg-400px{max-width:400px}
 .app-view .u-col-lg-6{grid-column:span 6}
-.app-view .u-ms-lg-15{margin-inline-start:49px}
-.app-view .u-gap-lg-10{gap:32.5px}
-.app-view .u-me-lg-10{margin-inline-end:32.5px}
+.app-view .u-ms-lg-15{margin-inline-start:calc(49px * var(--app-scale, 1))}
+.app-view .u-gap-lg-10{gap:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-me-lg-10{margin-inline-end:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-w-lg-50{width:50%}
-.app-view .u-mb-lg-n2{margin-bottom:-6.5px}
-.app-view .u-me-lg-n7{margin-inline-end:-22.75px}
+.app-view .u-mb-lg-n2{margin-bottom:calc(-6.5px * var(--app-scale, 1))}
+.app-view .u-me-lg-n7{margin-inline-end:calc(-22.75px * var(--app-scale, 1))}
 .app-view .u-d-lg-flex{display:flex}
 .app-view .u-w-lg-275px{width:275px}
 .app-view .u-d-lg-none{display:none}
-.app-view .u-me-lg-7{margin-inline-end:22.75px}
+.app-view .u-me-lg-7{margin-inline-end:calc(22.75px * var(--app-scale, 1))}
 .app-view .u-min-w-lg-150px{min-width:150px}
 .app-view .u-min-w-lg-300px{min-width:300px}
-.app-view .u-p-lg-20{padding:65px}
+.app-view .u-p-lg-20{padding:calc(65px * var(--app-scale, 1))}
 .app-view .u-mw-lg-950px{max-width:950px}
 .app-view .u-h-lg-250px{height:250px}
-.app-view .u-mb-lg-20{margin-bottom:65px}
-.app-view .u-pe-lg-6{padding-inline-end:19.5px}
-.app-view .u-my-lg-16{margin-block:52px}
-.app-view .u-mt-lg-20{margin-top:65px}
+.app-view .u-mb-lg-20{margin-bottom:calc(65px * var(--app-scale, 1))}
+.app-view .u-pe-lg-6{padding-inline-end:calc(19.5px * var(--app-scale, 1))}
+.app-view .u-my-lg-16{margin-block:calc(52px * var(--app-scale, 1))}
+.app-view .u-mt-lg-20{margin-top:calc(65px * var(--app-scale, 1))}
 .app-view .u-w-lg-150px{width:150px}
 .app-view .u-h-lg-150px{height:150px}
 .app-view .u-mw-lg-75px{max-width:75px}
-.app-view .u-pe-lg-20{padding-inline-end:65px}
+.app-view .u-pe-lg-20{padding-inline-end:calc(65px * var(--app-scale, 1))}
 .app-view .u-min-w-lg-600px{min-width:600px}
 .app-view .u-col-lg-12{grid-column:span 12}
 .app-view .u-col-lg-4{grid-column:span 4}
 .app-view .u-col-lg-8{grid-column:span 8}
-.app-view .u-me-lg-15{margin-inline-end:49px}
-.app-view .u-mb-lg-10{margin-bottom:32.5px}
+.app-view .u-me-lg-15{margin-inline-end:calc(49px * var(--app-scale, 1))}
+.app-view .u-mb-lg-10{margin-bottom:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-w-lg-250px{width:250px}
 .app-view .u-h-lg-300px{height:300px}
-.app-view .u-p-lg-15{padding:49px}
+.app-view .u-p-lg-15{padding:calc(49px * var(--app-scale, 1))}
 .app-view .u-mh-lg-275px{max-height:275px}
-.app-view .u-mb-lg-n12{margin-bottom:-39px}
-.app-view .u-px-lg-8{padding-inline:26px}
-.app-view .u-p-lg-17{padding:55px}
-.app-view .u-pe-lg-10{padding-inline-end:32.5px}
-.app-view .u-ps-lg-10{padding-inline-start:32.5px}
-.app-view .u-mb-lg-15{margin-bottom:49px}
-.app-view .u-pb-lg-20{padding-bottom:65px}
+.app-view .u-mb-lg-n12{margin-bottom:calc(-39px * var(--app-scale, 1))}
+.app-view .u-px-lg-8{padding-inline:calc(26px * var(--app-scale, 1))}
+.app-view .u-p-lg-17{padding:calc(55px * var(--app-scale, 1))}
+.app-view .u-pe-lg-10{padding-inline-end:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-ps-lg-10{padding-inline-start:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-mb-lg-15{margin-bottom:calc(49px * var(--app-scale, 1))}
+.app-view .u-pb-lg-20{padding-bottom:calc(65px * var(--app-scale, 1))}
 .app-view .u-mw-lg-300px{max-width:300px}
-.app-view .u-ps-lg-6{padding-inline-start:19.5px}
+.app-view .u-ps-lg-6{padding-inline-start:calc(19.5px * var(--app-scale, 1))}
 .app-view .u-pb-lg-0{padding-bottom:0px}
-.app-view .u-p-lg-10{padding:32.5px}
-.app-view .u-me-lg-13{margin-inline-end:42px}
-.app-view .u-me-lg-20{margin-inline-end:65px}
+.app-view .u-p-lg-10{padding:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-me-lg-13{margin-inline-end:calc(42px * var(--app-scale, 1))}
+.app-view .u-me-lg-20{margin-inline-end:calc(65px * var(--app-scale, 1))}
 .app-view .u-w-lg-200px{width:200px}
-.app-view .u-ms-lg-10{margin-inline-start:32.5px}
-.app-view .u-px-lg-10{padding-inline:32.5px}
+.app-view .u-ms-lg-10{margin-inline-start:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-px-lg-10{padding-inline:calc(32.5px * var(--app-scale, 1))}
 }
 @media(min-width:1200px){
-.app-view .u-g-xl-9{gap:29.25px}
+.app-view .u-g-xl-9{gap:calc(29.25px * var(--app-scale, 1))}
 .app-view .u-w-xl-400px{width:400px}
-.app-view .u-ms-xl-10{margin-inline-start:32.5px}
+.app-view .u-ms-xl-10{margin-inline-start:calc(32.5px * var(--app-scale, 1))}
 .app-view .u-col-xl-3{grid-column:span 3}
 .app-view .u-col-xl-6{grid-column:span 6}
 .app-view .u-flex-xl-row{flex-direction:row}
 .app-view .u-w-xl-350px{width:350px}
-.app-view .u-mb-xl-8{margin-bottom:26px}
-.app-view .u-mb-xl-9{margin-bottom:29.25px}
-.app-view .u-me-xl-10{margin-inline-end:32.5px}
-.app-view .u-me-xl-18{margin-inline-end:58.5px}
+.app-view .u-mb-xl-8{margin-bottom:calc(26px * var(--app-scale, 1))}
+.app-view .u-mb-xl-9{margin-bottom:calc(29.25px * var(--app-scale, 1))}
+.app-view .u-me-xl-10{margin-inline-end:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-me-xl-18{margin-inline-end:calc(58.5px * var(--app-scale, 1))}
 .app-view .u-mb-xl-0{margin-bottom:0px}
 .app-view .u-col-xl-9{grid-column:span 9}
-.app-view .u-gx-xl-9{column-gap:29.25px}
+.app-view .u-gx-xl-9{column-gap:calc(29.25px * var(--app-scale, 1))}
 .app-view .u-col-xl-4{grid-column:span 4}
-.app-view .u-mt-xl-9{margin-top:29.25px}
+.app-view .u-mt-xl-9{margin-top:calc(29.25px * var(--app-scale, 1))}
 .app-view .u-w-xl-300px{width:300px}
-.app-view .u-mb-xl-10{margin-bottom:32.5px}
-.app-view .u-mb-xl-12{margin-bottom:39px}
-.app-view .u-me-xl-3{margin-inline-end:9.75px}
-.app-view .u-ms-xl-3{margin-inline-start:9.75px}
-.app-view .u-me-xl-15{margin-inline-end:49px}
+.app-view .u-mb-xl-10{margin-bottom:calc(32.5px * var(--app-scale, 1))}
+.app-view .u-mb-xl-12{margin-bottom:calc(39px * var(--app-scale, 1))}
+.app-view .u-me-xl-3{margin-inline-end:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-ms-xl-3{margin-inline-start:calc(9.75px * var(--app-scale, 1))}
+.app-view .u-me-xl-15{margin-inline-end:calc(49px * var(--app-scale, 1))}
 }
 @media(min-width:1400px){
 .app-view .u-col-xxl-4{grid-column:span 4}
 .app-view .u-min-w-xxl-200px{min-width:200px}
 .app-view .u-flex-xxl-row{flex-direction:row}
-.app-view .u-mb-xxl-8{margin-bottom:26px}
+.app-view .u-mb-xxl-8{margin-bottom:calc(26px * var(--app-scale, 1))}
 .app-view .u-mw-xxl-350px{max-width:350px}
 }
 .app-view .u-order-1 { order: 1; }
+@media (max-width: 991px) {
+  .app-view { --app-scale: .923076923; font-size: 12px; }
+}
+@media (min-width: 992px) {
+  .app-view #kt_contacts_list_body > .scroll-y { max-height: max(300px, calc(100vh - 129px)); }
+}
+.app-view .flex-equal { flex: 1 1 0; min-width: 0; }
+.app-view .scroll-y { overflow-y: auto; scrollbar-width: thin; }
+.app-view .overflow-auto, .app-view .overflow-scroll { max-width: 100%; overflow: auto; scrollbar-width: thin; }
+.app-view .avatar-group { flex-wrap: wrap; max-width: 100%; }
+.app-view .card-rounded { border-radius: 8px; }
+.app-view .fw-bolder { font-weight: 700; }
+.app-view .overlay { position: relative; display: block; width: 100%; }
+.app-view .overlay-layer { position: absolute; inset: 0; display: grid; place-items: center; background: #17202b40; opacity: 0; transition: opacity .15s; }
+.app-view .overlay:hover .overlay-layer,
+.app-view .overlay:focus-visible .overlay-layer { opacity: 1; }
+.app-view .btn-active-light-primary.is-active { color: var(--primary); background: var(--soft); }
+.app-view .columns[class*="row-cols-"] { grid-template-columns: repeat(var(--column-count, 1), minmax(0, 1fr)); }
+.app-view .columns[class*="row-cols-"] > * { grid-column: auto; min-width: 0; }
+.app-view .row-cols-2 { --column-count: 2; }
+.app-view .columns > .u-w-100 { grid-column: 1 / -1; }
+.app-view .picker-table > .table-wrap { max-height: calc(var(--body-height) + 52px); overflow: auto; }
+.app-view .picker-table thead { position: sticky; z-index: 1; top: 0; background: var(--card); }
+.app-view .order-product { display: flex; align-items: center; gap: 13px; border: 1px dashed var(--border); border-radius: 7px; padding: 9px; }
+.app-view .order-product strong, .app-view .order-product span { display: block; }
+.app-view .order-product small { color: var(--muted); }
+.app-view .picker-table th { height: 52px; }
+.app-view .data-table.u-gy-5 td { padding-block: 16.25px; }
+.app-view .data-table.detail-pairs table { min-width: 0; }
+.app-view .data-table.detail-pairs td { border: 0; padding: 3.25px 8px; white-space: normal; }
+.app-view .data-table.detail-pairs td:first-child { padding-left: 0; }
+.app-view button.sheet { width: 100%; text-align: start; }
+.app-view .sheet.u-bg-info { background: #5257d6; }
+@media (min-width: 576px) {
+  .app-view .flex-sm-nowrap { flex-wrap: nowrap; }
+  .app-view .row-cols-sm-2 { --column-count: 2; }
+}
+@media (min-width: 768px) {
+  .app-view .row-cols-md-2 { --column-count: 2; }
+  .app-view .row-cols-md-3 { --column-count: 3; }
+  .app-view .h-md-100 { height: 100%; }
+}
+@media (min-width: 992px) {
+  .app-view .fs-lg-1 { font-size: 22.75px; }
+  .app-view .row-cols-lg-1 { --column-count: 1; }
+  .app-view .row-cols-lg-2 { --column-count: 2; }
+  .app-view .row-cols-lg-5 { --column-count: 5; }
+  .app-view .h-lg-100 { height: 100%; }
+}
+@media (min-width: 1200px) {
+  .app-view .row-cols-xl-3 { --column-count: 3; }
+  .app-view .h-xl-auto { height: auto; }
+}
 .app-view .u-order-2 { order: 2; }
 @media (min-width: 992px) {
   .app-view .u-flex-lg-row-fluid { flex: 1 1 0%; min-width: 0; }
@@ -467,3 +520,32 @@
   .app-view .u-order-lg-1 { order: 1; }
   .app-view .u-order-lg-2 { order: 2; }
 }
+
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) {
+  --support-unit: calc(13px * var(--app-scale, 1));
+  --support-heading-1: min(calc(1.75 * var(--support-unit)), calc(1.3 * var(--support-unit) + .6vw));
+  --support-heading-2: min(calc(1.5 * var(--support-unit)), calc(1.275 * var(--support-unit) + .3vw));
+  --support-heading-3: min(calc(1.35 * var(--support-unit)), calc(1.26 * var(--support-unit) + .12vw));
+}
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) :is(h1,h2,h3,h4) { line-height: 1.2; }
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) h1:not([class*="u-fs-"]) { font-size: var(--support-heading-1); }
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) h2:not([class*="u-fs-"]) { font-size: var(--support-heading-2); }
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) h3:not([class*="u-fs-"]) { font-size: var(--support-heading-3); }
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) h4:not([class*="u-fs-"]) { font-size: calc(1.25 * var(--support-unit)); }
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) button[aria-expanded] { text-align: start; }
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) button[aria-expanded] > :first-child:has(> .view-icon + .view-icon) {
+  display: grid; place-items: center; flex: none; width: 1.35em; padding-inline: 0; background: none;
+}
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) button[aria-expanded] > :first-child > .view-icon {
+  width: 1em; height: 1em; margin: 0;
+}
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) button[aria-expanded="true"] > :first-child > .view-icon:nth-child(2),
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) button[aria-expanded="false"] > :first-child > .view-icon:first-child { display: none; }
+.app-view:is([data-page="apps/support-center/overview"], [data-page="apps/support-center/faq"]) .rule:not([class*="u-m"]) { margin: 0; }
+.app-view[data-page="apps/projects/project"] .columns.u-gx-6.u-gx-xl-9 { row-gap: 0; }
+.app-view[data-page="apps/projects/project"] .sheet-head.u-mt-6 { min-height: 70px; padding-block: 0; }
+.app-view .schedule-dates { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; gap: 0; border-bottom: 0; }
+.app-view .schedule-dates > .nav-item { flex: none; }
+.app-view .schedule-dates .nav-link { gap: 0; }
+.app-view[data-page="apps/projects/project"] .relative.u-h-175px + .grow { flex: 1 1 auto; }
+.app-view[data-page="apps/projects/project"] .task-total { font-size: calc(29.25px * var(--app-scale, 1)); }

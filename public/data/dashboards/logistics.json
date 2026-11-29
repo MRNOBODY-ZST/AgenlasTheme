@@ -793,7 +793,22 @@
         "names": [
           "Sales"
         ],
-        "unit": ""
+        "unit": "",
+        "pointColors": [
+          "#67b7dc",
+          "#6794dc",
+          "#6771dc",
+          "#8067dc",
+          "#a367dc",
+          "#c767dc",
+          "#dc67ce",
+          "#dc67ab",
+          "#dc6788",
+          "#dc6967",
+          "#dc8c67",
+          "#dcaf67"
+        ],
+        "cumulative": true
       }
     }
   }

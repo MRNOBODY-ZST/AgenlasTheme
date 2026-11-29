@@ -1,25 +1,29 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, useTemplateRef } from 'vue'
 import {
-  ArrowDown,
+  BusFront,
+  Plane,
+  SquarePlus,
+  Ship,
+  Truck,
   ArrowRight,
   ArrowUp,
   BookOpen,
   CalendarDays,
-  ChevronRight,
   Clock3,
   Ellipsis,
-  ExternalLink,
-  LayoutGrid,
+  CalendarRange,
   Star,
   Trophy,
   Users,
   X,
 } from '@lucide/vue'
 import WidgetChart from './WidgetChart.vue'
+import FeaturedProject from './FeaturedProject.vue'
 import ChartRing from '../../components/ChartRing.vue'
 import WidgetSchedule from './WidgetSchedule.vue'
 import WidgetTable from './WidgetTable.vue'
+import WidgetRecords from './WidgetRecords.vue'
 import { localRoute, media, type Widget, type Cell } from './types'
 const props = defineProps<{ widget: Widget }>()
 const w = computed(() => props.widget),
@@ -29,7 +33,7 @@ const active = computed(() => w.value.tabs?.[tab.value])
 const data = computed(() => active.value?.text ?? w.value.text ?? [])
 const earningsRing = computed(() => {
   const rows = w.value.rows ?? []
-  const weighted = rows.every(row => Number.isFinite(row.share) && row.share! >= 0)
+  const weighted = rows.every((row) => Number.isFinite(row.share) && row.share! >= 0)
   const colors = ['var(--primary)', 'var(--lime)', '#e4e6ef', '#8868d5', '#e8c444', 'var(--danger)']
   return rows.map((row, i) => {
     const display = row.text[1] ?? ''
@@ -52,7 +56,7 @@ const formType = ref(''),
   entry = ref<string | number>(''),
   issue = ref('')
 const key = 'good.dashboard.' + w.value.key
-function readRecords(): { label: string; value: string }[] {
+function readRecords(): { label: string; value: string; group?: string }[] {
   try {
     const value = JSON.parse(localStorage.getItem(key) || '[]')
     return Array.isArray(value)
@@ -82,14 +86,17 @@ const completedAction = (label: string) =>
 function actionText(label: string) {
   if (!completedAction(label)) return label
   return (
-    { 'Get Reward': 'Reward claimed', 'Join Event': 'Event joined', Continue: 'Lesson opened' }[label] ||
-    label
+    { 'Get Reward': 'Reward claimed', 'Join Event': 'Event joined', Continue: 'Lesson opened' }[label] || label
   )
 }
 const tableRows = computed(() => {
   const base = active.value?.table ?? w.value.table ?? []
-  if (k.value !== 'campaigns') return base
   const cell = (text: string[]): Cell => ({ text, images: [] })
+  if (k.value === 'featured-campaigns') {
+    const added = records.value.filter((r) => r.label === 'Create Campaign' && r.group === active.value?.label)
+    return [...added.map((r) => [cell([r.value]), cell(['In Draft']), cell(['0%'])]), ...base]
+  }
+  if (k.value !== 'campaigns') return base
   return [
     ...records.value
       .filter((r) => r.label === 'Create Campaign')
@@ -145,18 +152,21 @@ const listKind = computed(() =>
     'history',
   ].includes(k.value)
 )
-const tileAction = computed(
-  () =>
-    ({
-      campaigns: 'Create Campaign',
-      agenda: 'Report Center',
-      auctions: 'History',
-      'project-table': 'History',
-      recommended: 'All Courses',
-      fleet: 'Review Fleet',
-      sellers: 'View Sellers',
-      history: 'View All',
-    })[k.value]
+const tileAction = computed(() =>
+  w.value.key === 'logistics-6' || w.value.key === 'logistics-7'
+    ? 'View All'
+    : w.value.key === 'online-courses-6'
+      ? 'All Lessons'
+      : {
+          campaigns: 'Create Campaign',
+          agenda: 'Report Center',
+          auctions: 'History',
+          'project-table': 'History',
+          recommended: 'All Courses',
+          fleet: 'Review Fleet',
+          sellers: 'View Sellers',
+          history: 'View All',
+        }[k.value]
 )
 async function show(title: string, lines: string[] = []) {
   formType.value = ''
@@ -217,7 +227,7 @@ function saveAction(label: string, value: string | number, immediate = false) {
       return
     }
   }
-  const updated = [{ label, value: clean }, ...records.value]
+  const updated = [{ label, value: clean, group: active.value?.label }, ...records.value]
   try {
     localStorage.setItem(key, JSON.stringify(updated))
   } catch {
@@ -252,16 +262,32 @@ function exportRows() {
   setTimeout(() => URL.revokeObjectURL(url), 500)
   if (menu.value) menu.value.open = false
 }
-function rowTitle(r: Cell) {
-  return k.value === 'recommended' ? r.text[1] : k.value === 'agenda' ? r.text[2] : r.text[0]
-}
-function rowSub(r: Cell) {
-  if (k.value === 'agenda') return r.text.slice(3, -1).join(' ')
-  if (k.value === 'history') return r.text.slice(3).join(' · ')
-  if (k.value === 'recommended') return r.text[2]
-  if (k.value === 'timeline') return r.text.slice(1).join(' ')
-  return r.text.length >= 3 ? r.text.slice(1, -1).join(' · ') : r.text[1]
-}
+const hasRange = computed(
+  () => ['freight', 'learn', 'sellers'].includes(k.value) || w.value.key === 'projects-3'
+)
+const dateInput = (value: Date) =>
+  [
+    value.getFullYear(),
+    String(value.getMonth() + 1).padStart(2, '0'),
+    String(value.getDate()).padStart(2, '0'),
+  ].join('-')
+const end = new Date(),
+  start = new Date(end)
+start.setDate(start.getDate() - 29)
+const rangeFrom = ref(dateInput(start)),
+  rangeTo = ref(dateInput(end))
+const displayDate = (value: string) =>
+  value
+    ? new Date(value + 'T00:00:00').toLocaleDateString(undefined, {
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric',
+      })
+    : 'Select date'
+const toolbarTabs = computed(() =>
+  ['agent', 'schedule', 'performance', 'course', 'event', 'social-stats'].includes(k.value)
+)
+const labelParts = (text: string) => text.split(' ')
 const promptLabel = computed(
   () =>
     ({
@@ -276,14 +302,16 @@ const promptLabel = computed(
 </script>
 
 <template>
-  <section class="rd-card" :class="'rd-' + k" :aria-label="w.title">
+  <section class="rd-card" :class="'rd-' + k" :data-widget="w.key" :aria-label="w.title">
     <template v-if="['city', 'invoice', 'mobile', 'shipment-promo', 'bonus', 'plan'].includes(k)">
       <div
         class="rd-promotion"
         :style="k === 'city' && w.images?.[0] ? { backgroundImage: 'url(' + media(w.images[0]) + ')' } : {}"
       >
         <small v-if="k === 'plan'">{{ data[0] }}</small>
-        <h2>{{ w.title }}</h2>
+        <h2 v-if="k === 'mobile'">Have you tried new<br /><b>Mobile Application ?</b></h2>
+        <h2 v-else-if="k === 'invoice'">Have your tried new<br /><b>Invoice Manager?</b></h2>
+        <h2 v-else>{{ w.title }}</h2>
         <p v-if="k === 'bonus'">{{ data[3] }}</p>
         <p v-if="k === 'plan'">{{ data[2] }}</p>
         <div v-if="k === 'plan'" class="rd-plan-features">
@@ -309,7 +337,8 @@ const promptLabel = computed(
         </div>
       </div>
     </template>
-    <template v-else-if="['auction', 'nft', 'featured'].includes(k)">
+    <FeaturedProject v-else-if="k === 'featured'" :widget="w" :data="data" @inspect="show(w.title,data)" />
+    <template v-else-if="['auction','nft'].includes(k)">
       <div class="rd-art-block">
         <button
           v-if="w.images?.[0]"
@@ -328,17 +357,10 @@ const promptLabel = computed(
             </div>
             <div class="rd-art-stats">
               <span
-                >Last Bid <b>{{ lastBid ? lastBid + ' ETH' : data[7] }}</b></span
+                >Last Bid <b>{{ lastBid ? lastBid + ' ETH' : data[7] }}</b
+                ><small>{{ data[8] }}</small></span
               ><span>Ending in <b>06h 52m 47s</b></span>
             </div></template
-          >
-          <template v-else-if="k === 'featured'"
-            ><span class="rd-badge">In Process</span>
-            <div class="rd-art-creds">
-              <span>Manager <strong>Robert Fox</strong></span
-              ><span>Budget <strong>$64.800</strong></span>
-            </div>
-            <p>{{ data[7] }}</p></template
           >
           <template v-else
             ><p>
@@ -366,18 +388,13 @@ const promptLabel = computed(
     </template>
     <template
       v-else-if="
-        ['projects', 'heroes', 'earnings', 'follower', 'tonnage', 'shipments', 'facebook', 'tasks'].includes(
-          k
-        )
+        ['projects', 'heroes', 'earnings', 'follower', 'tonnage', 'shipments', 'facebook', 'tasks'].includes(k)
       "
     >
       <div class="rd-metric">
         <img v-if="k === 'follower' && w.images?.[0]" class="rd-brand" alt="" :src="media(w.images[0])" />
         <template v-if="k === 'tasks'"
-          ><div
-            class="rd-task-banner"
-            :style="{ backgroundImage: 'url(' + media(w.images?.[0] || '') + ')' }"
-          >
+          ><div class="rd-task-banner" :style="{ backgroundImage: 'url(' + media(w.images?.[0] || '') + ')' }">
             <h2>My Tasks</h2>
             <p>You have 4 tasks to complete</p>
           </div>
@@ -407,7 +424,8 @@ const promptLabel = computed(
         /></template>
         <template v-else
           ><div class="rd-metric-number">
-            {{ w.value }} <small v-if="k === 'earnings' && w.key !== 'logistics-2'">↗ 2.2%</small
+            <em v-if="w.value?.startsWith('$')">$</em>{{ w.value?.replace(/^\$/, '') }}
+            <small v-if="k === 'earnings' && w.key !== 'logistics-2'">↗ 2.2%</small
             ><em v-if="k === 'tonnage'">Tons</em>
           </div>
           <h2 class="rd-metric-label">{{ w.title }}</h2>
@@ -432,14 +450,16 @@ const promptLabel = computed(
           <div v-if="k === 'heroes'" class="rd-heroes">
             <b>Today’s Heroes</b
             ><button
-              @click="() => {
-                show('Today’s Heroes', [
-                  'Michael Eberon',
-                  'Melody Macy',
-                  'Barry Walter',
-                  '42 more professionals',
-                ])
-              }"
+              @click="
+                () => {
+                  show('Today’s Heroes', [
+                    'Michael Eberon',
+                    'Melody Macy',
+                    'Barry Walter',
+                    '42 more professionals',
+                  ])
+                }
+              "
             >
               <span>A</span><img v-if="w.images?.[0]" :src="media(w.images[0])" alt="" /><span>S</span
               ><img v-if="w.images?.[1]" :src="media(w.images[1])" alt="" /><span>P</span
@@ -455,10 +475,8 @@ const promptLabel = computed(
       <header class="rd-widget-head">
         <div>
           <h2 v-if="w.value" class="rd-metric-number">
-            {{ w.value }}
-            <small v-if="k === 'agent' || k === 'order-value'"
-              >↗ {{ k === 'agent' ? '9.2%' : '2.2%' }}</small
-            >
+            <em v-if="w.value?.startsWith('$')">$</em>{{ w.value?.replace(/^\$/, '') }}
+            <small v-if="k === 'agent' || k === 'order-value'">↗ {{ k === 'agent' ? '9.2%' : '2.2%' }}</small>
           </h2>
           <h2 v-else-if="k !== 'campaigns'">{{ w.title }}</h2>
           <p v-if="w.subtitle || w.value">{{ w.value ? w.title : w.subtitle }}</p>
@@ -468,10 +486,34 @@ const promptLabel = computed(
             {{ g.label }}
           </button>
         </div>
+        <div
+          v-if="toolbarTabs && w.tabs?.length"
+          class="rd-tabs rd-toolbar-tabs"
+          :class="{ 'rd-dots': ['course', 'event', 'social-stats'].includes(k) }"
+        >
+          <button
+            v-for="(option, i) in w.tabs"
+            :key="i"
+            :aria-label="option.label"
+            :aria-pressed="tab === i"
+            @click="tab = i"
+          >
+            {{ option.label }}
+          </button>
+        </div>
+        <details v-else-if="hasRange" class="rd-range">
+          <summary>
+            <CalendarRange :size="14" /> {{ displayDate(rangeFrom) }} – {{ displayDate(rangeTo) }}
+          </summary>
+          <div>
+            <label>From<input type="date" v-model="rangeFrom" :max="rangeTo" /></label
+            ><label>To<input type="date" v-model="rangeTo" :min="rangeFrom" /></label>
+          </div>
+        </details>
         <button
-          v-if="tileAction"
+          v-else-if="tileAction"
           class="rd-button"
-          :class="{ primary: k === 'campaigns' }"
+          :class="{ danger: k === 'campaigns' }"
           @click="perform(tileAction)"
         >
           {{ tileAction }}
@@ -479,19 +521,17 @@ const promptLabel = computed(
         <details v-else ref="menu" class="rd-menu">
           <summary class="rd-icon" :aria-label="w.title + ' actions'"><Ellipsis :size="15" /></summary>
           <div>
-            <button
-              @click="show(w.title, [w.subtitle || '', ...rows.map((r) => r.text.join(' · ')), ...data])"
-            >
+            <button @click="show(w.title, [w.subtitle || '', ...rows.map((r) => r.text.join(' · ')), ...data])">
               View details</button
             ><button @click="exportRows()">Download CSV</button>
           </div>
         </details>
       </header>
       <div
-        v-if="w.tabs?.length && k !== 'campaigns'"
+        v-if="w.tabs?.length && k !== 'campaigns' && !toolbarTabs"
         class="rd-tabs"
         :class="{
-          'rd-picture-tabs': k === 'featured-campaigns',
+          'rd-picture-tabs': k === 'featured-campaigns' || k === 'freight',
           'rd-agenda-tabs': k === 'agenda',
           'rd-dots': ['course', 'event', 'social-stats'].includes(k),
         }"
@@ -503,15 +543,32 @@ const promptLabel = computed(
           :aria-label="g.label"
           @click="tab = i"
         >
-          <img v-if="g.images?.[0]" :src="media(g.images[0])" width="28" height="28" alt="" />{{ g.label }}
+          <img v-if="g.images?.[0]" :src="media(g.images[0])" width="28" height="28" alt="" /><component
+            v-else-if="k === 'freight'"
+            :is="[Ship, Truck, Plane, BusFront][i]"
+            :size="27"
+          /><template v-if="k === 'agenda'"
+            ><small>{{ labelParts(g.label)[0] }}</small
+            ><b>{{ labelParts(g.label)[1] }}</b></template
+          ><template v-else>{{ g.label }}</template>
+        </button>
+        <button
+          v-if="k === 'featured-campaigns'"
+          class="rd-add-campaign"
+          aria-label="Create featured campaign"
+          @click="edit('Create Campaign')"
+        >
+          <SquarePlus :size="27" />
         </button>
       </div>
       <div v-if="k === 'performance'" class="rd-perform-number">
         <b>${{ data[1] }}</b> <span class="rd-badge">{{ data[2] }}</span
         ><small>{{ data[3] }}</small>
       </div>
-      <WidgetChart v-if="chart" :chart="chart" />
-      <div v-if="k === 'instagram'" class="rd-chart-legend"><span>Gained</span><span :style="{ '--legend-color': chart?.colors?.[1] }">Lost</span></div>
+      <WidgetChart v-if="chart && k !== 'networks'" :chart="chart" />
+      <div v-if="k === 'instagram'" class="rd-chart-legend">
+        <span>Gained</span><span :style="{ '--legend-color': chart?.colors?.[1] }">Lost</span>
+      </div>
       <div v-if="k === 'performance'" class="rd-chart-legend">
         <span v-for="name in chart?.names" :key="name">{{ name }}</span>
       </div>
@@ -524,38 +581,8 @@ const promptLabel = computed(
         @select="show"
       />
       <WidgetSchedule v-if="k === 'schedule'" :period="tab" @select="show" />
-      <div v-if="listKind" class="rd-record-list">
-        <button
-          v-for="(r, i) in rows"
-          :key="i"
-          class="rd-record"
-          @click="() => {
-            k === 'fleet' && r.text[0] === 'Add Vehicle'
-              ? edit('Add Vehicle')
-              : show(rowTitle(r) || w.title, r.text)
-          }"
-        >
-          <img v-if="r.images[0]" :src="media(r.images[0])" alt="" loading="lazy" />
-          <span v-else-if="k === 'recommended'" class="rd-initial">{{ r.text[0] }}</span>
-          <span v-else-if="k === 'agenda'" class="rd-clock"
-            >{{ r.text[0] }} <small>{{ r.text[1] }}</small></span
-          >
-          <div>
-            <strong>{{ rowTitle(r) }}</strong
-            ><small v-if="!['links', 'highlights'].includes(k)">{{ rowSub(r) }}</small>
-          </div>
-          <b v-if="k === 'highlights'" class="rd-last">{{ r.text.slice(1).join(' ') }}</b>
-          <b v-else-if="['countries', 'networks', 'fleet', 'history'].includes(k)" class="rd-last">{{
-            k === 'history' ? r.text[2] : r.text[r.text.length - 1]
-          }}</b>
-          <component
-            v-else-if="k === 'links' || k === 'agenda' || k === 'recommended'"
-            :is="k === 'links' ? ExternalLink : ChevronRight"
-            class="rd-last"
-            :size="15"
-          />
-        </button>
-      </div>
+      <WidgetRecords v-if="listKind" :kind="k" :rows="rows" @select="show" @add="edit('Add Vehicle')" />
+      <WidgetChart v-if="chart && k === 'networks'" :chart="chart" compact />
       <template v-if="k === 'course' || k === 'event'"
         ><div class="rd-course-content">
           <div class="rd-course-icon">
@@ -580,13 +607,20 @@ const promptLabel = computed(
           </button>
         </div></template
       >
-      <template v-if="k === 'social-stats'"
-        ><div class="rd-stat-big">{{ data[0] }}</div>
-        <p>{{ data[1] }} {{ data[2] }}</p>
-        <div class="rd-stat-dates" v-for="(d, i) in data.slice(3)" :key="d">
-          <span>{{ d }}</span
-          ><i :style="{ width: 53 + i * 13 + '%' }" /></div
-      ></template>
+      <div v-if="k === 'social-stats'" class="rd-stat-list">
+        <div v-for="(row, i) in active?.rows" :key="i" class="rd-stat-item">
+          <div>
+            <strong class="rd-stat-big">{{ row.text[0] }}</strong
+            ><small>{{ row.text[1] }} {{ row.text[2] }}</small>
+          </div>
+          <div class="rd-stat-range">
+            <div>
+              <span>{{ row.text[3] }}</span> · <span>{{ row.text[4] }}</span> · <span>{{ row.text[5] }}</span>
+            </div>
+            <i><b :style="{ width: (row.share || 0) + '%', background: row.color }"></b></i>
+          </div>
+        </div>
+      </div>
     </template>
     <dialog ref="modal" class="rd-dialog" @click.self="modal?.close()">
       <article>

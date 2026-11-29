@@ -625,13 +625,21 @@
             ],
             "names": [
               "Social Campaigns",
-              "Google Ads",
               "Email Newsletter",
-              "Courses",
               "TV Campaign",
+              "Google Ads",
+              "Courses",
               "Radio"
             ],
-            "unit": ""
+            "unit": "",
+            "colors": [
+              "var(--primary)",
+              "var(--lime)",
+              "#e8c444",
+              "var(--danger)",
+              "#4f55da",
+              "#43ced7"
+            ]
           }
         },
         {
@@ -692,13 +700,21 @@
             ],
             "names": [
               "Social Campaigns",
-              "Google Ads",
               "Email Newsletter",
-              "Courses",
               "TV Campaign",
+              "Google Ads",
+              "Courses",
               "Radio"
             ],
-            "unit": ""
+            "unit": "",
+            "colors": [
+              "var(--primary)",
+              "var(--lime)",
+              "#e8c444",
+              "var(--danger)",
+              "#4f55da",
+              "#43ced7"
+            ]
           }
         }
       ],
@@ -718,8 +734,17 @@
         "Followers Goal"
       ],
       "chart": {
-        "mode": "spark",
-        "labels": [],
+        "mode": "bars",
+        "labels": [
+          "Feb 1",
+          "Feb 2",
+          "Feb 3",
+          "Feb 4",
+          "Feb 5",
+          "Feb 6",
+          "Feb 7",
+          "Feb 8"
+        ],
         "series": [
           [
             30,
@@ -733,9 +758,13 @@
           ]
         ],
         "names": [
-          "Facebook Campaign"
+          "Sales"
         ],
-        "unit": ""
+        "unit": "%",
+        "colors": [
+          "var(--primary)"
+        ],
+        "columnWidth": 0.35
       }
     },
     "marketing-5": {

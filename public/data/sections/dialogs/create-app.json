@@ -8,7 +8,7 @@
         {"tag":"h2","children":["Create App"]},
         {
           "tag": "div",
-          "class": "sc-action sc-small-action sc-icon-action",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
           "attrs": {"aria-label":"Close"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
@@ -50,7 +50,8 @@
                               "class": "sc-wizard-label",
                               "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Details "]},{"tag":"div","class":"sc-wizard-hint","children":[" Name your App "]}]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         },
                         {"tag":"div","class":"sc-wizard-line u-h-40px"}
                       ]
@@ -73,7 +74,8 @@
                               "class": "sc-wizard-label",
                               "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Frameworks "]},{"tag":"div","class":"sc-wizard-hint","children":[" Define your app framework "]}]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         },
                         {"tag":"div","class":"sc-wizard-line u-h-40px"}
                       ]
@@ -96,7 +98,8 @@
                               "class": "sc-wizard-label",
                               "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Database "]},{"tag":"div","class":"sc-wizard-hint","children":[" Select the app database type "]}]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         },
                         {"tag":"div","class":"sc-wizard-line u-h-40px"}
                       ]
@@ -119,7 +122,8 @@
                               "class": "sc-wizard-label",
                               "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Billing "]},{"tag":"div","class":"sc-wizard-hint","children":[" Provide payment details "]}]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         },
                         {"tag":"div","class":"sc-wizard-line u-h-40px"}
                       ]
@@ -142,7 +146,8 @@
                               "class": "sc-wizard-label",
                               "children": [{"tag":"h3","class":"sc-wizard-title","children":[" Completed "]},{"tag":"div","class":"sc-wizard-hint","children":[" Review and Submit "]}]
                             }
-                          ]
+                          ],
+                          "class": "sc-stepper-wrapper"
                         }
                       ]
                     }
@@ -184,7 +189,7 @@
                                     }
                                   ]
                                 },
-                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"name","placeholder":"","value":"","type":"text","aria-label":"App Name"}}
+                                {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"name","placeholder":"","value":"","type":"text","aria-label":"App Name"}}
                               ]
                             },
                             {
@@ -231,7 +236,7 @@
                                         },
                                         {
                                           "tag": "span",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                           "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"category","value":"1","type":"radio","aria-label":"Category"}}]
                                         }
                                       ]
@@ -261,7 +266,7 @@
                                         },
                                         {
                                           "tag": "span",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                           "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"category","value":"2","type":"radio","aria-label":"Category"}}]
                                         }
                                       ]
@@ -291,7 +296,7 @@
                                         },
                                         {
                                           "tag": "span",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                           "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"category","value":"3","type":"radio","aria-label":"Category"}}]
                                         }
                                       ]
@@ -350,7 +355,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"framework","value":"1","type":"radio","checked":true,"aria-label":"Framework"}}]
                                     }
                                   ]
@@ -380,7 +385,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"framework","value":"2","type":"radio","aria-label":"Framework"}}]
                                     }
                                   ]
@@ -407,7 +412,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"framework","value":"3","type":"radio","aria-label":"Framework"}}]
                                     }
                                   ]
@@ -437,7 +442,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"framework","value":"4","type":"radio","aria-label":"Framework"}}]
                                     }
                                   ]
@@ -461,7 +466,7 @@
                               "class": "u-mb-10",
                               "children": [
                                 {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":[" Database Name "]},
-                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"dbname","placeholder":"","value":"master_db","type":"text","aria-label":"Database Name"}}
+                                {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"dbname","placeholder":"","value":"master_db","type":"text","aria-label":"Database Name"}}
                               ]
                             },
                             {
@@ -502,7 +507,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"dbengine","value":"1","type":"radio","checked":true,"aria-label":"Dbengine"}}]
                                     }
                                   ]
@@ -532,7 +537,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"dbengine","value":"2","type":"radio","aria-label":"Dbengine"}}]
                                     }
                                   ]
@@ -562,7 +567,7 @@
                                     },
                                     {
                                       "tag": "span",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"dbengine","value":"3","type":"radio","aria-label":"Dbengine"}}]
                                     }
                                   ]
@@ -617,7 +622,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-position-absolute u-top-50 u-end-0 u-me-5",
+                                      "class": "u-position-absolute u-top-50 u-end-0 u-me-5 sc-translate-middle-y",
                                       "children": [
                                         {"tag":"img","class":"u-h-25px","image":"media/sections/svg-card-logos-visa.svg","attrs":{"alt":"","loading":"lazy"}},
                                         {"tag":"img","class":"u-h-25px","image":"media/sections/svg-card-logos-mastercard.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -718,7 +723,7 @@
                                       "class": "u-position-relative",
                                       "children": [
                                         {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"card_cvv","placeholder":"CVV","maxlength":"4","type":"text","aria-label":"CVV"}},
-                                        {"tag":"div","class":"u-position-absolute u-top-50 u-end-0 u-me-3","children":[{"tag":"icon","icon":"credit-cart","class":""}]}
+                                        {"tag":"div","class":"u-position-absolute u-top-50 u-end-0 u-me-3 sc-translate-middle-y","children":[{"tag":"icon","icon":"credit-cart","class":"sc-fs-2hx"}]}
                                       ]
                                     }
                                   ]
@@ -739,7 +744,7 @@
                                 },
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-switch sc-inline-check",
+                                  "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox","checked":true}},
                                     {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Save Card "]}

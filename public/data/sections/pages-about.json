@@ -36,7 +36,7 @@
                         },
                         {
                           "tag": "div",
-                          "class": "sc-overlay-actions sc-card-radius u-bg-dark",
+                          "class": "sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25",
                           "children": [
                             {"tag":"a","class":"sc-action sc-button-primary","attrs":{"href":"?page=pages/contact"},"children":["Contact Us"]},
                             {"tag":"a","class":"sc-action sc-button-light-primary u-ms-3","attrs":{"href":"?page=pages/careers/apply"},"children":["Join Us"]}
@@ -268,7 +268,7 @@
                             {
                               "tag": "div",
                               "class": "u-mb-6",
-                              "children": [{"tag":"h1","class":"u-fw-bold u-text-gray-900","children":[" Writing a Great Headline ",{"tag":"br"}," Write an Outline For Your Post "]}]
+                              "children": [{"tag":"h1","class":"u-fw-bold u-text-gray-900 sc-lh-base","children":[" Writing a Great Headline ",{"tag":"br"}," Write an Outline For Your Post "]}]
                             },
                             {
                               "tag": "span",
@@ -390,7 +390,7 @@
           "children": [
             {
               "tag": "div",
-              "class": "sc-sheet u-bg-body u-mb-9",
+              "class": "sc-sheet u-bg-body u-mb-9 sc-card-flush",
               "children": [
                 {
                   "tag": "div",
@@ -484,7 +484,7 @@
             },
             {
               "tag": "div",
-              "class": "sc-sheet u-bg-body u-mb-9",
+              "class": "sc-sheet u-bg-body u-mb-9 sc-card-flush",
               "children": [
                 {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-text-gray-800 u-fs-2","children":[" Recent from Blog "]}]},
                 {
@@ -497,7 +497,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "class": "sc-avatar u-symbol-60px u-me-4 sc-symbol-2by3",
                           "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-79.webp"}]
                         },
                         {
@@ -516,7 +516,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "class": "sc-avatar u-symbol-60px u-me-4 sc-symbol-2by3",
                           "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-19.webp"}]
                         },
                         {
@@ -535,7 +535,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "class": "sc-avatar u-symbol-60px u-me-4 sc-symbol-2by3",
                           "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-72.webp"}]
                         },
                         {
@@ -554,7 +554,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-avatar u-symbol-60px u-me-4",
+                          "class": "sc-avatar u-symbol-60px u-me-4 sc-symbol-2by3",
                           "children": [{"tag":"div","class":"sc-avatar-fill","background":"media/sections/stock-600x400-img-50.webp"}]
                         },
                         {
@@ -574,7 +574,7 @@
             },
             {
               "tag": "div",
-              "class": "sc-sheet u-bg-body",
+              "class": "sc-sheet u-bg-body sc-card-flush",
               "children": [
                 {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-fs-2","children":["Stay Connected"]}]},
                 {

@@ -451,6 +451,9 @@ function closeOutside(event: MouseEvent) {
     padding-right: 10px;
   }
 }
+@media (min-width: 1400px) and (max-width: 1510px) {
+  .overview-grid { grid-template-rows: repeat(2, minmax(241px, 1fr)); }
+}
 @media (max-width: 1399px) {
   .overview-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

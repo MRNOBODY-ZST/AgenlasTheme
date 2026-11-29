@@ -6,12 +6,12 @@
       "class": "sc-dialog-head u-py-7 u-d-flex u-justify-content-between",
       "children": [
         {"tag":"h2","children":["Top Up Wallet"]},
-        {"tag":"div","class":"sc-action sc-small-action sc-icon-action","children":[{"tag":"icon","icon":"cross","class":"u-fs-1"}]}
+        {"tag":"div","class":"sc-action sc-small-action sc-icon-action sc-btn-active-color-primary","children":[{"tag":"icon","icon":"cross","class":"u-fs-1"}]}
       ]
     },
     {
       "tag": "div",
-      "class": "sc-dialog-body u-m-5",
+      "class": "sc-dialog-body u-m-5 sc-scroll-y",
       "children": [
         {
           "tag": "div",
@@ -76,7 +76,7 @@
                           "class": "u-mb-10",
                           "children": [
                             {"tag":"label","class":"sc-label u-mb-3","children":[{"tag":"span","class":"sc-required","children":["Top Up Amount"]}]},
-                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"top_up_amount","placeholder":"","value":"","type":"text","aria-label":"Top Up Amount"}}
+                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"top_up_amount","placeholder":"","value":"","type":"text","aria-label":"Top Up Amount"}}
                           ]
                         },
                         {
@@ -92,13 +92,13 @@
                                   "tag": "div",
                                   "class": "sc-column",
                                   "children": [
-                                    {"tag":"input","attrs":{"id":"sec-kt_radio_buttons_2_option_1","name":"currency_type","value":"dollar","type":"radio","checked":true}},
+                                    {"tag":"input","attrs":{"id":"sec-kt_radio_buttons_2_option_1","name":"currency_type","value":"dollar","type":"radio","checked":true},"class":"sc-btn-check"},
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-h-100",
+                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "attrs": {"for":"sec-kt_radio_buttons_2_option_1"},
                                       "children": [
-                                        {"tag":"icon","icon":"dollar","class":"u-text-primary"},
+                                        {"tag":"icon","icon":"dollar","class":"u-text-primary sc-fs-3hx"},
                                         {
                                           "tag": "span",
                                           "class": "u-d-block u-fw-semibold u-text-start",
@@ -115,13 +115,13 @@
                                   "tag": "div",
                                   "class": "sc-column",
                                   "children": [
-                                    {"tag":"input","attrs":{"id":"sec-kt_radio_buttons_2_option_2","name":"currency_type","value":"crypto","type":"radio"}},
+                                    {"tag":"input","attrs":{"id":"sec-kt_radio_buttons_2_option_2","name":"currency_type","value":"crypto","type":"radio"},"class":"sc-btn-check"},
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-h-100",
+                                      "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "attrs": {"for":"sec-kt_radio_buttons_2_option_2"},
                                       "children": [
-                                        {"tag":"icon","icon":"bitcoin","class":"u-text-primary"},
+                                        {"tag":"icon","icon":"bitcoin","class":"u-text-primary sc-fs-3hx"},
                                         {
                                           "tag": "span",
                                           "class": "u-d-block u-fw-semibold u-text-start",
@@ -178,10 +178,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_0","name":"payment_methods","value":"dollar","type":"radio","checked":true}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_0","name":"payment_methods","value":"dollar","type":"radio","checked":true},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_payment_method_option_0"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-card-logos-mastercard.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -206,10 +206,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_1","name":"payment_methods","value":"dollar","type":"radio"}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_1","name":"payment_methods","value":"dollar","type":"radio"},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_payment_method_option_1"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-card-logos-visa.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -230,10 +230,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_2","name":"payment_methods","value":"dollar","type":"radio"}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_2","name":"payment_methods","value":"dollar","type":"radio"},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_payment_method_option_2"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-card-logos-mastercard.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -256,9 +256,9 @@
                                       "children": [
                                         {
                                           "tag": "a",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"href":"?page=utilities/modals/forms/new-card"},
-                                          "children": [{"tag":"icon","icon":"plus-circle","class":"u-text-primary"},{"tag":"div","class":"u-fs-5 u-fw-bold","children":["Add New Card"]}]
+                                          "children": [{"tag":"icon","icon":"plus-circle","class":"u-text-primary sc-fs-3hx"},{"tag":"div","class":"u-fs-5 u-fw-bold","children":["Add New Card"]}]
                                         }
                                       ]
                                     }
@@ -285,10 +285,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_0","name":"select_coin","value":"dollar","type":"radio","checked":true}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_0","name":"select_coin","value":"dollar","type":"radio","checked":true},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_coin_option_0"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-coins-binance.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -301,10 +301,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_1","name":"select_coin","value":"dollar","type":"radio"}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_1","name":"select_coin","value":"dollar","type":"radio"},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_coin_option_1"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-coins-bitcoin.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -317,10 +317,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_2","name":"select_coin","value":"dollar","type":"radio"}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_2","name":"select_coin","value":"dollar","type":"radio"},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_coin_option_2"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-coins-chainlink.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -333,10 +333,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_3","name":"select_coin","value":"dollar","type":"radio"}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_3","name":"select_coin","value":"dollar","type":"radio"},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_coin_option_3"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-coins-coin.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -349,10 +349,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_4","name":"select_coin","value":"dollar","type":"radio"}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_4","name":"select_coin","value":"dollar","type":"radio"},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_coin_option_4"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-coins-ethereum.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -365,10 +365,10 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_5","name":"select_coin","value":"dollar","type":"radio"}},
+                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_5","name":"select_coin","value":"dollar","type":"radio"},"class":"sc-btn-check"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100",
+                                          "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "attrs": {"for":"sec-kt_modal_top_up_wallet_coin_option_5"},
                                           "children": [
                                             {"tag":"img","class":"u-w-50px","image":"media/sections/svg-coins-filecoin.svg","attrs":{"alt":"","loading":"lazy"}},
@@ -457,7 +457,7 @@
                             },
                             {
                               "tag": "input",
-                              "class": "sc-field sc-solid-field",
+                              "class": "sc-field sc-solid-field sc-form-control-lg",
                               "attrs": {"name":"top_up_password","placeholder":"","value":"","type":"password","aria-label":"Enter Password"}
                             }
                           ]

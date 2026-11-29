@@ -29,6 +29,7 @@ import {
 import { zipFiles } from './FileManagerArchive'
 import './FileManager.css'
 const props = defineProps<{ path: string; data: ApplicationPage }>()
+const emptyIllustration = import.meta.env.BASE_URL + 'media/apps/illustrations/sketchy-1/5.png'
 const route = useRoute(),
   router = useRouter()
 const mode = computed(() => props.path.split('/').pop())
@@ -119,7 +120,8 @@ const visible = computed(() => {
   return result
 })
 const pages = computed(() => Math.max(1, Math.ceil(visible.value.length / perPage.value)))
-const rows = computed(() => visible.value.slice((page.value - 1) * perPage.value, page.value * perPage.value))
+const scrollFolders = computed(() => mode.value === 'folders')
+const rows = computed(() => scrollFolders.value ? visible.value : visible.value.slice((page.value - 1) * perPage.value, page.value * perPage.value))
 watch([search, perPage], () => (page.value = 1))
 watch(pages, (n) => (page.value = Math.min(page.value, n)))
 function sort(by: 'name' | 'size' | 'modified') {
@@ -305,7 +307,7 @@ watch(
           <Download :size="14" />Download
         </button>
       </div>
-      <div class="fm-table-wrap">
+      <div class="fm-table-wrap" :class="{ 'fm-folder-scroll': scrollFolders }">
         <table>
           <thead>
             <tr>
@@ -364,10 +366,15 @@ watch(
           </tbody>
         </table>
       </div>
-      <p v-if="!visible.length" class="fm-empty">
-        {{ loading ? 'Loading files…' : search ? 'No matching files or folders.' : 'This folder is empty.' }}
-      </p>
-      <div v-if="entries.length > 10" class="fm-paging">
+      <div v-if="!visible.length" class="fm-empty" aria-live="polite">
+        <p v-if="loading || search">{{ loading ? 'Loading files…' : 'No matching files or folders.' }}</p>
+        <template v-else>
+          <img :src="emptyIllustration" alt="" width="400" />
+          <h3>No items found.</h3>
+          <p>Start creating new folders or uploading a new file!</p>
+        </template>
+      </div>
+      <div v-if="entries.length > 10 && !scrollFolders" class="fm-paging">
         <label
           >Rows per page
           <select v-model.number="perPage">

@@ -38,7 +38,7 @@
                                 },
                                 {
                                   "tag": "div",
-                                  "class": "sc-overlay-actions sc-card-radius u-bg-dark",
+                                  "class": "sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25",
                                   "children": [
                                     {"tag":"a","class":"sc-action sc-button-primary","attrs":{"href":"?page=pages/about"},"children":["About Us"]},
                                     {"tag":"a","class":"sc-action sc-button-light-primary u-ms-3","attrs":{"href":"?page=pages/careers/apply"},"children":["Join Us"]}
@@ -72,7 +72,7 @@
                                 },
                                 {
                                   "tag": "a",
-                                  "class": "u-fw-bold u-text-gray-900 u-mb-3 u-fs-3qx sc-hover-link",
+                                  "class": "u-fw-bold u-text-gray-900 u-mb-3 u-fs-3qx sc-hover-link sc-lh-sm",
                                   "attrs": {"href":"#"},
                                   "children": [" Bootstrap Admin - ",{"tag":"br"}," How To Get Started ",{"tag":"br"}," Tutorial. "]
                                 },
@@ -130,7 +130,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-me-md-6",
+                          "class": "u-me-md-6 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -143,7 +143,7 @@
                                   "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                                   "background": "media/sections/stock-600x400-img-78.webp"
                                 },
-                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
                               ]
                             },
                             {
@@ -152,7 +152,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"?page=pages/user-profile/overview"},
                                   "children": [" Bootstrap Admin - How To Started the Dashboard Tutorial "]
                                 },
@@ -181,7 +181,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-mx-md-3",
+                          "class": "u-mx-md-3 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -194,7 +194,7 @@
                                   "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                                   "background": "media/sections/stock-600x400-img-76.webp"
                                 },
-                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
                               ]
                             },
                             {
@@ -203,7 +203,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"?page=pages/user-profile/overview"},
                                   "children": [" React Admin - How To Started the Dashboard Tutorial "]
                                 },
@@ -232,7 +232,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-ms-md-6",
+                          "class": "u-ms-md-6 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -245,7 +245,7 @@
                                   "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                                   "background": "media/sections/stock-600x400-img-77.webp"
                                 },
-                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-3x u-text-white"}]}
                               ]
                             },
                             {
@@ -254,7 +254,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"?page=pages/user-profile/overview"},
                                   "children": [" Angular Admin - How To Started the Dashboard Tutorial "]
                                 },
@@ -300,7 +300,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-me-md-6",
+                          "class": "u-me-md-6 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -308,7 +308,7 @@
                               "background": "media/sections/stock-600x400-img-73.webp",
                               "action": {"kind":"photo"},
                               "attrs": {"href":"https://www.youtube.com/embed/btornGtLwIo"},
-                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
+                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50 sc-translate-middle","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
                             },
                             {
                               "tag": "div",
@@ -316,7 +316,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"#"},
                                   "children": [" Admin Panel - How To Started the Dashboard Tutorial "]
                                 },
@@ -345,7 +345,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-mx-md-3",
+                          "class": "u-mx-md-3 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -353,7 +353,7 @@
                               "background": "media/sections/stock-600x400-img-74.webp",
                               "action": {"kind":"photo"},
                               "attrs": {"href":"https://www.youtube.com/embed/btornGtLwIo"},
-                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
+                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50 sc-translate-middle","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
                             },
                             {
                               "tag": "div",
@@ -361,7 +361,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"#"},
                                   "children": [" Admin Panel - How To Started the Dashboard Tutorial "]
                                 },
@@ -390,7 +390,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-ms-md-6",
+                          "class": "u-ms-md-6 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -398,7 +398,7 @@
                               "background": "media/sections/stock-600x400-img-47.webp",
                               "action": {"kind":"photo"},
                               "attrs": {"href":"https://www.youtube.com/embed/btornGtLwIo"},
-                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
+                              "children": [{"tag":"img","class":"u-position-absolute u-top-50 u-start-50 sc-translate-middle","image":"media/sections/svg-misc-video-play.svg","attrs":{"alt":"","loading":"lazy"}}]
                             },
                             {
                               "tag": "div",
@@ -406,7 +406,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"#"},
                                   "children": [" Admin Panel - How To Started the Dashboard Tutorial "]
                                 },
@@ -456,7 +456,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-me-md-6",
+                          "class": "u-me-md-6 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -469,7 +469,7 @@
                                   "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                                   "background": "media/sections/stock-600x400-img-23.webp"
                                 },
-                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
                               ]
                             },
                             {
@@ -478,7 +478,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"#"},
                                   "children": [" 25 Products Mega Bundle with 50% off discount amazing "]
                                 },
@@ -507,7 +507,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-mx-md-3",
+                          "class": "u-mx-md-3 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -520,7 +520,7 @@
                                   "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                                   "background": "media/sections/stock-600x600-img-14.webp"
                                 },
-                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
                               ]
                             },
                             {
@@ -529,7 +529,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"#"},
                                   "children": [" 25 Products Mega Bundle with 50% off discount amazing "]
                                 },
@@ -558,7 +558,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-ms-md-6",
+                          "class": "u-ms-md-6 sc-card-xl-stretch",
                           "children": [
                             {
                               "tag": "a",
@@ -571,7 +571,7 @@
                                   "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                                   "background": "media/sections/stock-600x400-img-71.webp"
                                 },
-                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                                {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
                               ]
                             },
                             {
@@ -580,7 +580,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link",
+                                  "class": "u-fs-4 u-text-gray-900 u-fw-bold sc-hover-link sc-lh-base",
                                   "attrs": {"href":"#"},
                                   "children": [" 25 Products Mega Bundle with 50% off discount amazing "]
                                 },
@@ -644,7 +644,7 @@
                               "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                               "background": "media/sections/stock-600x400-img-72.webp"
                             },
-                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
                           ]
                         }
                       ]
@@ -664,7 +664,7 @@
                               "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                               "background": "media/sections/stock-600x400-img-8.webp"
                             },
-                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
                           ]
                         }
                       ]
@@ -684,7 +684,7 @@
                               "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                               "background": "media/sections/stock-600x400-img-50.webp"
                             },
-                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
                           ]
                         }
                       ]
@@ -704,7 +704,7 @@
                               "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                               "background": "media/sections/stock-600x600-img-13.webp"
                             },
-                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
                           ]
                         }
                       ]
@@ -724,7 +724,7 @@
                               "class": "sc-overlay-art u-bgi-no-repeat u-bgi-position-center u-bgi-size-cover sc-card-radius u-min-h-175px",
                               "background": "media/sections/stock-600x400-img-52.webp"
                             },
-                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
+                            {"tag":"div","class":"sc-overlay-actions sc-card-radius u-bg-dark sc-bg-opacity-25","children":[{"tag":"icon","icon":"eye","class":"u-fs-2x u-text-white"}]}
                           ]
                         }
                       ]

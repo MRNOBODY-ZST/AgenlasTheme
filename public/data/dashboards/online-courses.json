@@ -418,7 +418,9 @@
         "names": [
           "Spent time"
         ],
-        "unit": "H"
+        "unit": "H",
+        "columnWidth": 0.28,
+        "showValues": true
       }
     }
   }

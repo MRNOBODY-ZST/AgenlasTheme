@@ -5,11 +5,11 @@
     {
       "tag": "div",
       "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
-      "children": [{"tag":"div","class":"sc-action sc-small-action sc-icon-action","children":[{"tag":"icon","icon":"cross","class":"u-fs-1"}]}]
+      "children": [{"tag":"div","class":"sc-action sc-small-action sc-icon-action sc-btn-active-color-primary","children":[{"tag":"icon","icon":"cross","class":"u-fs-1"}]}]
     },
     {
       "tag": "div",
-      "class": "sc-dialog-body u-px-10 u-px-lg-15 u-pt-0 u-pb-15",
+      "class": "sc-dialog-body u-px-10 u-px-lg-15 u-pt-0 u-pb-15 sc-scroll-y",
       "children": [
         {
           "tag": "form",
@@ -95,7 +95,7 @@
                   "children": [
                     {
                       "tag": "select",
-                      "class": "sc-select sc-solid-field",
+                      "class": "sc-select sc-solid-field sc-form-select-lg",
                       "attrs": {"name":"currency_dollar","aria-label":"Select a Currency"},
                       "children": [
                         {"tag":"option","attrs":{"value":"USD","selected":true},"children":[{"tag":"b","children":["USD"]}," - USA dollar"]},
@@ -115,7 +115,7 @@
                   "children": [
                     {
                       "tag": "select",
-                      "class": "sc-select sc-solid-field",
+                      "class": "sc-select sc-solid-field sc-form-select-lg",
                       "attrs": {"name":"currency_crypto","aria-label":"Select a Coin"},
                       "children": [
                         {"tag":"option","attrs":{"value":"1","selected":true},"children":["Bitcoin"]},
@@ -132,9 +132,9 @@
             },
             {
               "tag": "div",
-              "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-mb-9 u-p-6",
+              "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-mb-9 u-p-6 sc-callout",
               "children": [
-                {"tag":"icon","icon":"wallet","class":"u-text-primary u-me-4"},
+                {"tag":"icon","icon":"wallet","class":"u-text-primary u-me-4 sc-fs-2tx"},
                 {
                   "tag": "div",
                   "class": "u-d-flex u-flex-stack u-flex-grow-1",

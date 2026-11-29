@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px sc-translate-middle"}
                       ]
                     }
                   ]
@@ -150,37 +150,37 @@
             {"tag":"div","class":"sc-rule"},
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
                 }
               ]
             }
@@ -203,7 +203,7 @@
           "children": [
             {
               "tag": "select",
-              "class": "sc-select sc-solid-field u-w-125px",
+              "class": "sc-select sc-solid-field u-w-125px sc-form-select-sm",
               "attrs": {"name":"status"},
               "children": [
                 {"tag":"option","attrs":{"value":"Active","selected":true},"children":["Active"]},
@@ -237,7 +237,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Patric Watson"]},
@@ -346,7 +346,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-warning u-bg-light-warning","children":["A"]},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Adam Williams"]},
@@ -402,7 +402,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-info u-bg-light-info","children":["P"]},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Paul Marcus"]},
@@ -511,7 +511,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-primary u-bg-light-primary","children":["S"]},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Sean Paul"]},
@@ -726,7 +726,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"img","image":"media/sections/avatars-300-7.webp","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Nina Strong"]},
@@ -782,7 +782,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Patric Watson"]},
@@ -898,7 +898,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-11.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Patric Watson"]},
@@ -1007,7 +1007,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-warning u-bg-light-warning","children":["A"]},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Adam Williams"]},
@@ -1063,7 +1063,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-info u-bg-light-info","children":["P"]},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Paul Marcus"]},
@@ -1172,7 +1172,7 @@
                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                       "children": [
                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-primary u-bg-light-primary","children":["S"]},
-                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3"}
+                        {"tag":"div","class":"u-bg-success u-position-absolute u-rounded-circle u-start-100 u-top-100 u-border u-border-body u-h-15px u-w-15px u-ms-n3 u-mt-n3 sc-translate-middle sc-border-4"}
                       ]
                     },
                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Sean Paul"]},

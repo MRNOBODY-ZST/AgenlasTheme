@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { computed, inject, ref, watch } from 'vue'
-import { catalogRows, rowName } from './catalog'
+import { catalogRows, descendants, rowName } from './catalog'
 import AppNode from './AppNode.vue'
 import { viewContext, type TableRow } from './context'
-import { plain, readLocal, saveLocal, type Block } from './model'
+import { orderProducts, plain, readLocal, saveLocal, type Block } from './model'
 const props = defineProps<{ node: Block; scope: string }>()
 const ctx = inject(viewContext)!
 const page = ref(1),
-  size = ref(10),
+  size = ref(props.node.pageSize ?? 10),
   sortBy = ref(-1),
   descending = ref(false),
   selected = ref<string[]>([])
@@ -51,8 +51,9 @@ const filtered = computed(() => {
   return data
 })
 const pages = computed(() => Math.max(1, Math.ceil(filtered.value.length / size.value)))
+const pageSizes = computed(() => [...new Set([props.node.pageSize ?? 10, 10, 25, 50, 100])])
 const shown = computed(() =>
-  props.node.interactive
+  props.node.interactive && !props.node.scrollBodyHeight
     ? filtered.value.slice((page.value - 1) * size.value, page.value * size.value)
     : filtered.value
 )
@@ -60,7 +61,11 @@ watch([() => ctx.query.value, () => Object.values(ctx.filters).join('\n'), size]
 watch(pages, (n) => {
   if (page.value > n) page.value = n
 })
-if (/sales\/(add|edit)-order$/.test(ctx.path)) {
+if (props.node.scrollBodyHeight) {
+  const initialNames = new Set(ctx.fields.order_lines !== undefined
+    ? orderProducts(ctx.fields.order_lines).map((p) => p.name)
+    : props.node.selectedNames)
+  selected.value = rows.value.filter((r) => initialNames.has(rowName(r.cells))).map((r) => r.key)
   watch(selected, (keys) => {
     const lines = rows.value
       .filter((r) => keys.includes(r.key))
@@ -70,6 +75,7 @@ if (/sales\/(add|edit)-order$/.test(ctx.path)) {
           name: rowName(r.cells),
           sku: plain(r.cells[1]).match(/SKU:\s*(\w+)/)?.[1] || '—',
           price: Number(price?.[1] || 0),
+          image: descendants(r.cells).find((n) => n.background || n.src)?.background || descendants(r.cells).find((n) => n.src)?.src,
         }
       })
     ctx.fields.order_total = lines.reduce((sum, l) => sum + l.price, 0).toFixed(2)
@@ -91,8 +97,8 @@ function toggleAll() {
 }
 </script>
 <template>
-  <div class="data-table">
-    <div class="table-wrap">
+  <div class="data-table" :class="[node.look, { 'picker-table': node.scrollBodyHeight }]">
+    <div class="table-wrap" :style="node.scrollBodyHeight ? { '--body-height': node.scrollBodyHeight + 'px' } : undefined">
       <table>
         <thead v-if="node.headers?.length">
           <tr>
@@ -145,11 +151,11 @@ function toggleAll() {
         </tbody>
       </table>
     </div>
-    <div v-if="node.interactive && (rows.length > 10 || selected.length)" class="table-paging">
+    <div v-if="node.interactive && !node.scrollBodyHeight && (rows.length > (node.pageSize ?? 10) || selected.length)" class="table-paging">
       <label
         >Rows per page
         <select v-model="size">
-          <option v-for="n in [10, 25, 50, 100]" :key="n" :value="n">{{ n }}</option>
+          <option v-for="n in pageSizes" :key="n" :value="n">{{ n }}</option>
         </select></label
       >
       <span v-if="selected.length">{{ selected.length }} selected</span

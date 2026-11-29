@@ -1,0 +1,164 @@
+.rich-menu {
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0.95rem;
+  max-width: min(375px, calc(100vw - 24px));
+}
+.shortcuts.rich-menu {
+  width: 325px;
+}
+.notification-menu.rich-menu {
+  width: 375px;
+}
+.menu-cover {
+  padding: 2.5rem 2rem;
+  color: white;
+  text-align: center;
+  background: #6658af url('../assets/menu-header.png') center / cover;
+}
+.menu-cover h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.menu-cover small {
+  display: inline-block;
+  margin-top: 0.65rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 5px;
+  color: #fff;
+  background: var(--primary);
+  font-weight: 600;
+}
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.quick-grid a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 106px;
+  border-bottom: 1px solid var(--border);
+}
+.quick-grid a:nth-child(odd) {
+  border-right: 1px solid var(--border);
+}
+.quick-grid a:hover,
+.notice-list a:hover {
+  background: var(--soft);
+}
+.quick-grid i {
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+.quick-grid b,
+.notice-list b {
+  font-weight: 600;
+}
+.quick-grid small,
+.notice-list small {
+  display: block;
+  color: var(--muted);
+}
+.menu-footer-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 1rem;
+  font-weight: 600;
+}
+.menu-footer-link:hover,
+.notice-update a {
+  color: var(--focus);
+}
+.notification-cover {
+  padding-bottom: 0;
+  text-align: left;
+}
+.notification-cover small {
+  padding: 0;
+  background: transparent;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 0 0 0 0.35rem;
+  opacity: 0.85;
+}
+.notice-tabs {
+  display: flex;
+  margin-top: 1.25rem;
+  gap: 1.3rem;
+}
+.flyout .notice-tabs button {
+  justify-content: center;
+  padding: 0.85rem 0;
+  width: auto;
+  border-radius: 0;
+  color: #fffc;
+  border-bottom: 3px solid transparent;
+  font-weight: 500;
+}
+.flyout .notice-tabs button:hover,
+.flyout .notice-tabs button[aria-pressed='true'] {
+  color: #fff;
+  background: transparent;
+  border-bottom-color: white;
+}
+.notice-list {
+  padding: 0.5rem 1.65rem;
+  max-height: min(350px, 45vh);
+  overflow: auto;
+  border-bottom: 1px solid var(--border);
+}
+.notice-list a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+}
+.notice-list a + a {
+  border-top: 1px dashed var(--border);
+}
+.notice-symbol {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--selected);
+  color: var(--primary);
+}
+.notice-list time,
+.notice-list em {
+  border-radius: 5px;
+  padding: 3px 6px;
+  background: var(--soft);
+  color: var(--shell-label);
+  font-size: 0.85rem;
+  font-style: normal;
+}
+.notice-list time {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.read-all {
+  margin: 0.3rem 0 0.65rem;
+}
+.notice-update {
+  text-align: center;
+  padding: 2.5rem;
+}
+.notice-update i {
+  color: var(--primary);
+}
+@media (max-width: 991px) {
+  .shortcuts.rich-menu {
+    width: 250px;
+  }
+  .notification-menu.rich-menu {
+    width: 350px;
+  }
+}

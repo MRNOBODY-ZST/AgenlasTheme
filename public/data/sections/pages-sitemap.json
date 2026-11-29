@@ -151,7 +151,7 @@
           "children": [
             {
               "tag": "div",
-              "class": "sc-sheet u-bg-body u-mb-9",
+              "class": "sc-sheet u-bg-body u-mb-9 sc-card-flush",
               "children": [
                 {
                   "tag": "div",
@@ -245,7 +245,7 @@
             },
             {
               "tag": "div",
-              "class": "sc-sheet u-bg-body",
+              "class": "sc-sheet u-bg-body sc-card-flush",
               "children": [
                 {"tag":"div","class":"sc-sheet-head","children":[{"tag":"h4","class":"sc-sheet-title u-fw-bold u-fs-2","children":["Stay Connected"]}]},
                 {

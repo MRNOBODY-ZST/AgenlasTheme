@@ -37,11 +37,11 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-sheet-head u-overflow-auto",
+          "class": "sc-sheet-head u-overflow-auto sc-card-header-stretch",
           "children": [
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fw-semibold u-fs-6 u-flex-nowrap",
+              "class": "sc-nav-list sc-line-tabs u-fw-semibold u-fs-6 u-flex-nowrap sc-nav-stretch sc-border-transparent",
               "attrs": {"id":"sec-kt_layout_builder_tabs"},
               "children": [
                 {
@@ -129,12 +129,12 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-active",
+                                      "class": "sc-active sc-form-check-image",
                                       "children": [
-                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-warm.webp","attrs":{"alt":"","loading":"lazy"}}]},
+                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-warm.webp","attrs":{"alt":"","loading":"lazy"}}],"class":"sc-form-check-wrapper"},
                                         {
                                           "tag": "div",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                           "children": [
                                             {
                                               "tag": "input",
@@ -161,10 +161,10 @@
                                     {
                                       "tag": "label",
                                       "children": [
-                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-cool.webp","attrs":{"alt":"","loading":"lazy"}}]},
+                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-cool.webp","attrs":{"alt":"","loading":"lazy"}}],"class":"sc-form-check-wrapper"},
                                         {
                                           "tag": "div",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                           "children": [
                                             {
                                               "tag": "input",
@@ -179,7 +179,8 @@
                                             {"tag":"div","class":"sc-check-label u-text-gray-700","children":[" Cool "]}
                                           ]
                                         }
-                                      ]
+                                      ],
+                                      "class": "sc-form-check-image"
                                     }
                                   ]
                                 }
@@ -219,18 +220,19 @@
                                       "children": [
                                         {
                                           "tag": "div",
-                                          "class": "u-border-gray-200",
+                                          "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
                                           "children": [{"tag":"img","class":"u-mw-100 u-mh-250px","image":"media/sections/preview-light.webp","attrs":{"alt":"","loading":"lazy"}}]
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid sc-form-check-sm sc-form-check-success",
                                           "children": [
                                             {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_layout_builder_theme_mode_light","name":"theme_mode","value":"light","type":"radio"}},
                                             {"tag":"div","class":"sc-check-label u-text-gray-700","children":[" Light "]}
                                           ]
                                         }
-                                      ]
+                                      ],
+                                      "class": "sc-form-check-image sc-form-check-success"
                                     }
                                   ]
                                 },
@@ -243,18 +245,19 @@
                                       "children": [
                                         {
                                           "tag": "div",
-                                          "class": "u-border-gray-200",
+                                          "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
                                           "children": [{"tag":"img","class":"u-mw-100 u-mh-250px","image":"media/sections/preview-dark.webp","attrs":{"alt":"","loading":"lazy"}}]
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid sc-form-check-sm sc-form-check-success",
                                           "children": [
                                             {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_layout_builder_theme_mode_dark","name":"theme_mode","value":"dark","type":"radio"}},
                                             {"tag":"div","class":"sc-check-label u-text-gray-700","children":[" Dark "]}
                                           ]
                                         }
-                                      ]
+                                      ],
+                                      "class": "sc-form-check-image sc-form-check-success"
                                     }
                                   ]
                                 }
@@ -288,7 +291,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check sc-switch",
+                                  "class": "sc-check sc-inline-check sc-switch sc-form-check-custom sc-form-check-solid sc-form-check-success",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -324,7 +327,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-solid sc-form-check-sm",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -341,7 +344,7 @@
                                 },
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-solid sc-form-check-sm",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -358,7 +361,7 @@
                                 },
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-solid sc-form-check-sm",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -402,11 +405,11 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "u-w-100 sc-active",
+                                  "class": "u-w-100 sc-active sc-form-check-image sc-form-check-success",
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4",
+                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4 sc-form-check-wrapper sc-border-2",
                                       "children": [
                                         {"tag":"icon","icon":"picture","class":"u-fs-1 u-text-gray-500"},
                                         {"tag":"span","class":"u-fs-7 u-fw-semibold u-ms-2 u-text-gray-500","children":["Duotone"]}
@@ -433,11 +436,11 @@
                                 },
                                 {
                                   "tag": "label",
-                                  "class": "u-w-100",
+                                  "class": "u-w-100 sc-form-check-image sc-form-check-success",
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4",
+                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4 sc-form-check-wrapper sc-border-2",
                                       "children": [
                                         {"tag":"icon","icon":"picture","class":"u-fs-1 u-text-gray-500"},
                                         {"tag":"span","class":"u-fs-7 u-fw-semibold u-ms-2 u-text-gray-500","children":["Outline"]}
@@ -458,11 +461,11 @@
                                 },
                                 {
                                   "tag": "label",
-                                  "class": "u-w-100",
+                                  "class": "u-w-100 sc-form-check-image sc-form-check-success",
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4",
+                                      "class": "u-d-flex u-flex-center u-border-gray-200 u-mb-0 u-py-3 u-px-4 sc-form-check-wrapper sc-border-2",
                                       "children": [
                                         {"tag":"icon","icon":"picture","class":"u-fs-1 u-text-gray-500"},
                                         {"tag":"span","class":"u-fs-7 u-fw-semibold u-ms-2 u-text-gray-500","children":["Solid"]}
@@ -504,7 +507,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-solid sc-form-check-sm",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -521,7 +524,7 @@
                                 },
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-solid sc-form-check-sm",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -538,7 +541,7 @@
                                 },
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-solid sc-form-check-sm",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -555,7 +558,7 @@
                                 },
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check",
+                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-solid sc-form-check-sm",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -599,7 +602,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check sc-switch u-me-10",
+                                  "class": "sc-check sc-inline-check sc-switch u-me-10 sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {"tag":"input","attrs":{"name":"layout-builder[layout][app][header][default][fixed][desktop]","value":"false","type":"hidden","aria-label":"Desktop Mode"}},
                                     {
@@ -612,7 +615,7 @@
                                 },
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check sc-switch",
+                                  "class": "sc-check sc-inline-check sc-switch sc-form-check-custom sc-form-check-solid sc-form-check-success",
                                   "children": [
                                     {"tag":"input","attrs":{"name":"layout-builder[layout][app][header][default][fixed][mobile]","value":"false","type":"hidden","aria-label":"Mobile Mode"}},
                                     {
@@ -646,7 +649,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check sc-switch",
+                                  "class": "sc-check sc-inline-check sc-switch sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {
                                       "tag": "input",
@@ -685,16 +688,16 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-active",
+                                  "class": "sc-active sc-form-check-image sc-form-check-success",
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-border-gray-200",
-                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-light-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-light-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-sm sc-form-check-solid",
                                       "children": [
                                         {
                                           "tag": "input",
@@ -723,12 +726,12 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-border-gray-200",
-                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-dark-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-dark-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-sm sc-form-check-solid",
                                       "children": [
                                         {
                                           "tag": "input",
@@ -738,7 +741,8 @@
                                         {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Dark Sidebar "]}
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "class": "sc-form-check-image sc-form-check-success"
                                 }
                               ]
                             },
@@ -751,12 +755,12 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-border-gray-200",
-                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-light-header.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-light-header.webp","attrs":{"alt":"","loading":"lazy"}}]
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-sm sc-form-check-solid",
                                       "children": [
                                         {
                                           "tag": "input",
@@ -766,7 +770,8 @@
                                         {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Light Header "]}
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "class": "sc-form-check-image sc-form-check-success"
                                 }
                               ]
                             },
@@ -779,12 +784,12 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-border-gray-200",
-                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-dark-header.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-dark-header.webp","attrs":{"alt":"","loading":"lazy"}}]
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-sm sc-form-check-solid",
                                       "children": [
                                         {
                                           "tag": "input",
@@ -794,7 +799,8 @@
                                         {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Dark Header "]}
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "class": "sc-form-check-image sc-form-check-success"
                                 }
                               ]
                             },
@@ -807,12 +813,12 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-border-gray-200",
-                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-mini-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-mini-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-sm sc-form-check-solid",
                                       "children": [
                                         {
                                           "tag": "input",
@@ -822,7 +828,8 @@
                                         {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Mini Sidebar "]}
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "class": "sc-form-check-image sc-form-check-success"
                                 }
                               ]
                             },
@@ -835,12 +842,12 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-border-gray-200",
-                                      "children": [{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-overlay.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-overlay.webp","attrs":{"alt":"","loading":"lazy"}}]
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-success sc-form-check-sm sc-form-check-solid",
                                       "children": [
                                         {
                                           "tag": "input",
@@ -850,7 +857,8 @@
                                         {"tag":"div","class":"sc-check-label u-text-gray-800","children":[" Overlay "]}
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "class": "sc-form-check-image sc-form-check-success"
                                 }
                               ]
                             }
@@ -880,7 +888,7 @@
                   "attrs": {"id":"sec-kt_layout_builder_export","type":"button"},
                   "children": [{"tag":"span","children":[" Export "]}]
                 },
-                {"tag":"button","class":"sc-action","attrs":{"id":"sec-kt_layout_builder_reset","type":"button"},"children":[{"tag":"span","children":[" Reset "]}]}
+                {"tag":"button","class":"sc-action sc-btn-color-muted","attrs":{"id":"sec-kt_layout_builder_reset","type":"button"},"children":[{"tag":"span","children":[" Reset "]}]}
               ]
             }
           ]

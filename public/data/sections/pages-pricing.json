@@ -15,7 +15,7 @@
               "children": [
                 {
                   "tag": "table",
-                  "class": "sc-data-table u-align-middle u-gy-7",
+                  "class": "sc-data-table u-align-middle u-gy-7 sc-table-striped",
                   "children": [
                     {
                       "tag": "thead",
@@ -34,13 +34,13 @@
                                   "children": [
                                     {
                                       "tag": "button",
-                                      "class": "sc-nav-link sc-active sc-action u-fw-bold u-py-3 u-px-5 u-m-1 u-rounded-pill",
+                                      "class": "sc-nav-link sc-active sc-action u-fw-bold u-py-3 u-px-5 u-m-1 u-rounded-pill sc-btn-color-gray-600",
                                       "action": {"kind":"price","value":"month"},
                                       "children": [" Monthly "]
                                     },
                                     {
                                       "tag": "button",
-                                      "class": "sc-nav-link sc-action u-fw-bold u-py-3 u-px-5 u-m-1 u-rounded-pill",
+                                      "class": "sc-nav-link sc-action u-fw-bold u-py-3 u-px-5 u-m-1 u-rounded-pill sc-btn-color-gray-600",
                                       "action": {"kind":"price","value":"annual"},
                                       "children": [" Annually "]
                                     }
@@ -59,7 +59,7 @@
                                     {"tag":"div","class":"u-text-primary u-fs-3 u-fw-bold u-mb-7","children":["Free"]},
                                     {
                                       "tag": "div",
-                                      "class": "u-fs-5x u-fw-semibold u-d-flex u-justify-content-center u-align-items-start",
+                                      "class": "u-fs-5x u-fw-semibold u-d-flex u-justify-content-center u-align-items-start sc-lh-sm",
                                       "children": [{"tag":"span","class":"u-align-self-start u-fs-2 u-mt-3","children":["$"]}," 0 "]
                                     },
                                     {"tag":"div","class":"u-text-muted u-fw-bold u-mb-7","children":["Monthly"]},
@@ -82,7 +82,7 @@
                                       "class": "u-fs-5x u-text-white u-d-flex u-justify-content-center u-align-items-start",
                                       "children": [
                                         {"tag":"span","class":"u-fs-2 u-mt-3","children":["$"]},
-                                        {"tag":"span","class":"u-fw-semibold","attrs":{"data-month":"99","data-year":"399"},"children":[" 99 "]}
+                                        {"tag":"span","class":"u-fw-semibold sc-lh-sm","attrs":{"data-month":"99","data-year":"399"},"children":[" 99 "]}
                                       ]
                                     },
                                     {"tag":"div","class":"u-text-white u-fw-bold u-mb-7","children":["Monthly"]},
@@ -105,7 +105,7 @@
                                       "class": "u-fs-5x u-d-flex u-justify-content-center u-align-items-start",
                                       "children": [
                                         {"tag":"span","class":"u-fs-2 u-mt-3","children":["$"]},
-                                        {"tag":"span","class":"u-fw-semibold","attrs":{"data-month":"199","data-year":"999"},"children":[" 199 "]}
+                                        {"tag":"span","class":"u-fw-semibold sc-lh-sm","attrs":{"data-month":"199","data-year":"999"},"children":[" 199 "]}
                                       ]
                                     },
                                     {"tag":"div","class":"u-text-muted u-fw-bold u-mb-7","children":["Monthly"]},
@@ -124,7 +124,7 @@
                         {
                           "tag": "tr",
                           "children": [
-                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Sublicense Visuals"]}]},
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Sublicense Visuals"]}],"class":"sc-card-rounded-start"},
                             {
                               "tag": "td",
                               "children": [
@@ -162,14 +162,15 @@
                                     {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
                                   ]
                                 }
-                              ]
+                              ],
+                              "class": "sc-card-rounded-end"
                             }
                           ]
                         },
                         {
                           "tag": "tr",
                           "children": [
-                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Free Updates"]}]},
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Free Updates"]}],"class":"sc-card-rounded-start"},
                             {
                               "tag": "td",
                               "children": [
@@ -207,14 +208,15 @@
                                     {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
                                   ]
                                 }
-                              ]
+                              ],
+                              "class": "sc-card-rounded-end"
                             }
                           ]
                         },
                         {
                           "tag": "tr",
                           "children": [
-                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Theme Support"]}]},
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Theme Support"]}],"class":"sc-card-rounded-start"},
                             {
                               "tag": "td",
                               "children": [
@@ -252,14 +254,15 @@
                                     {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x"}]}
                                   ]
                                 }
-                              ]
+                              ],
+                              "class": "sc-card-rounded-end"
                             }
                           ]
                         },
                         {
                           "tag": "tr",
                           "children": [
-                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Unlimited Websites"]}]},
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Unlimited Websites"]}],"class":"sc-card-rounded-start"},
                             {
                               "tag": "td",
                               "children": [
@@ -297,14 +300,15 @@
                                     {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
                                   ]
                                 }
-                              ]
+                              ],
+                              "class": "sc-card-rounded-end"
                             }
                           ]
                         },
                         {
                           "tag": "tr",
                           "children": [
-                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["DDOS Protection"]}]},
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["DDOS Protection"]}],"class":"sc-card-rounded-start"},
                             {
                               "tag": "td",
                               "children": [
@@ -342,14 +346,15 @@
                                     {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
                                   ]
                                 }
-                              ]
+                              ],
+                              "class": "sc-card-rounded-end"
                             }
                           ]
                         },
                         {
                           "tag": "tr",
                           "children": [
-                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Domain Reseller"]}]},
+                            {"tag":"th","children":[{"tag":"div","class":"u-fw-bold u-d-flex u-align-items-center u-ps-9 u-fs-3","children":["Domain Reseller"]}],"class":"sc-card-rounded-start"},
                             {
                               "tag": "td",
                               "children": [
@@ -387,7 +392,8 @@
                                     {"tag":"span","class":"u-h-40px u-w-40px u-d-flex u-flex-center u-d-none","children":[{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
                                   ]
                                 }
-                              ]
+                              ],
+                              "class": "sc-card-rounded-end"
                             }
                           ]
                         }

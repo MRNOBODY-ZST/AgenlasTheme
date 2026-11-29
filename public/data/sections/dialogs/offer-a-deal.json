@@ -8,7 +8,7 @@
         {"tag":"h2","children":["Offer a Deal"]},
         {
           "tag": "div",
-          "class": "sc-action sc-small-action sc-icon-action",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
           "attrs": {"aria-label":"Close"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
@@ -17,7 +17,7 @@
     },
     {
       "tag": "div",
-      "class": "sc-dialog-body u-m-5",
+      "class": "sc-dialog-body u-m-5 sc-scroll-y",
       "children": [
         {
           "tag": "div",
@@ -81,14 +81,14 @@
                           "children": [
                             {
                               "tag": "label",
-                              "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 u-mb-6 sc-active",
+                              "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 u-mb-6 sc-active sc-btn-outline-dashed sc-btn-active-light-primary",
                               "children": [
-                                {"tag":"input","attrs":{"name":"offer_type","value":"1","type":"radio","checked":true,"aria-label":"Offer Type"}},
+                                {"tag":"input","attrs":{"name":"offer_type","value":"1","type":"radio","checked":true,"aria-label":"Offer Type"},"class":"sc-btn-check"},
                                 {
                                   "tag": "span",
                                   "class": "u-d-flex",
                                   "children": [
-                                    {"tag":"icon","icon":"profile-circle","class":""},
+                                    {"tag":"icon","icon":"profile-circle","class":"sc-fs-3hx"},
                                     {
                                       "tag": "span",
                                       "class": "u-ms-4",
@@ -103,14 +103,14 @@
                             },
                             {
                               "tag": "label",
-                              "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                              "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                               "children": [
-                                {"tag":"input","attrs":{"name":"offer_type","value":"2","type":"radio","aria-label":"Personal Deal If you need more info, please check it out"}},
+                                {"tag":"input","attrs":{"name":"offer_type","value":"2","type":"radio","aria-label":"Personal Deal If you need more info, please check it out"},"class":"sc-btn-check"},
                                 {
                                   "tag": "span",
                                   "class": "u-d-flex",
                                   "children": [
-                                    {"tag":"icon","icon":"element-11","class":""},
+                                    {"tag":"icon","icon":"element-11","class":"sc-fs-3hx"},
                                     {
                                       "tag": "span",
                                       "class": "u-ms-4",
@@ -239,7 +239,7 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-check sc-inline-check u-me-10",
+                                      "class": "sc-check sc-inline-check u-me-10 sc-form-check-custom sc-form-check-solid",
                                       "children": [
                                         {
                                           "tag": "input",
@@ -251,7 +251,7 @@
                                     },
                                     {
                                       "tag": "label",
-                                      "class": "sc-check sc-inline-check",
+                                      "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [
                                         {
                                           "tag": "input",
@@ -318,7 +318,7 @@
                               "children": [
                                 {
                                   "tag": "button",
-                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0",
+                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0 sc-translate-middle-y",
                                   "attrs": {"type":"button"},
                                   "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}]
                                 },
@@ -329,7 +329,7 @@
                                 },
                                 {
                                   "tag": "button",
-                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0",
+                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0 sc-translate-middle-y",
                                   "attrs": {"type":"button"},
                                   "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}]
                                 }
@@ -352,11 +352,11 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline sc-active u-d-flex u-text-start u-p-6",
+                                      "class": "sc-action sc-outline sc-active u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
                                         {
                                           "tag": "span",
-                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1 sc-form-check-custom sc-form-check-solid sc-form-check-sm",
                                           "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"finance_usage","value":"1","type":"radio","checked":true,"aria-label":"Finance Usage"}}]
                                         },
                                         {
@@ -377,11 +377,11 @@
                                   "children": [
                                     {
                                       "tag": "label",
-                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                                      "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                       "children": [
                                         {
                                           "tag": "span",
-                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                          "class": "sc-check sc-inline-check u-align-items-start u-mt-1 sc-form-check-custom sc-form-check-solid sc-form-check-sm",
                                           "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"finance_usage","value":"2","type":"radio","aria-label":"Finance Usage"}}]
                                         },
                                         {
@@ -418,7 +418,7 @@
                                 },
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-switch sc-inline-check",
+                                  "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                   "children": [
                                     {"tag":"input","class":"sc-check-input","attrs":{"name":"finance_allow","value":"1","type":"checkbox","checked":true,"aria-label":"Finance Allow"}},
                                     {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Allowed "]}

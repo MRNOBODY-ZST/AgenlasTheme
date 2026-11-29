@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px sc-translate-middle sc-border-4"}
                       ]
                     }
                   ]
@@ -101,7 +101,7 @@
                               "tag": "div",
                               "class": "u-me-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action","action":{"kind":"menu"},"children":[{"tag":"i","class":"u-fs-3"}]},
+                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action sc-btn-bg-light sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","class":"u-fs-3","icon":"three-dots"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
@@ -162,7 +162,7 @@
                                                   "children": [
                                                     {
                                                       "tag": "label",
-                                                      "class": "sc-check sc-switch sc-inline-check",
+                                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                       "children": [
                                                         {
                                                           "tag": "input",
@@ -264,47 +264,47 @@
             },
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
                 }
               ]
             }
@@ -318,7 +318,7 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-sheet-head",
+          "class": "sc-sheet-head sc-card-header-stretch",
           "children": [
             {
               "tag": "div",
@@ -334,7 +334,7 @@
               "children": [
                 {
                   "tag": "ul",
-                  "class": "sc-nav-list sc-line-tabs u-fs-6 u-border-0 u-fw-bold",
+                  "class": "sc-nav-list sc-line-tabs u-fs-6 u-border-0 u-fw-bold sc-nav-stretch",
                   "children": [
                     {
                       "tag": "li",
@@ -342,7 +342,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-nav-link u-justify-content-center sc-active",
+                          "class": "sc-nav-link u-justify-content-center sc-active sc-text-active-gray-800",
                           "action": {"kind":"tab","target":"kt_activity_today"},
                           "attrs": {"id":"sec-kt_activity_today_tab","href":"#kt_activity_today"},
                           "children": [" Today "]
@@ -355,7 +355,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-nav-link u-justify-content-center",
+                          "class": "sc-nav-link u-justify-content-center sc-text-active-gray-800",
                           "action": {"kind":"tab","target":"kt_activity_week"},
                           "attrs": {"id":"sec-kt_activity_week_tab","href":"#kt_activity_week"},
                           "children": [" Week "]
@@ -368,7 +368,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-nav-link u-justify-content-center",
+                          "class": "sc-nav-link u-justify-content-center sc-text-active-gray-800",
                           "action": {"kind":"tab","target":"kt_activity_month"},
                           "attrs": {"id":"sec-kt_activity_month_tab","href":"#kt_activity_month"},
                           "children": [" Month "]
@@ -381,7 +381,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-nav-link u-justify-content-center",
+                          "class": "sc-nav-link u-justify-content-center sc-text-active-gray-800",
                           "action": {"kind":"tab","target":"kt_activity_year"},
                           "attrs": {"id":"sec-kt_activity_year_tab","href":"#kt_activity_year"},
                           "children": [" 2026 "]
@@ -473,12 +473,12 @@
                                             {
                                               "tag": "div",
                                               "class": "sc-avatar sc-round-avatar u-symbol-25px",
-                                              "children": [{"tag":"div","class":"sc-avatar-fill u-fs-8 u-fw-semibold u-bg-primary","children":["A"]}]
+                                              "children": [{"tag":"div","class":"sc-avatar-fill u-fs-8 u-fw-semibold u-bg-primary sc-text-inverse-primary","children":["A"]}]
                                             }
                                           ]
                                         },
                                         {"tag":"div","class":"u-min-w-125px u-pe-2","children":[{"tag":"span","class":"sc-tag sc-badge-light-primary","children":["In Progress"]}]},
-                                        {"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"?page=apps/projects/project"},"children":["View"]}
+                                        {"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"?page=apps/projects/project"},"children":["View"]}
                                       ]
                                     },
                                     {
@@ -504,12 +504,12 @@
                                             {
                                               "tag": "div",
                                               "class": "sc-avatar sc-round-avatar u-symbol-25px",
-                                              "children": [{"tag":"div","class":"sc-avatar-fill u-fs-8 u-fw-semibold u-bg-success","children":["B"]}]
+                                              "children": [{"tag":"div","class":"sc-avatar-fill u-fs-8 u-fw-semibold u-bg-success sc-text-inverse-primary","children":["B"]}]
                                             }
                                           ]
                                         },
                                         {"tag":"div","class":"u-min-w-125px","children":[{"tag":"span","class":"sc-tag sc-badge-light-success","children":["Completed"]}]},
-                                        {"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"?page=apps/projects/project"},"children":["View"]}
+                                        {"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"?page=apps/projects/project"},"children":["View"]}
                                       ]
                                     }
                                   ]
@@ -592,7 +592,7 @@
                                       "children": [
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex u-pe-10 u-pe-lg-20",
+                                          "class": "u-d-flex u-pe-10 u-pe-lg-20 sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-pdf.svg","attrs":{"alt":"","loading":"lazy"}},
                                             {
@@ -607,7 +607,7 @@
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex u-pe-10 u-pe-lg-20",
+                                          "class": "u-d-flex u-pe-10 u-pe-lg-20 sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-doc.svg","attrs":{"alt":"/good/?page=apps/projects/project","loading":"lazy"}},
                                             {
@@ -622,7 +622,7 @@
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex",
+                                          "class": "u-d-flex sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-css.svg","attrs":{"alt":"/good/?page=apps/projects/project","loading":"lazy"}},
                                             {
@@ -736,8 +736,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         },
@@ -752,8 +752,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         },
@@ -768,8 +768,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         }
@@ -860,9 +860,9 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-min-w-lg-600px u-flex-shrink-0 u-p-6",
+                                      "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-min-w-lg-600px u-flex-shrink-0 u-p-6 sc-callout",
                                       "children": [
-                                        {"tag":"icon","icon":"devices-2","class":"u-text-primary u-me-4"},
+                                        {"tag":"icon","icon":"devices-2","class":"u-text-primary u-me-4 sc-fs-2tx"},
                                         {
                                           "tag": "div",
                                           "class": "u-d-flex u-flex-stack u-flex-grow-1 u-flex-wrap u-flex-md-nowrap",
@@ -1010,7 +1010,7 @@
                                       "children": [
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex u-pe-10 u-pe-lg-20",
+                                          "class": "u-d-flex u-pe-10 u-pe-lg-20 sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-pdf.svg","attrs":{"alt":"","loading":"lazy"}},
                                             {
@@ -1025,7 +1025,7 @@
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex u-pe-10 u-pe-lg-20",
+                                          "class": "u-d-flex u-pe-10 u-pe-lg-20 sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-doc.svg","attrs":{"alt":"/good/?page=apps/projects/project","loading":"lazy"}},
                                             {
@@ -1040,7 +1040,7 @@
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex",
+                                          "class": "u-d-flex sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-css.svg","attrs":{"alt":"/good/?page=apps/projects/project","loading":"lazy"}},
                                             {
@@ -1154,8 +1154,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         },
@@ -1170,8 +1170,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         },
@@ -1186,8 +1186,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         }
@@ -1304,8 +1304,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         },
@@ -1320,8 +1320,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         },
@@ -1336,8 +1336,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         }
@@ -1503,7 +1503,7 @@
                                       "children": [
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex u-pe-10 u-pe-lg-20",
+                                          "class": "u-d-flex u-pe-10 u-pe-lg-20 sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-pdf.svg","attrs":{"alt":"","loading":"lazy"}},
                                             {
@@ -1518,7 +1518,7 @@
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex u-pe-10 u-pe-lg-20",
+                                          "class": "u-d-flex u-pe-10 u-pe-lg-20 sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-doc.svg","attrs":{"alt":"/good/?page=apps/projects/project","loading":"lazy"}},
                                             {
@@ -1533,7 +1533,7 @@
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex",
+                                          "class": "u-d-flex sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-css.svg","attrs":{"alt":"/good/?page=apps/projects/project","loading":"lazy"}},
                                             {
@@ -1651,7 +1651,7 @@
                                       "children": [
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex u-pe-10 u-pe-lg-20",
+                                          "class": "u-d-flex u-pe-10 u-pe-lg-20 sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-pdf.svg","attrs":{"alt":"","loading":"lazy"}},
                                             {
@@ -1666,7 +1666,7 @@
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex u-pe-10 u-pe-lg-20",
+                                          "class": "u-d-flex u-pe-10 u-pe-lg-20 sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-doc.svg","attrs":{"alt":"/good/?page=apps/projects/project","loading":"lazy"}},
                                             {
@@ -1681,7 +1681,7 @@
                                         },
                                         {
                                           "tag": "div",
-                                          "class": "u-d-flex",
+                                          "class": "u-d-flex sc-flex-aligns-center",
                                           "children": [
                                             {"tag":"img","class":"u-w-30px u-me-3","image":"media/sections/svg-files-css.svg","attrs":{"alt":"/good/?page=apps/projects/project","loading":"lazy"}},
                                             {
@@ -1795,8 +1795,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         },
@@ -1811,8 +1811,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         },
@@ -1827,8 +1827,8 @@
                                             },
                                             {
                                               "tag": "div",
-                                              "class": "sc-overlay-actions u-bg-dark u-rounded",
-                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Explore"]}]
+                                              "class": "sc-overlay-actions u-bg-dark u-rounded sc-bg-opacity-10",
+                                              "children": [{"tag":"a","class":"sc-action sc-small-action sc-button-primary sc-btn-shadow","attrs":{"href":"#"},"children":["Explore"]}]
                                             }
                                           ]
                                         }

@@ -187,9 +187,9 @@
                         },
                         {
                           "tag": "div",
-                          "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-p-6",
+                          "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-p-6 sc-callout",
                           "children": [
-                            {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                            {"tag":"icon","icon":"information","class":"u-text-warning u-me-4 sc-fs-2tx"},
                             {
                               "tag": "div",
                               "class": "u-d-flex u-flex-stack u-flex-grow-1",
@@ -271,7 +271,7 @@
                                                 {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-emailaddress"},"children":["Enter New Email Address"]},
                                                 {
                                                   "tag": "input",
-                                                  "class": "sc-field sc-solid-field",
+                                                  "class": "sc-field sc-solid-field sc-form-control-lg",
                                                   "attrs": {"id":"sec-emailaddress","name":"emailaddress","placeholder":"Email Address","value":"support@keenthemes.com","type":"email"}
                                                 }
                                               ]
@@ -287,7 +287,7 @@
                                               "class": "u-mb-0",
                                               "children": [
                                                 {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-confirmemailpassword"},"children":["Confirm Password"]},
-                                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"id":"sec-confirmemailpassword","name":"confirmemailpassword","type":"password"}}
+                                                {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"id":"sec-confirmemailpassword","name":"confirmemailpassword","type":"password"}}
                                               ]
                                             }
                                           ]
@@ -299,7 +299,7 @@
                                       "class": "u-d-flex",
                                       "children": [
                                         {"tag":"button","class":"sc-action sc-button-primary u-me-2 u-px-6","attrs":{"id":"sec-kt_signin_submit","type":"button"},"children":["Update Email"]},
-                                        {"tag":"button","class":"sc-action u-px-6","action":{"kind":"close"},"attrs":{"id":"sec-kt_signin_cancel","type":"button"},"children":["Cancel"]}
+                                        {"tag":"button","class":"sc-action u-px-6 sc-btn-color-gray-500 sc-btn-active-light-primary","action":{"kind":"close"},"attrs":{"id":"sec-kt_signin_cancel","type":"button"},"children":["Cancel"]}
                                       ]
                                     }
                                   ]
@@ -310,7 +310,7 @@
                               "tag": "div",
                               "class": "u-ms-auto",
                               "attrs": {"id":"sec-kt_signin_email_button"},
-                              "children": [{"tag":"button","class":"sc-action sc-button-light","children":["Change Email"]}]
+                              "children": [{"tag":"button","class":"sc-action sc-button-light sc-btn-active-light-primary","children":["Change Email"]}]
                             }
                           ]
                         },
@@ -346,7 +346,7 @@
                                               "class": "u-mb-0",
                                               "children": [
                                                 {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-currentpassword"},"children":["Current Password"]},
-                                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"id":"sec-currentpassword","name":"currentpassword","type":"password"}}
+                                                {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"id":"sec-currentpassword","name":"currentpassword","type":"password"}}
                                               ]
                                             }
                                           ]
@@ -360,7 +360,7 @@
                                               "class": "u-mb-0",
                                               "children": [
                                                 {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-newpassword"},"children":["New Password"]},
-                                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"id":"sec-newpassword","name":"newpassword","type":"password"}}
+                                                {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"id":"sec-newpassword","name":"newpassword","type":"password"}}
                                               ]
                                             }
                                           ]
@@ -374,20 +374,20 @@
                                               "class": "u-mb-0",
                                               "children": [
                                                 {"tag":"label","class":"sc-label u-fs-6 u-fw-bold u-mb-3","attrs":{"for":"sec-confirmpassword"},"children":["Confirm New Password"]},
-                                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"id":"sec-confirmpassword","name":"confirmpassword","type":"password"}}
+                                                {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"id":"sec-confirmpassword","name":"confirmpassword","type":"password"}}
                                               ]
                                             }
                                           ]
                                         }
                                       ]
                                     },
-                                    {"tag":"div","class":"u-mb-5","children":["Password must be at least 8 character and contain symbols"]},
+                                    {"tag":"div","class":"u-mb-5 sc-form-text","children":["Password must be at least 8 character and contain symbols"]},
                                     {
                                       "tag": "div",
                                       "class": "u-d-flex",
                                       "children": [
                                         {"tag":"button","class":"sc-action sc-button-primary u-me-2 u-px-6","attrs":{"id":"sec-kt_password_submit","type":"button"},"children":["Update Password"]},
-                                        {"tag":"button","class":"sc-action u-px-6","action":{"kind":"close"},"attrs":{"id":"sec-kt_password_cancel","type":"button"},"children":["Cancel"]}
+                                        {"tag":"button","class":"sc-action u-px-6 sc-btn-color-gray-500 sc-btn-active-light-primary","action":{"kind":"close"},"attrs":{"id":"sec-kt_password_cancel","type":"button"},"children":["Cancel"]}
                                       ]
                                     }
                                   ]
@@ -398,15 +398,15 @@
                               "tag": "div",
                               "class": "u-ms-auto",
                               "attrs": {"id":"sec-kt_signin_password_button"},
-                              "children": [{"tag":"button","class":"sc-action sc-button-light","children":["Reset Password"]}]
+                              "children": [{"tag":"button","class":"sc-action sc-button-light sc-btn-active-light-primary","children":["Reset Password"]}]
                             }
                           ]
                         },
                         {
                           "tag": "div",
-                          "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-p-6",
+                          "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-p-6 sc-callout",
                           "children": [
-                            {"tag":"icon","icon":"shield-tick","class":"u-text-primary u-me-4"},
+                            {"tag":"icon","icon":"shield-tick","class":"u-text-primary u-me-4 sc-fs-2tx"},
                             {
                               "tag": "div",
                               "class": "u-d-flex u-flex-stack u-flex-grow-1 u-flex-wrap u-flex-md-nowrap",
@@ -468,20 +468,20 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-6",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6","children":["Avatar"]},
+                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6 sc-col-form-label","children":["Avatar"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8",
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-image-input",
+                                      "class": "sc-image-input sc-image-input-outline",
                                       "background": "media/sections/svg-avatars-blank.svg",
                                       "children": [
                                         {"tag":"div","class":"sc-image-preview u-w-125px u-h-125px","background":"media/avatars/300-1.jpg"},
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
                                           "attrs": {"title":"Change avatar"},
                                           "children": [
                                             {"tag":"icon","icon":"pencil","class":"u-fs-7"},
@@ -491,20 +491,20 @@
                                         },
                                         {
                                           "tag": "span",
-                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
                                           "action": {"kind":"close"},
                                           "attrs": {"title":"Cancel avatar","aria-label":"Close"},
                                           "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
                                         },
                                         {
                                           "tag": "span",
-                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body",
+                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
                                           "attrs": {"title":"Remove avatar"},
                                           "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
                                         }
                                       ]
                                     },
-                                    {"tag":"div","children":["Allowed file types: png, jpg, jpeg."]}
+                                    {"tag":"div","children":["Allowed file types: png, jpg, jpeg."],"class":"sc-form-text"}
                                   ]
                                 }
                               ]
@@ -513,7 +513,7 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-6",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Full Name"]},
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6 sc-col-form-label","children":["Full Name"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8",
@@ -528,7 +528,7 @@
                                           "children": [
                                             {
                                               "tag": "input",
-                                              "class": "sc-field sc-solid-field u-mb-3 u-mb-lg-0",
+                                              "class": "sc-field sc-solid-field u-mb-3 u-mb-lg-0 sc-form-control-lg",
                                               "attrs": {"name":"fname","placeholder":"First name","value":"Max","type":"text","aria-label":"Fname"}
                                             }
                                           ]
@@ -536,7 +536,7 @@
                                         {
                                           "tag": "div",
                                           "class": "u-col-lg-6",
-                                          "children": [{"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"lname","placeholder":"Last name","value":"Smith","type":"text","aria-label":"Lname"}}]
+                                          "children": [{"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"lname","placeholder":"Last name","value":"Smith","type":"text","aria-label":"Lname"}}]
                                         }
                                       ]
                                     }
@@ -548,14 +548,14 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-6",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Company"]},
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6 sc-col-form-label","children":["Company"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8",
                                   "children": [
                                     {
                                       "tag": "input",
-                                      "class": "sc-field sc-solid-field",
+                                      "class": "sc-field sc-solid-field sc-form-control-lg",
                                       "attrs": {"name":"company","placeholder":"Company name","value":"Keenthemes","type":"text","aria-label":"Company"}
                                     }
                                   ]
@@ -568,7 +568,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "u-col-lg-4 u-fw-semibold u-fs-6",
+                                  "class": "u-col-lg-4 u-fw-semibold u-fs-6 sc-col-form-label",
                                   "children": [
                                     {"tag":"span","class":"sc-required","children":["Contact Phone"]},
                                     {
@@ -585,7 +585,7 @@
                                   "children": [
                                     {
                                       "tag": "input",
-                                      "class": "sc-field sc-solid-field",
+                                      "class": "sc-field sc-solid-field sc-form-control-lg",
                                       "attrs": {"name":"phone","placeholder":"Phone number","value":"044 3276 454 935","type":"tel","aria-label":"Contact Phone"}
                                     }
                                   ]
@@ -596,14 +596,14 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-6",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6","children":["Company Site"]},
+                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6 sc-col-form-label","children":["Company Site"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8",
                                   "children": [
                                     {
                                       "tag": "input",
-                                      "class": "sc-field sc-solid-field",
+                                      "class": "sc-field sc-solid-field sc-form-control-lg",
                                       "attrs": {"name":"website","placeholder":"Company website","value":"keenthemes.com","type":"text","aria-label":"Company Site"}
                                     }
                                   ]
@@ -616,7 +616,7 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "u-col-lg-4 u-fw-semibold u-fs-6",
+                                  "class": "u-col-lg-4 u-fw-semibold u-fs-6 sc-col-form-label",
                                   "children": [
                                     {"tag":"span","class":"sc-required","children":["Country"]},
                                     {
@@ -633,7 +633,7 @@
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field u-fw-semibold",
+                                      "class": "sc-select sc-solid-field u-fw-semibold sc-form-select-lg",
                                       "attrs": {"name":"country","aria-label":"Select a Country"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""},"children":["Select a Country..."]},
@@ -871,14 +871,14 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-6",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Language"]},
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6 sc-col-form-label","children":["Language"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8",
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-lg",
                                       "attrs": {"name":"language","aria-label":"Select a Language"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""},"children":["Select a Language..."]},
@@ -930,7 +930,7 @@
                                         {"tag":"option","attrs":{"value":"zh-tw"},"children":["繁體中文 - Traditional Chinese"]}
                                       ]
                                     },
-                                    {"tag":"div","children":[" Please select a preferred language, including date, time, and number formatting. "]}
+                                    {"tag":"div","children":[" Please select a preferred language, including date, time, and number formatting. "],"class":"sc-form-text"}
                                   ]
                                 }
                               ]
@@ -939,14 +939,14 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-6",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Time Zone"]},
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6 sc-col-form-label","children":["Time Zone"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8",
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-lg",
                                       "attrs": {"name":"timezone","aria-label":"Select a Timezone"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""},"children":["Select a Timezone.."]},
@@ -1103,14 +1103,14 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-6",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6","children":["Currency"]},
+                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6 sc-col-form-label","children":["Currency"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8",
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-lg",
                                       "attrs": {"name":"currnecy","aria-label":"Select a Currency"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""},"children":["Select a currency.."]},
@@ -1131,7 +1131,7 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-6",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6","children":["Communication"]},
+                                {"tag":"label","class":"u-col-lg-4 sc-required u-fw-semibold u-fs-6 sc-col-form-label","children":["Communication"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8",
@@ -1142,7 +1142,7 @@
                                       "children": [
                                         {
                                           "tag": "label",
-                                          "class": "sc-check sc-inline-check u-me-5",
+                                          "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-inline sc-form-check-solid",
                                           "children": [
                                             {"tag":"input","class":"sc-check-input","attrs":{"name":"communication[]","value":"1","type":"checkbox","aria-label":"Communication[]"}},
                                             {"tag":"span","class":"u-fw-semibold u-ps-2 u-fs-6","children":[" Email "]}
@@ -1150,7 +1150,7 @@
                                         },
                                         {
                                           "tag": "label",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-inline sc-form-check-solid",
                                           "children": [
                                             {"tag":"input","class":"sc-check-input","attrs":{"name":"communication[]","value":"2","type":"checkbox","aria-label":"Email"}},
                                             {"tag":"span","class":"u-fw-semibold u-ps-2 u-fs-6","children":[" Phone "]}
@@ -1166,14 +1166,14 @@
                               "tag": "div",
                               "class": "sc-grid u-mb-0",
                               "children": [
-                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6","children":["Allow Marketing"]},
+                                {"tag":"label","class":"u-col-lg-4 u-fw-semibold u-fs-6 sc-col-form-label","children":["Allow Marketing"]},
                                 {
                                   "tag": "div",
                                   "class": "u-col-lg-8 u-d-flex u-align-items-center",
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-switch sc-inline-check",
+                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-solid sc-form-check-custom",
                                       "children": [
                                         {"tag":"input","class":"sc-check-input u-w-45px u-h-30px","attrs":{"id":"sec-allowmarketing","type":"checkbox","checked":true}},
                                         {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-allowmarketing"}}
@@ -1189,7 +1189,7 @@
                           "tag": "div",
                           "class": "sc-sheet-foot u-d-flex u-justify-content-end u-py-6 u-px-9",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-button-light u-me-2","attrs":{"type":"reset"},"children":["Discard"]},
+                            {"tag":"button","class":"sc-action sc-button-light u-me-2 sc-btn-active-light-primary","attrs":{"type":"reset"},"children":["Discard"]},
                             {"tag":"button","class":"sc-action sc-button-primary","attrs":{"id":"sec-kt_account_profile_details_submit","type":"submit"},"children":["Save Changes"]}
                           ]
                         }
@@ -1221,9 +1221,9 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-mb-9 u-p-6",
+                          "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-mb-9 u-p-6 sc-callout",
                           "children": [
-                            {"tag":"icon","icon":"design-1","class":"u-text-primary u-me-4"},
+                            {"tag":"icon","icon":"design-1","class":"u-text-primary u-me-4 sc-fs-2tx"},
                             {
                               "tag": "div",
                               "class": "u-d-flex u-flex-stack u-flex-grow-1",
@@ -1275,7 +1275,7 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check sc-switch",
+                                      "class": "sc-check sc-inline-check sc-switch sc-form-check-solid sc-form-check-custom",
                                       "children": [
                                         {"tag":"input","class":"sc-check-input u-w-45px u-h-30px","attrs":{"id":"sec-googleswitch","type":"checkbox","checked":true}},
                                         {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-googleswitch"}}
@@ -1311,7 +1311,7 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check sc-switch",
+                                      "class": "sc-check sc-inline-check sc-switch sc-form-check-solid sc-form-check-custom",
                                       "children": [
                                         {"tag":"input","class":"sc-check-input u-w-45px u-h-30px","attrs":{"id":"sec-githubswitch","type":"checkbox","checked":true}},
                                         {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-githubswitch"}}
@@ -1347,7 +1347,7 @@
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "sc-check sc-inline-check sc-switch",
+                                      "class": "sc-check sc-inline-check sc-switch sc-form-check-solid sc-form-check-custom",
                                       "children": [
                                         {"tag":"input","class":"sc-check-input u-w-45px u-h-30px","attrs":{"id":"sec-slackswitch","type":"checkbox"}},
                                         {"tag":"label","class":"sc-check-label","attrs":{"for":"sec-slackswitch"}}
@@ -1365,7 +1365,7 @@
                       "tag": "div",
                       "class": "sc-sheet-foot u-d-flex u-justify-content-end u-py-6 u-px-9",
                       "children": [
-                        {"tag":"button","class":"sc-action sc-button-light u-me-2","children":["Discard"]},
+                        {"tag":"button","class":"sc-action sc-button-light u-me-2 sc-btn-active-light-primary","children":["Discard"]},
                         {"tag":"button","class":"sc-action sc-button-primary","children":["Save Changes"]}
                       ]
                     }
@@ -1402,7 +1402,7 @@
                               "children": [
                                 {
                                   "tag": "table",
-                                  "class": "sc-data-table u-border-gray-300 u-align-middle u-gy-6",
+                                  "class": "sc-data-table u-border-gray-300 u-align-middle u-gy-6 sc-table-row-dashed",
                                   "children": [
                                     {
                                       "tag": "tbody",
@@ -1418,7 +1418,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_settings_notification_email","value":"","type":"checkbox","checked":true}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-kt_settings_notification_email"},"children":[" Email "]}
@@ -1432,7 +1432,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_settings_notification_phone","value":"","type":"checkbox","checked":true}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-kt_settings_notification_phone"},"children":[" Phone "]}
@@ -1451,7 +1451,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-billing1","value":"1","type":"checkbox","checked":true}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-billing1"}}
@@ -1464,7 +1464,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-billing2","value":"","type":"checkbox","checked":true}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-billing2"}}
@@ -1483,7 +1483,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-team1","value":"","type":"checkbox","checked":true}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-team1"}}
@@ -1496,7 +1496,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-team2","value":"","type":"checkbox"}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-team2"}}
@@ -1515,7 +1515,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-project1","value":"","type":"checkbox"}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-project1"}}
@@ -1528,7 +1528,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-project2","value":"","type":"checkbox","checked":true}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-project2"}}
@@ -1548,7 +1548,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-newsletter1","value":"","type":"checkbox"}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-newsletter1"}}
@@ -1562,7 +1562,7 @@
                                               "children": [
                                                 {
                                                   "tag": "div",
-                                                  "class": "sc-check sc-inline-check",
+                                                  "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                   "children": [
                                                     {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-newsletter2","value":"","type":"checkbox"}},
                                                     {"tag":"label","class":"sc-check-label u-ps-2","attrs":{"for":"sec-newsletter2"}}
@@ -1584,7 +1584,7 @@
                           "tag": "div",
                           "class": "sc-sheet-foot u-d-flex u-justify-content-end u-py-6 u-px-9",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-button-light u-me-2","children":["Discard"]},
+                            {"tag":"button","class":"sc-action sc-button-light u-me-2 sc-btn-active-light-primary","children":["Discard"]},
                             {"tag":"button","class":"sc-action sc-button-primary u-px-6","children":["Save Changes"]}
                           ]
                         }
@@ -1620,9 +1620,9 @@
                           "children": [
                             {
                               "tag": "div",
-                              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-9 u-p-6",
+                              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-9 u-p-6 sc-callout",
                               "children": [
-                                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4 sc-fs-2tx"},
                                 {
                                   "tag": "div",
                                   "class": "u-d-flex u-flex-stack u-flex-grow-1",
@@ -1649,7 +1649,7 @@
                             },
                             {
                               "tag": "div",
-                              "class": "sc-check",
+                              "class": "sc-check sc-form-check-solid",
                               "children": [
                                 {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-deactivate","name":"deactivate","value":"","type":"checkbox"}},
                                 {"tag":"label","class":"sc-check-label u-fw-semibold u-ps-2 u-fs-6","attrs":{"for":"sec-deactivate"},"children":["I confirm my account deactivation"]}

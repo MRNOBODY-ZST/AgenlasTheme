@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px sc-translate-middle"}
                       ]
                     }
                   ]
@@ -150,37 +150,37 @@
             {"tag":"div","class":"sc-rule"},
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
                 }
               ]
             }
@@ -229,7 +229,7 @@
                         },
                         {
                           "tag": "button",
-                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0 sc-btn-color-gray-500 sc-btn-active-color-primary",
                           "action": {"kind":"menu"},
                           "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
                         },
@@ -296,13 +296,13 @@
                           "children": [
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4 sc-btn-color-muted sc-btn-active-light-primary",
                               "attrs": {"href":"#"},
                               "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 24 "]
                             },
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 sc-btn-color-muted",
                               "attrs": {"href":"#"},
                               "children": [{"tag":"icon","icon":"heart","class":"u-fs-2"}," 75 "]
                             }
@@ -315,13 +315,13 @@
                       "tag": "form",
                       "class": "u-position-relative u-pb-3",
                       "children": [
-                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px sc-bg-transparent sc-autosize","attrs":{"placeholder":"Reply..","rows":"1"}},
                         {
                           "tag": "div",
                           "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
                           "children": [
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
                           ]
                         }
                       ]
@@ -359,7 +359,7 @@
                         },
                         {
                           "tag": "button",
-                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0 sc-btn-color-gray-500 sc-btn-active-color-primary",
                           "action": {"kind":"menu"},
                           "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
                         },
@@ -423,7 +423,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -464,13 +464,13 @@
                           "children": [
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4 sc-btn-color-muted sc-btn-active-light-primary",
                               "attrs": {"href":"#"},
                               "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 24 "]
                             },
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 sc-btn-color-muted",
                               "attrs": {"href":"#"},
                               "children": [{"tag":"icon","icon":"heart","class":"u-fs-2 u-text-danger"}," 75 "]
                             }
@@ -483,13 +483,13 @@
                       "tag": "form",
                       "class": "u-position-relative u-pb-3",
                       "children": [
-                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px sc-bg-transparent sc-autosize","attrs":{"placeholder":"Reply..","rows":"1"}},
                         {
                           "tag": "div",
                           "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
                           "children": [
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
                           ]
                         }
                       ]
@@ -535,7 +535,7 @@
                             },
                             {
                               "tag": "button",
-                              "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                              "class": "sc-action sc-icon-action u-w-auto u-px-0 sc-btn-color-gray-500 sc-btn-active-color-primary",
                               "action": {"kind":"menu"},
                               "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
                             },
@@ -585,12 +585,12 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-inline-check u-me-5",
+                                              "class": "sc-check sc-inline-check u-me-5 sc-form-check-sm sc-form-check-custom sc-form-check-solid",
                                               "children": [{"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox"}},{"tag":"span","class":"sc-check-label","children":[" Author "]}]
                                             },
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-inline-check",
+                                              "class": "sc-check sc-inline-check sc-form-check-sm sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {"tag":"input","class":"sc-check-input","attrs":{"value":"2","type":"checkbox","checked":true,"aria-label":"Author"}},
                                                 {"tag":"span","class":"sc-check-label","children":[" Customer "]}
@@ -607,7 +607,7 @@
                                         {"tag":"label","class":"sc-label u-fw-semibold","children":["Notifications:"]},
                                         {
                                           "tag": "div",
-                                          "class": "sc-check sc-switch sc-inline-check",
+                                          "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                           "children": [
                                             {"tag":"input","class":"sc-check-input","attrs":{"name":"notifications","value":"","type":"checkbox","checked":true,"aria-label":"Notifications:"}},
                                             {"tag":"label","class":"sc-check-label","children":[" Enabled "]}
@@ -619,7 +619,7 @@
                                       "tag": "div",
                                       "class": "u-d-flex u-justify-content-end",
                                       "children": [
-                                        {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-2","action":{"kind":"dismiss"},"attrs":{"type":"reset"},"children":["Reset"]},
+                                        {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-2 sc-btn-active-light-primary","action":{"kind":"dismiss"},"attrs":{"type":"reset"},"children":["Reset"]},
                                         {"tag":"button","class":"sc-action sc-small-action sc-button-primary","action":{"kind":"dismiss"},"attrs":{"type":"submit"},"children":["Apply"]}
                                       ]
                                     }
@@ -651,7 +651,7 @@
                                 },
                                 {
                                   "tag": "a",
-                                  "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                                  "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 sc-btn-color-muted",
                                   "attrs": {"href":"#"},
                                   "children": [{"tag":"icon","icon":"heart","class":"u-fs-2"}," 75 "]
                                 }
@@ -724,13 +724,13 @@
                       "tag": "form",
                       "class": "u-position-relative u-pb-3",
                       "children": [
-                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px sc-bg-transparent sc-autosize","attrs":{"placeholder":"Reply..","rows":"1"}},
                         {
                           "tag": "div",
                           "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
                           "children": [
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
                           ]
                         }
                       ]
@@ -772,7 +772,7 @@
                         },
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action",
+                          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"category","class":"u-fs-6"}]
@@ -840,13 +840,13 @@
                           "children": [
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4 sc-btn-color-muted sc-btn-active-light-primary",
                               "attrs": {"href":"#"},
                               "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 24 "]
                             },
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 sc-btn-color-muted",
                               "attrs": {"href":"#"},
                               "children": [{"tag":"icon","icon":"heart","class":"u-fs-2"}," 75 "]
                             }
@@ -859,13 +859,13 @@
                       "tag": "form",
                       "class": "u-position-relative u-pb-5",
                       "children": [
-                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px sc-bg-transparent sc-autosize","attrs":{"placeholder":"Reply..","rows":"1"}},
                         {
                           "tag": "div",
                           "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
                           "children": [
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
                           ]
                         }
                       ]
@@ -908,7 +908,7 @@
                         },
                         {
                           "tag": "button",
-                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0 sc-btn-color-gray-500 sc-btn-active-color-primary",
                           "action": {"kind":"menu"},
                           "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
                         },
@@ -976,13 +976,13 @@
                           "children": [
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 u-me-4 sc-btn-color-muted sc-btn-active-light-primary",
                               "attrs": {"href":"#"},
                               "children": [{"tag":"icon","icon":"message-text-2","class":"u-fs-2"}," 56 "]
                             },
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2",
+                              "class": "sc-action sc-small-action u-fw-bold u-fs-6 u-py-1 u-px-2 sc-btn-color-muted",
                               "attrs": {"href":"#"},
                               "children": [{"tag":"icon","icon":"heart","class":"u-fs-2"}," 114 "]
                             }
@@ -995,13 +995,13 @@
                       "tag": "form",
                       "class": "u-position-relative u-pb-5",
                       "children": [
-                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px","attrs":{"placeholder":"Reply..","rows":"1"}},
+                        {"tag":"textarea","class":"sc-field u-border-0 u-p-0 u-pe-10 u-min-h-25px sc-autosize","attrs":{"placeholder":"Reply..","rows":"1"}},
                         {
                           "tag": "div",
                           "class": "u-position-absolute u-top-0 u-end-0 u-me-n5",
                           "children": [
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
-                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-pe-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"paper-clip","class":"u-fs-2 u-mb-3"}]},
+                            {"tag":"span","class":"sc-action sc-icon-action sc-small-action u-ps-0 sc-btn-active-color-primary","children":[{"tag":"icon","icon":"geolocation","class":"u-fs-2 u-mb-3"}]}
                           ]
                         }
                       ]
@@ -1037,7 +1037,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0 sc-btn-color-gray-500 sc-btn-active-color-primary",
                           "action": {"kind":"menu"},
                           "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
                         },
@@ -1210,7 +1210,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-icon-action u-w-auto u-px-0",
+                          "class": "sc-action sc-icon-action u-w-auto u-px-0 sc-btn-color-gray-500 sc-btn-active-color-primary",
                           "action": {"kind":"menu"},
                           "children": [{"tag":"icon","icon":"dots-square","class":"u-fs-1 u-text-gray-300 u-me-n1"}]
                         },
@@ -1274,7 +1274,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",

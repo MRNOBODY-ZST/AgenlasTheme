@@ -1124,3 +1124,257 @@
   cursor: default;
   opacity: 0.7;
 }
+/* The reference separates compact card headers from their individual chart and list bodies. */
+.rd-card { padding:22px 29px 26px; }
+.rd-city,.rd-tasks,.rd-plan,.rd-bonus { padding:0; }
+.rd-widget-head { min-height:44px; margin-bottom:25px; gap:10px 16px; }
+.rd-widget-head h2:not(.rd-metric-number) { font-size:17.55px; line-height:1.2; font-weight:650; }
+.rd-widget-head p { font-size:13.975px; margin-top:4px; }
+.rd-card .rd-metric-number { line-height:1.1; letter-spacing:-.04em; }
+.rd-card .rd-metric-number em { vertical-align:6px; font-size:17px; margin-right:3px; }
+.rd-card .rd-metric-label { line-height:1.5; margin:2px 0 0; }
+.rd-card .rd-metric { min-height:0; }
+.rd-distribution { padding-top:12px; }
+.rd-distribution i { width:8px; height:3px; border-radius:3px; }
+.rd-earnings[data-widget="index-0"] { padding-bottom:18px; }
+.rd-city { border:0; }
+.rd-city .rd-promotion { padding:26px 5%; background-size:500px auto; min-height:250px; }
+.rd-city h2 { font-size:26px; font-weight:700; }
+.rd-city .rd-button,.rd-button.danger { background:var(--danger); color:white; }
+.rd-toolbar-tabs { justify-content:flex-end; margin:0; }
+.rd-toolbar-tabs button { padding:7px 10px; }
+.rd-dots .rd-toolbar-tabs,.rd-toolbar-tabs.rd-dots { flex-wrap:nowrap; gap:5px; }
+.rd-toolbar-tabs.rd-dots button { padding:0; width:7px; height:7px; }
+.rd-stat-list { display:flex; flex-direction:column; }
+.rd-stat-item { display:flex; align-items:center; gap:12px; padding:22px 0; border-bottom:1px dashed var(--border); }
+.rd-stat-item:first-child { padding-top:0; }
+.rd-stat-item:last-child { border-bottom:0; }
+.rd-stat-item > div:first-child { min-width:max-content; }
+.rd-stat-item small { display:block; }
+.rd-stat-range { max-width:250px; margin-left:auto; min-width:0; flex:1; font-size:12px; text-align:right; color:var(--muted); }
+.rd-stat-range i { display:block; margin-top:6px; height:6px; border-radius:5px; background:var(--soft); overflow:hidden; }
+.rd-stat-range b { display:block; height:100%; }
+.rd-order-value { display:flex; flex-direction:column; }
+.rd-order-value .widget-plot,.rd-instagram .widget-plot { width:calc(100% + 29px); margin-left:-16px; }
+.rd-order-value .widget-plot { margin-top:auto; }
+.rd-instagram .rd-widget-head { margin-bottom:6px; }
+.rd-instagram .rd-chart-legend { margin-top:10px; }
+.rd-chart-legend span:before { border-radius:2px; width:10px; height:10px; }
+.rd-card[data-widget="social-0"] .widget-plot { height:350px; }
+.rd-social-stats .rd-widget-head { margin-bottom:32px; }
+.rd-schedule { overflow:visible; }
+.rd-schedule .rd-widget-head { margin-bottom:26px; }
+.rd-schedule { padding-bottom:32px; }
+.rd-card.rd-follower { min-height:193px; }
+.rd-follower .rd-brand { width:37px; height:37px; margin-bottom:25px; }
+.rd-card.rd-facebook { min-height:273px; }
+.rd-facebook .widget-plot.compact { height:95px; width:calc(100% + 58px); align-self:center; margin:8px 0 -26px; }
+.rd-facebook { overflow:hidden; }
+.rd-highlights .rd-widget-head,.rd-links .rd-widget-head { margin-bottom:19px; }
+.rd-course-content { min-height:97px; }
+.rd-course .rd-widget-head,.rd-event .rd-widget-head { margin-bottom:6px; }
+.rd-course-content + .rd-actions { margin-top:16px; }
+.rd-promotion { gap:0; }
+.rd-promotion > h2 { line-height:1.65; }
+.rd-invoice .rd-promotion h2,.rd-mobile .rd-promotion h2,.rd-shipment-promo .rd-promotion h2 { font-size:23px; font-weight:550; max-width:100%; }
+.rd-invoice .rd-promotion img,.rd-mobile .rd-promotion img,.rd-shipment-promo .rd-promotion img { height:auto; width:200px; margin:32.5px auto; }
+.rd-plan .rd-promotion,.rd-bonus .rd-promotion { gap:12px; }
+.rd-plan .rd-promotion { min-height:396px; }
+.rd-bonus .rd-promotion { min-height:204px; }
+.rd-bonus .rd-promotion h2 { font-size:23px; }
+.rd-plan-features span { display:flex; justify-content:space-between; gap:12px; }
+.rd-task-banner { min-height:250px; padding:26px 29px; }
+.rd-task-grid { margin-top:-65px; padding:0 29px 26px; gap:17px; }
+.rd-task-grid button { min-height:106px; border-style:dashed; padding:18px; }
+.rd-task-grid b { font-size:26px; }
+.rd-task-grid svg { margin-bottom:12px; }
+.rd-metric > .rd-task-grid { margin-bottom:auto; }
+.rd-agent .widget-plot { height:200px; }
+.rd-performance .widget-plot { height:425px; }
+.rd-learn .widget-plot { height:325px; }
+.rd-tonnage,.rd-shipments { padding-bottom:0; overflow:hidden; }
+.rd-tonnage .widget-plot.compact,.rd-shipments .widget-plot.compact { width:calc(100% + 58px); align-self:center; height:125px; margin-top:24px; }
+.rd-sales .widget-plot { height:325px; }
+.rd-freight .widget-plot { height:270px; }
+.rd-card[data-widget="social-10"] .widget-plot.compact { height:90px; width:calc(100% + 58px); margin:20px -29px -26px; }
+.rd-card[data-widget="social-10"] { overflow:hidden; }
+.rd-nft .rd-art-block { gap:20px; }
+.rd-nft .rd-art { min-height:266px; }
+.rd-nft .rd-art-info { align-items:stretch; }
+.rd-nft .rd-actions { margin-top:12px; justify-content:space-between; }
+.rd-featured .rd-art-block,.rd-auction .rd-art-block { min-height:340px; }
+.rd-art-info strong,.rd-art-info b { font-weight:650; }
+.rd-art-stats { flex-direction:column; align-items:center; width:100%; padding:16px; }
+.rd-agenda-tabs { justify-content:space-between; gap:4px; }
+.rd-agenda-tabs button { display:grid; place-items:center; flex:none; min-width:43px; padding:9px 4px; border-radius:24px; }
+.rd-agenda-tabs small { font-size:12px; }
+.rd-agenda-tabs button[aria-pressed="true"] { background:var(--danger); color:white; }
+.rd-agenda .rd-widget-head { margin-bottom:19px; }
+.rd-table-wrap { max-width:100%; }
+.rd-campaigns .rd-widget-head { align-items:center; min-height:59px; margin:0 0 20px; }
+.rd-campaigns .rd-tabs button { padding:14px 0; margin-right:13px; background:transparent; border-radius:0; }
+.rd-campaigns .rd-tabs button[aria-pressed="true"] { box-shadow:inset 0 -3px var(--primary); }
+.rd-table-filters { margin-bottom:14px; justify-content:flex-start; padding-bottom:16px; }
+.rd-table-search { margin-left:auto; }
+.rd-campaigns .rd-table thead { display:none; }
+.rd-campaigns .rd-table td { padding-top:18px; padding-bottom:18px; }
+.rd-table td { vertical-align:middle; }
+.rd-table td:last-child { padding-right:0; }
+.rd-cell { white-space:normal; }
+.rd-featured-campaigns .rd-picture-tabs { gap:12px; }
+.rd-featured-campaigns .rd-picture-tabs button { width:75px; height:80px; font-size:12px; }
+@media (max-width:767px) {
+  .rd-card { padding:21px 26px 24px; }
+  .rd-city,.rd-tasks,.rd-plan,.rd-bonus { padding:0; }
+  .rd-card .rd-metric-number,.rd-stat-big { font-size:clamp(22px,5.75vw,32px); }
+  .rd-card .rd-metric-number em { font-size:15px; vertical-align:3px; }
+  .rd-card .rd-metric-label,.rd-widget-head p { font-size:13px; }
+  .rd-widget-head h2:not(.rd-metric-number) { font-size:16.2px; }
+  .rd-city .rd-promotion { padding:26px; }
+  .rd-city h2 { font-size:20px; }
+  .rd-schedule { padding-bottom:30px; }
+  .rd-projects .rd-progress { margin-top:22px; }
+  .rd-heroes .rd-heroes { margin-top:24px; }
+  .rd-plan .rd-promotion { min-height:450px; }
+  .rd-bonus .rd-promotion { min-height:232px; }
+  .rd-card.rd-facebook { min-height:263px; }
+  .rd-card.rd-follower { min-height:193px; }
+  .rd-follower .rd-badge { margin-top:10px; }
+  .rd-task-grid { padding-inline:26px; }
+  .rd-task-grid button { padding:13px; min-height:92px; }
+  .rd-nft .rd-art { min-height:266px; }
+  .rd-featured .rd-art,.rd-auction .rd-art { flex:none; min-height:200px; }
+  .rd-project-table .rd-widget-head { margin-bottom:20px; }
+  .rd-campaigns .rd-tabs button { margin-right:6px; }
+  .rd-campaigns .rd-cell { white-space:normal; }
+  .rd-table { min-width:480px; }
+}
+@media (min-width:1200px) {
+  .rd-column:has(> .rd-card + .rd-card) { display:grid; grid-auto-rows:1fr; }
+  .rd-column > .rd-grid:only-child:has([data-widget="logistics-1"]) { flex:1; }
+  .rd-column:has(> .rd-grid + .rd-card) > .rd-grid { flex:1; }
+}
+.rd-table-spark { width:85px; }
+.rd-table-spark .widget-plot.compact { height:38px; }
+.rd-table-rating { color:var(--muted); }
+.rd-table-rating > span { display:flex; }
+.rd-table-rating svg { color:var(--border); }
+.rd-table-rating svg.filled { fill:#ffc700; color:#ffc700; }
+.rd-table-rating small { display:block; margin-top:4px; }
+.rd-campaigns .rd-table { min-width:682px; }
+.rd-campaigns .rd-table td:nth-child(1) { min-width:175px; }
+.rd-campaigns .rd-table td:nth-child(4) { min-width:125px; }
+.rd-campaigns .rd-table td:nth-child(5) { min-width:150px; }
+.rd-campaigns .rd-table td:first-child .rd-cell { position:relative; padding-left:13px; min-height:47px; }
+.rd-campaigns .rd-table td:first-child .rd-cell::before { content:''; position:absolute; top:0; bottom:0; left:0; width:3px; background:#ffc700; border-radius:2px; }
+.rd-campaigns .rd-table tr:nth-child(3n+2) td:first-child .rd-cell::before { background:#4f55da; }
+.rd-campaigns .rd-table tr:nth-child(3n) td:first-child .rd-cell::before { background:var(--lime); }
+.rd-campaigns .rd-tabs { gap:12px; }
+.rd-table-filters label { display:inline-flex; align-items:center; }
+.rd-table-filters select { width:86px; border:0; color:var(--text); font-weight:600; background:transparent; }
+.rd-table-filters .rd-table-search input { width:90px; }
+.rd-table-filters label select option { background:var(--page); }
+.rd-range { position:relative; margin-left:auto; }
+.rd-range > summary { display:flex; align-items:center; justify-content:center; gap:7px; padding:8px; list-style:none; font-size:12px; font-weight:600; background:var(--soft); border-radius:7px; cursor:pointer; }
+.rd-range > div { position:absolute; right:0; top:calc(100% + 6px); z-index:3; display:grid; gap:8px; padding:12px; background:var(--card); border:1px solid var(--border); border-radius:7px; box-shadow:0 5px 20px #0002; }
+.rd-range label { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:12px; }
+.rd-range input { color:var(--text); background:var(--page); font:inherit; padding:4px; border:1px solid var(--border); border-radius:4px; }
+.rd-art-info .art-person { display:flex; gap:7px; align-items:center; }
+.art-person img { width:32px; height:32px; object-fit:cover; border-radius:8px; }
+.rd-feature-facts { display:flex; align-items:stretch; gap:12px; }
+.rd-feature-facts > div { padding:9px 12px; border:1px dashed var(--border); border-radius:7px; }
+.rd-feature-facts strong,.rd-feature-facts small { display:block; }
+.rd-art-stats small { display:block; }
+.rd-freight .rd-picture-tabs button { width:80px; height:85px; justify-content:space-around; }
+.rd-freight .rd-picture-tabs { gap:9px; }
+.rd-campaigns .rd-table td { padding-block:21px; }
+.rd-campaigns .rd-table tbody tr:first-child td { padding-top:13px; }
+.rd-schedule { padding-bottom:37px; }
+.rd-shipment-promo .rd-promotion img { width:250px; margin-block:39px; }
+.rd-shipments .widget-plot.compact,.rd-tonnage .widget-plot.compact { margin-top:38px; }
+.rd-networks[data-widget="bidding-5"] .widget-row,.rd-networks[data-widget="online-courses-6"] .widget-row,.rd-networks[data-widget="logistics-7"] .widget-row { padding-block:9.75px; }
+.rd-networks[data-widget="bidding-5"] .widget-row:first-child,.rd-networks[data-widget="online-courses-6"] .widget-row:first-child,.rd-networks[data-widget="logistics-7"] .widget-row:first-child { padding-top:0; }
+.rd-networks[data-widget="bidding-5"] .widget-row:last-child,.rd-networks[data-widget="online-courses-6"] .widget-row:last-child,.rd-networks[data-widget="logistics-7"] .widget-row:last-child { padding-bottom:0; }
+.rd-range + .rd-menu { display:none; }
+.rd-facebook-title > b { background:#1877f2; }
+@media (max-width:767px) {
+  .rd-featured .rd-art { min-height:400px; }
+  .rd-featured .rd-art-block,.rd-auction .rd-art-block { gap:28px; }
+  .rd-range { margin-left:0; }
+  .rd-bonus .rd-promotion > *:not(img) { max-width:100%; }
+  .rd-bonus .rd-promotion > img { opacity:.88; }
+  .rd-bonus h2 { padding-right:35px; }
+  .rd-campaigns .rd-table td { padding-block:16px; }
+  .rd-campaigns .rd-table-filters { gap:3px 10px; }
+  .rd-campaigns .rd-tabs { gap:5px; }
+  .rd-campaigns .rd-table-filters select { width:77px; }
+  .rd-campaigns .rd-widget-head { margin-bottom:24px; }
+  .rd-campaigns .rd-table-search { margin-left:0; }
+  .rd-recommended .widget-row,.rd-networks[data-widget="online-courses-6"] .widget-row { padding-block:9px; }
+  .rd-bonus .rd-promotion { padding:25px 26px; }
+}
+.rd-city { background-color:light-dark(#f6f1e9,var(--soft)); }
+.rd-plan { border:0; background:linear-gradient(112.14deg,#00d2ff,#3a7bd5); color:white; }
+.rd-plan .rd-promotion :is(p,small),.rd-plan-features span { color:#e1f7ff; }
+.rd-plan .rd-button { background:#ffffff38; color:white; }
+.rd-plan .rd-promotion img { height:225px; max-width:48%; }
+.rd-facebook[data-widget="social-6"] { background:#7239ea; }
+.rd-facebook-title small,.rd-facebook-values span { color:#ffffffba; }
+.rd-facebook .rd-facebook-values { width:100%; gap:12px; margin:16px 0 0; }
+.rd-facebook-values > span { flex:0 1 125px; border:1px dashed #ffffff45; border-radius:6px; padding:8px 10px; font-size:12px; }
+.rd-facebook .widget-plot.compact { flex:none; height:105px; width:100%; margin:8px 0 -20px; }
+.rd-facebook[data-widget="social-6"] .rd-facebook-title > b { color:#ffffff; background:#ffffff2b; }
+.rd-card.rd-facebook { padding-bottom:0; }
+.rd-campaigns .rd-table td:first-child .rd-cell { min-height:53px; }
+@media (max-width:767px) {
+  .rd-campaigns .rd-table td { padding-block:20px; }
+  .rd-campaigns .rd-widget-head { padding-block:3px 7px; }
+  .rd-campaigns .rd-table td:first-child .rd-cell { min-height:50px; }
+}
+@media (min-width:1200px) and (max-width:1540px) {
+  .rd-card[data-widget="marketing-2"] .rd-picture-tabs { gap:13px 20px; }
+  .rd-card[data-widget="marketing-2"] .rd-picture-tabs button { width:80px; height:85px; }
+  .rd-card[data-widget="marketing-0"] .rd-widget-head,.rd-card[data-widget="marketing-1"] .rd-widget-head { min-height:96px; }
+  .rd-card[data-widget="marketing-0"] .widget-row,.rd-card[data-widget="marketing-1"] .widget-row { min-height:42px; }
+  .rd-card.rd-featured .rd-art-info { gap:17px; }
+}
+.rd-grid { column-gap: min(var(--gap,32px), 7%); }
+.rd-card .rd-menu > summary { width:42px; height:42px; background:transparent; }
+.rd-card .rd-menu > summary svg { width:23px; height:23px; padding:3px; background:var(--soft); border-radius:6px; }
+.rd-widget-head .rd-menu { margin-left:0; }
+.rd-card .rd-picture-tabs .rd-add-campaign { color:var(--muted); align-items:center; justify-content:center; }
+.rd-highlights .highlight-number { display:flex; align-items:center; gap:5px; min-width:60px; white-space:nowrap; font-size:14px; }
+.highlight-number svg { color:var(--lime); flex:none; }
+.highlight-number svg.down { color:var(--danger); }
+.rd-links .widget-row strong { color:var(--primary); }
+.rd-featured-campaigns .rd-picture-tabs { gap:10px 19px; }
+.rd-featured-campaigns .rd-picture-tabs button { width:80px; height:85px; }
+.rd-card.rd-featured { padding:2.25rem; }
+.rd-orders { display:flex; flex-flow:row wrap; align-content:flex-start; align-items:center; gap:0 1rem; }
+.rd-orders .rd-widget-head { flex:1 0 auto; margin:6.5px 0; }
+.rd-orders .rd-table-filters { flex:0 1 auto; margin:6.5px 0; padding:0; border:0; gap:6.5px 13px; min-height:47px; }
+.rd-orders .rd-table-filters select { width:105px; }
+.rd-orders .rd-table-search { position:relative; margin-left:0; }
+.rd-orders .rd-table-search svg { position:absolute; left:13px; }
+.rd-orders .rd-table-search input { margin:0; width:150px; height:40.6px; padding-left:36px; }
+.rd-orders .rd-table-wrap { flex:0 0 100%; margin-top:6.5px; }
+.rd-orders .rd-table { min-width:660px; }
+.rd-orders .rd-table tbody td { padding-block:13.125px; }
+@media(max-width:767px) {
+  .rd-orders .rd-widget-head { min-height:37px; }
+  .rd-orders .rd-widget-head p { font-size:12px; }
+  .rd-orders .rd-table-filters { gap:1px 12px; }
+  .rd-orders .rd-table-search input { height:38px; }
+  .rd-orders .rd-table tbody td { padding-block:11.25px; }
+  .rd-card[data-widget="online-courses-6"] .rd-widget-head { flex-wrap:nowrap; gap:5px; margin-bottom:19.5px; }
+  .rd-card[data-widget="online-courses-6"] .rd-widget-head .rd-button { flex:none; padding:7px 10px; font-size:11.4px; }
+  .rd-card[data-widget="online-courses-6"] .rd-widget-head p { font-size:12px; }
+  .rd-card[data-widget="online-courses-6"] .record-copy strong { font-size:13px; }
+  .rd-card[data-widget="online-courses-6"] .record-copy small { font-size:12px; }
+}
+@media (min-width:1200px) and (max-width:1540px) {
+  .rd-card[data-widget="marketing-0"] .rd-widget-head,.rd-card[data-widget="marketing-1"] .rd-widget-head { align-content:start; }
+}
+@media (max-width:767px) {
+  .rd-shipment-promo .rd-promotion img { width:200px; margin-block:32px; }
+}

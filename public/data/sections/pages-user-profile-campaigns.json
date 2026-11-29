@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px sc-translate-middle"}
                       ]
                     }
                   ]
@@ -150,37 +150,37 @@
             {"tag":"div","class":"sc-rule"},
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
                 }
               ]
             }
@@ -207,7 +207,7 @@
               "children": [
                 {
                   "tag": "select",
-                  "class": "sc-select sc-solid-field",
+                  "class": "sc-select sc-solid-field sc-form-select-sm",
                   "attrs": {"name":"status"},
                   "children": [
                     {"tag":"option","attrs":{"value":"1","selected":true},"children":["30 Days"]},
@@ -262,7 +262,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action u-me-n3",
+                          "class": "sc-action sc-small-action sc-icon-action u-me-n3 sc-btn-clean sc-btn-icon-primary sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-3 u-text-primary"}]
@@ -327,7 +327,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -356,7 +356,7 @@
                   "tag": "div",
                   "class": "sc-sheet-body u-d-flex u-flex-column u-px-9 u-pt-6 u-pb-8",
                   "children": [
-                    {"tag":"div","class":"u-fw-bold u-mb-3","children":[" $500.00 "]},
+                    {"tag":"div","class":"u-fw-bold u-mb-3 sc-fs-2tx","children":[" $500.00 "]},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-5 u-mt-auto u-fs-6",
@@ -411,7 +411,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action u-me-n3",
+                          "class": "sc-action sc-small-action sc-icon-action u-me-n3 sc-btn-clean sc-btn-icon-primary sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-3 u-text-primary"}]
@@ -476,7 +476,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -505,7 +505,7 @@
                   "tag": "div",
                   "class": "sc-sheet-body u-d-flex u-flex-column u-px-9 u-pt-6 u-pb-8",
                   "children": [
-                    {"tag":"div","class":"u-fw-bold u-mb-3","children":[" 807k "]},
+                    {"tag":"div","class":"u-fw-bold u-mb-3 sc-fs-2tx","children":[" 807k "]},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-5 u-mt-auto u-fs-6",
@@ -559,7 +559,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action u-me-n3",
+                          "class": "sc-action sc-small-action sc-icon-action u-me-n3 sc-btn-clean sc-btn-icon-primary sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-3 u-text-primary"}]
@@ -624,7 +624,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -653,7 +653,7 @@
                   "tag": "div",
                   "class": "sc-sheet-body u-d-flex u-flex-column u-px-9 u-pt-6 u-pb-8",
                   "children": [
-                    {"tag":"div","class":"u-fw-bold u-mb-3","children":[" 1,073 "]},
+                    {"tag":"div","class":"u-fw-bold u-mb-3 sc-fs-2tx","children":[" 1,073 "]},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-5 u-mt-auto u-fs-6",
@@ -713,7 +713,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action u-me-n3",
+                          "class": "sc-action sc-small-action sc-icon-action u-me-n3 sc-btn-clean sc-btn-icon-primary sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-3 u-text-primary"}]
@@ -778,7 +778,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -807,7 +807,7 @@
                   "tag": "div",
                   "class": "sc-sheet-body u-d-flex u-flex-column u-px-9 u-pt-6 u-pb-8",
                   "children": [
-                    {"tag":"div","class":"u-fw-bold u-mb-3","children":[" 97 "]},
+                    {"tag":"div","class":"u-fw-bold u-mb-3 sc-fs-2tx","children":[" 97 "]},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-5 u-mt-auto u-fs-6",
@@ -861,7 +861,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action u-me-n3",
+                          "class": "sc-action sc-small-action sc-icon-action u-me-n3 sc-btn-clean sc-btn-icon-primary sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-3 u-text-primary"}]
@@ -926,7 +926,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -955,7 +955,7 @@
                   "tag": "div",
                   "class": "sc-sheet-body u-d-flex u-flex-column u-px-9 u-pt-6 u-pb-8",
                   "children": [
-                    {"tag":"div","class":"u-fw-bold u-mb-3","children":[" 4,109 "]},
+                    {"tag":"div","class":"u-fw-bold u-mb-3 sc-fs-2tx","children":[" 4,109 "]},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-5 u-mt-auto u-fs-6",
@@ -1015,7 +1015,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action u-me-n3",
+                          "class": "sc-action sc-small-action sc-icon-action u-me-n3 sc-btn-clean sc-btn-icon-primary sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-3 u-text-primary"}]
@@ -1080,7 +1080,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -1109,7 +1109,7 @@
                   "tag": "div",
                   "class": "sc-sheet-body u-d-flex u-flex-column u-px-9 u-pt-6 u-pb-8",
                   "children": [
-                    {"tag":"div","class":"u-fw-bold u-mb-3","children":[" 354 "]},
+                    {"tag":"div","class":"u-fw-bold u-mb-3 sc-fs-2tx","children":[" 354 "]},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-5 u-mt-auto u-fs-6",
@@ -1163,7 +1163,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action u-me-n3",
+                          "class": "sc-action sc-small-action sc-icon-action u-me-n3 sc-btn-clean sc-btn-icon-primary sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-3 u-text-primary"}]
@@ -1228,7 +1228,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -1257,7 +1257,7 @@
                   "tag": "div",
                   "class": "sc-sheet-body u-d-flex u-flex-column u-px-9 u-pt-6 u-pb-8",
                   "children": [
-                    {"tag":"div","class":"u-fw-bold u-mb-3","children":[" 566 "]},
+                    {"tag":"div","class":"u-fw-bold u-mb-3 sc-fs-2tx","children":[" 566 "]},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-5 u-mt-auto u-fs-6",
@@ -1311,7 +1311,7 @@
                       "children": [
                         {
                           "tag": "button",
-                          "class": "sc-action sc-small-action sc-icon-action u-me-n3",
+                          "class": "sc-action sc-small-action sc-icon-action u-me-n3 sc-btn-clean sc-btn-icon-primary sc-btn-active-light-primary",
                           "action": {"kind":"menu"},
                           "attrs": {"type":"button"},
                           "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-3 u-text-primary"}]
@@ -1376,7 +1376,7 @@
                                           "children": [
                                             {
                                               "tag": "label",
-                                              "class": "sc-check sc-switch sc-inline-check",
+                                              "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                               "children": [
                                                 {
                                                   "tag": "input",
@@ -1405,7 +1405,7 @@
                   "tag": "div",
                   "class": "sc-sheet-body u-d-flex u-flex-column u-px-9 u-pt-6 u-pb-8",
                   "children": [
-                    {"tag":"div","class":"u-fw-bold u-mb-3","children":[" 2.1M "]},
+                    {"tag":"div","class":"u-fw-bold u-mb-3 sc-fs-2tx","children":[" 2.1M "]},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-align-items-center u-flex-wrap u-mb-5 u-mt-auto u-fs-6",

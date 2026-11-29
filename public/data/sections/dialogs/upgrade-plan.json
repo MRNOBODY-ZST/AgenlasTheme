@@ -8,7 +8,7 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-action sc-small-action sc-icon-action",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
           "attrs": {"aria-label":"Close"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
@@ -39,8 +39,8 @@
               "tag": "div",
               "class": "u-mx-auto",
               "children": [
-                {"tag":"button","class":"sc-action u-px-6 u-py-3 u-me-2 sc-active","action":{"kind":"price","value":"month"},"children":[" Monthly "]},
-                {"tag":"button","class":"sc-action u-px-6 u-py-3","action":{"kind":"price","value":"annual"},"children":[" Annual "]}
+                {"tag":"button","class":"sc-action u-px-6 u-py-3 u-me-2 sc-active sc-btn-color-gray-500","action":{"kind":"price","value":"month"},"children":[" Monthly "]},
+                {"tag":"button","class":"sc-action u-px-6 u-py-3 sc-btn-color-gray-500","action":{"kind":"price","value":"annual"},"children":[" Annual "]}
               ]
             },
             {
@@ -57,7 +57,7 @@
                       "children": [
                         {
                           "tag": "label",
-                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 sc-active u-mb-6",
+                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 sc-active u-mb-6 sc-btn-outline-dashed sc-btn-active-primary",
                           "action": {"kind":"tab","target":"kt_upgrade_plan_startup"},
                           "children": [
                             {
@@ -66,7 +66,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6",
+                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6 sc-form-check-custom sc-form-check-solid sc-form-check-success",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"plan","value":"startup","type":"radio","checked":true,"aria-label":"Plan"}}]
                                 },
                                 {
@@ -92,7 +92,7 @@
                         },
                         {
                           "tag": "label",
-                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6",
+                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6 sc-btn-outline-dashed sc-btn-active-primary",
                           "action": {"kind":"tab","target":"kt_upgrade_plan_advanced"},
                           "children": [
                             {
@@ -101,7 +101,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6",
+                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6 sc-form-check-custom sc-form-check-solid sc-form-check-success",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"plan","value":"advanced","type":"radio","aria-label":"Plan"}}]
                                 },
                                 {
@@ -127,7 +127,7 @@
                         },
                         {
                           "tag": "label",
-                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6",
+                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6 sc-btn-outline-dashed sc-btn-active-primary",
                           "action": {"kind":"tab","target":"kt_upgrade_plan_enterprise"},
                           "children": [
                             {
@@ -136,7 +136,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6",
+                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6 sc-form-check-custom sc-form-check-solid sc-form-check-success",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"plan","value":"enterprise","type":"radio","aria-label":"Plan"}}]
                                 },
                                 {
@@ -166,7 +166,7 @@
                         },
                         {
                           "tag": "label",
-                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6",
+                          "class": "sc-nav-link sc-action sc-outline u-d-flex u-flex-stack u-text-start u-p-6 u-mb-6 sc-btn-outline-dashed sc-btn-active-primary",
                           "action": {"kind":"tab","target":"kt_upgrade_plan_custom"},
                           "children": [
                             {
@@ -175,7 +175,7 @@
                               "children": [
                                 {
                                   "tag": "div",
-                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6",
+                                  "class": "sc-check sc-inline-check u-flex-shrink-0 u-me-6 sc-form-check-custom sc-form-check-solid sc-form-check-success",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"plan","value":"custom","type":"radio","aria-label":"Plan"}}]
                                 },
                                 {

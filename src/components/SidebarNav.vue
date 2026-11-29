@@ -19,6 +19,33 @@ const prefs = usePreferencesStore()
 const base = import.meta.env.BASE_URL
 const pane = ref<HTMLElement>()
 const closeControl = ref<HTMLButtonElement>()
+const paymentsButton = ref<HTMLButtonElement>()
+const profileButton = ref<HTMLButtonElement>()
+const popover = ref<'payments'|'profile'|null>(null)
+const desktopHover=window.matchMedia('(min-width:992px) and (hover:hover)')
+let closeTimer:ReturnType<typeof setTimeout>|undefined
+function keepMenu() { clearTimeout(closeTimer) }
+function enterMenu(menu:'payments'|'profile', e:PointerEvent) {
+  clearTimeout(closeTimer)
+  if (desktopHover.matches && e.pointerType==='mouse') popover.value=menu
+}
+function leaveMenu() {
+  if (desktopHover.matches) closeTimer=setTimeout(() => { popover.value=null },140)
+}
+function selectMenu(menu:'payments'|'profile') {
+  popover.value=desktopHover.matches || popover.value!==menu ? menu : null
+}
+const payments = [
+  ['Create Invoice','apps/invoices/create'],['Create Payment','account/billing'],['Generate Bill','apps/invoices/view/invoice-1'],
+  ['Subscription','apps/subscriptions/view'],['Plans','apps/subscriptions/list'],['Billing','account/billing'],['Statements','account/statements'],
+]
+const profileLinks = [
+  ['My Profile','account/overview'],['My Projects','apps/projects/list'],['My Subscription','apps/subscriptions/view'],
+  ['My Statements','account/statements'],['Account Settings','account/settings'],['Sign Out','authentication/sign-in/basic'],
+]
+function outside(e:PointerEvent) {
+  if (!(e.target instanceof Element) || !pane.value?.contains(e.target) || !e.target.closest('.sidebar-popover,.layout-trigger,.profile-trigger')) popover.value=null
+}
 const mobile = window.matchMedia('(max-width: 991px)')
 let returnFocus: HTMLElement | null = null
 watch(
@@ -34,6 +61,12 @@ watch(
   }
 )
 function keyboard(e: KeyboardEvent) {
+  if (popover.value && e.key === 'Escape') {
+    const button = popover.value === 'profile' ? profileButton : paymentsButton
+    popover.value=null
+    button.value?.focus()
+    return
+  }
   if (!props.mobileOpen) return
   if (e.key === 'Escape') {
     emit('close')
@@ -61,16 +94,19 @@ async function revealActive() {
   const box = selected.getBoundingClientRect(), window = nav.getBoundingClientRect()
   if (box.bottom > window.bottom || box.top < window.top) nav.scrollTop += box.top - window.top - nav.clientHeight / 3
 }
-watch(() => props.current, revealActive)
+watch(() => props.current, () => { popover.value=null; void revealActive() })
 const checkWidth = () => {
   if (!mobile.matches && props.mobileOpen) emit('close')
 }
 onMounted(() => {
   void revealActive()
+  document.addEventListener('pointerdown', outside)
   window.addEventListener('keydown', keyboard)
   mobile.addEventListener('change', checkWidth)
 })
 onUnmounted(() => {
+  clearTimeout(closeTimer)
+  document.removeEventListener('pointerdown', outside)
   window.removeEventListener('keydown', keyboard)
   mobile.removeEventListener('change', checkWidth)
 })
@@ -87,13 +123,18 @@ onUnmounted(() => {
     :role="mobileOpen ? 'dialog' : undefined"
     :aria-modal="mobileOpen || undefined"
   >
-    <div class="brand-row">
+    <div class="brand-row" @pointerleave="leaveMenu">
       <a :href="homeUrl" class="brand" :aria-label="brand.name + ' home'" @click="emit('close')">
         <BrandLogo />
       </a>
-      <button class="plain-icon layout-trigger" aria-label="Layout settings" @click="emit('open', 'layout')">
-        <GoodIcon name="setting-2" :size="23" />
+      <button ref="paymentsButton" class="plain-icon layout-trigger" aria-label="Layout settings" :aria-expanded="popover==='payments'" @pointerenter="enterMenu('payments',$event)" @click="selectMenu('payments')">
+        <GoodIcon name="setting-2" :size="22.75" />
       </button>
+      <div v-if="popover==='payments'" class="sidebar-popover sidebar-payments" @pointerenter="keepMenu">
+        <small>Payments</small>
+        <a v-for="[label,path] in payments" :key="label" :href="pageHref(path)" @click="popover=null; emit('close')">{{label}}</a>
+        <button @click="popover=null;emit('open','layout')">Layout settings</button>
+      </div>
       <button
         ref="closeControl"
         class="plain-icon close-nav"
@@ -119,7 +160,7 @@ onUnmounted(() => {
         aria-label="Add project"
         @click="emit('open', 'project')"
       >
-        <GoodIcon name="plus" :size="24" />
+        <GoodIcon name="plus" :size="22.75" />
       </button>
     </div>
     <nav class="nav-scroll" aria-label="Sidebar">
@@ -136,17 +177,22 @@ onUnmounted(() => {
         />
       </section>
     </nav>
-    <div class="profile-row">
-      <button class="profile-trigger" @click="emit('open', 'profile')" aria-label="Paul Melone profile">
+    <div class="profile-row" @pointerleave="leaveMenu">
+      <button ref="profileButton" class="profile-trigger" @pointerenter="enterMenu('profile',$event)" @click="selectMenu('profile')" :aria-expanded="popover==='profile'" aria-label="Paul Melone profile">
         <img :src="base + 'media/avatars/300-1.jpg'" alt="" width="40" height="40" />
         <span><strong>Paul Melone</strong><small>Python Dev</small></span>
       </button>
+      <div v-if="popover==='profile'" class="sidebar-popover sidebar-account" @pointerenter="keepMenu">
+        <div class="profile-menu-person"><img :src="base+'media/avatars/300-1.jpg'" alt="" width="50" height="50"/><span><b>Paul Melone</b><small>Python Dev</small></span></div>
+        <a v-for="[label,path] in profileLinks" :key="path" :href="pageHref(path)" @click="popover=null;emit('close')">{{label}}<b v-if="label==='My Projects'">3</b></a>
+        <button @click="popover=null;emit('open','profile')">Profile details</button>
+      </div>
       <a
         class="plain-icon signout"
         :href="pageHref('authentication/sign-in/basic')"
         aria-label="View sign-in demo"
         title="View sign-in demo"
-        ><GoodIcon name="entrance-left" :size="20"
+        ><GoodIcon name="entrance-left" :size="19.5"
       /></a>
     </div>
   </aside>

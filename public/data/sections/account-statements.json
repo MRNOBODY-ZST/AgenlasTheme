@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px sc-translate-middle sc-border-4"}
                       ]
                     }
                   ]
@@ -101,7 +101,7 @@
                               "tag": "div",
                               "class": "u-me-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action","action":{"kind":"menu"},"children":[{"tag":"i","class":"u-fs-3"}]},
+                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action sc-btn-bg-light sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","class":"u-fs-3","icon":"three-dots"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
@@ -162,7 +162,7 @@
                                                   "children": [
                                                     {
                                                       "tag": "label",
-                                                      "class": "sc-check sc-switch sc-inline-check",
+                                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                       "children": [
                                                         {
                                                           "tag": "input",
@@ -264,47 +264,47 @@
             },
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active sc-text-active-primary","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
                 }
               ]
             }
@@ -438,7 +438,7 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-sheet-head",
+          "class": "sc-sheet-head sc-card-header-stretch",
           "children": [
             {"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","class":"u-m-0 u-text-gray-800","children":["Statement"]}]},
             {
@@ -447,7 +447,7 @@
               "children": [
                 {
                   "tag": "ul",
-                  "class": "sc-nav-list u-fs-5 u-fw-semibold sc-line-tabs",
+                  "class": "sc-nav-list u-fs-5 u-fw-semibold sc-line-tabs sc-nav-stretch sc-border-transparent",
                   "children": [
                     {
                       "tag": "li",
@@ -455,7 +455,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-nav-link sc-active",
+                          "class": "sc-nav-link sc-active sc-text-active-gray-800",
                           "action": {"kind":"tab","target":"kt_referrals_1"},
                           "attrs": {"id":"sec-kt_referrals_year_tab","href":"#kt_referrals_1"},
                           "children": [" This Year "]
@@ -468,7 +468,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-nav-link u-me-4",
+                          "class": "sc-nav-link u-me-4 sc-text-active-gray-800",
                           "action": {"kind":"tab","target":"kt_referrals_2"},
                           "attrs": {"id":"sec-kt_referrals_2019_tab","href":"#kt_referrals_2"},
                           "children": [" 2025 "]
@@ -481,7 +481,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-nav-link u-me-4",
+                          "class": "sc-nav-link u-me-4 sc-text-active-gray-800",
                           "action": {"kind":"tab","target":"kt_referrals_3"},
                           "attrs": {"id":"sec-kt_referrals_2018_tab","href":"#kt_referrals_3"},
                           "children": [" 2024 "]
@@ -494,7 +494,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-nav-link u-ms-8",
+                          "class": "sc-nav-link u-ms-8 sc-text-active-gray-800",
                           "action": {"kind":"tab","target":"kt_referrals_4"},
                           "attrs": {"id":"sec-kt_referrals_2017_tab","href":"#kt_referrals_4"},
                           "children": [" 2023 "]
@@ -523,11 +523,11 @@
                   "children": [
                     {
                       "tag": "table",
-                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-table-row-solid sc-gs-9",
                       "children": [
                         {
                           "tag": "thead",
-                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold sc-bg-lighten",
                           "children": [
                             {
                               "tag": "tr",
@@ -552,7 +552,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["102445788"]},
                                 {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$38.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -562,7 +562,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["423445721"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -572,7 +572,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["312445984"]},
                                 {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$76.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -582,7 +582,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["312445984"]},
                                 {"tag":"td","children":["Iphone 12 Pro Mockup Mega Bundle"]},
                                 {"tag":"td","class":"u-text-success","children":["$5.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -592,7 +592,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["523445943"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-1.30"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -602,7 +602,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["231445943"]},
                                 {"tag":"td","children":["Parcel Shipping / Delivery Service App"]},
                                 {"tag":"td","class":"u-text-success","children":["$204.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -612,7 +612,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["426445943"]},
                                 {"tag":"td","children":["Visual Design Illustration"]},
                                 {"tag":"td","class":"u-text-success","children":["$31.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -622,7 +622,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["984445943"]},
                                 {"tag":"td","children":["Abstract Vusial Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$52.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -632,7 +632,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["324442313"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-0.80"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             }
                           ]
@@ -654,11 +654,11 @@
                   "children": [
                     {
                       "tag": "table",
-                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-table-row-solid sc-gs-9",
                       "children": [
                         {
                           "tag": "thead",
-                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold sc-bg-lighten",
                           "children": [
                             {
                               "tag": "tr",
@@ -683,7 +683,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["523445943"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-1.30"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -693,7 +693,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["231445943"]},
                                 {"tag":"td","children":["Parcel Shipping / Delivery Service App"]},
                                 {"tag":"td","class":"u-text-success","children":["$204.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -703,7 +703,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["426445943"]},
                                 {"tag":"td","children":["Visual Design Illustration"]},
                                 {"tag":"td","class":"u-text-success","children":["$31.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -713,7 +713,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["984445943"]},
                                 {"tag":"td","children":["Abstract Vusial Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$52.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -723,7 +723,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["324442313"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-0.80"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -733,7 +733,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["102445788"]},
                                 {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$38.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -743,7 +743,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["423445721"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -753,7 +753,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["312445984"]},
                                 {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$76.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -763,7 +763,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["312445984"]},
                                 {"tag":"td","children":["Iphone 12 Pro Mockup Mega Bundle"]},
                                 {"tag":"td","class":"u-text-success","children":["$5.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             }
                           ]
@@ -785,11 +785,11 @@
                   "children": [
                     {
                       "tag": "table",
-                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-table-row-solid sc-gs-9",
                       "children": [
                         {
                           "tag": "thead",
-                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold sc-bg-lighten",
                           "children": [
                             {
                               "tag": "tr",
@@ -814,7 +814,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["426445943"]},
                                 {"tag":"td","children":["Visual Design Illustration"]},
                                 {"tag":"td","class":"u-text-success","children":["$31.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -824,7 +824,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["984445943"]},
                                 {"tag":"td","children":["Abstract Vusial Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$52.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -834,7 +834,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["324442313"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-0.80"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -844,7 +844,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["312445984"]},
                                 {"tag":"td","children":["Iphone 12 Pro Mockup Mega Bundle"]},
                                 {"tag":"td","class":"u-text-success","children":["$5.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -854,7 +854,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["102445788"]},
                                 {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$38.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -864,7 +864,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["423445721"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -874,7 +874,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["312445984"]},
                                 {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$76.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -884,7 +884,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["523445943"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-1.30"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -894,7 +894,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["231445943"]},
                                 {"tag":"td","children":["Parcel Shipping / Delivery Service App"]},
                                 {"tag":"td","class":"u-text-success","children":["$204.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             }
                           ]
@@ -916,11 +916,11 @@
                   "children": [
                     {
                       "tag": "table",
-                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-table-row-solid sc-gs-9",
                       "children": [
                         {
                           "tag": "thead",
-                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                          "class": "u-border-gray-200 u-fs-5 u-fw-semibold sc-bg-lighten",
                           "children": [
                             {
                               "tag": "tr",
@@ -945,7 +945,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["102445788"]},
                                 {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$38.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -955,7 +955,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["423445721"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -965,7 +965,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["102445788"]},
                                 {"tag":"td","children":["Darknight transparency 36 Icons Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$38.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -975,7 +975,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["423445721"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-2.60"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -985,7 +985,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["426445943"]},
                                 {"tag":"td","children":["Visual Design Illustration"]},
                                 {"tag":"td","class":"u-text-success","children":["$31.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -995,7 +995,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["984445943"]},
                                 {"tag":"td","children":["Abstract Vusial Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$52.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -1005,7 +1005,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["324442313"]},
                                 {"tag":"td","children":["Seller Fee"]},
                                 {"tag":"td","class":"u-text-danger","children":["$-0.80"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -1015,7 +1015,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["312445984"]},
                                 {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$76.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             },
                             {
@@ -1025,7 +1025,7 @@
                                 {"tag":"td","class":"u-ps-0","children":["312445984"]},
                                 {"tag":"td","children":["Cartoon Mobile Emoji Phone Pack"]},
                                 {"tag":"td","class":"u-text-success","children":["$76.00"]},
-                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action","children":["Download"]}]}
+                                {"tag":"td","class":"u-text-center","children":[{"tag":"button","class":"sc-action sc-button-light sc-small-action sc-btn-active-light-primary","children":["Download"]}]}
                               ]
                             }
                           ]

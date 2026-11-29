@@ -4,6 +4,8 @@ export interface Cell {
   members?: ({ image: number } | { label: string; tone: 'danger' | 'primary' | 'info' | 'dark' })[]
   budget?: number
   category?: string
+  trend?: number[]
+  stars?: number
   share?: number
   color?: string
 }
@@ -17,6 +19,10 @@ export interface ChartData {
   axis?: { min: number; max: number; intervals: number }
   stroke?: string
   fillOpacity?: number
+  pointColors?: string[]
+  cumulative?: boolean
+  columnWidth?: number
+  showValues?: boolean
   tooltipPrefix?: string
   tooltipSuffix?: string
 }

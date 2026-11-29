@@ -44,7 +44,7 @@ defineExpose({focus:()=>editor.value?.focus()})
     <div class="recipient-line"><strong>To:</strong><RecipientField v-model="draft.to" label="To" :contacts="store.fixture?.contacts || []"/><div class="cc-buttons"><button v-if="!showCc" type="button" @click="toggle('Cc')">Cc</button><button v-if="!showBcc" type="button" @click="toggle('Bcc')">Bcc</button></div></div>
     <div v-if="showCc" class="recipient-line"><strong>Cc:</strong><RecipientField v-model="draft.cc" label="Cc" :contacts="store.fixture?.contacts || []"/><button type="button" class="messaging-icon" aria-label="Remove Cc" @click="showCc=false;draft.cc=''"><X/></button></div>
     <div v-if="showBcc" class="recipient-line"><strong>Bcc:</strong><RecipientField v-model="draft.bcc" label="Bcc" :contacts="store.fixture?.contacts || []"/><button type="button" class="messaging-icon" aria-label="Remove Bcc" @click="showBcc=false;draft.bcc=''"><X/></button></div>
-    <input v-if="!isReply" v-model="draft.subject" class="mail-subject-input" aria-label="Subject" placeholder="Subject"/>
+    <input v-model="draft.subject" class="mail-subject-input" aria-label="Subject" placeholder="Subject"/>
     <div class="format-tools" role="toolbar" aria-label="Message formatting">
       <select v-model="format" aria-label="Paragraph style" @change="command('formatBlock',format)"><option value="p">Normal</option><option value="h2">Heading 1</option><option value="h3">Heading 2</option></select>
       <button v-for="[label,icon,cmd] in [['Bold',Bold,'bold'],['Italic',Italic,'italic'],['Underline',Underline,'underline']]" :key="String(label)" type="button" :aria-label="String(label)" :title="String(label)" @mousedown.prevent @click="command(String(cmd))"><component :is="icon"/></button>

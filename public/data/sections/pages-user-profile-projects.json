@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-h-15px u-w-15px sc-translate-middle"}
                       ]
                     }
                   ]
@@ -150,37 +150,37 @@
             {"tag":"div","class":"sc-rule"},
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/projects"},"children":[" Projects "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/campaigns"},"children":[" Campaigns "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/documents"},"children":[" Documents "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/followers"},"children":[" Followers "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=pages/user-profile/activity"},"children":[" Activity "]}]
                 }
               ]
             }
@@ -207,7 +207,7 @@
               "children": [
                 {
                   "tag": "select",
-                  "class": "sc-select sc-solid-field u-w-125px",
+                  "class": "sc-select sc-solid-field u-w-125px sc-form-select-sm",
                   "attrs": {"name":"status"},
                   "children": [
                     {"tag":"option","attrs":{"value":"Active","selected":true},"children":["Active"]},
@@ -318,7 +318,7 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Susan Redwood"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold","children":["S"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold sc-text-inverse-primary","children":["S"]}]
                         }
                       ]
                     }
@@ -397,7 +397,7 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Alan Warden"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold","children":["A"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold sc-text-inverse-warning","children":["A"]}]
                         },
                         {
                           "tag": "div",
@@ -498,7 +498,7 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Mike Garcie"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-info u-fw-bold","children":["M"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-info u-fw-bold sc-text-inverse-info","children":["M"]}]
                         }
                       ]
                     }
@@ -577,13 +577,13 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Nich Warden"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold","children":["N"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold sc-text-inverse-warning","children":["N"]}]
                         },
                         {
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Rob Otto"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-success u-fw-bold","children":["R"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-success u-fw-bold sc-text-inverse-success","children":["R"]}]
                         }
                       ]
                     }
@@ -678,7 +678,7 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Susan Redwood"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold","children":["S"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold sc-text-inverse-primary","children":["S"]}]
                         }
                       ]
                     }
@@ -767,7 +767,7 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Robin Watterman"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-success u-fw-bold","children":["R"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-success u-fw-bold sc-text-inverse-success","children":["R"]}]
                         }
                       ]
                     }
@@ -862,7 +862,7 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Emma Smith"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold","children":["S"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-primary u-fw-bold sc-text-inverse-primary","children":["S"]}]
                         }
                       ]
                     }
@@ -945,7 +945,7 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Alan Warden"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold","children":["A"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-warning u-fw-bold sc-text-inverse-warning","children":["A"]}]
                         },
                         {
                           "tag": "div",
@@ -1046,7 +1046,7 @@
                           "tag": "div",
                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                           "attrs": {"title":"Mike Collin"},
-                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-info u-fw-bold","children":["M"]}]
+                          "children": [{"tag":"span","class":"sc-avatar-fill u-bg-info u-fw-bold sc-text-inverse-info","children":["M"]}]
                         }
                       ]
                     }

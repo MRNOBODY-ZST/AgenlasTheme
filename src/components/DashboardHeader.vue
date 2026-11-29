@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref, nextTick, watch } from 'vue'
-import { LayoutGrid, Check, ArrowUpRight, Package, ShoppingBag, ChartNoAxesCombined, Bell } from '@lucide/vue'
+import { Check, ChevronRight, Package, ShoppingBag, ChartNoAxesCombined, Bell } from '@lucide/vue'
 import { brand, homeUrl } from '../brand'
 import BrandLogo from './BrandLogo.vue'
 import GoodIcon from './GoodIcon.vue'
@@ -17,7 +17,7 @@ type SearchResult =
   | { kind: 'Order'; title: string; detail: string; row: ProductOrder }
   | { kind: 'Stock'; title: string; detail: string; row: StockItem }
 type Popover = 'search' | 'apps' | 'theme' | 'notifications'
-const props = defineProps<{ title: string; trail: string[]; headerLogo?: boolean; subtitle?: string }>()
+const props = defineProps<{ title: string; trail: string[]; headerLogo?: boolean; showProfile?: boolean; subtitle?: string }>()
 const router = useRouter()
 const emit = defineEmits<{
   nav: []
@@ -34,21 +34,41 @@ const open = ref<Popover | null>(null),
   query = ref(''),
   index = ref(0)
 const base = import.meta.env.BASE_URL
+const desktopHover = window.matchMedia('(min-width:992px) and (hover:hover)')
+let themeTimer: ReturnType<typeof setTimeout> | undefined
+function hoverTheme(e: PointerEvent) {
+  clearTimeout(themeTimer)
+  if (desktopHover.matches && e.pointerType === 'mouse') open.value = 'theme'
+}
+function leaveTheme() {
+  if (desktopHover.matches) themeTimer = setTimeout(() => { if (open.value==='theme') open.value=null }, 140)
+}
 const themes: { value: Theme; label: string; icon: ShellGlyph }[] = [
   { value: 'light', label: 'Light', icon: 'night-day' },
   { value: 'dark', label: 'Dark', icon: 'moon' },
   { value: 'system', label: 'System', icon: 'screen' },
 ]
+const shortcuts = [
+  { title:'Accounting', detail:'eCommerce', path:'apps/projects/budget', icon:'dollar' },
+  { title:'Administration', detail:'Console', path:'apps/projects/settings', icon:'sms' },
+  { title:'Projects', detail:'Pending Tasks', path:'apps/projects/list', icon:'abstract-41' },
+  { title:'Customers', detail:'Latest cases', path:'apps/projects/users', icon:'briefcase' },
+] as const
+const tabs = ['Alerts','Updates','Logs'] as const
+const notificationTab = ref<typeof tabs[number]>('Alerts')
 const notifications = ref([
-  {
-    title: 'Pending orders',
-    subtitle: 'Review orders awaiting confirmation',
-    id: 'product-orders',
-    read: false,
-  },
-  { title: 'Low stock', subtitle: 'Check the latest stock report', id: 'stock-report', read: false },
-  { title: 'Product deliveries', subtitle: 'Review shipment updates', id: 'product-delivery', read: false },
+  { title:'Project Alice', subtitle:'Phase 1 development', time:'1 hr', path:'apps/projects/project', read:false },
+  { title:'HR Confidential', subtitle:'Confidential staff documents', time:'2 hrs', path:'apps/projects/files', read:false },
+  { title:'Company HR', subtitle:'Corporate staff profiles', time:'5 hrs', path:'apps/projects/users', read:false },
+  { title:'Project Redux', subtitle:'New frontend admin theme', time:'2 days', path:'apps/projects/list', read:true },
+  { title:'Project Briefing', subtitle:'Product launch status update', time:'21 Jan', path:'apps/projects/activity', read:true },
 ])
+const logs = [
+  ['200 OK','New order','Just now','apps/ecommerce/sales/listing'],
+  ['500 ERR','New customer','2 hrs','apps/customers/list'],
+  ['200 OK','Payment process','5 hrs','account/billing'],
+  ['300 WRN','Search query','2 days','account/logs'],
+]
 const unread = computed(() => notifications.value.filter((item) => !item.read).length)
 const results = computed<SearchResult[]>(() => {
   const term = query.value.trim().toLowerCase()
@@ -58,7 +78,13 @@ const results = computed<SearchResult[]>(() => {
     detail: 'Dashboard',
     id: s.id,
   }))
-  if (!term) return items
+  if (!term) return [
+    { kind:'Page', title:'BoomApp by Keenthemes', detail:'#45789', path:'apps/projects/project' },
+    { kind:'Page', title:'Kept API Project Meeting', detail:'#84050', path:'apps/calendar' },
+    { kind:'Page', title:'KPI Monitoring App Launch', detail:'#84250', path:'dashboards/marketing' },
+    { kind:'Page', title:'Project Reference FAQ', detail:'#67945', path:'pages/corporate/faq' },
+    { kind:'Page', title:'FitPro App Development', detail:'#84250', path:'apps/projects/list' },
+  ]
   for (const p of pageList)
     items.push({ kind: 'Page', title: p.name, detail: p.trail.join(' / '), path: p.path })
   for (const row of commerce.data?.orders ?? [])
@@ -98,10 +124,6 @@ function step(direction: number) {
   if (results.value.length)
     index.value = (index.value + direction + results.value.length) % results.value.length
 }
-function jump(id: string) {
-  open.value = null
-  emit('jump', id)
-}
 function outside(e: PointerEvent) {
   if (!root.value?.contains(e.target as Node)) open.value = null
 }
@@ -120,6 +142,7 @@ onMounted(() => {
   document.addEventListener('keydown', keyboard)
 })
 onUnmounted(() => {
+  clearTimeout(themeTimer)
   document.removeEventListener('pointerdown', outside)
   document.removeEventListener('keydown', keyboard)
 })
@@ -129,7 +152,7 @@ onUnmounted(() => {
   <header ref="root" class="topbar" @focusout="blur">
     <div class="mobile-brand">
       <button class="plain-icon" aria-label="Open navigation" @click="emit('nav')">
-        <GoodIcon name="abstract-14" :size="23" />
+        <GoodIcon name="abstract-14" :size="22.75" />
       </button>
       <a :href="homeUrl" :aria-label="brand.name + ' home'">
         <picture><source media="(max-width: 440px)" :srcset="homeUrl + brand.iconPath" /><BrandLogo /></picture>
@@ -150,7 +173,7 @@ onUnmounted(() => {
           <GoodIcon name="magnifier" :size="22" />
         </button>
         <label class="search-box"
-          ><GoodIcon name="magnifier" :size="18" /><input
+          ><GoodIcon name="magnifier" :size="17.55" /><input
             ref="searchInput"
             v-model="query"
             placeholder="Search..."
@@ -166,7 +189,7 @@ onUnmounted(() => {
             @keydown.enter.prevent="choose(results[index])"
         /></label>
         <div v-if="open === 'search'" class="flyout search-results">
-          <strong class="fly-heading">{{ query.trim() ? 'Search results' : 'Dashboard sections' }}</strong>
+          <strong class="fly-heading">{{ query.trim() ? 'Search results' : 'Recently Searched:' }}</strong>
           <div id="dashboard-results" role="listbox" aria-label="Search results">
             <button
               v-for="(item, i) in results"
@@ -200,14 +223,16 @@ onUnmounted(() => {
           :aria-expanded="open === 'apps'"
           @click="toggle('apps')"
         >
-          <GoodIcon name="element-11" :size="23" />
+          <GoodIcon name="element-11" :size="22.75" />
         </button>
-        <div v-if="open === 'apps'" class="flyout shortcuts">
-          <strong class="fly-heading">Quick links</strong>
-          <button v-for="s in sections.slice(2)" :key="s.id" @click="jump(s.id)">
-            <LayoutGrid :size="16" /><span>{{ s.title }}</span
-            ><ArrowUpRight :size="14" />
-          </button>
+        <div v-if="open === 'apps'" class="flyout shortcuts rich-menu">
+          <div class="menu-cover"><h2>Quick Links</h2><small>25 pending tasks</small></div>
+          <div class="quick-grid">
+            <a v-for="s in shortcuts" :key="s.path" :href="pageHref(s.path)" @click="open=null">
+              <GoodIcon :name="s.icon" :size="34"/><b>{{s.title}}</b><small>{{s.detail}}</small>
+            </a>
+          </div>
+          <a class="menu-footer-link" :href="pageHref('pages/user-profile/activity')" @click="open=null">View All <ChevronRight :size="14"/></a>
         </div>
       </div>
       <button
@@ -218,16 +243,16 @@ onUnmounted(() => {
           emit('chat')
         }"
       >
-        <GoodIcon name="message-text-2" :size="23" />
+        <GoodIcon name="message-text-2" :size="22.75" />
       </button>
-      <div class="tool-wrap">
+      <div class="tool-wrap" @pointerenter="hoverTheme" @pointerleave="leaveTheme">
         <button
           class="tool-button"
           aria-label="Theme mode"
           :aria-expanded="open === 'theme'"
-          @click="toggle('theme')"
+          @click="desktopHover.matches ? (open = 'theme') : toggle('theme')"
         >
-          <GoodIcon :name="prefs.dark ? 'moon' : 'night-day'" :size="23" />
+          <GoodIcon :name="prefs.dark ? 'moon' : 'night-day'" :size="22.75" />
         </button>
         <div v-if="open === 'theme'" class="flyout theme-menu">
           <button
@@ -253,36 +278,27 @@ onUnmounted(() => {
         >
           {{ unread }}
         </button>
-        <div v-if="open === 'notifications'" class="flyout notification-menu">
-          <div class="fly-title">
-            <strong>Notifications</strong
-            ><button
-              class="text-button"
-              :disabled="!unread"
-              @click="notifications.forEach((n) => (n.read = true))"
-            >
-              Mark all read
-            </button>
+        <div v-if="open === 'notifications'" class="flyout notification-menu rich-menu">
+          <div class="menu-cover notification-cover"><h2>Notifications <small>24 reports</small></h2>
+            <div class="notice-tabs" role="group" aria-label="Notification sections">
+              <button v-for="tab in tabs" :key="tab" :aria-pressed="notificationTab===tab" @click="notificationTab=tab">{{tab}}</button>
+            </div>
           </div>
-          <button
-            v-for="n in notifications"
-            :key="n.id"
-            :class="{ 'already-read': n.read }"
-            @click="() => {
-              n.read = true
-              jump(n.id)
-            }"
-          >
-            <Bell :size="17" /><span
-              ><b>{{ n.title }}</b
-              ><small>{{ n.subtitle }}</small></span
-            ><i v-if="!n.read" class="unread-dot" />
-          </button>
+          <div v-if="notificationTab==='Alerts'" class="notice-list">
+            <a v-for="n in notifications" :key="n.title" :href="pageHref(n.path)" @click="n.read=true; open=null">
+              <span class="notice-symbol"><Bell :size="18"/></span><span><b>{{n.title}}</b><small>{{n.subtitle}}</small></span><time>{{n.time}}</time>
+            </a>
+            <button class="text-button read-all" :disabled="!unread" @click="notifications.forEach(n => n.read=true)">Mark all read</button>
+          </div>
+          <div v-else-if="notificationTab==='Updates'" class="notice-update"><GoodIcon name="rocket" :size="40"/><h3>Project updates</h3><a :href="pageHref('apps/projects/activity')" @click="open=null">View project activity</a></div>
+          <div v-else class="notice-list"><a v-for="[status,name,time,path] in logs" :key="name" :href="pageHref(path)" @click="open=null"><em>{{status}}</em><b>{{name}}</b><time>{{time}}</time></a></div>
+          <a class="menu-footer-link" :href="pageHref('pages/user-profile/activity')" @click="open=null">View All <ChevronRight :size="14"/></a>
         </div>
       </div>
-      <a v-if="headerLogo" :href="pageHref('account/overview')" class="header-profile"
+      <a v-if="showProfile" :href="pageHref('account/overview')" class="header-profile"
         ><img :src="base + 'media/avatars/300-1.jpg'" alt="My profile"
       /></a>
     </div>
   </header>
 </template>
+<style scoped src="./header-menus.css"></style>

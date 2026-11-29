@@ -8,7 +8,7 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-action sc-small-action sc-icon-action",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
           "attrs": {"aria-label":"Close"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
@@ -17,7 +17,7 @@
     },
     {
       "tag": "div",
-      "class": "sc-dialog-body u-px-10 u-px-lg-15 u-pt-0 u-pb-15",
+      "class": "sc-dialog-body u-px-10 u-px-lg-15 u-pt-0 u-pb-15 sc-scroll-y",
       "children": [
         {
           "tag": "form",
@@ -142,7 +142,7 @@
                 },
                 {
                   "tag": "label",
-                  "class": "sc-check sc-switch sc-inline-check",
+                  "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                   "children": [
                     {"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox","checked":true}},
                     {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Allowed "]}
@@ -172,7 +172,7 @@
                       "children": [
                         {
                           "tag": "label",
-                          "class": "sc-check sc-inline-check u-me-10",
+                          "class": "sc-check sc-inline-check u-me-10 sc-form-check-custom sc-form-check-solid",
                           "children": [
                             {
                               "tag": "input",
@@ -184,7 +184,7 @@
                         },
                         {
                           "tag": "label",
-                          "class": "sc-check sc-inline-check",
+                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                           "children": [
                             {"tag":"input","class":"sc-check-input u-h-20px u-w-20px","attrs":{"name":"communication[]","value":"phone","type":"checkbox","aria-label":"Email"}},
                             {"tag":"span","class":"sc-check-label u-fw-semibold","children":[" Phone "]}

@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px sc-translate-middle sc-border-4"}
                       ]
                     }
                   ]
@@ -101,7 +101,7 @@
                               "tag": "div",
                               "class": "u-me-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action","action":{"kind":"menu"},"children":[{"tag":"i","class":"u-fs-3"}]},
+                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action sc-btn-bg-light sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","class":"u-fs-3","icon":"three-dots"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
@@ -162,7 +162,7 @@
                                                   "children": [
                                                     {
                                                       "tag": "label",
-                                                      "class": "sc-check sc-switch sc-inline-check",
+                                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                       "children": [
                                                         {
                                                           "tag": "input",
@@ -264,47 +264,47 @@
             },
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active sc-text-active-primary","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
                 }
               ]
             }
@@ -326,7 +326,7 @@
               "children": [
                 {
                   "tag": "div",
-                  "class": "sc-sheet-head",
+                  "class": "sc-sheet-head sc-card-header-stretch",
                   "children": [
                     {"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","class":"u-m-0 u-text-gray-900","children":["Security Summary"]}]},
                     {
@@ -335,7 +335,7 @@
                       "children": [
                         {
                           "tag": "ul",
-                          "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+                          "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-border-transparent",
                           "attrs": {"id":"sec-kt_security_summary_tabs"},
                           "children": [
                             {
@@ -344,7 +344,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "sc-nav-link sc-active",
+                                  "class": "sc-nav-link sc-active sc-text-active-primary",
                                   "action": {"kind":"tab","target":"kt_security_summary_tab_pane_hours"},
                                   "attrs": {"href":"#kt_security_summary_tab_pane_hours"},
                                   "children": ["12 Hours"]
@@ -357,7 +357,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "sc-nav-link",
+                                  "class": "sc-nav-link sc-text-active-primary",
                                   "action": {"kind":"tab","target":"kt_security_summary_tab_pane_day"},
                                   "attrs": {"id":"sec-kt_security_summary_tab_day","href":"#kt_security_summary_tab_pane_day"},
                                   "children": ["Day"]
@@ -370,7 +370,7 @@
                               "children": [
                                 {
                                   "tag": "a",
-                                  "class": "sc-nav-link",
+                                  "class": "sc-nav-link sc-text-active-primary",
                                   "action": {"kind":"tab","target":"kt_security_summary_tab_pane_week"},
                                   "attrs": {"id":"sec-kt_security_summary_tab_week","href":"#kt_security_summary_tab_pane_week"},
                                   "children": ["Week"]
@@ -409,7 +409,7 @@
                                       "class": "u-border u-border-dashed u-border-gray-300 u-text-center u-min-w-125px u-rounded u-pt-4 u-pb-2 u-my-3",
                                       "children": [
                                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-success u-d-block","children":["User Sign-in"]},
-                                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["36,899"]}
+                                        {"tag":"span","class":"u-fw-bold u-text-gray-900 sc-fs-2hx","children":["36,899"]}
                                       ]
                                     }
                                   ]
@@ -423,7 +423,7 @@
                                       "class": "u-border u-border-dashed u-border-gray-300 u-text-center u-min-w-125px u-rounded u-pt-4 u-pb-2 u-my-3",
                                       "children": [
                                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-primary u-d-block","children":["Admin Sign-in"]},
-                                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["72"]}
+                                        {"tag":"span","class":"u-fw-bold u-text-gray-900 sc-fs-2hx","children":["72"]}
                                       ]
                                     }
                                   ]
@@ -437,7 +437,7 @@
                                       "class": "u-border u-border-dashed u-border-gray-300 u-text-center u-min-w-125px u-rounded u-pt-4 u-pb-2 u-my-3",
                                       "children": [
                                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-danger u-d-block","children":["Failed Attempts"]},
-                                        {"tag":"span","class":"u-fw-bold u-text-gray-900","children":["291"]}
+                                        {"tag":"span","class":"u-fw-bold u-text-gray-900 sc-fs-2hx","children":["291"]}
                                       ]
                                     }
                                   ]
@@ -463,7 +463,7 @@
                                           "children": [
                                             {
                                               "tag": "a",
-                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-active",
+                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-active sc-btn-color-gray-500",
                                               "action": {"kind":"tab","target":"kt_security_summary_tab_pane_hours_agents"},
                                               "attrs": {"id":"sec-kt_security_summary_tab_hours_agents","href":"#kt_security_summary_tab_pane_hours_agents"},
                                               "children": [" Agents "]
@@ -476,7 +476,7 @@
                                           "children": [
                                             {
                                               "tag": "a",
-                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold",
+                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-btn-color-gray-500",
                                               "action": {"kind":"tab","target":"kt_security_summary_tab_pane_hours_clients"},
                                               "attrs": {"id":"sec-kt_security_summary_tab_hours_clients","href":"#kt_security_summary_tab_pane_hours_clients"},
                                               "children": [" Clients "]
@@ -527,7 +527,7 @@
                                       "class": "u-border u-border-dashed u-border-gray-300 u-text-center u-min-w-125px u-rounded u-pt-4 u-pb-2 u-my-3",
                                       "children": [
                                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-success u-d-block","children":["User Sign-in"]},
-                                        {"tag":"span","class":"u-fw-bold u-text-gray-800","children":["30,467"]}
+                                        {"tag":"span","class":"u-fw-bold u-text-gray-800 sc-fs-2hx","children":["30,467"]}
                                       ]
                                     }
                                   ]
@@ -541,7 +541,7 @@
                                       "class": "u-border u-border-dashed u-border-gray-300 u-text-center u-min-w-125px u-rounded u-pt-4 u-pb-2 u-my-3",
                                       "children": [
                                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-primary u-d-block","children":["Admin Sign-in"]},
-                                        {"tag":"span","class":"u-fw-bold u-text-gray-800","children":["120"]}
+                                        {"tag":"span","class":"u-fw-bold u-text-gray-800 sc-fs-2hx","children":["120"]}
                                       ]
                                     }
                                   ]
@@ -555,7 +555,7 @@
                                       "class": "u-border u-border-dashed u-border-gray-300 u-text-center u-min-w-125px u-rounded u-pt-4 u-pb-2 u-my-3",
                                       "children": [
                                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-danger u-d-block","children":["Failed Attempts"]},
-                                        {"tag":"span","class":"u-fw-bold u-text-gray-800","children":["23"]}
+                                        {"tag":"span","class":"u-fw-bold u-text-gray-800 sc-fs-2hx","children":["23"]}
                                       ]
                                     }
                                   ]
@@ -581,7 +581,7 @@
                                           "children": [
                                             {
                                               "tag": "a",
-                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-active",
+                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-active sc-btn-color-gray-500",
                                               "action": {"kind":"tab","target":"kt_security_summary_tab_pane_day_agents"},
                                               "attrs": {"id":"sec-kt_security_summary_tab_day_agents","href":"#kt_security_summary_tab_pane_day_agents"},
                                               "children": [" Agents "]
@@ -594,7 +594,7 @@
                                           "children": [
                                             {
                                               "tag": "a",
-                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold",
+                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-btn-color-gray-500",
                                               "action": {"kind":"tab","target":"kt_security_summary_tab_pane_day_clients"},
                                               "attrs": {"id":"sec-kt_security_summary_tab_day_clients","href":"#kt_security_summary_tab_pane_day_clients"},
                                               "children": [" Clients "]
@@ -699,7 +699,7 @@
                                           "children": [
                                             {
                                               "tag": "a",
-                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-active",
+                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-active sc-btn-color-gray-500",
                                               "action": {"kind":"tab","target":"kt_security_summary_tab_pane_week_agents"},
                                               "attrs": {"id":"sec-kt_security_summary_tab_week_agents","href":"#kt_security_summary_tab_pane_week_agents"},
                                               "children": [" Agents "]
@@ -712,7 +712,7 @@
                                           "children": [
                                             {
                                               "tag": "a",
-                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold",
+                                              "class": "sc-nav-link sc-action u-py-2 u-px-5 u-fs-6 u-fw-semibold sc-btn-color-gray-500",
                                               "action": {"kind":"tab","target":"kt_security_summary_tab_pane_week_clients"},
                                               "attrs": {"id":"sec-kt_security_summary_tab_week_clients","href":"#kt_security_summary_tab_pane_week_clients"},
                                               "children": [" Clients "]
@@ -837,7 +837,7 @@
                                       "class": "u-d-flex u-flex-stack u-pt-8",
                                       "children": [
                                         {"tag":"span","class":"sc-tag sc-badge-light-primary u-fs-7 u-fw-bold u-me-2","children":["Oct 05, 2021"]},
-                                        {"tag":"a","class":"sc-action sc-button-light sc-small-action u-fs-7 u-fw-bold u-px-5","attrs":{"href":"#"},"children":["Join"]}
+                                        {"tag":"a","class":"sc-action sc-button-light sc-small-action u-fs-7 u-fw-bold u-px-5 sc-btn-color-muted","attrs":{"href":"#"},"children":["Join"]}
                                       ]
                                     }
                                   ]
@@ -868,7 +868,7 @@
                                       "class": "u-d-flex u-flex-stack u-pt-8",
                                       "children": [
                                         {"tag":"span","class":"sc-tag sc-badge-light-primary u-fs-7 u-fw-bold u-me-2","children":["Sep 11, 2021"]},
-                                        {"tag":"a","class":"sc-action sc-button-light sc-small-action u-fs-7 u-fw-bold u-px-5","attrs":{"href":"#"},"children":["Collaborate"]}
+                                        {"tag":"a","class":"sc-action sc-button-light sc-small-action u-fs-7 u-fw-bold u-px-5 sc-btn-color-muted","attrs":{"href":"#"},"children":["Collaborate"]}
                                       ]
                                     }
                                   ]
@@ -963,7 +963,7 @@
                                       "class": "u-d-flex u-flex-stack u-pt-8",
                                       "children": [
                                         {"tag":"span","class":"sc-tag sc-badge-light-primary u-fs-7 u-fw-bold u-me-2","children":["Oct 05, 2021"]},
-                                        {"tag":"a","class":"sc-action sc-button-light sc-small-action u-fs-7 u-fw-bold u-px-5","attrs":{"href":"#"},"children":["Explore"]}
+                                        {"tag":"a","class":"sc-action sc-button-light sc-small-action u-fs-7 u-fw-bold u-px-5 sc-btn-color-muted","attrs":{"href":"#"},"children":["Explore"]}
                                       ]
                                     }
                                   ]
@@ -994,7 +994,7 @@
                                       "class": "u-d-flex u-flex-stack u-pt-8",
                                       "children": [
                                         {"tag":"span","class":"sc-tag sc-badge-light-primary u-fs-7 u-fw-bold u-me-2","children":["Nov 10, 2021"]},
-                                        {"tag":"a","class":"sc-action sc-button-light sc-small-action u-fs-7 u-fw-bold u-px-5","attrs":{"href":"#"},"children":["Discover"]}
+                                        {"tag":"a","class":"sc-action sc-button-light sc-small-action u-fs-7 u-fw-bold u-px-5 sc-btn-color-muted","attrs":{"href":"#"},"children":["Discover"]}
                                       ]
                                     }
                                   ]
@@ -1032,7 +1032,7 @@
                   "children": [
                     {
                       "tag": "select",
-                      "class": "sc-select sc-solid-field u-w-125px",
+                      "class": "sc-select sc-solid-field u-w-125px sc-form-select-sm",
                       "attrs": {"aria-label":"Select Hours"},
                       "children": [
                         {"tag":"option","attrs":{"value":"1","selected":true},"children":["1 Hours"]},
@@ -1058,11 +1058,11 @@
               "children": [
                 {
                   "tag": "table",
-                  "class": "sc-data-table u-align-middle u-gy-4",
+                  "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-table-row-solid sc-gs-9",
                   "children": [
                     {
                       "tag": "thead",
-                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold sc-bg-lighten",
                       "children": [
                         {
                           "tag": "tr",
@@ -1159,7 +1159,7 @@
                   "children": [
                     {
                       "tag": "select",
-                      "class": "sc-select sc-solid-field u-w-125px",
+                      "class": "sc-select sc-solid-field u-w-125px sc-form-select-sm",
                       "attrs": {"aria-label":"Select Hours"},
                       "children": [
                         {"tag":"option","attrs":{"value":"1"},"children":["1 Hours"]},
@@ -1185,12 +1185,12 @@
               "children": [
                 {
                   "tag": "table",
-                  "class": "sc-data-table u-align-middle u-gy-4",
+                  "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-table-row-solid",
                   "attrs": {"id":"sec-kt_security_license_usage_table"},
                   "children": [
                     {
                       "tag": "thead",
-                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold sc-bg-lighten",
                       "children": [
                         {
                           "tag": "tr",
@@ -1220,7 +1220,7 @@
                             {
                               "tag": "td",
                               "class": "u-ps-5",
-                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
+                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
                             }
                           ]
                         },
@@ -1246,7 +1246,7 @@
                             {
                               "tag": "td",
                               "class": "u-ps-5",
-                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
+                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
                             }
                           ]
                         },
@@ -1265,7 +1265,7 @@
                             {
                               "tag": "td",
                               "class": "u-ps-5",
-                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
+                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
                             }
                           ]
                         },
@@ -1291,7 +1291,7 @@
                             {
                               "tag": "td",
                               "class": "u-ps-5",
-                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
+                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
                             }
                           ]
                         },
@@ -1306,7 +1306,7 @@
                             {
                               "tag": "td",
                               "class": "u-ps-5",
-                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
+                              "children": [{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","attrs":{"type":"button"},"children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]
                             }
                           ]
                         }

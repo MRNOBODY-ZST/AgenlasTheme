@@ -18,6 +18,8 @@ import {
   Pencil,
   Plus,
   Search,
+  SquareMinus,
+  SquarePlus,
   Send,
   Settings,
   Star,
@@ -30,8 +32,12 @@ import {
 import { rowName } from './catalog'
 import ProjectGraphic from './ProjectGraphic.vue'
 import AppTable from './AppTable.vue'
+import AppImageInput from './AppImageInput.vue'
+import CatalogDescription from './CatalogDescription.vue'
+import SupportMap from './SupportMap.vue'
+import TicketCodeExample from './TicketCodeExample.vue'
 import { viewContext, type TableRow } from './context'
-import { hasLook, plain, type Block, type Content } from './model'
+import { hasLook, orderProducts, plain, type Block, type Content } from './model'
 const props = defineProps<{ node: Content; scope: string; row?: TableRow }>()
 const ctx = inject(viewContext)!
 const item = computed(() => (typeof props.node === 'string' ? null : props.node))
@@ -98,6 +104,8 @@ const tag = computed(() =>
 )
 const icon = computed(() => {
   const n = item.value?.text || ''
+  if (n === 'minus-square') return SquareMinus
+  if (n === 'plus-square') return SquarePlus
   if (n.includes('search') || n.includes('magnifier')) return Search
   if (n.includes('plus') || n === 'add') return Plus
   if (n.includes('download')) return Download
@@ -182,18 +190,28 @@ function click(e: MouseEvent) {
 }
 </script>
 <template>
-  <template v-if="typeof node === 'string'">{{ node }} </template>
+  <template v-if="typeof node === 'string'">{{ node + ' ' }}</template>
   <template v-else-if="item">
     <strong v-if="item.ident === 'kt_ecommerce_edit_order_total_price' && ctx.fields.order_total != null">{{
       ctx.fields.order_total
     }}</strong>
+    <div v-else-if="item.ident === 'kt_ecommerce_edit_order_selected_products' && ctx.fields.order_lines !== undefined" :class="item.look">
+      <span v-if="!orderProducts(ctx.fields.order_lines).length" class="u-w-100 u-text-muted">Select one or more products from the list below by ticking the checkbox.</span>
+      <article v-for="p in orderProducts(ctx.fields.order_lines)" :key="p.sku" class="order-product">
+        <img v-if="p.image" :src="base + p.image" alt="" width="50" height="50" />
+        <div><strong>{{ p.name }}</strong><span>Price: $ {{ p.price.toFixed(2) }}</span><small>SKU: {{ p.sku }}</small></div>
+      </article>
+    </div>
     <AppTable v-else-if="item.kind === 'table'" :node="item" :scope="scope" />
+    <SupportMap v-else-if="item.kind === 'map'" />
+    <TicketCodeExample v-else-if="item.kind === 'code-example' && item.samples" :samples="item.samples" />
+    <AppImageInput v-else-if="hasLook(item, 'image-input')" :item="item" />
     <img
       v-else-if="item.kind === 'image'"
       :class="item.look"
       :src="base + item.src"
       :alt="item.alt || ''"
-      loading="lazy"
+      :loading="item.src?.includes('/illustrations/') ? 'eager' : 'lazy'"
     />
     <component
       :is="icon"
@@ -219,6 +237,11 @@ function click(e: MouseEvent) {
         </option>
         <option v-for="(opt, i) in item.options" :key="i" :value="opt.value">{{ opt.text }}</option>
       </select>
+      <CatalogDescription
+        v-else-if="item.field === 'textarea' && /^kt_ecommerce_add_(category|product)_(meta_)?description$/.test(fieldKey)"
+        v-model="textModel"
+        :name="fieldKey"
+      />
       <textarea
         v-else-if="item.field === 'textarea'"
         v-model="textModel"
@@ -293,7 +316,7 @@ function click(e: MouseEvent) {
             ? '&item=' + encodeURIComponent(ctx.contextItem)
             : '')
       "
-      :class="[item.look, { 'has-art': !!item.background }]"
+      :class="[item.look, { 'has-art': !!item.background, 'is-active': ctx.path === item.to }]"
       :style="style"
       ><AppNode
         v-for="(child, i) in item.children"
@@ -309,6 +332,7 @@ function click(e: MouseEvent) {
       :class="[item.look, { 'is-active': selectedTab, 'has-art': !!item.background }]"
       :style="style"
       :title="item.hint"
+      :aria-expanded="item.action === 'collapse' && item.target ? !!ctx.openSections[item.target] : undefined"
       :aria-label="plain(item) || item.hint || 'Options'"
       @click="click"
     >
@@ -320,7 +344,7 @@ function click(e: MouseEvent) {
         :row="row"
       />
     </component>
-    <ProjectGraphic v-else-if="item.kind === 'chart'" :name="item.ident" />
+    <ProjectGraphic v-else-if="item.kind === 'chart'" :name="item.ident" :chart="item.chart" />
     <component
       :is="tag"
       v-else-if="shown"

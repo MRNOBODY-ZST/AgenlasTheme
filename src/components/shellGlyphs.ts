@@ -33,6 +33,13 @@ export const shellGlyphs = {
   'entrance-left': ['\ueaea', '\ueaeb'],
   plus: ['\uec26'],
   'abstract-14': ['\ue919', '\ue91a'],
+  'home-2': ['\ueb68', '\ueb67'],
+  'financial-schedule': ['\ueb2b', '\ueb2a'],
+  'security-user': ['\uec63', '\uec62'],
+  'lock-3': ['\ueba2', '\ueba1'],
+  'exit-right-corner': ['\ueaf7', '\ueaf6'],
+  'dollar': ['\uea9f', '\uea9e'],
+  'abstract-41': ['\ue94f', '\ue950'],
 } as const
 
 export type ShellGlyph = keyof typeof shellGlyphs

@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px sc-translate-middle sc-border-4"}
                       ]
                     }
                   ]
@@ -101,7 +101,7 @@
                               "tag": "div",
                               "class": "u-me-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action","action":{"kind":"menu"},"children":[{"tag":"i","class":"u-fs-3"}]},
+                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action sc-btn-bg-light sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","class":"u-fs-3","icon":"three-dots"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
@@ -162,7 +162,7 @@
                                                   "children": [
                                                     {
                                                       "tag": "label",
-                                                      "class": "sc-check sc-switch sc-inline-check",
+                                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                       "children": [
                                                         {
                                                           "tag": "input",
@@ -264,47 +264,47 @@
             },
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active sc-text-active-primary","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
                 }
               ]
             }
@@ -327,7 +327,7 @@
               "children": [
                 {
                   "tag": "label",
-                  "class": "sc-check sc-switch sc-inline-check",
+                  "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                   "children": [
                     {"tag":"input","class":"sc-check-input","attrs":{"value":"1","type":"checkbox","checked":true}},
                     {"tag":"span","class":"sc-check-label u-text-muted","children":[" Test mode "]}
@@ -355,7 +355,7 @@
                       "class": "u-fs-6 u-fw-semibold u-text-gray-600 u-py-2",
                       "children": [" Use images to enhance your post, improve its flow, add humor ",{"tag":"br"}," and explain complex topics "]
                     },
-                    {"tag":"a","class":"sc-action sc-button-light","attrs":{"href":"#"},"children":["Get Started"]}
+                    {"tag":"a","class":"sc-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["Get Started"]}
                   ]
                 },
                 {
@@ -368,16 +368,16 @@
                       "class": "u-fs-6 u-fw-semibold u-text-gray-600 u-py-2",
                       "children": [" Plan your blog post by choosing a topic, creating an outline conduct ",{"tag":"br"}," research, and checking facts "]
                     },
-                    {"tag":"a","class":"sc-action sc-button-light","attrs":{"href":"#"},"children":["Create Rule"]}
+                    {"tag":"a","class":"sc-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["Create Rule"]}
                   ]
                 }
               ]
             },
             {
               "tag": "div",
-              "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-p-6",
+              "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-p-6 sc-callout",
               "children": [
-                {"tag":"icon","icon":"design-1","class":"u-text-primary u-me-4"},
+                {"tag":"icon","icon":"design-1","class":"u-text-primary u-me-4 sc-fs-2tx"},
                 {
                   "tag": "div",
                   "class": "u-d-flex u-flex-stack u-flex-grow-1",
@@ -424,7 +424,7 @@
                   "children": [
                     {
                       "tag": "select",
-                      "class": "sc-select sc-solid-field u-w-125px",
+                      "class": "sc-select sc-solid-field u-w-125px sc-form-select-sm",
                       "attrs": {"aria-label":"Select Hours"},
                       "children": [
                         {"tag":"option","attrs":{"value":"1","selected":true},"children":["1 Hours"]},
@@ -450,11 +450,11 @@
               "children": [
                 {
                   "tag": "table",
-                  "class": "sc-data-table u-align-middle u-gy-4",
+                  "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-table-row-solid sc-gs-9",
                   "children": [
                     {
                       "tag": "thead",
-                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold sc-bg-lighten",
                       "children": [
                         {
                           "tag": "tr",
@@ -536,7 +536,7 @@
       "tag": "div",
       "class": "sc-sheet",
       "children": [
-        {"tag":"div","class":"sc-sheet-head","children":[{"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","children":["API Keys"]}]}]},
+        {"tag":"div","class":"sc-sheet-head sc-card-header-stretch","children":[{"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","children":["API Keys"]}]}]},
         {
           "tag": "div",
           "class": "sc-sheet-body u-p-0",
@@ -547,12 +547,12 @@
               "children": [
                 {
                   "tag": "table",
-                  "class": "sc-data-table u-align-middle u-gy-4",
+                  "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-table-row-solid sc-gs-9",
                   "attrs": {"id":"sec-kt_api_keys_table"},
                   "children": [
                     {
                       "tag": "thead",
-                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold",
+                      "class": "u-border-gray-200 u-fs-5 u-fw-semibold sc-bg-lighten",
                       "children": [
                         {
                           "tag": "tr",
@@ -576,7 +576,7 @@
                           "children": [
                             {"tag":"td","class":"u-ps-9","children":[" none set "]},
                             {"tag":"td","class":"u-ps-0","children":[" fftt456765gjkkjhi83093985 "]},
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
                             {"tag":"td","children":[" Nov 01, 2020 "]},
                             {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fs-7 u-fw-semibold","children":["Active"]}]},
                             {
@@ -589,7 +589,7 @@
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-sm",
                                       "attrs": {"aria-label":"Options"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""}},
@@ -602,7 +602,7 @@
                                 }
                               ]
                             },
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-color-gray-500 sc-btn-active-color-primary sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
                           ]
                         },
                         {
@@ -610,7 +610,7 @@
                           "children": [
                             {"tag":"td","class":"u-ps-9","children":[" Navitare "]},
                             {"tag":"td","class":"u-ps-0","children":[" jk076590ygghgh324vd33 "]},
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
                             {"tag":"td","children":[" Sep 27, 2020 "]},
                             {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-primary u-fs-7 u-fw-semibold","children":["Review"]}]},
                             {
@@ -623,7 +623,7 @@
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-sm",
                                       "attrs": {"aria-label":"Options"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""}},
@@ -636,7 +636,7 @@
                                 }
                               ]
                             },
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-color-gray-500 sc-btn-active-color-primary sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
                           ]
                         },
                         {
@@ -644,7 +644,7 @@
                           "children": [
                             {"tag":"td","class":"u-ps-9","children":[" Docs API Key "]},
                             {"tag":"td","class":"u-ps-0","children":[" fftt456765gjkkjhi83093985 "]},
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
                             {"tag":"td","children":[" Jul 09, 2020 "]},
                             {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fs-7 u-fw-semibold","children":["Inactive"]}]},
                             {
@@ -657,7 +657,7 @@
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-sm",
                                       "attrs": {"aria-label":"Options"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""}},
@@ -670,7 +670,7 @@
                                 }
                               ]
                             },
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-color-gray-500 sc-btn-active-color-primary sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
                           ]
                         },
                         {
@@ -678,7 +678,7 @@
                           "children": [
                             {"tag":"td","class":"u-ps-9","children":[" Identity Key "]},
                             {"tag":"td","class":"u-ps-0","children":[" jk076590ygghgh324vd3568 "]},
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
                             {"tag":"td","children":[" May 14, 2020 "]},
                             {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fs-7 u-fw-semibold","children":["Active"]}]},
                             {
@@ -691,7 +691,7 @@
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-sm",
                                       "attrs": {"aria-label":"Options"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""}},
@@ -704,7 +704,7 @@
                                 }
                               ]
                             },
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-color-gray-500 sc-btn-active-color-primary sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
                           ]
                         },
                         {
@@ -712,7 +712,7 @@
                           "children": [
                             {"tag":"td","class":"u-ps-9","children":[" Remore Interface "]},
                             {"tag":"td","class":"u-ps-0","children":[" hhet6454788gfg555hhh4 "]},
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
                             {"tag":"td","children":[" Dec 30, 2019 "]},
                             {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fs-7 u-fw-semibold","children":["Active"]}]},
                             {
@@ -725,7 +725,7 @@
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-sm",
                                       "attrs": {"aria-label":"Options"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""}},
@@ -738,7 +738,7 @@
                                 }
                               ]
                             },
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-color-gray-500 sc-btn-active-color-primary sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
                           ]
                         },
                         {
@@ -746,7 +746,7 @@
                           "children": [
                             {"tag":"td","class":"u-ps-9","children":[" none set "]},
                             {"tag":"td","class":"u-ps-0","children":[" fftt456765gjkkjhi83093985 "]},
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
                             {"tag":"td","children":[" Inactive "]},
                             {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-danger u-fs-7 u-fw-semibold","children":["Active"]}]},
                             {
@@ -759,7 +759,7 @@
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-sm",
                                       "attrs": {"aria-label":"Options"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""}},
@@ -772,7 +772,7 @@
                                 }
                               ]
                             },
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-color-gray-500 sc-btn-active-color-primary sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
                           ]
                         },
                         {
@@ -780,7 +780,7 @@
                           "children": [
                             {"tag":"td","class":"u-ps-9","children":[" Test App "]},
                             {"tag":"td","class":"u-ps-0","children":[" jk076590ygghgh324vd33 "]},
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-active-color-primary sc-btn-color-gray-500 sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]},
                             {"tag":"td","children":[" Apr 03, 2019 "]},
                             {"tag":"td","children":[{"tag":"span","class":"sc-tag sc-badge-light-success u-fs-7 u-fw-semibold","children":["Active"]}]},
                             {
@@ -793,7 +793,7 @@
                                   "children": [
                                     {
                                       "tag": "select",
-                                      "class": "sc-select sc-solid-field",
+                                      "class": "sc-select sc-solid-field sc-form-select-sm",
                                       "attrs": {"aria-label":"Options"},
                                       "children": [
                                         {"tag":"option","attrs":{"value":""}},
@@ -806,7 +806,7 @@
                                 }
                               ]
                             },
-                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
+                            {"tag":"td","children":[{"tag":"button","class":"sc-action sc-icon-action sc-small-action sc-btn-color-gray-500 sc-btn-active-color-primary sc-btn-outline-light","children":[{"tag":"icon","icon":"copy","class":"u-fs-2"}]}]}
                           ]
                         }
                       ]

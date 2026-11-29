@@ -9,7 +9,7 @@
         {"tag":"h2","children":["Create API Key"]},
         {
           "tag": "div",
-          "class": "sc-action sc-small-action sc-icon-action",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
           "attrs": {"aria-label":"Close"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
@@ -26,14 +26,14 @@
           "children": [
             {
               "tag": "div",
-              "class": "u-me-n7 u-pe-7",
+              "class": "u-me-n7 u-pe-7 sc-scroll-y",
               "attrs": {"id":"sec-kt_modal_create_api_key_scroll"},
               "children": [
                 {
                   "tag": "div",
-                  "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-10 u-p-6",
+                  "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-10 u-p-6 sc-callout",
                   "children": [
-                    {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                    {"tag":"icon","icon":"information","class":"u-text-warning u-me-4 sc-fs-2tx"},
                     {
                       "tag": "div",
                       "class": "u-d-flex u-flex-stack u-flex-grow-1",
@@ -122,23 +122,23 @@
                           "children": [
                             {
                               "tag": "label",
-                              "class": "sc-action sc-outline",
-                              "children": [{"tag":"input","attrs":{"name":"method","value":"1","type":"radio","aria-label":"Method"}}," Open API "]
+                              "class": "sc-action sc-outline sc-btn-color-muted",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"1","type":"radio","aria-label":"Method"},"class":"sc-btn-check"}," Open API "]
                             },
                             {
                               "tag": "label",
-                              "class": "sc-action sc-outline sc-active",
-                              "children": [{"tag":"input","attrs":{"name":"method","value":"2","type":"radio","checked":true,"aria-label":"Open API"}}," SQL Call "]
+                              "class": "sc-action sc-outline sc-active sc-btn-color-muted",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"2","type":"radio","checked":true,"aria-label":"Open API"},"class":"sc-btn-check"}," SQL Call "]
                             },
                             {
                               "tag": "label",
-                              "class": "sc-action sc-outline",
-                              "children": [{"tag":"input","attrs":{"name":"method","value":"3","type":"radio","aria-label":"SQL Call"}}," UI/UX "]
+                              "class": "sc-action sc-outline sc-btn-color-muted",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"3","type":"radio","aria-label":"SQL Call"},"class":"sc-btn-check"}," UI/UX "]
                             },
                             {
                               "tag": "label",
-                              "class": "sc-action sc-outline",
-                              "children": [{"tag":"input","attrs":{"name":"method","value":"4","type":"radio","aria-label":"UI/UX"}}," Docs "]
+                              "class": "sc-action sc-outline sc-btn-color-muted",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"4","type":"radio","aria-label":"UI/UX"},"class":"sc-btn-check"}," Docs "]
                             }
                           ]
                         }

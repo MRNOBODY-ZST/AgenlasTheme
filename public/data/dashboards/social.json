@@ -312,8 +312,17 @@
         "Followers Goal"
       ],
       "chart": {
-        "mode": "spark",
-        "labels": [],
+        "mode": "bars",
+        "labels": [
+          "Feb 1",
+          "Feb 2",
+          "Feb 3",
+          "Feb 4",
+          "Feb 5",
+          "Feb 6",
+          "Feb 7",
+          "Feb 8"
+        ],
         "series": [
           [
             30,
@@ -327,9 +336,13 @@
           ]
         ],
         "names": [
-          "Facebook Campaign"
+          "Sales"
         ],
-        "unit": ""
+        "unit": "%",
+        "colors": [
+          "#8f5ff4"
+        ],
+        "columnWidth": 0.35
       }
     },
     "social-7": {
@@ -363,135 +376,179 @@
       "subtitle": "Social activities overview",
       "tabs": [
         {
-          "label": "1",
-          "text": [
-            "6.3k",
-            "Avarage",
-            "Likes",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
+          "label": "Slide 1",
+          "rows": [
+            {
+              "text": [
+                "6.3k",
+                "Avarage",
+                "Likes",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 65,
+              "color": "#ffc700"
+            },
+            {
+              "text": [
+                "2.1k",
+                "Avarage",
+                "Comments",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 45,
+              "color": "#ffc700"
+            },
+            {
+              "text": [
+                "650",
+                "Avarage",
+                "Shares",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 85,
+              "color": "#ffc700"
+            }
           ]
         },
         {
-          "label": "2",
-          "text": [
-            "2.1k",
-            "Avarage",
-            "Comments",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
+          "label": "Slide 2",
+          "rows": [
+            {
+              "text": [
+                "3.4k",
+                "Avarage",
+                "Comments",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 45,
+              "color": "#ffc700"
+            },
+            {
+              "text": [
+                "7.1k",
+                "Avarage",
+                "Likes",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 65,
+              "color": "#ffc700"
+            },
+            {
+              "text": [
+                "345",
+                "Avarage",
+                "Shares",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 85,
+              "color": "#ffc700"
+            }
           ]
         },
         {
-          "label": "3",
-          "text": [
-            "650",
-            "Avarage",
-            "Shares",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
+          "label": "Slide 3",
+          "rows": [
+            {
+              "text": [
+                "650",
+                "Avarage",
+                "Shares",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 85,
+              "color": "#ffc700"
+            },
+            {
+              "text": [
+                "3.5k",
+                "Avarage",
+                "Comments",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 45,
+              "color": "#ffc700"
+            },
+            {
+              "text": [
+                "7.5k",
+                "Avarage",
+                "Likes",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 65,
+              "color": "#ffc700"
+            }
           ]
         },
         {
-          "label": "4",
-          "text": [
-            "3.4k",
-            "Avarage",
-            "Comments",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
-          ]
-        },
-        {
-          "label": "5",
-          "text": [
-            "7.1k",
-            "Avarage",
-            "Likes",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
-          ]
-        },
-        {
-          "label": "6",
-          "text": [
-            "345",
-            "Avarage",
-            "Shares",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
-          ]
-        },
-        {
-          "label": "7",
-          "text": [
-            "650",
-            "Avarage",
-            "Shares",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
-          ]
-        },
-        {
-          "label": "8",
-          "text": [
-            "3.5k",
-            "Avarage",
-            "Comments",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
-          ]
-        },
-        {
-          "label": "9",
-          "text": [
-            "7.5k",
-            "Avarage",
-            "Likes",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
-          ]
-        },
-        {
-          "label": "10",
-          "text": [
-            "9.1k",
-            "Avarage",
-            "Likes",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
-          ]
-        },
-        {
-          "label": "11",
-          "text": [
-            "4.2k",
-            "Avarage",
-            "Comments",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
-          ]
-        },
-        {
-          "label": "12",
-          "text": [
-            "450",
-            "Avarage",
-            "Shares",
-            "Jul 22 - Aug 22",
-            "Jul 24 - Aug 24",
-            "Jul 26 - Aug 29"
+          "label": "Slide 4",
+          "rows": [
+            {
+              "text": [
+                "9.1k",
+                "Avarage",
+                "Likes",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 65,
+              "color": "#ffc700"
+            },
+            {
+              "text": [
+                "4.2k",
+                "Avarage",
+                "Comments",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 45,
+              "color": "#ffc700"
+            },
+            {
+              "text": [
+                "450",
+                "Avarage",
+                "Shares",
+                "Jul 22 - Aug 22",
+                "Jul 24 - Aug 24",
+                "Jul 26 - Aug 29"
+              ],
+              "images": [],
+              "share": 85,
+              "color": "#ffc700"
+            }
           ]
         }
       ]
@@ -937,7 +994,49 @@
             "dashboards/svg/brand-logos/facebook-3.svg"
           ]
         }
-      ]
+      ],
+      "chart": {
+        "mode": "spark",
+        "labels": [
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "series": [
+          [
+            15,
+            15,
+            45,
+            45,
+            25,
+            25,
+            55,
+            55,
+            20,
+            20,
+            37
+          ]
+        ],
+        "names": [
+          "Overview"
+        ],
+        "colors": [
+          "var(--primary)"
+        ],
+        "axis": {
+          "min": 0,
+          "max": 60,
+          "intervals": 3
+        }
+      }
     }
   }
 }

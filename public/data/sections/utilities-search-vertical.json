@@ -24,7 +24,7 @@
                           "tag": "div",
                           "class": "u-position-relative",
                           "children": [
-                            {"tag":"icon","icon":"magnifier","class":"u-fs-3 u-text-gray-500 u-position-absolute u-top-50 u-ms-6"},
+                            {"tag":"icon","icon":"magnifier","class":"u-fs-3 u-text-gray-500 u-position-absolute u-top-50 u-ms-6 sc-translate-middle"},
                             {"tag":"input","class":"sc-field sc-solid-field u-ps-10","attrs":{"name":"search","placeholder":"Search","value":"","type":"text","aria-label":"Search"}}
                           ]
                         },
@@ -66,22 +66,22 @@
                                 {
                                   "tag": "label",
                                   "children": [
-                                    {"tag":"input","attrs":{"name":"type","value":"has","type":"radio","checked":true,"aria-label":"Type"}},
-                                    {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4","children":[" 1-5 "]}
+                                    {"tag":"input","attrs":{"name":"type","value":"has","type":"radio","checked":true,"aria-label":"Type"},"class":"sc-btn-check"},
+                                    {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-muted sc-btn-active-primary","children":[" 1-5 "]}
                                   ]
                                 },
                                 {
                                   "tag": "label",
                                   "children": [
-                                    {"tag":"input","attrs":{"name":"type","value":"users","type":"radio","aria-label":"1-5"}},
-                                    {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4","children":[" 5-10 "]}
+                                    {"tag":"input","attrs":{"name":"type","value":"users","type":"radio","aria-label":"1-5"},"class":"sc-btn-check"},
+                                    {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-muted sc-btn-active-primary","children":[" 5-10 "]}
                                   ]
                                 },
                                 {
                                   "tag": "label",
                                   "children": [
-                                    {"tag":"input","attrs":{"name":"type","value":"orders","type":"radio","aria-label":"5-10"}},
-                                    {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4","children":[" 10++ "]}
+                                    {"tag":"input","attrs":{"name":"type","value":"orders","type":"radio","aria-label":"5-10"},"class":"sc-btn-check"},
+                                    {"tag":"span","class":"sc-action sc-small-action u-fw-bold u-px-4 sc-btn-color-muted sc-btn-active-primary","children":[" 10++ "]}
                                   ]
                                 }
                               ]
@@ -99,7 +99,7 @@
                               "children": [
                                 {
                                   "tag": "button",
-                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0",
+                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0 sc-translate-middle-y",
                                   "attrs": {"type":"button"},
                                   "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}]
                                 },
@@ -110,7 +110,7 @@
                                 },
                                 {
                                   "tag": "button",
-                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0",
+                                  "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0 sc-translate-middle-y",
                                   "attrs": {"type":"button"},
                                   "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}]
                                 }
@@ -125,7 +125,7 @@
                             {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900 u-mb-5","children":["Categories"]},
                             {
                               "tag": "div",
-                              "class": "sc-check sc-inline-check u-mb-5",
+                              "class": "sc-check sc-inline-check u-mb-5 sc-form-check-custom sc-form-check-solid",
                               "children": [
                                 {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_search_category_1","type":"checkbox"}},
                                 {
@@ -139,7 +139,7 @@
                             },
                             {
                               "tag": "div",
-                              "class": "sc-check sc-inline-check u-mb-5",
+                              "class": "sc-check sc-inline-check u-mb-5 sc-form-check-custom sc-form-check-solid",
                               "children": [
                                 {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_search_category_2","type":"checkbox","checked":true}},
                                 {
@@ -153,7 +153,7 @@
                             },
                             {
                               "tag": "div",
-                              "class": "sc-check sc-inline-check",
+                              "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                               "children": [
                                 {"tag":"input","class":"sc-check-input","attrs":{"id":"sec-kt_search_category_3","type":"checkbox"}},
                                 {
@@ -171,7 +171,7 @@
                           "tag": "div",
                           "class": "u-d-flex u-align-items-center u-justify-content-end",
                           "children": [
-                            {"tag":"a","class":"sc-action u-me-3","attrs":{"href":"#"},"children":["Discard"]},
+                            {"tag":"a","class":"sc-action u-me-3 sc-btn-active-light-primary sc-btn-color-gray-500","attrs":{"href":"#"},"children":["Discard"]},
                             {"tag":"a","class":"sc-action sc-button-primary","attrs":{"href":"#"},"children":["Search"]}
                           ]
                         }
@@ -216,7 +216,7 @@
                           "children": [
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action sc-icon-action sc-button-light u-me-3 sc-active",
+                              "class": "sc-action sc-small-action sc-icon-action sc-button-light u-me-3 sc-active sc-btn-color-muted sc-btn-active-primary",
                               "action": {"kind":"tab","target":"kt_project_users_card_pane"},
                               "attrs": {"href":"#kt_project_users_card_pane"},
                               "children": [{"tag":"icon","icon":"element-plus","class":"u-fs-2"}]
@@ -229,7 +229,7 @@
                           "children": [
                             {
                               "tag": "a",
-                              "class": "sc-action sc-small-action sc-icon-action sc-button-light",
+                              "class": "sc-action sc-small-action sc-icon-action sc-button-light sc-btn-color-muted sc-btn-active-primary",
                               "action": {"kind":"tab","target":"kt_project_users_table_pane"},
                               "attrs": {"href":"#kt_project_users_table_pane"},
                               "children": [{"tag":"icon","icon":"row-horizontal","class":"u-fs-2"}]
@@ -244,7 +244,7 @@
                       "children": [
                         {
                           "tag": "select",
-                          "class": "sc-select sc-solid-field u-w-150px u-me-5",
+                          "class": "sc-select sc-solid-field u-w-150px u-me-5 sc-form-select-sm",
                           "attrs": {"name":"status","aria-label":"Filter"},
                           "children": [
                             {"tag":"option","attrs":{"value":"1"},"children":["Recently Updated"]},
@@ -255,7 +255,7 @@
                         },
                         {
                           "tag": "select",
-                          "class": "sc-select sc-solid-field u-w-100px",
+                          "class": "sc-select sc-solid-field u-w-100px sc-form-select-sm",
                           "attrs": {"name":"status","aria-label":"Export"},
                           "children": [
                             {"tag":"option","attrs":{"value":"1"},"children":["Excel"]},
@@ -299,7 +299,7 @@
                                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                                       "children": [
                                         {"tag":"img","image":"media/avatars/300-2.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3"}
+                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3 sc-border-4 sc-translate-middle"}
                                       ]
                                     },
                                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Karina Clark"]},
@@ -354,7 +354,7 @@
                                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                                       "children": [
                                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-primary u-bg-light-primary","children":["S"]},
-                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3"}
+                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3 sc-border-4 sc-translate-middle"}
                                       ]
                                     },
                                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Sean Bean"]},
@@ -565,7 +565,7 @@
                                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                                       "children": [
                                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-warning u-bg-light-warning","children":["A"]},
-                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3"}
+                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3 sc-border-4 sc-translate-middle"}
                                       ]
                                     },
                                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Adam Williams"]},
@@ -620,7 +620,7 @@
                                       "class": "sc-avatar u-symbol-65px sc-round-avatar u-mb-5",
                                       "children": [
                                         {"tag":"span","class":"sc-avatar-fill u-fs-2x u-fw-semibold u-text-info u-bg-light-info","children":["P"]},
-                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3"}
+                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n3 u-mt-n3 sc-border-4 sc-translate-middle"}
                                       ]
                                     },
                                     {"tag":"a","class":"u-fs-4 u-text-gray-800 sc-hover-link u-fw-bold u-mb-0","attrs":{"href":"#"},"children":["Peter Marcus"]},
@@ -794,7 +794,7 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-sheet",
+                      "class": "sc-sheet sc-card-flush",
                       "children": [
                         {
                           "tag": "div",
@@ -806,7 +806,7 @@
                               "children": [
                                 {
                                   "tag": "table",
-                                  "class": "sc-data-table u-gy-4 u-align-middle u-fw-bold",
+                                  "class": "sc-data-table u-gy-4 u-align-middle u-fw-bold sc-table-row-bordered sc-table-row-dashed",
                                   "attrs": {"id":"sec-kt_project_users_table"},
                                   "children": [
                                     {
@@ -887,7 +887,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" M "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1044,7 +1044,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-warning u-text-warning u-fw-semibold","children":[" C "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1123,7 +1123,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" O "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1163,7 +1163,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-primary u-text-primary u-fw-semibold","children":[" N "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1242,7 +1242,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" E "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1321,7 +1321,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-info u-text-info u-fw-semibold","children":[" A "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1400,7 +1400,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-success u-text-success u-fw-semibold","children":[" L "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1440,7 +1440,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"img","image":"media/sections/avatars-300-21.webp","attrs":{"alt":"Pic","loading":"lazy"}}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1480,7 +1480,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" E "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1520,7 +1520,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-success u-text-success u-fw-semibold","children":[" L "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1638,7 +1638,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-success u-text-success u-fw-semibold","children":[" L "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1678,7 +1678,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" E "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1718,7 +1718,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" M "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1758,7 +1758,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-primary u-text-primary u-fw-semibold","children":[" N "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1837,7 +1837,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" M "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1955,7 +1955,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-primary u-text-primary u-fw-semibold","children":[" N "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {
@@ -1995,7 +1995,7 @@
                                                           "class": "sc-avatar u-symbol-35px sc-round-avatar",
                                                           "children": [{"tag":"span","class":"sc-avatar-fill u-bg-light-danger u-text-danger u-fw-semibold","children":[" O "]}]
                                                         },
-                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1"}
+                                                        {"tag":"div","class":"u-bg-success u-position-absolute u-border u-border-body u-h-15px u-w-15px u-rounded-circle u-start-100 u-top-100 u-ms-n1 u-mt-n1 sc-border-4 sc-translate-middle"}
                                                       ]
                                                     },
                                                     {

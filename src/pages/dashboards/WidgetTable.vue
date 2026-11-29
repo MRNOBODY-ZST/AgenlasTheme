@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
-import { ChevronRight, Search } from '@lucide/vue'
+import { ChevronRight, Search, Star } from '@lucide/vue'
 import type { Cell } from './types'
 import { media } from './types'
+import WidgetChart from './WidgetChart.vue'
 const props = defineProps<{ rows: Cell[][]; headings: string[]; kind: string; phase?: number }>()
 const emit = defineEmits<{ select: [title: string, details: string[]] }>()
 const search = ref(''),
@@ -44,8 +45,7 @@ const visible = computed(() => {
     const range = row[4]?.text[0]
     return range === 'Today' ? Date.now() : Date.parse(range?.split(' - ')[0] || '') || 0
   }
-  if (sort.value)
-    found.sort((a, b) => (campaignStart(a) - campaignStart(b)) * (sort.value === 'new' ? -1 : 1))
+  if (sort.value) found.sort((a, b) => (campaignStart(a) - campaignStart(b)) * (sort.value === 'new' ? -1 : 1))
   return found
 })
 watch(
@@ -153,19 +153,52 @@ const isBadge = (text: string) =>
             <td v-if="!(kind === 'campaigns' && i === 5)">
               <div v-if="kind === 'campaigns' && i === 1" class="rd-cell rd-campaign-cell">
                 <span v-if="cell.images.length" class="rd-platform-icons">
-                  <img v-for="image in cell.images" :key="image" :src="media(image)"
-                    :alt="platformName(image)" :title="platformName(image)" width="20" height="20" />
+                  <img
+                    v-for="image in cell.images"
+                    :key="image"
+                    :src="media(image)"
+                    :alt="platformName(image)"
+                    :title="platformName(image)"
+                    width="20"
+                    height="20"
+                  />
                 </span>
                 <small>{{ cell.text[0] }}</small>
               </div>
               <div v-else-if="kind === 'campaigns' && i === 3 && cell.members" class="rd-cell rd-campaign-cell">
                 <span class="rd-team-avatars">
                   <template v-for="(member, index) in cell.members" :key="index">
-                    <img v-if="'image' in member" :src="media(cell.images[member.image]!)" alt="" width="25" height="25" />
+                    <img
+                      v-if="'image' in member"
+                      :src="media(cell.images[member.image]!)"
+                      alt=""
+                      width="25"
+                      height="25"
+                    />
                     <span v-else :class="'rd-member-' + member.tone">{{ member.label }}</span>
                   </template>
                 </span>
                 <small>{{ cell.text[cell.text.length - 1] }}</small>
+              </div>
+              <div v-else-if="cell.trend" class="rd-table-spark">
+                <WidgetChart
+                  :chart="{
+                    mode: 'spark',
+                    labels: cell.trend.map((_, n) => String(n + 1)),
+                    series: [cell.trend],
+                    names: ['Progress'],
+                    colors: ['var(--lime)'],
+                  }"
+                  compact
+                />
+              </div>
+              <div
+                v-else-if="cell.stars !== undefined"
+                class="rd-table-rating"
+                :aria-label="cell.stars + ' out of 5 stars'"
+              >
+                <span><Star v-for="n in 5" :key="n" :size="13" :class="{ filled: n <= cell.stars }" /></span
+                ><small>{{ cell.text[0] }}</small>
               </div>
               <div v-else class="rd-cell">
                 <span v-if="cell.images.length" class="rd-cell-images"

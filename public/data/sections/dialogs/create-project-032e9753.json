@@ -8,7 +8,7 @@
         {"tag":"h2","children":["Create Project"]},
         {
           "tag": "div",
-          "class": "sc-action sc-small-action sc-icon-action",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
           "attrs": {"aria-label":"Close"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
@@ -17,7 +17,7 @@
     },
     {
       "tag": "div",
-      "class": "sc-dialog-body u-m-5",
+      "class": "sc-dialog-body u-m-5 sc-scroll-y",
       "children": [
         {
           "tag": "div",
@@ -102,14 +102,14 @@
                               "children": [
                                 {
                                   "tag": "label",
-                                  "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 u-mb-6 sc-active",
+                                  "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 u-mb-6 sc-active sc-btn-outline-dashed sc-btn-active-light-primary",
                                   "children": [
-                                    {"tag":"input","attrs":{"name":"project_type","value":"1","type":"radio","checked":true,"aria-label":"Project Type"}},
+                                    {"tag":"input","attrs":{"name":"project_type","value":"1","type":"radio","checked":true,"aria-label":"Project Type"},"class":"sc-btn-check"},
                                     {
                                       "tag": "span",
                                       "class": "u-d-flex",
                                       "children": [
-                                        {"tag":"icon","icon":"profile-circle","class":""},
+                                        {"tag":"icon","icon":"profile-circle","class":"sc-fs-3hx"},
                                         {
                                           "tag": "span",
                                           "class": "u-ms-4",
@@ -124,14 +124,14 @@
                                 },
                                 {
                                   "tag": "label",
-                                  "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                                  "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                   "children": [
-                                    {"tag":"input","attrs":{"name":"project_type","value":"2","type":"radio","aria-label":"Personal Project If you need more info, please check it out"}},
+                                    {"tag":"input","attrs":{"name":"project_type","value":"2","type":"radio","aria-label":"Personal Project If you need more info, please check it out"},"class":"sc-btn-check"},
                                     {
                                       "tag": "span",
                                       "class": "u-d-flex",
                                       "children": [
-                                        {"tag":"icon","icon":"rocket","class":""},
+                                        {"tag":"icon","icon":"rocket","class":"sc-fs-3hx"},
                                         {
                                           "tag": "span",
                                           "class": "u-ms-4",
@@ -193,7 +193,7 @@
                                     {
                                       "tag": "div",
                                       "children": [
-                                        {"tag":"icon","icon":"file-up","class":"u-text-primary"},
+                                        {"tag":"icon","icon":"file-up","class":"u-text-primary sc-fs-3hx"},
                                         {
                                           "tag": "div",
                                           "class": "u-ms-4",
@@ -299,7 +299,7 @@
                                       "children": [
                                         {
                                           "tag": "label",
-                                          "class": "sc-check sc-inline-check u-me-10",
+                                          "class": "sc-check sc-inline-check u-me-10 sc-form-check-custom sc-form-check-solid",
                                           "children": [
                                             {
                                               "tag": "input",
@@ -311,7 +311,7 @@
                                         },
                                         {
                                           "tag": "label",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                           "children": [
                                             {
                                               "tag": "input",
@@ -378,7 +378,7 @@
                                   "children": [
                                     {
                                       "tag": "button",
-                                      "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0",
+                                      "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0 sc-translate-middle-y",
                                       "attrs": {"type":"button"},
                                       "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}]
                                     },
@@ -389,7 +389,7 @@
                                     },
                                     {
                                       "tag": "button",
-                                      "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0",
+                                      "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0 sc-translate-middle-y",
                                       "attrs": {"type":"button"},
                                       "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}]
                                     }
@@ -412,11 +412,11 @@
                                       "children": [
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline sc-active u-d-flex u-text-start u-p-6",
+                                          "class": "sc-action sc-outline sc-active u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "children": [
                                             {
                                               "tag": "span",
-                                              "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                              "class": "sc-check sc-inline-check u-align-items-start u-mt-1 sc-form-check-custom sc-form-check-solid sc-form-check-sm",
                                               "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"budget_usage","value":"1","type":"radio","checked":true,"aria-label":"Budget Usage"}}]
                                             },
                                             {
@@ -437,11 +437,11 @@
                                       "children": [
                                         {
                                           "tag": "label",
-                                          "class": "sc-action sc-outline u-d-flex u-text-start u-p-6",
+                                          "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                           "children": [
                                             {
                                               "tag": "span",
-                                              "class": "sc-check sc-inline-check u-align-items-start u-mt-1",
+                                              "class": "sc-check sc-inline-check u-align-items-start u-mt-1 sc-form-check-custom sc-form-check-solid sc-form-check-sm",
                                               "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"budget_usage","value":"2","type":"radio","aria-label":"Budget Usage"}}]
                                             },
                                             {
@@ -478,7 +478,7 @@
                                     },
                                     {
                                       "tag": "label",
-                                      "class": "sc-check sc-switch sc-inline-check",
+                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [
                                         {"tag":"input","class":"sc-check-input","attrs":{"name":"budget_allow","value":"1","type":"checkbox","checked":true,"aria-label":"Budget Allow"}},
                                         {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Allowed "]}
@@ -539,11 +539,11 @@
                                 {"tag":"div","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Team Members"]},
                                 {
                                   "tag": "div",
-                                  "class": "u-mh-300px u-me-n7 u-pe-7",
+                                  "class": "u-mh-300px u-me-n7 u-pe-7 sc-scroll-y",
                                   "children": [
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -570,7 +570,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -583,7 +583,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -610,7 +610,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1","selected":true},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -623,7 +623,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -650,7 +650,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -663,7 +663,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -690,7 +690,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -703,7 +703,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -730,7 +730,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -743,7 +743,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -770,7 +770,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -783,7 +783,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -810,7 +810,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -823,7 +823,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -850,7 +850,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -863,7 +863,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -890,7 +890,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1","selected":true},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -903,7 +903,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -930,7 +930,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -943,7 +943,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -970,7 +970,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -983,7 +983,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -1010,7 +1010,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1","selected":true},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -1023,7 +1023,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -1050,7 +1050,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -1063,7 +1063,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -1090,7 +1090,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -1103,7 +1103,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -1130,7 +1130,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2","selected":true},"children":["Owner"]},
@@ -1143,7 +1143,7 @@
                                     },
                                     {
                                       "tag": "div",
-                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300",
+                                      "class": "u-d-flex u-flex-stack u-py-4 u-border-bottom u-border-gray-300 sc-border-bottom-dashed",
                                       "children": [
                                         {
                                           "tag": "div",
@@ -1170,7 +1170,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1","selected":true},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -1210,7 +1210,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "children": [
                                                 {"tag":"option","attrs":{"value":"1"},"children":["Guest"]},
                                                 {"tag":"option","attrs":{"value":"2"},"children":["Owner"]},
@@ -1239,7 +1239,7 @@
                                 },
                                 {
                                   "tag": "label",
-                                  "class": "sc-check sc-switch sc-inline-check",
+                                  "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                   "children": [{"tag":"input","class":"sc-check-input","attrs":{"value":"","type":"checkbox","checked":true}}]
                                 }
                               ]
@@ -1368,7 +1368,7 @@
                                     },
                                     {
                                       "tag": "label",
-                                      "class": "sc-check sc-switch sc-inline-check",
+                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [
                                         {"tag":"input","class":"sc-check-input","attrs":{"name":"target_allow","value":"1","type":"checkbox","checked":true,"aria-label":"Target Allow"}},
                                         {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Allowed "]}
@@ -1400,7 +1400,7 @@
                                       "children": [
                                         {
                                           "tag": "label",
-                                          "class": "sc-check sc-inline-check u-me-10",
+                                          "class": "sc-check sc-inline-check u-me-10 sc-form-check-custom sc-form-check-solid",
                                           "children": [
                                             {
                                               "tag": "input",
@@ -1412,7 +1412,7 @@
                                         },
                                         {
                                           "tag": "label",
-                                          "class": "sc-check sc-inline-check",
+                                          "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
                                           "children": [
                                             {
                                               "tag": "input",
@@ -1471,7 +1471,7 @@
                                     {
                                       "tag": "div",
                                       "children": [
-                                        {"tag":"icon","icon":"file-up","class":"u-text-primary"},
+                                        {"tag":"icon","icon":"file-up","class":"u-text-primary sc-fs-3hx"},
                                         {
                                           "tag": "div",
                                           "class": "u-ms-4",
@@ -1493,7 +1493,7 @@
                                 {"tag":"label","class":"u-fs-6 u-fw-semibold u-mb-2","children":["Uploaded File"]},
                                 {
                                   "tag": "div",
-                                  "class": "u-mh-300px u-me-n7 u-pe-7",
+                                  "class": "u-mh-300px u-me-n7 u-pe-7 sc-scroll-y",
                                   "children": [
                                     {
                                       "tag": "div",
@@ -1524,7 +1524,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "attrs": {"aria-label":"Edit"},
                                               "children": [
                                                 {"tag":"option"},
@@ -1566,7 +1566,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "attrs": {"aria-label":"Edit"},
                                               "children": [
                                                 {"tag":"option"},
@@ -1608,7 +1608,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "attrs": {"aria-label":"Edit"},
                                               "children": [
                                                 {"tag":"option"},
@@ -1650,7 +1650,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "attrs": {"aria-label":"Edit"},
                                               "children": [
                                                 {"tag":"option"},
@@ -1692,7 +1692,7 @@
                                           "children": [
                                             {
                                               "tag": "select",
-                                              "class": "sc-select sc-solid-field",
+                                              "class": "sc-select sc-solid-field sc-form-select-sm",
                                               "attrs": {"aria-label":"Edit"},
                                               "children": [
                                                 {"tag":"option"},
@@ -1727,7 +1727,7 @@
                                     },
                                     {
                                       "tag": "label",
-                                      "class": "sc-check sc-switch sc-inline-check",
+                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                       "children": [
                                         {"tag":"input","class":"sc-check-input","attrs":{"name":"target_allow","value":"1","type":"checkbox","checked":true,"aria-label":"Target Allow"}},
                                         {"tag":"span","class":"sc-check-label u-fw-semibold u-text-muted","children":[" Allowed "]}

@@ -19,10 +19,10 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative",
+                      "class": "sc-avatar u-symbol-100px u-symbol-lg-160px u-position-relative sc-symbol-fixed",
                       "children": [
                         {"tag":"img","image":"media/avatars/300-1.jpg","attrs":{"alt":"image","loading":"lazy"}},
-                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px"}
+                        {"tag":"div","class":"u-position-absolute u-bottom-0 u-start-100 u-mb-6 u-bg-success u-rounded-circle u-border u-border-body u-h-20px u-w-20px sc-translate-middle sc-border-4"}
                       ]
                     }
                   ]
@@ -101,7 +101,7 @@
                               "tag": "div",
                               "class": "u-me-0",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action","action":{"kind":"menu"},"children":[{"tag":"i","class":"u-fs-3"}]},
+                                {"tag":"button","class":"sc-action sc-small-action sc-icon-action sc-btn-bg-light sc-btn-active-color-primary","action":{"kind":"menu"},"children":[{"tag":"icon","class":"u-fs-3","icon":"three-dots"}]},
                                 {
                                   "tag": "div",
                                   "class": "sc-menu sc-menu-sub sc-dropdown sc-menu-column u-fw-semibold u-w-200px u-py-3",
@@ -162,7 +162,7 @@
                                                   "children": [
                                                     {
                                                       "tag": "label",
-                                                      "class": "sc-check sc-switch sc-inline-check",
+                                                      "class": "sc-check sc-switch sc-inline-check sc-form-check-custom sc-form-check-solid",
                                                       "children": [
                                                         {
                                                           "tag": "input",
@@ -264,47 +264,47 @@
             },
             {
               "tag": "ul",
-              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold",
+              "class": "sc-nav-list sc-line-tabs u-fs-5 u-fw-bold sc-nav-stretch sc-nav-line-tabs-2x sc-border-transparent",
               "children": [
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/overview"},"children":[" Overview "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/settings"},"children":[" Settings "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/security"},"children":[" Security "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-active sc-text-active-primary","attrs":{"href":"?page=account/billing"},"children":[" Billing "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/statements"},"children":[" Statements "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/referrals"},"children":[" Referrals "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/api-keys"},"children":[" API Keys "]}]
                 },
                 {
                   "tag": "li",
                   "class": "sc-nav-entry u-mt-2",
-                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
+                  "children": [{"tag":"a","class":"sc-nav-link u-ms-0 u-me-10 u-py-5 sc-text-active-primary","attrs":{"href":"?page=account/logs"},"children":[" Logs "]}]
                 }
               ]
             }
@@ -322,9 +322,9 @@
           "children": [
             {
               "tag": "div",
-              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-12 u-p-6",
+              "class": "u-d-flex u-bg-light-warning u-rounded u-border-warning u-border u-border-dashed u-mb-12 u-p-6 sc-callout",
               "children": [
-                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4"},
+                {"tag":"icon","icon":"information","class":"u-text-warning u-me-4 sc-fs-2tx"},
                 {
                   "tag": "div",
                   "class": "u-d-flex u-flex-stack u-flex-grow-1",
@@ -391,7 +391,7 @@
                       "children": [
                         {
                           "tag": "a",
-                          "class": "sc-action sc-button-light u-me-2",
+                          "class": "sc-action sc-button-light u-me-2 sc-btn-active-light-primary",
                           "attrs": {"id":"sec-kt_account_billing_cancel_subscription_btn","href":"#"},
                           "children": ["Cancel Subscription"]
                         },
@@ -412,7 +412,7 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-sheet-head u-pb-0",
+          "class": "sc-sheet-head u-pb-0 sc-card-header-stretch",
           "children": [
             {"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","class":"u-m-0","children":["Payment Methods"]}]},
             {
@@ -421,7 +421,7 @@
               "children": [
                 {
                   "tag": "ul",
-                  "class": "sc-nav-list sc-line-tabs",
+                  "class": "sc-nav-list sc-line-tabs sc-nav-stretch sc-border-transparent",
                   "children": [
                     {
                       "tag": "li",
@@ -476,7 +476,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6",
+                          "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6 sc-card-dashed",
                           "children": [
                             {
                               "tag": "div",
@@ -507,8 +507,8 @@
                               "tag": "div",
                               "class": "u-d-flex u-align-items-center u-py-2",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3","children":[{"tag":"span","children":[" Delete"]}]},
-                                {"tag":"button","class":"sc-action sc-small-action sc-button-light","action":{"kind":"modal","target":"kt_modal_new_card"},"children":["Edit"]}
+                                {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3 sc-btn-active-light-primary","children":[{"tag":"span","children":[" Delete"]}]},
+                                {"tag":"button","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","action":{"kind":"modal","target":"kt_modal_new_card"},"children":["Edit"]}
                               ]
                             }
                           ]
@@ -521,7 +521,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6",
+                          "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6 sc-card-dashed",
                           "children": [
                             {
                               "tag": "div",
@@ -548,8 +548,8 @@
                               "tag": "div",
                               "class": "u-d-flex u-align-items-center u-py-2",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3","children":[{"tag":"span","children":[" Delete"]}]},
-                                {"tag":"button","class":"sc-action sc-small-action sc-button-light","action":{"kind":"modal","target":"kt_modal_new_card"},"children":["Edit"]}
+                                {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3 sc-btn-active-light-primary","children":[{"tag":"span","children":[" Delete"]}]},
+                                {"tag":"button","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","action":{"kind":"modal","target":"kt_modal_new_card"},"children":["Edit"]}
                               ]
                             }
                           ]
@@ -562,7 +562,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6",
+                          "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6 sc-card-dashed",
                           "children": [
                             {
                               "tag": "div",
@@ -589,8 +589,8 @@
                               "tag": "div",
                               "class": "u-d-flex u-align-items-center u-py-2",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3","children":[{"tag":"span","children":[" Delete"]}]},
-                                {"tag":"button","class":"sc-action sc-small-action sc-button-light","action":{"kind":"modal","target":"kt_modal_new_card"},"children":["Edit"]}
+                                {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3 sc-btn-active-light-primary","children":[{"tag":"span","children":[" Delete"]}]},
+                                {"tag":"button","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","action":{"kind":"modal","target":"kt_modal_new_card"},"children":["Edit"]}
                               ]
                             }
                           ]
@@ -603,7 +603,7 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-h-lg-100 u-p-6",
+                          "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-h-lg-100 u-p-6 sc-callout",
                           "children": [
                             {
                               "tag": "div",
@@ -664,7 +664,7 @@
                       "children": [
                         {
                           "tag": "select",
-                          "class": "sc-select sc-solid-field u-fw-semibold u-fs-6 u-text-gray-700",
+                          "class": "sc-select sc-solid-field u-fw-semibold u-fs-6 u-text-gray-700 sc-form-select-lg",
                           "attrs": {"name":"timezone","aria-label":"Select an option"},
                           "children": [
                             {"tag":"option","children":["Select an option"]},
@@ -705,7 +705,7 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6",
+                      "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6 sc-card-dashed",
                       "children": [
                         {
                           "tag": "div",
@@ -727,8 +727,8 @@
                           "tag": "div",
                           "class": "u-d-flex u-align-items-center u-py-2",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3","children":[{"tag":"span","children":[" Delete"]}]},
-                            {"tag":"button","class":"sc-action sc-small-action sc-button-light","action":{"kind":"modal","target":"kt_modal_new_address"},"children":["Edit"]}
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3 sc-btn-active-light-primary","children":[{"tag":"span","children":[" Delete"]}]},
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","action":{"kind":"modal","target":"kt_modal_new_address"},"children":["Edit"]}
                           ]
                         }
                       ]
@@ -741,7 +741,7 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6",
+                      "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6 sc-card-dashed",
                       "children": [
                         {
                           "tag": "div",
@@ -759,8 +759,8 @@
                           "tag": "div",
                           "class": "u-d-flex u-align-items-center u-py-2",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3","children":[{"tag":"span","children":[" Delete"]}]},
-                            {"tag":"button","class":"sc-action sc-small-action sc-button-light","action":{"kind":"modal","target":"kt_modal_new_address"},"children":["Edit"]}
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3 sc-btn-active-light-primary","children":[{"tag":"span","children":[" Delete"]}]},
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","action":{"kind":"modal","target":"kt_modal_new_address"},"children":["Edit"]}
                           ]
                         }
                       ]
@@ -773,7 +773,7 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6",
+                      "class": "sc-sheet u-h-xl-100 u-flex-row u-flex-stack u-flex-wrap u-p-6 sc-card-dashed",
                       "children": [
                         {
                           "tag": "div",
@@ -791,8 +791,8 @@
                           "tag": "div",
                           "class": "u-d-flex u-align-items-center u-py-2",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3","children":[{"tag":"span","children":[" Delete"]}]},
-                            {"tag":"button","class":"sc-action sc-small-action sc-button-light","action":{"kind":"modal","target":"kt_modal_new_address"},"children":["Edit"]}
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-light u-me-3 sc-btn-active-light-primary","children":[{"tag":"span","children":[" Delete"]}]},
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","action":{"kind":"modal","target":"kt_modal_new_address"},"children":["Edit"]}
                           ]
                         }
                       ]
@@ -805,7 +805,7 @@
                   "children": [
                     {
                       "tag": "div",
-                      "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-flex-stack u-h-xl-100 u-mb-10 u-p-6",
+                      "class": "u-d-flex u-bg-light-primary u-rounded u-border-primary u-border u-border-dashed u-flex-stack u-h-xl-100 u-mb-10 u-p-6 sc-callout",
                       "children": [
                         {
                           "tag": "div",
@@ -856,7 +856,7 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-sheet-head u-border-bottom u-border-gray-200",
+          "class": "sc-sheet-head u-border-bottom u-border-gray-200 sc-card-header-stretch",
           "children": [
             {"tag":"div","class":"sc-sheet-title","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Billing History"]}]},
             {
@@ -865,7 +865,7 @@
               "children": [
                 {
                   "tag": "ul",
-                  "class": "sc-nav-list sc-line-tabs",
+                  "class": "sc-nav-list sc-line-tabs sc-nav-stretch sc-border-transparent",
                   "children": [
                     {
                       "tag": "li",
@@ -927,7 +927,7 @@
                   "children": [
                     {
                       "tag": "table",
-                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-gs-9",
                       "children": [
                         {
                           "tag": "thead",
@@ -955,8 +955,8 @@
                                 {"tag":"td","children":["Nov 01, 2020"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Invoice for Ocrober 2026"]}]},
                                 {"tag":"td","children":["$123.79"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -965,8 +965,8 @@
                                 {"tag":"td","children":["Oct 08, 2020"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Invoice for September 2026"]}]},
                                 {"tag":"td","children":["$98.03"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -975,8 +975,8 @@
                                 {"tag":"td","children":["Aug 24, 2020"]},
                                 {"tag":"td","children":["Paypal"]},
                                 {"tag":"td","children":["$35.07"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -985,8 +985,8 @@
                                 {"tag":"td","children":["Aug 01, 2020"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Invoice for July 2026"]}]},
                                 {"tag":"td","children":["$142.80"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -995,8 +995,8 @@
                                 {"tag":"td","children":["Jul 01, 2020"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Invoice for June 2026"]}]},
                                 {"tag":"td","children":["$123.79"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1005,8 +1005,8 @@
                                 {"tag":"td","children":["Jun 17, 2020"]},
                                 {"tag":"td","children":["Paypal"]},
                                 {"tag":"td","children":["$523.09"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1015,8 +1015,8 @@
                                 {"tag":"td","children":["Jun 01, 2020"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Invoice for May 2026"]}]},
                                 {"tag":"td","children":["$123.79"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             }
                           ]
@@ -1038,7 +1038,7 @@
                   "children": [
                     {
                       "tag": "table",
-                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-gs-9",
                       "children": [
                         {
                           "tag": "thead",
@@ -1066,8 +1066,8 @@
                                 {"tag":"td","children":["Dec 01, 2021"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Billing for Ocrober 2026"]}]},
                                 {"tag":"td","children":["$250.79"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1076,8 +1076,8 @@
                                 {"tag":"td","children":["Oct 08, 2021"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Statements for September 2026"]}]},
                                 {"tag":"td","children":["$98.03"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1086,8 +1086,8 @@
                                 {"tag":"td","children":["Aug 24, 2021"]},
                                 {"tag":"td","children":["Paypal"]},
                                 {"tag":"td","children":["$35.07"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1096,8 +1096,8 @@
                                 {"tag":"td","children":["Aug 01, 2021"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Invoice for July 2026"]}]},
                                 {"tag":"td","children":["$142.80"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1106,8 +1106,8 @@
                                 {"tag":"td","children":["Jul 01, 2021"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Statements for June 2026"]}]},
                                 {"tag":"td","children":["$123.79"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1116,8 +1116,8 @@
                                 {"tag":"td","children":["Jun 17, 2021"]},
                                 {"tag":"td","children":["Paypal"]},
                                 {"tag":"td","children":["$23.09"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             }
                           ]
@@ -1139,7 +1139,7 @@
                   "children": [
                     {
                       "tag": "table",
-                      "class": "sc-data-table u-align-middle u-gy-4",
+                      "class": "sc-data-table u-align-middle u-gy-4 sc-table-row-bordered sc-gs-9",
                       "children": [
                         {
                           "tag": "thead",
@@ -1167,8 +1167,8 @@
                                 {"tag":"td","children":["Nov 01, 2021"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Billing for Ocrober 2026"]}]},
                                 {"tag":"td","children":["$123.79"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1177,8 +1177,8 @@
                                 {"tag":"td","children":["Aug 10, 2021"]},
                                 {"tag":"td","children":["Paypal"]},
                                 {"tag":"td","children":["$35.07"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1187,8 +1187,8 @@
                                 {"tag":"td","children":["Aug 01, 2021"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Invoice for July 2026"]}]},
                                 {"tag":"td","children":["$142.80"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1197,8 +1197,8 @@
                                 {"tag":"td","children":["Jul 20, 2021"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Statements for June 2026"]}]},
                                 {"tag":"td","children":["$123.79"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1207,8 +1207,8 @@
                                 {"tag":"td","children":["Jun 17, 2021"]},
                                 {"tag":"td","children":["Paypal"]},
                                 {"tag":"td","children":["$23.09"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             },
                             {
@@ -1217,8 +1217,8 @@
                                 {"tag":"td","children":["Jun 01, 2021"]},
                                 {"tag":"td","children":[{"tag":"a","attrs":{"href":"#"},"children":["Invoice for May 2026"]}]},
                                 {"tag":"td","children":["$123.79"]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["PDF"]}]},
-                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light","attrs":{"href":"#"},"children":["View"]}]}
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["PDF"]}]},
+                                {"tag":"td","children":[{"tag":"a","class":"sc-action sc-small-action sc-button-light sc-btn-active-light-primary","attrs":{"href":"#"},"children":["View"]}],"class":"sc-text-right"}
                               ]
                             }
                           ]

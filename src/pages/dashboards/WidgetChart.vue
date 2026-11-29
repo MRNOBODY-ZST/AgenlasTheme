@@ -38,7 +38,7 @@ const label = (i: number) => props.chart.labels[i] || 'Point ' + (i + 1);
 const bubbleRadius = (value: number) =>
   Math.max(
     3,
-    Math.min(46, value * 0.65, Math.max(1, width.value - 66) * 0.12, Math.max(1, height.value - 54) * 0.12),
+    Math.min(value * 1.5, Math.max(1, width.value - 66) * 0.24, Math.max(1, height.value - 54) * 0.24),
   );
 const bounds = computed(() => {
   const data = series.value.flat();
@@ -83,7 +83,9 @@ const left = computed(() =>
       ? Math.min(108, Math.max(58, Math.max(0, ...props.chart.labels.map((s) => s.length)) * 6.7 + 9))
       : Math.min(54, Math.max(32, fmt(bounds.value.max).length * 7 + 13)),
 );
-const right = computed(() => Math.max(left.value + 1, width.value - (props.compact ? 3 : 12)));
+const right = computed(() =>
+  Math.max(left.value + 1, width.value - (props.chart.cumulative ? 41 : props.compact ? 3 : 12)),
+);
 const top = computed(() => (props.compact ? 5 : 23));
 const bottom = computed(() => Math.max(top.value + 1, height.value - (props.compact ? 8 : 31)));
 const plotWidth = computed(() => right.value - left.value),
@@ -154,19 +156,36 @@ const tipRows = computed(() => {
       value: fmt(series.value[i]?.[j] ?? 0),
       color: color(i),
     }));
-  return series.value.flatMap((s, j) =>
+  const rows = series.value.flatMap((s, j) =>
     s[i] !== undefined
       ? [
           {
             label: props.chart.names[j] || 'Series ' + (j + 1),
             value: (props.chart.tooltipPrefix ?? '') + fmt(s[i]) + (props.chart.tooltipSuffix ?? ''),
-            color: isHorizontal.value ? palette[i % palette.length]! : color(j),
+            color: isHorizontal.value
+              ? palette[i % palette.length]!
+              : (props.chart.pointColors?.[i] ?? color(j)),
           },
         ]
       : [],
   );
+  const point = cumulative.value[i];
+  if (point) rows.push({ label: 'Cumulative', value: Math.round(point.percent) + '%', color: 'var(--text)' });
+  return rows;
 });
 const axisLabel = computed(() => (index.value === null ? '' : label(index.value)));
+const barColor = (i: number, j: number) => props.chart.pointColors?.[i] ?? color(j);
+const cumulative = computed(() => {
+  if (!props.chart.cumulative) return [];
+  const values = series.value[0] ?? [],
+    total = values.reduce((sum, v) => sum + Math.max(0, v), 0);
+  let sum = 0;
+  return values.map((v, i) => {
+    sum += Math.max(0, v);
+    const percent = total ? (sum / total) * 100 : 0;
+    return { x: x(i), y: bottom.value - (percent / 100) * plotHeight.value * progress.value, percent };
+  });
+});
 const pillX = computed(() => Math.max(32, Math.min(width.value - 32, position.value.x)));
 function inspect(e: PointerEvent) {
   if (!host.value || !count.value) return;
@@ -201,7 +220,7 @@ function inspectKey(e: KeyboardEvent) {
 const groupWidth = computed(
   () =>
     (plotWidth.value / Math.max(1, count.value)) *
-    (tinyPercent.value ? 0.55 : mode.value === 'diverging' ? 0.35 : 0.59),
+    (props.chart.columnWidth ?? (tinyPercent.value ? 0.55 : mode.value === 'diverging' ? 0.35 : 0.59)),
 );
 const barWidth = computed(() =>
   mode.value === 'diverging'
@@ -277,7 +296,7 @@ const horizontalHeight = computed(() => Math.min(22, (plotHeight.value / Math.ma
           :cy="at(i).y"
           :r="bubbleRadius(s[2] ?? 0) * progress"
           :fill="color(i)"
-          fill-opacity=".83"
+          fill-opacity="1"
         />
       </template>
       <template v-else-if="isLine">
@@ -307,12 +326,42 @@ const horizontalHeight = computed(() => Math.min(22, (plotHeight.value / Math.ma
             :y="Math.min(baseY, animatedY(v))"
             :width="barWidth"
             :height="Math.abs(baseY - animatedY(v))"
-            :fill="color(j)"
+            :fill="barColor(i, j)"
             :fill-opacity="compact ? 0.85 : 1"
             :rx="compact || mode === 'diverging' ? 6 : 3"
           />
         </g>
       </template>
+      <g v-if="chart.showValues && !compact">
+        <text v-for="(v, i) in series[0]" :key="i" :x="x(i)" :y="animatedY(v) - 9" text-anchor="middle">
+          {{ v }}
+        </text>
+      </g>
+      <g v-if="cumulative.length">
+        <polyline
+          :points="cumulative.map((p) => p.x + ',' + p.y).join(' ')"
+          fill="none"
+          stroke="var(--text)"
+          stroke-width="1.5"
+        />
+        <circle
+          v-for="(p, i) in cumulative"
+          :key="i"
+          :cx="p.x"
+          :cy="p.y"
+          r="4"
+          fill="var(--primary)"
+          stroke="var(--text)"
+        />
+        <text
+          v-for="percent in [0, 25, 50, 75, 100]"
+          :key="percent"
+          :x="right + 4"
+          :y="bottom - (percent / 100) * plotHeight + 4"
+        >
+          {{ percent }}%
+        </text>
+      </g>
       <g v-if="!compact && !isHorizontal && !isBubble">
         <template v-for="(text, i) in chart.labels" :key="i">
           <text v-if="i % stepLabels === 0" :x="x(i)" :y="bottom + 20" text-anchor="middle">{{ text }}</text>

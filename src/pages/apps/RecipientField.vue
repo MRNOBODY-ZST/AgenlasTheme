@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import MessageAvatar from './MessageAvatar.vue'
 import { computed,ref,watch } from 'vue'
 import { X } from '@lucide/vue'
 import type {Contact} from './messaging'
@@ -12,6 +13,7 @@ function add(choice?:string) {
   if (!proposed.length) return
   tokens.value=[...new Set([...tokens.value,...proposed])];input.value='';sync()
 }
+const tokenPeople = computed(() => new Map(props.contacts.map(person => [person.email, person])))
 function key(e:KeyboardEvent) {
   if (e.isComposing) return
   if (['Enter',',',';'].includes(e.key)) { e.preventDefault();add(choices.value[0]?.email) }
@@ -21,7 +23,7 @@ watch(value,v=>{if(v!==[...tokens.value,input.value.trim()].filter(Boolean).join
 </script>
 <template>
   <div class="recipient-field">
-    <button v-for="t in tokens" :key="t" type="button" class="recipient-chip" :title="'Remove '+t" @click="tokens=tokens.filter(s=>s!==t);sync()">{{contacts.find(c=>c.email===t)?.name || t}}<X :size="11"/></button>
+    <button v-for="t in tokens" :key="t" type="button" class="recipient-chip" :title="'Remove '+t" @click="tokens=tokens.filter(s=>s!==t);sync()"><MessageAvatar v-if="tokenPeople.get(t)" :person="tokenPeople.get(t)!" :size="25"/>{{tokenPeople.get(t)?.name || t}}<X :size="11"/></button>
     <input v-model="input" type="text" :aria-label="label" autocomplete="off" @focus="focus=true" @blur="focus=false;add()" @keydown="key" @input="sync"/>
     <div v-if="focus && choices.length" class="messaging-popup recipient-options"><button v-for="c in choices" :key="c.email" type="button" @pointerdown.prevent @click="add(c.email)">{{c.name}} <small>{{c.email}}</small></button></div>
   </div>

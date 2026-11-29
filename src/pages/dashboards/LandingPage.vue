@@ -199,13 +199,13 @@ function choose(name: string) {
         <div class="land-three">
           <article v-for="[person, role, avatar] in reviews" :key="person">
             <div class="land-stars"><Star v-for="n in 5" :key="n" :size="16" fill="currentColor" /></div>
-            <h3>This is by far the cleanest template and the most well structured</h3>
+            <h3>This is by far the cleanest template<br />and the most well structured</h3>
             <p>
-              The most well thought out design theme I have ever used. The codes are up to standard and the CSS
+              The most well thought out design theme I have ever used. The code is up to standard. The CSS
               styles are very clean. In fact, the cleanest and the most up to standard I have ever seen.
             </p>
             <a class="land-person" :href="localRoute('pages/user-profile/overview')"
-              ><img :src="media(avatar!)" alt="" width="44" height="44" loading="lazy" /><span
+              ><img :src="media(avatar!)" alt="" width="50" height="50" loading="lazy" /><span
                 ><b>{{ person }}</b
                 ><small>{{ role }}</small></span
               ></a

@@ -62,6 +62,7 @@
                             {"tag":"label","class":"u-fs-6 sc-label u-fw-bold u-text-gray-900","children":["Team Size"]},
                             {
                               "tag": "div",
+                              "class": "sc-search-sizes",
                               "children": [
                                 {
                                   "tag": "label",

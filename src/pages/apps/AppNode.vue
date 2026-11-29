@@ -2,6 +2,7 @@
 import { computed, inject, ref } from 'vue'
 import {
   ArrowUpRight,
+  BriefcaseBusiness,
   Check,
   ChevronDown,
   ChevronRight,
@@ -14,6 +15,7 @@ import {
   Folder,
   Heart,
   Mail,
+  MapPin,
   MessageSquare,
   Pencil,
   Plus,
@@ -24,14 +26,18 @@ import {
   Settings,
   Star,
   Trash2,
+  Truck,
   Upload,
   UserRound,
   Users,
+  WalletCards,
   X,
 } from '@lucide/vue'
 import { rowName } from './catalog'
 import ProjectGraphic from './ProjectGraphic.vue'
 import AppTable from './AppTable.vue'
+import AppCollection from './AppCollection.vue'
+import InvoiceItems from './InvoiceItems.vue'
 import AppImageInput from './AppImageInput.vue'
 import CatalogDescription from './CatalogDescription.vue'
 import SupportMap from './SupportMap.vue'
@@ -111,6 +117,10 @@ const icon = computed(() => {
   if (n.includes('search') || n.includes('magnifier')) return Search
   if (n.includes('plus') || n === 'add') return Plus
   if (n.includes('download')) return Download
+  if (n === 'two-credit-cart') return WalletCards
+  if (n === 'delivery') return Truck
+  if (n === 'briefcase') return BriefcaseBusiness
+  if (n === 'geolocation') return MapPin
   if (n.includes('down')) return ChevronDown
   if (n.includes('right')) return ChevronRight
   if (n.includes('cross') || n === 'close') return X
@@ -197,7 +207,7 @@ function click(e: MouseEvent) {
     <strong v-if="item.ident === 'kt_ecommerce_edit_order_total_price' && ctx.fields.order_total != null">{{
       ctx.fields.order_total
     }}</strong>
-    <div v-else-if="item.ident === 'kt_ecommerce_edit_order_selected_products' && ctx.fields.order_lines !== undefined" :class="item.look">
+    <div v-else-if="item.ident === 'kt_ecommerce_edit_order_selected_products' && ctx.fields.order_lines !== undefined" :id="item.ident" :class="item.look">
       <span v-if="!orderProducts(ctx.fields.order_lines).length" class="u-w-100 u-text-muted">Select one or more products from the list below by ticking the checkbox.</span>
       <article v-for="p in orderProducts(ctx.fields.order_lines)" :key="p.sku" class="order-product">
         <img v-if="p.image" :src="base + p.image" alt="" width="50" height="50" />
@@ -205,6 +215,13 @@ function click(e: MouseEvent) {
       </article>
     </div>
     <AppTable v-else-if="item.kind === 'table'" :node="item" :scope="scope" />
+    <AppCollection v-else-if="item.kind === 'collection'" :node="item" :scope="scope" />
+    <InvoiceItems v-else-if="item.kind === 'invoice-items'" />
+    <template v-else-if="item.kind === 'cell'">
+      <AppNode v-for="(child, i) in item.children" :key="i" :node="child" :scope="scope + '.' + i" :row="row" />
+    </template>
+    <div v-else-if="item.kind === 'progress'" :class="item.look" role="progressbar" :aria-label="item.hint"
+      :aria-valuenow="item.percent" aria-valuemin="0" aria-valuemax="100" :style="style" />
     <SupportMap v-else-if="item.kind === 'map'" />
     <TicketCodeExample v-else-if="item.kind === 'code-example' && item.samples" :samples="item.samples" />
     <AppImageInput v-else-if="hasLook(item, 'image-input')" :item="item" />
@@ -255,7 +272,7 @@ function click(e: MouseEvent) {
         :placeholder="item.text"
         :class="['control', item.look]"
         :required="item.required"
-        rows="4"
+        :rows="item.lines ?? 4"
       />
       <input
         v-else-if="item.field === 'checkbox'"

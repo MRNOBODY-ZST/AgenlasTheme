@@ -4,6 +4,7 @@ import { useRoute,useRouter } from 'vue-router'
 import { Search } from '@lucide/vue'
 import ShellDialog from '../../components/ShellDialog.vue'
 import ChatThread from './ChatThread.vue'
+import PageButtons from './PageButtons.vue'
 import MessageAvatar from './MessageAvatar.vue'
 import { useMessaging, type Contact } from './messaging'
 import './messaging.css'
@@ -14,6 +15,9 @@ const people=computed(()=>store.fixture?.contacts || [])
 const current=computed(()=> people.value.find(p=>p.name===route.query.contact) || people.value.find(p=>p.name==='Brian Cox'))
 const contacts=computed(()=>people.value.filter(c=>c.private && (c.name+' '+c.email).toLowerCase().includes(query.value.trim().toLowerCase())))
 const groupMembers=computed(()=>[3,4,5,6,7,8,9].map(i=>people.value[i]).filter((c):c is Contact=>!!c))
+const directoryPage=ref(1), perPage=12
+const pageContacts=computed(()=>people.value.slice((directoryPage.value-1)*perPage,directoryPage.value*perPage))
+const directoryPages=computed(()=>Math.max(1,Math.ceil(people.value.length/perPage)))
 function choose(c:Contact) {
   contactList.value=false
   store.saved.seen[(group.value?'group:':'private:')+c.name]=true
@@ -27,16 +31,19 @@ onMounted(store.load)
     <p v-if="store.error" class="messaging-empty" role="alert">{{store.error}} <button class="msg-link" @click="store.load()">Retry</button></p>
     <p v-else-if="!store.fixture" class="messaging-empty" role="status">Loading messages…</p>
     <template v-else-if="mode==='drawer'">
-      <div class="directory-head"><h2>My Contacts <small>(59)</small></h2><select v-model="directoryFilter" aria-label="Contact status"><option v-for="s in ['Online','Pending','Declined','Accepted']" :key="s">{{s}}</option></select></div>
+      <div class="directory-head"><h2>My Contacts <small>({{people.length}})</small></h2><select v-model="directoryFilter" aria-label="Contact status"><option v-for="s in ['Online','Pending','Declined','Accepted']" :key="s">{{s}}</option></select></div>
       <div v-if="directoryFilter==='Online'" class="directory-grid">
-        <article v-for="p in people" :key="p.name" class="directory-card panel">
+        <article v-for="p in pageContacts" :key="p.name" class="directory-card panel">
           <MessageAvatar :person="p" :size="75"/><h3>{{p.name}}</h3><p>{{p.job}}</p>
           <div class="directory-stats"><div><strong>$14,560</strong><span>Avg. Earnings</span></div><div><strong>$236,400</strong><span>Total Sales</span></div></div>
           <button class="msg-tint" @click="drawer=p">Send Message</button>
         </article>
       </div>
       <div v-else class="panel messaging-empty">No {{directoryFilter.toLowerCase()}} contacts.</div>
-      <p v-if="directoryFilter==='Online'" class="directory-count">Showing {{people.length}} contacts</p>
+      <footer v-if="directoryFilter==='Online' && people.length" class="directory-count">
+        <span>Showing {{(directoryPage-1)*perPage+1}} to {{Math.min(directoryPage*perPage,people.length)}} of {{people.length}} contacts</span>
+        <PageButtons :page="directoryPage" :pages="directoryPages" @change="directoryPage=$event" />
+      </footer>
       <Teleport to="body"><dialog v-if="drawer" :ref="el=>{const d=el as HTMLDialogElement|null;if(d && !d.open)d.showModal()}" class="chat-drawer" :aria-label="'Chat with '+drawer.name" @cancel.prevent="drawer=undefined" @click="($event.target===$event.currentTarget) && (drawer=undefined)">
         <ChatThread :contact="drawer" drawer @close="drawer=undefined"/>
       </dialog></Teleport>

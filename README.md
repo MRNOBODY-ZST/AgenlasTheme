@@ -4,7 +4,7 @@
 
 下载版文档见 [中文 Word 手册](docs/电商仪表盘开发与使用手册.docx)。按菜单查页请参阅 [162 页目录](docs/PAGES.md)。
 
-查看 [手机长页双端校准](docs/LONG-PAGES.md)，可以按页面找到发生偏移的区块、修订前后实测差值和截图。[全站逐页视觉对照](docs/VISUAL-AUDIT.md)列出了全部路由的参考视口与测量区域。
+本轮[手机与桌面复测](docs/RESPONSIVE-AUDIT.md)拆解了许可证页多出的 16 行文字，附修订前后截图与[按手机误差排序的逐页数据](docs/route-fidelity.csv)。更早的比对可查阅[长页面区块校准](docs/LONG-PAGES.md)和[全站视觉对照](docs/VISUAL-AUDIT.md)。
 
 ## 启动模板
 

@@ -262,9 +262,7 @@ function exportRows() {
   setTimeout(() => URL.revokeObjectURL(url), 500)
   if (menu.value) menu.value.open = false
 }
-const hasRange = computed(
-  () => ['freight', 'learn', 'sellers'].includes(k.value) || w.value.key === 'projects-3'
-)
+const hasRange = computed(() => ['freight', 'learn', 'sellers'].includes(k.value) || w.value.key === 'projects-3')
 const dateInput = (value: Date) =>
   [
     value.getFullYear(),
@@ -285,7 +283,7 @@ const displayDate = (value: string) =>
       })
     : 'Select date'
 const toolbarTabs = computed(() =>
-  ['agent', 'schedule', 'performance', 'course', 'event', 'social-stats'].includes(k.value)
+  ['agent', 'schedule', 'performance', 'course', 'event'].includes(k.value)
 )
 const labelParts = (text: string) => text.split(' ')
 const promptLabel = computed(
@@ -501,9 +499,9 @@ const promptLabel = computed(
             {{ option.label }}
           </button>
         </div>
-        <details v-else-if="hasRange" class="rd-range">
-          <summary>
-            <CalendarRange :size="14" /> {{ displayDate(rangeFrom) }} – {{ displayDate(rangeTo) }}
+        <details v-else-if="hasRange" class="rd-range" :class="{ 'compact-range': w.key === 'projects-3' }">
+          <summary :aria-label="'Date range: ' + displayDate(rangeFrom) + ' – ' + displayDate(rangeTo)">
+            <CalendarRange :size="14" /><span v-if="w.key !== 'projects-3'">{{ displayDate(rangeFrom) }} – {{ displayDate(rangeTo) }}</span>
           </summary>
           <div>
             <label>From<input type="date" v-model="rangeFrom" :max="rangeTo" /></label
@@ -528,7 +526,7 @@ const promptLabel = computed(
         </details>
       </header>
       <div
-        v-if="w.tabs?.length && k !== 'campaigns' && !toolbarTabs"
+        v-if="w.tabs?.length && k !== 'campaigns' && k !== 'social-stats' && !toolbarTabs"
         class="rd-tabs"
         :class="{
           'rd-picture-tabs': k === 'featured-campaigns' || k === 'freight',
@@ -569,8 +567,10 @@ const promptLabel = computed(
       <div v-if="k === 'instagram'" class="rd-chart-legend">
         <span>Gained</span><span :style="{ '--legend-color': chart?.colors?.[1] }">Lost</span>
       </div>
-      <div v-if="k === 'performance'" class="rd-chart-legend">
-        <span v-for="name in chart?.names" :key="name">{{ name }}</span>
+      <div v-if="k === 'performance' && chart" class="rd-performance-legend">
+        <div v-for="(name, i) in chart.names.slice(0, 3)" :key="name">
+          <span v-for="j in [i, i + 3]" :key="j" :style="{ '--series-color': chart.colors?.[j] }">{{ chart.names[j] }}</span>
+        </div>
       </div>
       <WidgetTable
         v-if="tableKind"
@@ -620,6 +620,9 @@ const promptLabel = computed(
             <i><b :style="{ width: (row.share || 0) + '%', background: row.color }"></b></i>
           </div>
         </div>
+      </div>
+      <div v-if="k === 'social-stats'" class="rd-tabs rd-dots stats-pagination">
+        <button v-for="(slide, i) in w.tabs" :key="slide.label" :aria-label="slide.label" :aria-pressed="tab === i" @click="tab = i">{{ slide.label }}</button>
       </div>
     </template>
     <dialog ref="modal" class="rd-dialog" @click.self="modal?.close()">

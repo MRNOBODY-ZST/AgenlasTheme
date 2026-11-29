@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, inject, ref, watch } from 'vue'
+import { computed, inject, ref, watch, watchEffect } from 'vue'
 import { catalogRows, descendants, rowName } from './catalog'
 import AppNode from './AppNode.vue'
 import PageButtons from './PageButtons.vue'
@@ -7,6 +7,17 @@ import { viewContext, type TableRow } from './context'
 import { orderProducts, plain, readLocal, saveLocal, type Block } from './model'
 const props = defineProps<{ node: Block; scope: string }>()
 const ctx = inject(viewContext)!
+const header = ref<HTMLTableSectionElement>()
+const headerHeight = ref(52)
+watchEffect((onCleanup) => {
+  const element = header.value
+  if (!props.node.scrollBodyHeight || !element) return
+  const measure = () => { headerHeight.value = element.getBoundingClientRect().height }
+  measure()
+  const observer = new ResizeObserver(measure)
+  observer.observe(element)
+  onCleanup(() => observer.disconnect())
+}, { flush: 'post' })
 const page = ref(1),
   size = ref(props.node.pageSize ?? 10),
   sortBy = ref(-1),
@@ -52,6 +63,9 @@ const filtered = computed(() => {
   return data
 })
 const pages = computed(() => Math.max(1, Math.ceil(filtered.value.length / size.value)))
+const hasPaging = computed(() => props.node.interactive && !props.node.scrollBodyHeight &&
+  (ctx.path.startsWith('apps/ecommerce/reports/') || props.node.ident === 'kt_permissions_table' ||
+    (props.node.rows?.length ?? 0) > (props.node.pageSize ?? 10) || rows.value.length > (props.node.pageSize ?? 10)))
 const pageSizes = computed(() => [...new Set([props.node.pageSize ?? 10, 10, 25, 50, 100])])
 const shown = computed(() =>
   props.node.interactive && !props.node.scrollBodyHeight
@@ -99,9 +113,9 @@ function toggleAll() {
 </script>
 <template>
   <div class="data-table" :class="[node.look, { 'picker-table': node.scrollBodyHeight }]">
-    <div class="table-wrap" :style="node.scrollBodyHeight ? { '--body-height': node.scrollBodyHeight + 'px' } : undefined">
+    <div class="table-wrap" :style="node.scrollBodyHeight ? { '--body-height': node.scrollBodyHeight + 'px', '--header-height': headerHeight + 'px' } : undefined">
       <table>
-        <thead v-if="node.headers?.length">
+        <thead v-if="node.headers?.length" ref="header">
           <tr>
             <th
               v-for="(c, i) in node.headers"
@@ -152,26 +166,17 @@ function toggleAll() {
         </tbody>
       </table>
     </div>
-    <div v-if="node.interactive && ctx.path.startsWith('apps/ecommerce/reports/')" class="report-paging">
+    <div v-if="hasPaging" class="report-paging"
+      :class="{ 'inline-paging': ctx.path.startsWith('apps/subscriptions/') || ctx.path.startsWith('apps/user-management/users/') || ctx.path.includes('/roles/view') || ctx.path.endsWith('/details') || ctx.path === 'apps/customers/view' }">
       <select v-model="size" aria-label="Rows per page">
         <option v-for="n in pageSizes" :key="n" :value="n">{{ n }}</option>
       </select>
+      <span v-if="selected.length" aria-live="polite">{{ selected.length }} selected</span>
+      <span class="sr-only">{{ filtered.length ? (page - 1) * size + 1 : 0 }}–{{ Math.min(page * size, filtered.length) }} of {{ filtered.length }}</span>
       <PageButtons :page="page" :pages="pages" @change="page = $event" />
     </div>
-    <div v-else-if="node.interactive && !node.scrollBodyHeight && (rows.length > (node.pageSize ?? 10) || selected.length)" class="table-paging">
-      <label
-        >Rows per page
-        <select v-model="size">
-          <option v-for="n in pageSizes" :key="n" :value="n">{{ n }}</option>
-        </select></label
-      >
-      <span v-if="selected.length">{{ selected.length }} selected</span
-      ><span
-        >{{ filtered.length ? (page - 1) * size + 1 : 0 }}–{{ Math.min(page * size, filtered.length) }} of
-        {{ filtered.length }}</span
-      >
-      <button aria-label="Previous page" :disabled="page <= 1" @click="page--">‹</button><b>{{ page }}</b
-      ><button aria-label="Next page" :disabled="page >= pages" @click="page++">›</button>
-    </div>
+    <p v-else-if="node.interactive && !node.scrollBodyHeight && selected.length" role="status">
+      {{ selected.length }} selected
+    </p>
   </div>
 </template>

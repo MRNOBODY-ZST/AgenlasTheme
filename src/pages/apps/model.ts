@@ -18,6 +18,7 @@ export interface Block {
   alt?: string
   hint?: string
   field?: string
+  lines?: number
   value?: string
   required?: boolean
   checked?: boolean

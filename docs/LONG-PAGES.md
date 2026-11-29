@@ -1,5 +1,7 @@
 # 长页面双端校准
 
+本文记录上一轮的测量基线。许可证页的 361.8 px 差值已在下一轮分解并校准，新的双端数据见[换行与间距复测](RESPONSIVE-AUDIT.md)。
+
 2026 年 11 月 30 日，以公开预览为参照，从手机端累计位置偏差较大的页面开始，复测了 19 个页面。修改前版本为 `4e5ed30`。主要视口为 390 × 844 和 1868 × 893 CSS 像素，缩放 100%。[在线首页](https://mrnobody-zst.github.io/AgenlasTheme/) · [Good 参考首页](https://preview.keenthemes.com/good/?page=landing)
 
 ## 从第一处分歧查起

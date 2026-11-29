@@ -468,6 +468,7 @@ function closeOutside(event: MouseEvent) {
 }
 @media (max-width: 767px) {
   .overview-grid {
+    --gap: 15px;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
     grid-template-areas: 'earnings' 'orders' 'daily' 'customers' 'sales';
@@ -483,12 +484,14 @@ function closeOutside(event: MouseEvent) {
   }
   .orders {
     min-height: 146px;
+    margin-bottom: 15px;
   }
   .daily {
     min-height: 184px;
   }
   .customers {
     min-height: 188px;
+    margin-bottom: 15px;
   }
   .earnings-body {
     padding: 9px 26px 12px;

@@ -47,9 +47,9 @@ defineExpose({focus:()=>editor.value?.focus()})
     <input v-model="draft.subject" class="mail-subject-input" aria-label="Subject" placeholder="Subject"/>
     <div class="format-tools" role="toolbar" aria-label="Message formatting">
       <select v-model="format" aria-label="Paragraph style" @change="command('formatBlock',format)"><option value="p">Normal</option><option value="h2">Heading 1</option><option value="h3">Heading 2</option></select>
-      <button v-for="[label,icon,cmd] in [['Bold',Bold,'bold'],['Italic',Italic,'italic'],['Underline',Underline,'underline']]" :key="String(label)" type="button" :aria-label="String(label)" :title="String(label)" @mousedown.prevent @click="command(String(cmd))"><component :is="icon"/></button>
-      <button type="button" aria-label="Attach image" title="Attach image" @click="imageInput?.click()"><Image/></button>
-      <button type="button" aria-label="Code block" title="Code block" @mousedown.prevent @click="command('formatBlock','pre')"><CodeXml/></button>
+      <span class="format-group"><button v-for="[label,icon,cmd] in [['Bold',Bold,'bold'],['Italic',Italic,'italic'],['Underline',Underline,'underline']]" :key="String(label)" type="button" :aria-label="String(label)" :title="String(label)" @mousedown.prevent @click="command(String(cmd))"><component :is="icon"/></button>
+      </span><span class="format-group"><button type="button" aria-label="Attach image" title="Attach image" @click="imageInput?.click()"><Image/></button>
+      <button type="button" aria-label="Code block" title="Code block" @mousedown.prevent @click="command('formatBlock','pre')"><CodeXml/></button></span>
     </div>
     <div ref="editor" class="message-editor-area" :class="{short:isReply}" role="textbox" aria-label="Message body" aria-multiline="true" contenteditable="true" data-placeholder="Type your text here..." @input="capture" @paste="paste"></div>
     <div class="attachment-zone"><button v-for="f in draft.files" :key="f.id" class="file-chip" type="button" :aria-label="'Remove '+f.name" @click="draft.files=draft.files.filter(x=>x.id!==f.id)"><Paperclip :size="13"/>{{f.name}}<X :size="12"/></button></div>

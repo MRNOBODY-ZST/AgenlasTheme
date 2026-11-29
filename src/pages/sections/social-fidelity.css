@@ -1,0 +1,195 @@
+.section-view .sc-timeline-entry:has(> .sc-timeline-icon) > .sc-timeline-content {
+  padding-bottom: 0;
+}
+.section-view .sc-timeline-entry:last-child > .sc-timeline-content.u-mt-n1 {
+  margin-bottom: calc(1.5 * var(--sc-unit));
+}
+.section-view .sc-timeline-entry:last-child > .sc-timeline-rule { display: none; }
+.section-view .sc-timeline-label > .sc-timeline-entry:last-child { margin-bottom: 0; }
+.section-view .sc-timeline-label .sc-timeline-badge {
+  margin: 1px 0 0 calc(-.5 * var(--sc-unit));
+  flex: 0 0 18px;
+  height: 18px;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-view .sc-timeline-entry:has(> .sc-timeline-icon) {
+  gap: 0;
+}
+
+.section-view .sc-timeline-entry > .sc-timeline-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin-right: var(--sc-unit);
+  padding: 0;
+  border: 1px dashed var(--border);
+  border-radius: 50%;
+  color: var(--text);
+}
+
+.section-view .sc-timeline-entry:has(> .sc-timeline-icon) > .sc-timeline-rule {
+  left: 19px;
+  top: 38px;
+}
+
+.section-view[data-section-path="pages/social/feeds"] .sc-video-poster {
+  display: inline-block;
+  vertical-align: baseline;
+  height: 300px;
+  aspect-ratio: auto;
+}
+.section-view[data-section-path="pages/social/feeds"] .sc-video-poster span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.section-view[data-section-path="pages/social/feeds"] .sc-sheet-foot {
+  padding-bottom: calc(2 * var(--sc-unit));
+}
+.section-view[data-section-path="pages/social/feeds"] .sc-sheet-head.u-pt-9 {
+  padding-bottom: 0;
+}
+.section-view[data-section-path="pages/social/feeds"] .sc-sheet-head.u-pt-9 .sc-sheet-tools {
+  margin-block: calc(.5 * var(--sc-unit));
+}
+.section-view[data-section-path="pages/social/feeds"] .sc-sheet-foot textarea[rows="1"] {
+  min-height: 0;
+}
+
+.section-view .sc-nav-pills-custom.sc-grid > .sc-nav-entry {
+  margin-inline-end: 0;
+}
+.section-view .sc-nav-pills-custom.sc-grid .sc-nav-link {
+  position: relative;
+  padding-block: calc(.5 * var(--sc-unit));
+}
+.section-view .sc-nav-pills-custom.sc-grid .sc-bullet-custom {
+  top: auto;
+  bottom: 0;
+  width: 100%;
+  height: 4px;
+}
+
+.section-view[data-section-path="pages/user-profile/overview"] textarea.sc-autosize[rows="1"] {
+  min-height: 25px;
+  resize: vertical;
+}
+
+.section-view[data-section-path="pages/user-profile/overview"] .u-py-1.sc-action:has(.sc-icon),
+.section-view :is(.sc-button-light-primary, .sc-button-primary, .sc-button-light)[data-act="follow"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(.35 * var(--sc-unit));
+}
+
+.section-view :is(.sc-page-item, .sc-pagination .sc-nav-entry) {
+  margin-inline-end: calc(.25 * var(--sc-unit));
+}
+
+.section-view .sc-page-link {
+  min-width: calc(2.5 * var(--sc-unit));
+  height: calc(2.5 * var(--sc-unit));
+  padding: 0 calc(.5 * var(--sc-unit));
+  justify-content: center;
+}
+
+.section-view:is([data-section-path="pages/contact"], [data-section-path="pages/careers/apply"])
+  form label {
+  display: inline-block;
+}
+
+.section-view[data-section-path="pages/contact"] .local-location {
+  height: 486px;
+  display: flex;
+  flex-direction: column;
+  margin-block: calc(.5 * var(--sc-unit));
+}
+
+.section-view[data-section-path="pages/contact"] .location-map {
+  flex: 1;
+  min-height: 0;
+}
+
+.section-view:is([data-section-path="utilities/search/vertical"], [data-section-path="pages/social/settings"])
+  .sc-form-check-custom {
+  display: flex;
+}
+
+.section-view .sc-search-sizes {
+  display: flex;
+  gap: calc(.1 * var(--sc-unit));
+  padding: calc(.35 * var(--sc-unit));
+  border-radius: 8px;
+  background: var(--sc-100);
+}
+
+.section-view .sc-search-sizes label { flex: 1; }
+.section-view .sc-search-sizes .sc-action { width: 100%; }
+.section-view .sc-search-sizes input:checked + .sc-action { background: var(--card); color: var(--primary); }
+.section-view .sc-search-sizes label:focus-within { outline: 2px solid var(--primary); border-radius: 6px; }
+
+.section-view[data-section-path="account/settings"] .sc-menu-column { flex-direction: column; }
+.section-view .sc-profile-image { position: relative; display: inline-block; }
+.section-view .sc-profile-image > img { display: block; border-radius: 8px; object-fit: cover; }
+.section-view .sc-profile-image :is(label, button) {
+  position: absolute;
+  right: -12.5px;
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--muted);
+  background: var(--card);
+  box-shadow: 0 1px 5px #0002;
+  cursor: pointer;
+}
+.section-view .sc-profile-image-edit { top: -12.5px; }
+.section-view .sc-profile-image button { bottom: -12.5px; }
+.section-view .sc-profile-image-edit input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.section-view .sc-profile-image-edit:focus-within { outline: 2px solid var(--primary); }
+.section-view[data-section-path="account/settings"] .sc-menu-entry { padding-bottom: calc(.15 * var(--sc-unit)); }
+.section-view[data-section-path="account/settings"] .sc-menu-link {
+  padding-block: calc(.65 * var(--sc-unit));
+  font-weight: 500;
+}
+.section-view[data-section-path="account/settings"] .sc-menu-link > span:first-child {
+  width: calc(1.25 * var(--sc-unit));
+  display: flex;
+  justify-content: center;
+}
+.section-view[data-section-path="account/settings"] .sc-bullet-vertical { width: 4px; height: 8px; }
+.section-view[data-section-path="account/settings"] .sc-form-check-custom { display: flex; }
+.section-view[data-section-path="account/settings"] .sc-select.sc-form-select-lg {
+  min-height: calc(3.725 * var(--sc-unit) + 2px);
+}
+.section-view[data-section-path="account/settings"] .sc-switch > .u-w-45px.u-h-30px {
+  width: 45px;
+  height: 30px;
+}
+.section-view .sc-card-header-stretch:has(.sc-nav-stretch) { padding-block: 0; }
+.section-view .sc-card-header-stretch .sc-nav-stretch { align-self: stretch; }
+.section-view .sc-card-header-stretch .sc-line-tabs .sc-nav-entry { margin-bottom: -1px; }
+.section-view .sc-card-header-stretch .sc-line-tabs .sc-nav-link { padding-block: calc(.5 * var(--sc-unit)); margin-bottom: 0; }
+.section-view .sc-card-header-stretch .sc-line-tabs .sc-nav-entry:not(:first-child) .sc-nav-link { margin-inline-start: var(--sc-unit); }
+.section-view .sc-card-header-stretch .sc-line-tabs .sc-nav-entry:not(:last-child) .sc-nav-link { margin-inline-end: var(--sc-unit); }
+
+@media (min-width: 992px) {
+  .section-view[data-section-path="pages/contact"] .local-location { margin-bottom: 0; }
+}
+
+@media (max-width: 991.98px) {
+  .section-view[data-section-path="pages/social/feeds"] .sc-sheet-head.u-pt-9 { padding-bottom: calc(.5 * var(--sc-unit)); }
+  .section-view[data-section-path="account/overview"] .sc-sheet-body:has(> .sc-data-table) { scrollbar-width: thin; }
+  .section-view[data-section-path="pages/user-profile/campaigns"] .sc-sheet-head.u-pt-9 {
+    padding-bottom: 0;
+  }
+}

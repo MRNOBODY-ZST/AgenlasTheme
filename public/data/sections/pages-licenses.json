@@ -7,7 +7,7 @@
       "children": [
         {
           "tag": "div",
-          "class": "sc-sheet u-bg-body u-align-self-start u-mb-9 u-mb-xl-0 u-me-lg-9",
+          "class": "sc-sheet sc-license-comparison u-bg-body u-align-self-start u-mb-9 u-mb-xl-0 u-me-lg-9",
           "children": [
             {
               "tag": "div",
@@ -37,6 +37,7 @@
                         {
                           "tag": "div",
                           "class": "sc-scroll-table",
+                          "attrs": {"role":"region","tabindex":"0","aria-label":"License comparison table"},
                           "children": [
                             {
                               "tag": "table",
@@ -49,7 +50,7 @@
                                       "tag": "tr",
                                       "class": "u-fw-bold u-fs-6 u-text-gray-800 u-text-center u-border-0 u-bg-light",
                                       "children": [
-                                        {"tag":"th","class":"u-min-w-200px sc-rounded-start"},
+                                        {"tag":"th","class":"u-min-w-200px sc-rounded-start","attrs":{"aria-label":"Feature","scope":"col"}},
                                         {"tag":"th","class":"u-min-w-140px","children":["Regular"]},
                                         {"tag":"th","class":"u-min-w-120px","children":["Multiple"]},
                                         {"tag":"th","class":"u-min-w-100px sc-rounded-end","children":["Extended"]}
@@ -76,9 +77,9 @@
                                       "class": "u-text-center",
                                       "children": [
                                         {"tag":"td","class":"u-text-start u-ps-6","children":[{"tag":"div","class":"u-fw-semibold u-fs-4 u-text-gray-800","children":[" Free end product "]}]},
-                                        {"tag":"td","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]},
-                                        {"tag":"td","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]},
-                                        {"tag":"td","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]}
+                                        {"tag":"td","attrs":{"aria-label":"Included"},"children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]},
+                                        {"tag":"td","attrs":{"aria-label":"Included"},"children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]},
+                                        {"tag":"td","attrs":{"aria-label":"Included"},"children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]}
                                       ]
                                     },
                                     {
@@ -90,9 +91,9 @@
                                           "class": "u-text-start u-ps-6",
                                           "children": [{"tag":"div","class":"u-fw-semibold u-fs-4 u-text-gray-800","children":[" End product with paid services "]}]
                                         },
-                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
-                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
-                                        {"tag":"td","children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]}
+                                        {"tag":"td","attrs":{"aria-label":"Not included"},"children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
+                                        {"tag":"td","attrs":{"aria-label":"Not included"},"children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
+                                        {"tag":"td","attrs":{"aria-label":"Included"},"children":[{"tag":"icon","icon":"check","class":"u-fs-2x u-text-success"},{"tag":"icon","icon":"0","class":"u-fs-2x u-text-success"}]}
                                       ]
                                     },
                                     {
@@ -104,9 +105,9 @@
                                           "class": "u-text-start u-ps-6",
                                           "children": [{"tag":"div","class":"u-fw-semibold u-fs-4 u-text-gray-800","children":[" Use in derivative themes or “generators” "]}]
                                         },
-                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
-                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
-                                        {"tag":"td","children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
+                                        {"tag":"td","attrs":{"aria-label":"Not included"},"children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
+                                        {"tag":"td","attrs":{"aria-label":"Not included"},"children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]},
+                                        {"tag":"td","attrs":{"aria-label":"Not included"},"children":[{"tag":"icon","icon":"0","class":"u-fs-2x u-text-danger"},{"tag":"icon","icon":"cross","class":"u-fs-2x u-text-danger"}]}
                                       ]
                                     }
                                   ]
@@ -119,6 +120,7 @@
                     },
                     {
                       "tag": "div",
+                      "class": "sc-license-terms",
                       "children": [
                         {"tag":"h2","class":"u-fw-bold u-text-gray-900 u-mb-8","children":["Regular License:"]},
                         {

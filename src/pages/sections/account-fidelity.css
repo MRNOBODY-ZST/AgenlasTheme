@@ -61,6 +61,44 @@
   padding-inline-start: calc(2 * var(--sc-unit));
 }
 
+.sc-license-terms h2 + ul:not([class]) { margin-bottom: var(--sc-unit); }
+.sc-license-comparison .sc-data-table td.u-ps-6 { padding-inline-start: calc(1.5 * var(--sc-unit)); }
+.sc-license-comparison .sc-data-table thead th { border-bottom-width: 0; vertical-align: bottom; }
+.sc-license-comparison .sc-data-table .sc-icon { display: inline-flex; }
+.sc-license-comparison .sc-data-table .sc-icon::before { position: static; }
+.sc-license-comparison .sc-data-table .sc-icon-empty { display: none; }
+
+/* Narrow phones keep a separate scroll area for the four comparison columns. */
+@media (max-width: 575.98px) {
+  .section-view[data-section-path="pages/licenses"] .sc-license-comparison {
+    --reading-inset: clamp(0px, calc(28px - 5vw), 10px);
+    --reading-step: clamp(0px, calc(22px - 4vw), 6px);
+    width: calc(100% + 2 * var(--reading-inset));
+    max-width: none;
+    margin-inline: calc(0px - var(--reading-inset));
+  }
+  .sc-license-comparison > .sc-sheet-body {
+    padding-inline: clamp(8px, calc(10vw - 28px), calc(2.25 * var(--sc-unit)));
+  }
+  .sc-license-terms .u-fs-4 {
+    font-size: calc(1.25 * var(--sc-unit) - var(--reading-step) / 6);
+    line-height: 1.5;
+  }
+  .section-view .sc-license-comparison .sc-scroll-table {
+    width: auto;
+    max-width: none;
+    margin-inline-end: calc(-.5 * var(--sc-unit));
+    scrollbar-width: thin;
+  }
+  .sc-license-comparison :is(h1, h2).u-mb-7 { margin-bottom: calc(1.75 * var(--sc-unit) - 1.5 * var(--reading-step)); }
+  .sc-license-comparison .u-mb-8 { margin-bottom: calc(2 * var(--sc-unit) - 1.5 * var(--reading-step)); }
+  .sc-license-comparison .u-mb-10 { margin-bottom: calc(2.5 * var(--sc-unit) - 2 * var(--reading-step)); }
+  .section-view[data-section-path="pages/licenses"] .sc-license-comparison ul {
+    padding-inline-start: calc(2 * var(--sc-unit) - 2 * var(--reading-step));
+  }
+  .sc-license-comparison ul.u-mb-6 { margin-bottom: calc(1.5 * var(--sc-unit) - var(--reading-step)); }
+}
+
 .section-view[data-section-path="account/security"] .sc-page-content > .sc-sheet > .sc-sheet-head {
   align-items: stretch;
 }

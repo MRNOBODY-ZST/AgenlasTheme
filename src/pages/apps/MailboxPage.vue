@@ -83,7 +83,7 @@ function badge(name:string){if(name==='Inbox')return count.value;if(name==='Draf
 async function reload(){await store.load();notice.value='Inbox is up to date.'}
 </script>
 <template>
-  <div class="messaging-page" @keydown.esc="menu='';foldersOpen=false;addLabel=false">
+  <div class="messaging-page" :data-mail-view="kind" @keydown.esc="menu='';foldersOpen=false;addLabel=false">
     <p v-if="store.error" class="messaging-empty" role="alert">{{store.error}} <button class="msg-link" @click="store.load()">Retry</button></p>
     <p v-else-if="!store.fixture" class="messaging-empty" role="status">Loading inbox…</p>
     <div v-else class="mail-layout">
@@ -126,13 +126,25 @@ async function reload(){await store.load();notice.value='Inbox is up to date.'}
         </header>
         <div v-if="notice" class="mail-status" role="status">{{notice}}<button aria-label="Dismiss notification" @click="notice=''"><X :size="12"/></button></div>
         <template v-if="kind==='listing'">
-          <div role="list" aria-label="Messages" class="mail-rows">
-            <article v-for="m in rows" :key="m.id" class="mail-row" role="listitem" :class="{selected:selected.includes(m.id)}">
-              <input v-model="selected" class="mail-check" type="checkbox" :aria-label="'Select '+m.subject" :value="m.id"/>
-              <div class="row-tools"><button class="messaging-icon" :class="{starred:store.flags(m.id).starred}" :aria-pressed="!!store.flags(m.id).starred" :aria-label="'Star '+m.subject" @click="store.flag(m.id,{starred:!store.flags(m.id).starred})"><Star/></button><button class="messaging-icon" :class="{marked:store.flags(m.id).important}" :aria-pressed="!!store.flags(m.id).important" :aria-label="'Mark important '+m.subject" @click="store.flag(m.id,{important:!store.flags(m.id).important})"><Bookmark/></button></div>
-              <button class="mail-author" @click="openMail(m)"><MessageAvatar :person="m" :size="35" square/><span>{{m.name}}</span></button>
-              <div class="mail-summary"><a :href="mailLink(m.id)" :class="{unread:!store.flags(m.id).read}" @click.prevent="openMail(m)">{{m.subject}}</a><div><span v-for="t in m.tags" :key="t.text" class="mail-tag" :class="'tag-'+t.color">{{t.text}}</span><span v-if="store.flags(m.id).label" class="mail-tag tag-primary">{{store.flags(m.id).label}}</span></div></div><time>{{m.time}}</time>
-            </article>
+          <div class="mail-rows" role="region" aria-label="Inbox messages" tabindex="0">
+            <table class="inbox-table" aria-label="Messages">
+              <thead class="sr-only"><tr><th>Select</th><th>Actions</th><th>Sender</th><th>Subject</th><th>Time</th></tr></thead>
+              <tbody>
+                <tr v-for="m in rows" :key="m.id" :class="{selected:selected.includes(m.id)}">
+                  <td><input v-model="selected" class="mail-check" type="checkbox" :aria-label="'Select '+m.subject" :value="m.id"/></td>
+                  <td><div class="row-tools">
+                    <button class="messaging-icon" :class="{starred:store.flags(m.id).starred}" :aria-pressed="!!store.flags(m.id).starred" :aria-label="'Star '+m.subject" @click="store.flag(m.id,{starred:!store.flags(m.id).starred})"><Star/></button>
+                    <button class="messaging-icon" :class="{marked:store.flags(m.id).important}" :aria-pressed="!!store.flags(m.id).important" :aria-label="'Mark important '+m.subject" @click="store.flag(m.id,{important:!store.flags(m.id).important})"><Bookmark/></button>
+                  </div></td>
+                  <td><button class="mail-author" @click="openMail(m)"><MessageAvatar :person="m" :size="35" square/><span>{{m.name}}</span></button></td>
+                  <td><div class="mail-summary">
+                    <a :href="mailLink(m.id)" :class="{unread:!store.flags(m.id).read}" @click.prevent="openMail(m)">{{m.subject}}</a>
+                    <div><span v-for="t in m.tags" :key="t.text" class="mail-tag" :class="'tag-'+t.color">{{t.text}}</span><span v-if="store.flags(m.id).label" class="mail-tag tag-primary">{{store.flags(m.id).label}}</span></div>
+                  </div></td>
+                  <td><time>{{m.time}}</time></td>
+                </tr>
+              </tbody>
+            </table>
           </div>
           <p v-if="!rows.length" class="messaging-empty">{{query?'No messages match your search.':folder==='Draft'?'No saved drafts.':'No messages in this view.'}}</p>
           <footer v-if="visible.length" class="mail-pagination"><select v-model.number="size" aria-label="Messages per page"><option v-for="s in [10,25,50,100]" :key="s">{{s}}</option></select><div><button aria-label="Previous page" :disabled="page===1" @click="page--"><ChevronLeft/></button><button v-for="p in pages" :key="p" :class="{active:p===page}" :aria-label="'Page '+p" @click="page=p">{{p}}</button><button aria-label="Next page" :disabled="page===pages" @click="page++"><ChevronRight/></button></div></footer>

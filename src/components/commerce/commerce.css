@@ -120,8 +120,9 @@ button.commerce-product:hover, .text-action:hover { color: var(--primary); }
   .commerce-panel { padding: 21px 26px 24px; }
   .commerce-panel[id] { scroll-margin-top: 68px; }
   .category-tabs { gap: 10px 17px; }
-  .category-tabs button { width: 74px; height: 80px; }
-  .recent-heading { margin-bottom: 22px; }
+  .category-tabs button { width: 80px; height: 85px; }
+  .recent-heading { margin-bottom: 29px; }
+  .commerce-board { --gap: 15px; }
   .app-promo { padding-block: 24px; }
   .delivery-list { max-height: 415px; }
   .filter-bar { gap: 8px; }
@@ -132,7 +133,8 @@ button.commerce-product:hover, .text-action:hover { color: var(--primary); }
   .delivery-panel .commerce-heading a { flex:none; padding:8px 10px; font-size:12px; }
   .orders-panel .commerce-heading,.stock-panel .commerce-heading { gap:8px; }
   .orders-panel .order-table th,.stock-panel .stock-table th { height:38px; }
-  .orders-panel .order-table tbody td,.stock-panel .stock-table tbody td { height:46px; padding-block:6px; }
+  .orders-panel .order-table tbody td,.stock-panel .stock-table tbody td { height:49.5px; padding-block:6px; }
+  .orders-panel .filter-bar, .stock-panel .filter-bar { row-gap: 3px; }
   .orders-panel .commerce-status,.stock-panel .commerce-status { padding-block:8px; }
   .filter-bar > label:not(.commerce-search) { gap:3px; }
   .filter-bar select { height:32px; }

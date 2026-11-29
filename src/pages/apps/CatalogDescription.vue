@@ -45,9 +45,13 @@ function paste(event: ClipboardEvent) {
       <select aria-label="Paragraph style" @change="format('formatBlock', ($event.target as HTMLSelectElement).value)">
         <option value="p">Normal</option><option value="h1">Heading 1</option><option value="h2">Heading 2</option>
       </select>
-      <button v-for="tool in [{ icon: Bold, label: 'Bold', key: 'bold' },{ icon: Italic, label: 'Italic', key: 'italic' },{ icon: Underline, label: 'Underline', key: 'underline' }]" :key="tool.key" type="button" :aria-label="tool.label" @mousedown.prevent @click="format(tool.key)"><component :is="tool.icon" :size="15" /></button>
-      <button type="button" aria-label="Insert image" @mousedown.prevent @click="picker?.click()"><ImagePlus :size="15" /></button>
-      <button type="button" aria-label="Code block" @mousedown.prevent @click="format('formatBlock', 'pre')"><Code :size="15" /></button>
+      <span>
+        <button v-for="tool in [{ icon: Bold, label: 'Bold', key: 'bold' },{ icon: Italic, label: 'Italic', key: 'italic' },{ icon: Underline, label: 'Underline', key: 'underline' }]" :key="tool.key" type="button" :aria-label="tool.label" @mousedown.prevent @click="format(tool.key)"><component :is="tool.icon" :size="15" /></button>
+      </span>
+      <span>
+        <button type="button" aria-label="Insert image" @mousedown.prevent @click="picker?.click()"><ImagePlus :size="15" /></button>
+        <button type="button" aria-label="Code block" @mousedown.prevent @click="format('formatBlock', 'pre')"><Code :size="15" /></button>
+      </span>
       <input ref="picker" type="file" accept="image/*" hidden @change="addImage" />
     </div>
     <div ref="editor" class="description-text" role="textbox" aria-label="Description" aria-multiline="true" contenteditable="true" data-placeholder="Type your text here..." @input="update" @mouseup="capture" @keyup="capture" @blur="capture" @paste="paste"></div>
@@ -56,10 +60,11 @@ function paste(event: ClipboardEvent) {
 </template>
 <style scoped>
 .description-field { border: 1px solid var(--border); border-radius: 7px; overflow: hidden; }
-.description-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; padding: 7px 11px; border-bottom: 1px solid var(--border); }
+.description-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0 15px; padding: 8px; border-bottom: 1px solid var(--border); }
+.description-tools > span { display: inline-flex; }
 .description-tools button,.description-tools select { border: 0; background: none; color: var(--text); cursor: pointer; }
-.description-tools button { width: 27px; height: 24px; display: grid; place-items: center; }
-.description-tools select { margin-right: 7px; }
+.description-tools button { width: 28px; height: 24px; display: grid; place-items: center; }
+.description-tools select { width: 98px; height: 24px; }
 .description-tools button:hover { color: var(--primary); }
 .description-text { min-height: 200px; padding: 12px 15px; overflow-wrap: anywhere; }
 .meta-description .description-text { min-height: 100px; }

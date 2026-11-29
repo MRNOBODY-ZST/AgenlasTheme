@@ -16,6 +16,7 @@ import {
   X,
 } from '@lucide/vue'
 import AppNode from './AppNode.vue'
+import PageButtons from './PageButtons.vue'
 import type { ApplicationPage } from './model'
 import {
   addEntries,
@@ -363,29 +364,30 @@ watch(
                 </div>
               </td>
             </tr>
+            <tr v-if="!visible.length">
+              <td colspan="5" class="fm-empty" aria-live="polite">
+                <p v-if="loading || search">{{ loading ? 'Loading files…' : 'No matching files or folders.' }}</p>
+                <template v-else>
+                  <img :src="emptyIllustration" alt="" width="400" height="400" />
+                  <h3>No items found.</h3>
+                  <p>Start creating new folders or uploading a new file!</p>
+                </template>
+              </td>
+            </tr>
           </tbody>
         </table>
       </div>
-      <div v-if="!visible.length" class="fm-empty" aria-live="polite">
-        <p v-if="loading || search">{{ loading ? 'Loading files…' : 'No matching files or folders.' }}</p>
-        <template v-else>
-          <img :src="emptyIllustration" alt="" width="400" />
-          <h3>No items found.</h3>
-          <p>Start creating new folders or uploading a new file!</p>
-        </template>
-      </div>
-      <div v-if="entries.length > 10 && !scrollFolders" class="fm-paging">
-        <label
-          >Rows per page
+      <div v-if="!scrollFolders && (entries.length > 10 || !entries.length)" class="fm-paging" :class="{ 'fm-empty-paging': !entries.length }">
+        <label v-if="entries.length"
+          ><span class="fm-sr">Rows per page</span>
           <select v-model.number="perPage">
             <option v-for="n in [10, 25, 50, 100]" :key="n">{{ n }}</option>
-          </select></label
-        ><span>Page {{ page }} of {{ pages }}</span
-        ><button class="fm-icon" aria-label="Previous page" :disabled="page === 1" @click="page--">
-          <ChevronLeft :size="16" /></button
-        ><button class="fm-icon" aria-label="Next page" :disabled="page >= pages" @click="page++">
-          <ChevronRight :size="16" />
-        </button>
+          </select></label>
+        <PageButtons v-if="entries.length" :page="page" :pages="pages" @change="page = $event" />
+        <template v-else>
+          <button class="fm-icon" aria-label="Previous page" disabled><ChevronLeft :size="16" /></button>
+          <button class="fm-icon" aria-label="Next page" disabled><ChevronRight :size="16" /></button>
+        </template>
       </div>
     </div>
     <dialog

@@ -138,13 +138,7 @@
   & .data-table th { padding-right: 0; }
   & .data-table .sort-heading { padding-right: calc(.7 * var(--unit)); text-align: inherit; }
   & .data-table .badge { font-size: calc(.85 * var(--unit)); line-height: 1; }
-  & .report-paging { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
-  & .report-paging select { color: var(--text); background-color: var(--soft); padding: calc(.55 * var(--unit)) var(--unit); border: 1px solid var(--border); border-radius: 7px; font-size: calc(.95 * var(--unit)); }
-  & .app-page-buttons { margin-block: 2px; padding-block: var(--unit); }
-  @media (max-width: 767px) {
-    & .report-paging { flex-direction: column; }
-    & .report-paging select { margin-block: calc(.25 * var(--unit)); }
-  }
+
 }
 
 .app-view .app-page-buttons { display: flex; align-items: center; gap: calc(.25 * var(--unit)); }
@@ -152,3 +146,13 @@
 .app-view .app-page-buttons > button[aria-current="page"] { background: var(--primary); color: white; }
 .app-view .app-page-buttons > button:disabled { opacity: .45; }
 .app-view .app-page-buttons > button:enabled:hover { background: var(--selected); color: var(--focus); }
+
+.app-view {
+  & .report-paging { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+  & .report-paging select { color: var(--text); background-color: var(--soft); padding: calc(.55 * var(--unit)) var(--unit); border: 1px solid var(--border); border-radius: 7px; font-size: calc(.95 * var(--unit)); }
+  & .report-paging .app-page-buttons { margin-block: 2px; padding-block: var(--unit); }
+  @media (max-width: 767px) {
+    & .report-paging:not(.inline-paging) { flex-direction: column; }
+    & .report-paging select { margin-block: calc(.25 * var(--unit)); }
+  }
+}

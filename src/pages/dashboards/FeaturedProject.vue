@@ -220,5 +220,10 @@ const emit = defineEmits<{ inspect: [] }>()
   .feature-art {
     min-height: 400px;
   }
+  .feature-heading { min-height: 41px; margin-bottom: 18px; }
+  .feature-heading h2 { font-size: 20px; line-height: 1.2; }
+  .feature-people { margin-bottom: 21px; }
+  .feature-info p { font-size: 13px; margin-bottom: 24px; }
+  .feature-facts { margin-bottom: 18px; }
 }
 </style>

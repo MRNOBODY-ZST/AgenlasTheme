@@ -20,6 +20,7 @@ import {
 } from './model'
 import { pageIndex } from '../../navigation'
 import './apps.css'
+import './content-metrics.css'
 import './layout.css'
 import './long-pages.css'
 const props = defineProps<{ path: string }>()

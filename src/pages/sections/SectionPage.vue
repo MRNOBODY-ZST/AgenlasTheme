@@ -6,6 +6,7 @@ import './theme.css'
 import './utilities.css'
 import './account-fidelity.css'
 import './corporate-fidelity.css'
+import './social-fidelity.css'
 
 const props = defineProps<{ path: string }>()
 const store = useSections()

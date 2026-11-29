@@ -480,13 +480,18 @@
 .app-view .columns[class*="row-cols-"] > * { grid-column: auto; min-width: 0; }
 .app-view .row-cols-2 { --column-count: 2; }
 .app-view .columns > .u-w-100 { grid-column: 1 / -1; }
-.app-view .picker-table > .table-wrap { max-height: calc(var(--body-height) + 52px); overflow: auto; }
+.app-view #kt_ecommerce_edit_order_selected_products {
+  margin-inline: calc(-.75 * var(--unit));
+  max-width: none;
+  overflow: scroll;
+  scrollbar-width: auto;
+}
+.app-view .picker-table > .table-wrap { max-height: calc(var(--body-height) + var(--header-height)); overflow: auto; }
 .app-view .picker-table thead { position: sticky; z-index: 1; top: 0; background: var(--card); }
 .app-view .order-product { display: flex; align-items: center; gap: 13px; border: 1px dashed var(--border); border-radius: 7px; padding: 9px; }
 .app-view .order-product strong, .app-view .order-product span { display: block; }
 .app-view .order-product small { color: var(--muted); }
 .app-view .picker-table th { height: 52px; }
-.app-view .data-table.u-gy-5 td { padding-block: 16.25px; }
 .app-view .data-table.detail-pairs table { min-width: 0; }
 .app-view .data-table.detail-pairs td { border: 0; padding: 3.25px 8px; white-space: normal; }
 .app-view .data-table.detail-pairs td:first-child { padding-left: 0; }

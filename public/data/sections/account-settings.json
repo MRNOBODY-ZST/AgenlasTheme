@@ -473,37 +473,7 @@
                                   "tag": "div",
                                   "class": "u-col-lg-8",
                                   "children": [
-                                    {
-                                      "tag": "div",
-                                      "class": "sc-image-input sc-image-input-outline",
-                                      "background": "media/sections/svg-avatars-blank.svg",
-                                      "children": [
-                                        {"tag":"div","class":"sc-image-preview u-w-125px u-h-125px","background":"media/avatars/300-1.jpg"},
-                                        {
-                                          "tag": "label",
-                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
-                                          "attrs": {"title":"Change avatar"},
-                                          "children": [
-                                            {"tag":"icon","icon":"pencil","class":"u-fs-7"},
-                                            {"tag":"input","attrs":{"name":"avatar","accept":".png, .jpg, .jpeg","type":"file","aria-label":"Avatar"}},
-                                            {"tag":"input","attrs":{"name":"avatar_remove","type":"hidden","aria-label":"Avatar Remove"}}
-                                          ]
-                                        },
-                                        {
-                                          "tag": "span",
-                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
-                                          "action": {"kind":"close"},
-                                          "attrs": {"title":"Cancel avatar","aria-label":"Close"},
-                                          "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
-                                        },
-                                        {
-                                          "tag": "span",
-                                          "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
-                                          "attrs": {"title":"Remove avatar"},
-                                          "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
-                                        }
-                                      ]
-                                    },
+                                    {"tag":"profile-image","image":"media/avatars/300-1.jpg","background":"media/sections/svg-avatars-blank.svg"},
                                     {"tag":"div","children":["Allowed file types: png, jpg, jpeg."],"class":"sc-form-text"}
                                   ]
                                 }

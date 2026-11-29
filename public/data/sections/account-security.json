@@ -775,7 +775,7 @@
                           "class": "u-d-flex u-flex-stack u-align-items-center u-flex-wrap",
                           "children": [
                             {"tag":"h4","class":"u-text-gray-500 u-fw-semibold u-mb-0 u-pe-2","children":[" Recent Alerts "]},
-                            {"tag":"ol","class":"u-p-0 u-m-0","children":[{"tag":"li","class":"u-ms-1 sc-active"},{"tag":"li","class":"u-ms-1"},{"tag":"li","class":"u-ms-1"}]}
+                            {"tag":"ol","class":"sc-alert-indicators u-p-0 u-m-0","attrs":{"role":"tablist","aria-label":"Recent alerts"},"children":[{"tag":"li","class":"u-ms-1","attrs":{"role":"presentation"},"children":[{"tag":"button","class":"sc-active","attrs":{"type":"button","aria-label":"Latest Announcements","aria-controls":"sec-security-alert-1"},"action":{"kind":"tab","target":"security-alert-1"}}]},{"tag":"li","class":"u-ms-1","attrs":{"role":"presentation"},"children":[{"tag":"button","class":"","attrs":{"type":"button","aria-label":"Login Attempt Failed","aria-controls":"sec-security-alert-2"},"action":{"kind":"tab","target":"security-alert-2"}}]},{"tag":"li","class":"u-ms-1","attrs":{"role":"presentation"},"children":[{"tag":"button","class":"","attrs":{"type":"button","aria-label":"Top Picks For You","aria-controls":"sec-security-alert-3"},"action":{"kind":"tab","target":"security-alert-3"}}]}]}
                           ]
                         },
                         {
@@ -784,7 +784,8 @@
                           "children": [
                             {
                               "tag": "div",
-                              "class": "sc-carousel-slide sc-active",
+                              "class": "sc-tab-panel sc-carousel-slide sc-active sc-shown",
+                              "attrs": {"id":"sec-security-alert-1","role":"tabpanel"},
                               "children": [
                                 {
                                   "tag": "div",
@@ -815,7 +816,8 @@
                             },
                             {
                               "tag": "div",
-                              "class": "sc-carousel-slide",
+                              "class": "sc-tab-panel sc-carousel-slide",
+                              "attrs": {"id":"sec-security-alert-2","role":"tabpanel"},
                               "children": [
                                 {
                                   "tag": "div",
@@ -846,7 +848,8 @@
                             },
                             {
                               "tag": "div",
-                              "class": "sc-carousel-slide",
+                              "class": "sc-tab-panel sc-carousel-slide",
+                              "attrs": {"id":"sec-security-alert-3","role":"tabpanel"},
                               "children": [
                                 {
                                   "tag": "div",
@@ -901,7 +904,7 @@
                           "class": "u-d-flex u-flex-stack u-align-items-center u-flex-wrap",
                           "children": [
                             {"tag":"h4","class":"u-text-gray-500 u-fw-semibold u-mb-0 u-pe-2","children":[" Security Guidelines "]},
-                            {"tag":"ol","class":"u-p-0 u-m-0","children":[{"tag":"li","class":"u-ms-1 sc-active"},{"tag":"li","class":"u-ms-1"},{"tag":"li","class":"u-ms-1"}]}
+                            {"tag":"ol","class":"sc-alert-indicators u-p-0 u-m-0","attrs":{"role":"tablist","aria-label":"Security guidelines"},"children":[{"tag":"li","class":"u-ms-1","attrs":{"role":"presentation"},"children":[{"tag":"button","class":"sc-active","attrs":{"type":"button","aria-label":"Get Start Your Security","aria-controls":"sec-security-guideline-1"},"action":{"kind":"tab","target":"security-guideline-1"}}]},{"tag":"li","class":"u-ms-1","attrs":{"role":"presentation"},"children":[{"tag":"button","class":"","attrs":{"type":"button","aria-label":"Security Policy Update","aria-controls":"sec-security-guideline-2"},"action":{"kind":"tab","target":"security-guideline-2"}}]},{"tag":"li","class":"u-ms-1","attrs":{"role":"presentation"},"children":[{"tag":"button","class":"","attrs":{"type":"button","aria-label":"Terms Of Use Document","aria-controls":"sec-security-guideline-3"},"action":{"kind":"tab","target":"security-guideline-3"}}]}]}
                           ]
                         },
                         {
@@ -910,7 +913,8 @@
                           "children": [
                             {
                               "tag": "div",
-                              "class": "sc-carousel-slide sc-active",
+                              "class": "sc-tab-panel sc-carousel-slide sc-active sc-shown",
+                              "attrs": {"id":"sec-security-guideline-1","role":"tabpanel"},
                               "children": [
                                 {
                                   "tag": "div",
@@ -941,7 +945,8 @@
                             },
                             {
                               "tag": "div",
-                              "class": "sc-carousel-slide",
+                              "class": "sc-tab-panel sc-carousel-slide",
+                              "attrs": {"id":"sec-security-guideline-2","role":"tabpanel"},
                               "children": [
                                 {
                                   "tag": "div",
@@ -972,7 +977,8 @@
                             },
                             {
                               "tag": "div",
-                              "class": "sc-carousel-slide",
+                              "class": "sc-tab-panel sc-carousel-slide",
+                              "attrs": {"id":"sec-security-guideline-3","role":"tabpanel"},
                               "children": [
                                 {
                                   "tag": "div",

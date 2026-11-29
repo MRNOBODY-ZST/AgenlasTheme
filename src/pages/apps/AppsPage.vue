@@ -21,6 +21,7 @@ import {
 import { pageIndex } from '../../navigation'
 import './apps.css'
 import './layout.css'
+import './long-pages.css'
 const props = defineProps<{ path: string }>()
 const route = useRoute(),
   router = useRouter()

@@ -36,6 +36,8 @@ import AppImageInput from './AppImageInput.vue'
 import CatalogDescription from './CatalogDescription.vue'
 import SupportMap from './SupportMap.vue'
 import TicketCodeExample from './TicketCodeExample.vue'
+import TutorialVideo from './TutorialVideo.vue'
+import ProjectMemberCards from './ProjectMemberCards.vue'
 import { viewContext, type TableRow } from './context'
 import { hasLook, orderProducts, plain, type Block, type Content } from './model'
 const props = defineProps<{ node: Content; scope: string; row?: TableRow }>()
@@ -219,6 +221,8 @@ function click(e: MouseEvent) {
       :class="['view-icon', item.look]"
       :aria-hidden="true"
     />
+    <TutorialVideo v-else-if="item.kind === 'tutorial-video'" />
+    <ProjectMemberCards v-else-if="item.kind === 'member-grid'" :node="item" :scope="scope" />
     <span v-else-if="item.kind === 'stars'" class="review-stars" :aria-label="item.rating + ' of 5 stars'"
       ><Star v-for="i in 5" :key="i" :fill="i <= (item.rating || 0) ? 'currentColor' : 'none'"
     /></span>

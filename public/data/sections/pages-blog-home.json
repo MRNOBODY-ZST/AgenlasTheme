@@ -107,6 +107,7 @@
                                       "class": "u-fs-5 u-fw-bold",
                                       "children": [
                                         {"tag":"a","class":"u-text-gray-700 sc-hover-link","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Jane Miller"]},
+                                        " ",
                                         {"tag":"span","class":"u-text-gray-500","children":["Creative Dept"]}
                                       ]
                                     }
@@ -330,6 +331,7 @@
                                   "class": "u-fs-6 u-fw-bold",
                                   "children": [
                                     {"tag":"a","class":"u-text-gray-700 sc-hover-link","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Jane Miller"]},
+                                    " ",
                                     {"tag":"span","class":"u-text-gray-500","children":["on Mar 21 2021"]}
                                   ]
                                 }
@@ -375,6 +377,7 @@
                                   "class": "u-fs-6 u-fw-bold",
                                   "children": [
                                     {"tag":"a","class":"u-text-gray-700 sc-hover-link","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Cris Morgan"]},
+                                    " ",
                                     {"tag":"span","class":"u-text-gray-500","children":["on Apr 14 2021"]}
                                   ]
                                 }
@@ -420,6 +423,7 @@
                                   "class": "u-fs-6 u-fw-bold",
                                   "children": [
                                     {"tag":"a","class":"u-text-gray-700 sc-hover-link","attrs":{"href":"?page=pages/user-profile/overview"},"children":["Carles Nilson"]},
+                                    " ",
                                     {"tag":"span","class":"u-text-gray-500","children":["on May 14 2021"]}
                                   ]
                                 }
@@ -627,7 +631,7 @@
                 },
                 {
                   "tag": "div",
-                  "class": "sc-grid u-g-10",
+                  "class": "sc-grid u-g-10 sc-instagram-gallery",
                   "children": [
                     {
                       "tag": "div",

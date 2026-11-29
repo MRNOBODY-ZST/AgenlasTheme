@@ -383,7 +383,7 @@
                       "class": "sc-sheet u-flex-center u-min-w-175px u-my-3 u-p-6 sc-card-dashed",
                       "children": [
                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-info u-pb-1 u-px-2","children":["Net Earnings"]},
-                        {"tag":"span","class":"u-fw-bold u-d-flex u-justify-content-center","children":[" $",{"tag":"span","children":["63,240.00"]}]}
+                        {"tag":"span","class":"sc-referral-amount u-fw-bold u-d-flex u-justify-content-center","children":[" $",{"tag":"span","children":["63,240.00"]}]}
                       ]
                     }
                   ]
@@ -397,7 +397,7 @@
                       "class": "sc-sheet u-flex-center u-min-w-175px u-my-3 u-p-6 sc-card-dashed",
                       "children": [
                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-success u-pb-1 u-px-2","children":["Balance"]},
-                        {"tag":"span","class":"u-fw-bold u-d-flex u-justify-content-center","children":[" $",{"tag":"span","children":["8,530.00"]}]}
+                        {"tag":"span","class":"sc-referral-amount u-fw-bold u-d-flex u-justify-content-center","children":[" $",{"tag":"span","children":["8,530.00"]}]}
                       ]
                     }
                   ]
@@ -411,7 +411,7 @@
                       "class": "sc-sheet u-flex-center u-min-w-175px u-my-3 u-p-6 sc-card-dashed",
                       "children": [
                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-danger u-pb-1 u-px-2","children":["Avg Deal Size"]},
-                        {"tag":"span","class":"u-fw-bold u-d-flex u-justify-content-center","children":[" $",{"tag":"span","children":["2,600"]}]}
+                        {"tag":"span","class":"sc-referral-amount u-fw-bold u-d-flex u-justify-content-center","children":[" $",{"tag":"span","children":["2,600"]}]}
                       ]
                     }
                   ]
@@ -425,7 +425,7 @@
                       "class": "sc-sheet u-flex-center u-min-w-175px u-my-3 u-p-6 sc-card-dashed",
                       "children": [
                         {"tag":"span","class":"u-fs-4 u-fw-semibold u-text-primary u-pb-1 u-px-2","children":["Referral Signups"]},
-                        {"tag":"span","class":"u-fw-bold u-d-flex u-justify-content-center","children":[" $",{"tag":"span","children":["783\""]}]}
+                        {"tag":"span","class":"sc-referral-amount u-fw-bold u-d-flex u-justify-content-center","children":[" $",{"tag":"span","children":["783"]}]}
                       ]
                     }
                   ]

@@ -55,6 +55,29 @@ const reviews = [
   ['Janya Clebert', 'Designer', 'avatars/300-2.jpg'],
   ['Steave Brown', 'Developer', 'dashboards/avatars/300-15.jpg'],
 ]
+const footerGroups = [
+  {
+    title: 'Template resources',
+    links: [
+      ['FAQ', 'apps/support-center/faq'],
+      ['Documentation', 'help/documentation'],
+      ['Tutorials', 'apps/support-center/tutorials/list'],
+      ['Changelog', 'help/changelog'],
+      ['Components', 'help/components'],
+      ['Blog', 'pages/blog/home'],
+    ],
+  },
+  {
+    title: 'Explore the demo',
+    links: [
+      ['Dashboard', 'index'],
+      ['Projects', 'dashboards/projects'],
+      ['eCommerce', 'dashboards/ecommerce'],
+      ['Marketing', 'dashboards/marketing'],
+      ['Logistics', 'dashboards/logistics'],
+    ],
+  },
+] as const
 onMounted(() => {
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView()
 })
@@ -192,7 +215,7 @@ function choose(name: string) {
       </div>
     </section>
     <section id="pricing" class="land-section land-shell">
-      <h2>One Stop Pricing For Your Business<br />Because It’s Strong Quality</h2>
+      <h2>One Stop Pricing For Your Business<br />Because <span>It’s Strong Quality</span></h2>
       <div class="land-switch">
         <button :aria-pressed="!annual" @click="annual = false">Monthly</button
         ><button :aria-pressed="annual" @click="annual = true">Annual</button>
@@ -201,9 +224,9 @@ function choose(name: string) {
         <article v-for="plan in plans" :key="plan.name" class="land-plan">
           <h3>{{ plan.name }}</h3>
           <p>Best Settings for {{ plan.name === 'Startup' ? 'Startups' : plan.name }}</p>
-          <strong
-            >${{ annual ? plan.year : plan.month }}<small> / {{ annual ? 'Ann' : 'Mon' }}</small></strong
-          >
+          <div class="land-plan-price">
+            <span>$</span> <strong>{{ annual ? plan.year : plan.month }}</strong><small> / {{ annual ? 'Ann' : 'Mon' }}</small>
+          </div>
           <ul>
             <li v-for="(item, i) in perks" :key="item">
               {{ item }}<component :is="i < plan.count ? Check : Minus" :size="16" />
@@ -216,10 +239,17 @@ function choose(name: string) {
     <section class="land-section land-shell land-solution">
       <div>
         <h2>All-In-One Solution To Design,<br />Build and Deploy Your App Today</h2>
-        <p>
-          The most well thought out design theme I have ever used. The codes are up to standard. The CSS styles
-          are amazingly clean. In fact, the cleanest and the most up to standard I have ever seen.
-        </p>
+        <div class="land-solution-copy">
+          <p>
+            The most well thought out design theme I have ever used.<br />
+            The code is up to standard. The CSS styles are amazingly clean.<br />
+            In fact, the cleanest and the most up to standard I have ever seen.
+          </p>
+          <p>
+            Bring the same layout to your next project with reusable components<br />
+            for charts, navigation, tables and account settings.
+          </p>
+        </div>
         <div class="land-stats">
           <div
             v-for="[v, t] in [
@@ -255,16 +285,36 @@ function choose(name: string) {
       </div>
     </section>
     <footer class="land-foot">
-      <div class="land-shell">
-        <div class="land-signature">
-          <a :href="homeUrl" :aria-label="brand.name + ' home'"><BrandLogo /></a>
-          <p>© {{ new Date().getFullYear() }} {{ brand.credit }}</p>
+      <div class="land-shell land-foot-resources">
+        <div class="land-foot-cards">
+          <article>
+            <h2>Looking for license details?</h2>
+            <p>Read the <a :href="localRoute('pages/licenses')">license guide</a>.</p>
+          </article>
+          <article>
+            <h2>Starting a new project?</h2>
+            <p>Choose a layout for your application. <a :href="localRoute('layout-builder')">Open Layout Builder</a>.</p>
+          </article>
         </div>
-        <nav aria-label="Footer navigation">
-          <a :href="localRoute('index')">Dashboard</a>
-          <a :href="localRoute('help/documentation')">Documentation</a>
-          <a :href="localRoute('apps/support-center/overview')">Support</a>
-        </nav>
+        <div class="land-foot-columns">
+          <nav v-for="group in footerGroups" :key="group.title" :aria-label="group.title">
+            <h3>{{ group.title }}</h3>
+            <a v-for="[label, route] in group.links" :key="route" :href="localRoute(route)">{{ label }}</a>
+          </nav>
+        </div>
+      </div>
+      <div class="land-foot-base">
+        <div class="land-shell land-foot-bar">
+          <div class="land-signature">
+            <a :href="homeUrl" :aria-label="brand.name + ' home'"><BrandLogo /></a>
+            <p>© {{ new Date().getFullYear() }} {{ brand.credit }}</p>
+          </div>
+          <nav aria-label="Footer navigation">
+            <a :href="localRoute('index')">Dashboard</a>
+            <a :href="localRoute('help/documentation')">Documentation</a>
+            <a :href="localRoute('apps/support-center/overview')">Support</a>
+          </nav>
+        </div>
       </div>
     </footer>
     <dialog ref="modal" class="rd-dialog" @click.self="modal?.close()">

@@ -2,6 +2,7 @@
 import { computed, inject, ref, watch } from 'vue'
 import { catalogRows, descendants, rowName } from './catalog'
 import AppNode from './AppNode.vue'
+import PageButtons from './PageButtons.vue'
 import { viewContext, type TableRow } from './context'
 import { orderProducts, plain, readLocal, saveLocal, type Block } from './model'
 const props = defineProps<{ node: Block; scope: string }>()
@@ -151,7 +152,13 @@ function toggleAll() {
         </tbody>
       </table>
     </div>
-    <div v-if="node.interactive && !node.scrollBodyHeight && (rows.length > (node.pageSize ?? 10) || selected.length)" class="table-paging">
+    <div v-if="node.interactive && ctx.path.startsWith('apps/ecommerce/reports/')" class="report-paging">
+      <select v-model="size" aria-label="Rows per page">
+        <option v-for="n in pageSizes" :key="n" :value="n">{{ n }}</option>
+      </select>
+      <PageButtons :page="page" :pages="pages" @change="page = $event" />
+    </div>
+    <div v-else-if="node.interactive && !node.scrollBodyHeight && (rows.length > (node.pageSize ?? 10) || selected.length)" class="table-paging">
       <label
         >Rows per page
         <select v-model="size">

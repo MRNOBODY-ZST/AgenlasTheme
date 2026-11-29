@@ -7,6 +7,7 @@ import BrandLogo from '../../components/BrandLogo.vue'
 import { homeUrl } from '../../brand'
 import LocalLocation from './LocalLocation.vue'
 import SocialDrawer from './SocialDrawer.vue'
+import CorporateMetric from './CorporateMetric.vue'
 
 const voidTags = new Set(['img', 'input', 'br', 'hr'])
 const permitted = new Set(
@@ -17,6 +18,9 @@ const permitted = new Set(
 
 function renderNode(node: ContentNode | string, index: number): string | VNode {
   if (typeof node === 'string') return node
+  if (node.tag === 'counter') {
+    return h(CorporateMetric, { key: index, class: node.class, value: Number(node.attrs?.value), prefix: String(node.attrs?.prefix ?? '') })
+  }
   if (node.tag === 'social-drawer') {
     const side = node.attrs?.['data-side'] === 'end' ? 'end' : 'start'
     return h(SocialDrawer, { key: index, side, class: node.class }, () => (node.children ?? []).map(renderNode))

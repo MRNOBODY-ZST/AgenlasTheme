@@ -1,0 +1,27 @@
+.section-view .sc-illustration {
+  height: auto;
+}
+
+.section-view .sc-instagram-gallery > .sc-column {
+  flex: 0 0 auto;
+  width: 50%;
+}
+
+@media (min-width: 992px) {
+  .section-view .sc-instagram-gallery > .sc-column {
+    width: 20%;
+  }
+}
+
+.section-view .sc-blog-sidebar-card > .sc-sheet-head {
+  padding-inline: 0;
+}
+
+.section-view .sc-blog-sidebar-card > .sc-sheet-body {
+  padding-inline: 0;
+  padding-bottom: 0;
+}
+
+.section-view:is([data-section-path="pages/about"], [data-section-path="pages/team"], [data-section-path="pages/blog/post"]) .u-lh-lg {
+  line-height: 1.75;
+}

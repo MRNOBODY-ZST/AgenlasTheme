@@ -131,7 +131,7 @@
                                       "tag": "label",
                                       "class": "sc-active sc-form-check-image",
                                       "children": [
-                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-warm.webp","attrs":{"alt":"","loading":"lazy"}}],"class":"sc-form-check-wrapper"},
+                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-warm.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}],"class":"sc-form-check-wrapper"},
                                         {
                                           "tag": "div",
                                           "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
@@ -161,7 +161,7 @@
                                     {
                                       "tag": "label",
                                       "children": [
-                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-cool.webp","attrs":{"alt":"","loading":"lazy"}}],"class":"sc-form-check-wrapper"},
+                                        {"tag":"div","children":[{"tag":"img","class":"u-mw-100","image":"media/sections/misc-layout-cool.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}],"class":"sc-form-check-wrapper"},
                                         {
                                           "tag": "div",
                                           "class": "sc-check sc-inline-check sc-form-check-custom sc-form-check-solid",
@@ -221,7 +221,7 @@
                                         {
                                           "tag": "div",
                                           "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
-                                          "children": [{"tag":"img","class":"u-mw-100 u-mh-250px","image":"media/sections/preview-light.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                          "children": [{"tag":"img","class":"u-mw-100 u-mh-250px","image":"media/sections/preview-light.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}]
                                         },
                                         {
                                           "tag": "div",
@@ -246,7 +246,7 @@
                                         {
                                           "tag": "div",
                                           "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
-                                          "children": [{"tag":"img","class":"u-mw-100 u-mh-250px","image":"media/sections/preview-dark.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                          "children": [{"tag":"img","class":"u-mw-100 u-mh-250px","image":"media/sections/preview-dark.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}]
                                         },
                                         {
                                           "tag": "div",
@@ -693,7 +693,7 @@
                                     {
                                       "tag": "div",
                                       "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
-                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-light-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-light-sidebar.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}]
                                     },
                                     {
                                       "tag": "div",
@@ -727,7 +727,7 @@
                                     {
                                       "tag": "div",
                                       "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
-                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-dark-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-dark-sidebar.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}]
                                     },
                                     {
                                       "tag": "div",
@@ -756,7 +756,7 @@
                                     {
                                       "tag": "div",
                                       "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
-                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-light-header.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-light-header.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}]
                                     },
                                     {
                                       "tag": "div",
@@ -785,7 +785,7 @@
                                     {
                                       "tag": "div",
                                       "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
-                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-dark-header.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-dark-header.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}]
                                     },
                                     {
                                       "tag": "div",
@@ -814,7 +814,7 @@
                                     {
                                       "tag": "div",
                                       "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
-                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-mini-sidebar.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-mini-sidebar.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}]
                                     },
                                     {
                                       "tag": "div",
@@ -843,7 +843,7 @@
                                     {
                                       "tag": "div",
                                       "class": "u-border-gray-200 sc-form-check-wrapper sc-border-2",
-                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-overlay.webp","attrs":{"alt":"","loading":"lazy"}}]
+                                      "children": [{"tag":"img","class":"u-mw-100 sc-form-check-rounded","image":"media/sections/misc-layout-overlay.webp","attrs":{"alt":"","loading":"lazy","width":"292","height":"220"}}]
                                     },
                                     {
                                       "tag": "div",

@@ -1,0 +1,82 @@
+.section-view:is([data-section-path="account/referrals"], [data-section-path="account/security"]) .sc-column {
+  /* Let each statistic's minimum width determine when a row wraps. */
+  min-width: auto;
+}
+
+@media (min-width: 992px) {
+  .section-view .sc-referral-amount {
+    font-size: min(calc(1.4 * var(--sc-unit) + 1.8vw), calc(2.75 * var(--sc-unit)));
+  }
+}
+
+.section-view .sc-alert-indicators {
+  display: flex;
+  list-style: none;
+  gap: 3px;
+}
+
+.section-view .sc-alert-indicators button {
+  display: grid;
+  place-items: center;
+  width: 13px;
+  height: 33px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.section-view .sc-alert-indicators button::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--border);
+  transition: width .3s ease, height .3s ease, background-color .3s ease;
+}
+
+.section-view .sc-alert-indicators .sc-active::after {
+  width: 13px;
+  height: 13px;
+  background: var(--muted);
+}
+
+.section-view[data-section-path="account/overview"] .u-lh-lg {
+  line-height: 1.75;
+}
+
+.section-view[data-section-path="account/overview"] .sc-data-table .sc-tag {
+  white-space: nowrap;
+}
+
+.section-view[data-section-path="account/overview"] .sc-card-flush > .sc-sheet-head {
+  align-items: stretch;
+}
+
+.section-view[data-section-path="account/overview"] .sc-card-flush .sc-sheet-tools {
+  flex-wrap: wrap;
+  margin-block: calc(.5 * var(--sc-unit));
+}
+
+.section-view[data-section-path="pages/licenses"] .sc-sheet-body ul {
+  padding-inline-start: calc(2 * var(--sc-unit));
+}
+
+.section-view[data-section-path="account/security"] .sc-page-content > .sc-sheet > .sc-sheet-head {
+  align-items: stretch;
+}
+
+.section-view[data-section-path="account/security"] .sc-page-content > .sc-sheet .sc-sheet-title > h3 {
+  margin-bottom: 0;
+}
+
+.section-view[data-section-path="account/security"] .sc-page-content > .sc-sheet .sc-sheet-tools {
+  flex-wrap: wrap;
+  margin-block: calc(.5 * var(--sc-unit));
+  gap: 0;
+}
+
+@media (max-width: 991.98px) {
+  .section-view[data-section-path="account/billing"] .sc-card-header-stretch {
+    padding-block-start: 0;
+  }
+}

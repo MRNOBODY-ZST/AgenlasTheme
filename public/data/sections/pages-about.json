@@ -77,7 +77,7 @@
                     {
                       "tag": "div",
                       "class": "u-col-xl-5",
-                      "children": [{"tag":"img","class":"u-mw-100 u-me-15","image":"media/sections/product-1.svg","attrs":{"alt":"","loading":"lazy"}}]
+                      "children": [{"tag":"img","class":"u-mw-100 u-me-15 sc-illustration","image":"media/sections/product-1.svg","attrs":{"alt":"","loading":"lazy","width":"386","height":"316"}}]
                     },
                     {
                       "tag": "div",
@@ -292,7 +292,7 @@
                               "tag": "div",
                               "class": "u-me-lg-19 u-me-7",
                               "children": [
-                                {"tag":"div","class":"u-text-gray-900 u-fw-semibold u-fs-1","children":[{"tag":"span","class":"u-m-0","children":["100"]}," % "]},
+                                {"tag":"div","class":"u-text-gray-900 u-fw-semibold u-fs-1","children":[{"tag":"counter","class":"u-m-0","attrs":{"value":"100"}}," % "]},
                                 {"tag":"span","class":"u-text-gray-700 u-d-block u-fw-semibold u-fs-4","children":["Satisfication"]}
                               ]
                             },
@@ -300,7 +300,7 @@
                               "tag": "div",
                               "class": "u-me-lg-19 u-me-7",
                               "children": [
-                                {"tag":"div","class":"u-text-gray-900 u-fw-semibold u-fs-1","children":[{"tag":"span","class":"u-m-0","children":["124"]}," K "]},
+                                {"tag":"div","class":"u-text-gray-900 u-fw-semibold u-fs-1","children":[{"tag":"counter","class":"u-m-0","attrs":{"value":"124"}}," K "]},
                                 {"tag":"span","class":"u-text-gray-700 u-d-block u-fw-semibold u-fs-4","children":["Customers"]}
                               ]
                             },
@@ -308,7 +308,7 @@
                               "tag": "div",
                               "class": "u-me-lg-19 u-me-7",
                               "children": [
-                                {"tag":"div","class":"u-text-gray-900 u-fw-semibold u-fs-1","children":[{"tag":"span","class":"u-m-0","children":["$24"]}," K "]},
+                                {"tag":"div","class":"u-text-gray-900 u-fw-semibold u-fs-1","children":[{"tag":"counter","class":"u-m-0","attrs":{"value":"24","prefix":"$"}}," K "]},
                                 {"tag":"span","class":"u-text-gray-700 u-d-block u-fw-semibold u-fs-4","children":["Transactions"]}
                               ]
                             }
@@ -320,7 +320,7 @@
                       "tag": "div",
                       "class": "u-col-lg-5",
                       "children": [
-                        {"tag":"img","class":"u-w-175px u-mb-10","image":"media/sections/svg-illustrations-easy-4.svg","attrs":{"alt":"","loading":"lazy"}},
+                        {"tag":"img","class":"u-w-175px u-mb-10 sc-illustration","image":"media/sections/svg-illustrations-easy-4.svg","attrs":{"alt":"","loading":"lazy","width":"200","height":"215"}},
                         {"tag":"div","class":"u-ps-13"}
                       ]
                     }
@@ -338,43 +338,43 @@
                           "tag": "a",
                           "class": "u-mx-4",
                           "attrs": {"href":"#"},
-                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-facebook-4.svg","attrs":{"alt":"","loading":"lazy"}}]
+                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-facebook-4.svg","attrs":{"alt":"","loading":"lazy","width":"30","height":"30"}}," "]
                         },
                         {
                           "tag": "a",
                           "class": "u-mx-4",
                           "attrs": {"href":"#"},
-                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-instagram-2016.svg","attrs":{"alt":"","loading":"lazy"}}]
+                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-instagram-2016.svg","attrs":{"alt":"","loading":"lazy","width":"30","height":"30"}}," "]
                         },
                         {
                           "tag": "a",
                           "class": "u-mx-4",
                           "attrs": {"href":"#"},
-                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy"}}]
+                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy","width":"30","height":"30"}}," "]
                         },
                         {
                           "tag": "a",
                           "class": "u-mx-4",
                           "attrs": {"href":"#"},
-                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-behance.svg","attrs":{"alt":"","loading":"lazy"}}]
+                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-behance.svg","attrs":{"alt":"","loading":"lazy","width":"30","height":"30"}}," "]
                         },
                         {
                           "tag": "a",
                           "class": "u-mx-4",
                           "attrs": {"href":"#"},
-                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-pinterest-p.svg","attrs":{"alt":"","loading":"lazy"}}]
+                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-pinterest-p.svg","attrs":{"alt":"","loading":"lazy","width":"30","height":"30"}}," "]
                         },
                         {
                           "tag": "a",
                           "class": "u-mx-4",
                           "attrs": {"href":"#"},
-                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-twitter.svg","attrs":{"alt":"","loading":"lazy"}}]
+                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-twitter.svg","attrs":{"alt":"","loading":"lazy","width":"30","height":"30"}}," "]
                         },
                         {
                           "tag": "a",
                           "class": "u-mx-4",
                           "attrs": {"href":"#"},
-                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-dribbble-icon-1.svg","attrs":{"alt":"","loading":"lazy"}}]
+                          "children": [{"tag":"img","class":"u-h-30px u-my-2","image":"media/sections/svg-brand-logos-dribbble-icon-1.svg","attrs":{"alt":"","loading":"lazy","width":"30","height":"30"}}," "]
                         }
                       ]
                     }
@@ -590,7 +590,8 @@
                           "class": "u-mb-6",
                           "attrs": {"href":"#"},
                           "children": [
-                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-facebook-4.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-facebook-4.svg","attrs":{"alt":"","loading":"lazy","width":"20","height":"20"}},
+                            " ",
                             {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Facebook"]}
                           ]
                         }
@@ -605,7 +606,8 @@
                           "class": "u-mb-6",
                           "attrs": {"href":"#"},
                           "children": [
-                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-github.svg","attrs":{"alt":"","loading":"lazy","width":"20","height":"20"}},
+                            " ",
                             {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Github"]}
                           ]
                         }
@@ -620,7 +622,8 @@
                           "class": "u-mb-6",
                           "attrs": {"href":"#"},
                           "children": [
-                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-twitter.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-twitter.svg","attrs":{"alt":"","loading":"lazy","width":"20","height":"20"}},
+                            " ",
                             {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Twitter"]}
                           ]
                         }
@@ -635,7 +638,8 @@
                           "class": "u-mb-6",
                           "attrs": {"href":"#"},
                           "children": [
-                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-dribbble-icon-1.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-dribbble-icon-1.svg","attrs":{"alt":"","loading":"lazy","width":"20","height":"20"}},
+                            " ",
                             {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Dribbble"]}
                           ]
                         }
@@ -649,7 +653,8 @@
                           "class": "u-mb-6",
                           "attrs": {"href":"#"},
                           "children": [
-                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-instagram-2016.svg","attrs":{"alt":"","loading":"lazy"}},
+                            {"tag":"img","class":"u-h-20px u-me-2","image":"media/sections/svg-brand-logos-instagram-2016.svg","attrs":{"alt":"","loading":"lazy","width":"20","height":"20"}},
+                            " ",
                             {"tag":"span","class":"u-text-gray-700 sc-hover-link u-fs-5 u-mb-6","children":["Instagram"]}
                           ]
                         }

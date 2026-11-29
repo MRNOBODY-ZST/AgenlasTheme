@@ -4,6 +4,8 @@ import SectionBlocks from './SectionBlocks'
 import { useSections, type ContentNode, type SectionContent } from './model'
 import './theme.css'
 import './utilities.css'
+import './account-fidelity.css'
+import './corporate-fidelity.css'
 
 const props = defineProps<{ path: string }>()
 const store = useSections()

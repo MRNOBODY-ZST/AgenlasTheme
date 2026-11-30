@@ -11,6 +11,7 @@ export interface FileEntry {
   bytes?: number
   blob?: Blob
   folded?: string
+  sourceName?: string
 }
 
 let opening: Promise<IDBDatabase> | undefined
@@ -48,6 +49,79 @@ export async function localEntries(parent: string): Promise<FileEntry[]> {
   })
 }
 
+let initialFiles: Promise<void> | undefined
+export function prepareFileManager() {
+  initialFiles ??= seedFiles().catch(error => { initialFiles = undefined; throw error })
+  return initialFiles
+}
+async function seedFiles() {
+  const db = await database()
+  const key = 'sample-tree.v1'
+  const initialized = await new Promise((resolve, reject) => {
+    const lookup = db.transaction('entries').objectStore('entries').getKey(key)
+    lookup.onsuccess = () => resolve(lookup.result)
+    lookup.onerror = () => reject(lookup.error)
+  })
+  if (initialized) return
+  const [folders, files] = await Promise.all(['folders', 'files'].map(async name => {
+    const response = await fetch(import.meta.env.BASE_URL + 'data/apps/file-manager/' + name + '.json')
+    if (!response.ok) throw new Error('Could not load the sample directory.')
+    return await response.json() as ApplicationPage
+  }))
+  const samples = [
+    ...fixtureEntries(folders!, ''), ...fixtureEntries(files!, 'account'),
+    ...fixtureEntries(files!, 'widgets').filter(item => item.name.startsWith('widgets-')),
+    ...['assets', 'media'].flatMap(path => fixtureEntries(files!, path).filter(item => item.name.endsWith('.jpg'))),
+  ]
+  await new Promise<void>((resolve, reject) => {
+    const tx = db.transaction('entries', 'readwrite')
+    const store = tx.objectStore('entries')
+    const marker = store.getKey(key)
+    marker.onsuccess = () => {
+      if (marker.result) return
+      samples.forEach((item, n) => store.add({ ...item, sourceName: item.name, id: 'sample:' + String(n).padStart(4, '0') }))
+      store.add({ id: key })
+    }
+    tx.oncomplete = () => resolve()
+    tx.onabort = () => reject(tx.error)
+  })
+}
+
+export async function changeEntry(item: FileEntry, destination?: { name: string; parent: string }) {
+  const db = await database()
+  const name = destination ? validName(destination.name) : ''
+  const path = (parent: string, leaf: string) => [parent, leaf].filter(Boolean).join('/')
+  const oldPath = path(item.parent, item.name)
+  const movedPath = destination ? path(destination.parent, name) : ''
+  if (destination && movedPath === oldPath) return
+  if (destination && (destination.parent === oldPath || destination.parent.startsWith(oldPath + '/')))
+    throw new Error('Choose a destination outside this folder.')
+  await new Promise<void>((resolve, reject) => {
+    const tx = db.transaction('entries', 'readwrite')
+    const store = tx.objectStore('entries')
+    const read = store.index('directory').getAll()
+    let problem = ''
+    read.onsuccess = () => {
+      const entries: FileEntry[] = read.result
+      const row = entries.find(entry => entry.id === item.id)
+      if (!row || row.parent !== item.parent || row.name !== item.name) problem = 'This item has changed. Reopen its folder.'
+      else if (destination && entries.some(entry => entry.id !== row.id && entry.parent === destination.parent && entry.name.toLowerCase() === name.toLowerCase())) problem = 'This folder already contains an item with that name.'
+      else if (destination?.parent && destination.parent !== row.parent && !entries.some(entry => entry.type === 'folder' && path(entry.parent,entry.name) === destination.parent)) problem = 'The destination folder has changed.'
+      if (problem || !row) { tx.abort(); return }
+      const otherAlias = entries.some(entry => entry.id !== row.id && entry.parent === row.parent && entry.name === row.name)
+      const children = row.type === 'folder' ? entries.filter(entry => entry.parent === oldPath || entry.parent.startsWith(oldPath + '/')) : []
+      for (const child of children) {
+        if (destination) store.put({ ...child, id: otherAlias ? crypto.randomUUID() : child.id, parent: movedPath + child.parent.slice(oldPath.length) })
+        else if (!otherAlias) store.delete(child.id)
+      }
+      if (destination) store.put({ ...row, parent: destination.parent, name, folded: name.toLowerCase() })
+      else store.delete(row.id)
+    }
+    tx.oncomplete = () => resolve()
+    tx.onabort = () => reject(new Error(problem || 'The file change could not be saved.'))
+  })
+}
+
 export function validName(value: string) {
   const name = value.trim()
   if (!name || name === '.' || name === '..' || /[\\/\u0000-\u001f]/.test(name))
@@ -81,16 +155,24 @@ export async function addEntries(parent: string, entries: (string | File)[]) {
   })
   return new Promise<void>((resolve, reject) => {
     const tx = db.transaction('entries', 'readwrite')
+    const store = tx.objectStore('entries')
+    let duplicate = false
     tx.oncomplete = () => resolve()
     tx.onabort = () =>
       reject(
         new Error(
-          tx.error?.name === 'ConstraintError'
+          duplicate || tx.error?.name === 'ConstraintError'
             ? 'This folder already contains an item with that name.'
             : 'Your browser could not store these files.',
         ),
       )
-    list.forEach((item) => tx.objectStore('entries').add(item))
+    const siblings = store.index('directory').getAll(parent)
+    siblings.onsuccess = () => {
+      const names = new Set((siblings.result as FileEntry[]).map(item => item.name.toLowerCase()))
+      duplicate = list.some(item => names.has(item.folded))
+      if (duplicate) tx.abort()
+      else list.forEach(item => store.add(item))
+    }
   })
 }
 
@@ -125,12 +207,13 @@ export function fixtureEntries(data: ApplicationPage, parent: string): FileEntry
 
 export async function fileContent(item: FileEntry): Promise<Blob> {
   if (item.blob) return item.blob
-  if (!item.local && item.name.endsWith('.jpg')) {
+  const source = item.sourceName ?? item.name
+  if (!item.local && source.endsWith('.jpg')) {
     const result = await fetch(import.meta.env.BASE_URL + 'media/apps/misc/pattern-4.jpg')
     if (!result.ok) throw new Error('The sample image could not be loaded.')
     return result.blob()
   }
-  const name = item.name.replace(/[^a-zA-Z0-9._-]/g, '')
+  const name = source.replace(/[^a-zA-Z0-9._-]/g, '')
   const stem = name.replace(/\.html$/, '')
   const path = ['index', 'landing'].includes(stem)
     ? stem

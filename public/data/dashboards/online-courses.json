@@ -227,7 +227,8 @@
       ],
       "actions": [
         {
-          "label": "Get Reward"
+          "label": "Get Reward",
+          "dialog": "upgrade-plan"
         },
         {
           "label": "How to",

@@ -18,6 +18,7 @@ export interface Block {
   alt?: string
   hint?: string
   field?: string
+  selectMenu?: 'menu' | 'search'
   lines?: number
   value?: string
   required?: boolean

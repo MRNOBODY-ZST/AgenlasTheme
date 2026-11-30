@@ -10,6 +10,7 @@ export interface PageAction {
 }
 export interface ContentNode {
   tag: string
+  modal?: { width?: number; centered?: boolean; fullscreen?: boolean; extraLarge?: boolean }
   class?: string
   attrs?: Record<string, string | boolean>
   children?: Array<ContentNode | string>

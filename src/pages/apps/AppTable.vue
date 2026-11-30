@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, inject, ref, watch, watchEffect } from 'vue'
+import { computed, inject, ref, watch, watchEffect, onMounted, onBeforeUnmount } from 'vue'
 import { catalogRows, descendants, rowName } from './catalog'
 import AppNode from './AppNode.vue'
 import PageButtons from './PageButtons.vue'
@@ -63,6 +63,10 @@ const filtered = computed(() => {
   return data
 })
 const pages = computed(() => Math.max(1, Math.ceil(filtered.value.length / size.value)))
+onMounted(() => {
+  ctx.exportTables.set(props.scope, () => ({ ...props.node, rows: filtered.value.map(row => row.cells) }))
+})
+onBeforeUnmount(() => ctx.exportTables.delete(props.scope))
 const hasPaging = computed(() => props.node.interactive && !props.node.scrollBodyHeight &&
   (ctx.path.startsWith('apps/ecommerce/reports/') || props.node.ident === 'kt_permissions_table' ||
     (props.node.rows?.length ?? 0) > (props.node.pageSize ?? 10) || rows.value.length > (props.node.pageSize ?? 10)))

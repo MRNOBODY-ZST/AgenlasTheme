@@ -160,3 +160,21 @@
   .thread-content .recipient-field input { min-height: 22px; padding: 0; }
   .thread-content .attachment-zone { min-height: 24px; }
 }
+
+.chat-conversation { min-width:0; scroll-margin-top:80px; }
+.contact-row[aria-current="true"] .contact-name strong { color:var(--primary); }
+.chat-head .widget-menu-trigger { width:32px; height:32px; }
+.chat-head .widget-menu-trigger svg { background:transparent; padding:0; }
+
+.inbox-table tbody tr,.thread-heading { cursor:pointer; }
+html:has(.chat-drawer[open]) { overflow:hidden; }
+@media (prefers-reduced-motion:no-preference) {
+  .chat-drawer[open] { animation: messaging-drawer-in .25s ease-out; }
+  @keyframes messaging-drawer-in { from { transform:translateX(100%); } }
+}
+
+.schedule-send-time { display:grid; gap:5px; padding:8px; }
+.schedule-send-time input { max-width:100%; padding:6px; border:1px solid var(--border); border-radius:6px; color:var(--text); background:var(--page); }
+.inbox-settings-links a { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:7px 10px; border-radius:6px; color:var(--text); }
+.inbox-settings-links a:hover { color:var(--primary); background:var(--selected); }
+.inbox-settings-links small { padding:1px 5px; color:var(--focus); background:var(--selected); }

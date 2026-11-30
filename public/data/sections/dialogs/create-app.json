@@ -7,10 +7,10 @@
       "children": [
         {"tag":"h2","children":["Create App"]},
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -189,7 +189,11 @@
                                     }
                                   ]
                                 },
-                                {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"name","placeholder":"","value":"","type":"text","aria-label":"App Name"}}
+                                {
+                                  "tag": "input",
+                                  "class": "sc-field sc-solid-field sc-form-control-lg",
+                                  "attrs": {"name":"name","placeholder":"","value":"","type":"text","aria-label":"App Name"}
+                                }
                               ]
                             },
                             {
@@ -466,7 +470,11 @@
                               "class": "u-mb-10",
                               "children": [
                                 {"tag":"label","class":"sc-required u-fs-5 u-fw-semibold u-mb-2","children":[" Database Name "]},
-                                {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"dbname","placeholder":"","value":"master_db","type":"text","aria-label":"Database Name"}}
+                                {
+                                  "tag": "input",
+                                  "class": "sc-field sc-solid-field sc-form-control-lg",
+                                  "attrs": {"name":"dbname","placeholder":"","value":"master_db","type":"text","aria-label":"Database Name"}
+                                }
                               ]
                             },
                             {
@@ -603,7 +611,11 @@
                                     }
                                   ]
                                 },
-                                {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"card_name","placeholder":"","value":"Max Doe","type":"text","aria-label":"Name On Card"}}
+                                {
+                                  "tag": "input",
+                                  "class": "sc-field sc-solid-field",
+                                  "attrs": {"name":"card_name","placeholder":"","value":"Max Doe","type":"text","aria-label":"Name On Card"}
+                                }
                               ]
                             },
                             {
@@ -723,7 +735,11 @@
                                       "class": "u-position-relative",
                                       "children": [
                                         {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"card_cvv","placeholder":"CVV","maxlength":"4","type":"text","aria-label":"CVV"}},
-                                        {"tag":"div","class":"u-position-absolute u-top-50 u-end-0 u-me-3 sc-translate-middle-y","children":[{"tag":"icon","icon":"credit-cart","class":"sc-fs-2hx"}]}
+                                        {
+                                          "tag": "div",
+                                          "class": "u-position-absolute u-top-50 u-end-0 u-me-3 sc-translate-middle-y",
+                                          "children": [{"tag":"icon","icon":"credit-cart","class":"sc-fs-2hx"}]
+                                        }
                                       ]
                                     }
                                   ]
@@ -821,5 +837,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"centered":true,"width":900}
 }

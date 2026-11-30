@@ -7,10 +7,10 @@
       "children": [
         {"tag":"h2","children":["Choose An Authentication Method"]},
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -31,7 +31,11 @@
               "tag": "div",
               "class": "u-pb-10",
               "children": [
-                {"tag":"input","attrs":{"id":"sec-kt_modal_two_factor_authentication_option_1","name":"auth_option","value":"apps","type":"radio","checked":true},"class":"sc-btn-check"},
+                {
+                  "tag": "input",
+                  "attrs": {"id":"sec-kt_modal_two_factor_authentication_option_1","name":"auth_option","value":"apps","type":"radio","checked":true},
+                  "class": "sc-btn-check"
+                },
                 {
                   "tag": "label",
                   "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-mb-5 sc-btn-outline-dashed sc-btn-active-light-primary",
@@ -71,8 +75,9 @@
                 }
               ]
             },
-            {"tag":"button","class":"sc-action sc-button-primary u-w-100","children":["Continue"]}
-          ]
+            {"tag":"button","class":"sc-action sc-button-primary u-w-100","children":["Continue"],"action":{"kind":"auth-method","value":"selected"}}
+          ],
+          "attrs": {"data-auth-method":"options"}
         },
         {
           "tag": "div",
@@ -132,19 +137,32 @@
                 {
                   "tag": "div",
                   "class": "u-mb-10",
-                  "children": [{"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"code","placeholder":"Enter authentication code","type":"text","aria-label":"Code"}}]
+                  "children": [
+                    {
+                      "tag": "input",
+                      "class": "sc-field sc-solid-field sc-form-control-lg",
+                      "attrs": {"name":"code","placeholder":"Enter authentication code","type":"text","aria-label":"Code","required":true}
+                    }
+                  ]
                 },
                 {
                   "tag": "div",
                   "class": "u-d-flex u-flex-center",
                   "children": [
-                    {"tag":"button","class":"sc-action sc-button-light u-me-3","attrs":{"type":"reset"},"children":[" Cancel "]},
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-button-light u-me-3",
+                      "attrs": {"type":"reset"},
+                      "children": [" Cancel "],
+                      "action": {"kind":"auth-method","value":"options"}
+                    },
                     {"tag":"button","class":"sc-action sc-button-primary","attrs":{"type":"submit"},"children":[{"tag":"span","children":[" Submit "]}]}
                   ]
                 }
               ]
             }
-          ]
+          ],
+          "attrs": {"data-auth-method":"apps"}
         },
         {
           "tag": "div",
@@ -166,7 +184,7 @@
                     {
                       "tag": "input",
                       "class": "sc-field sc-solid-field sc-form-control-lg",
-                      "attrs": {"name":"mobile","placeholder":"Mobile number with country code...","type":"text","aria-label":"Mobile"}
+                      "attrs": {"name":"mobile","placeholder":"Mobile number with country code...","type":"text","aria-label":"Mobile","required":true}
                     }
                   ]
                 },
@@ -174,15 +192,23 @@
                   "tag": "div",
                   "class": "u-d-flex u-flex-center",
                   "children": [
-                    {"tag":"button","class":"sc-action sc-button-light u-me-3","attrs":{"type":"reset"},"children":[" Cancel "]},
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-button-light u-me-3",
+                      "attrs": {"type":"reset"},
+                      "children": [" Cancel "],
+                      "action": {"kind":"auth-method","value":"options"}
+                    },
                     {"tag":"button","class":"sc-action sc-button-primary","attrs":{"type":"submit"},"children":[{"tag":"span","children":[" Submit "]}]}
                   ]
                 }
               ]
             }
-          ]
+          ],
+          "attrs": {"data-auth-method":"sms"}
         }
       ]
     }
-  ]
+  ],
+  "modal": {"centered":true,"width":650}
 }

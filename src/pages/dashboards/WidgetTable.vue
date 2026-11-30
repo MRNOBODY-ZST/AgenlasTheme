@@ -2,7 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import { ChevronRight, Search, Star } from '@lucide/vue'
 import type { Cell } from './types'
-import { media } from './types'
+import { media, localRoute } from './types'
 import WidgetChart from './WidgetChart.vue'
 const props = defineProps<{ rows: Cell[][]; headings: string[]; kind: string; phase?: number }>()
 const emit = defineEmits<{ select: [title: string, details: string[]] }>()
@@ -212,7 +212,9 @@ const isBadge = (text: string) =>
                     loading="lazy"
                 /></span>
                 <span v-if="cell.text.length"
-                  ><button v-if="i === 0" class="rd-text-button" @click="select(row)">
+                  ><a v-if="i === 0 && ['sellers','orders'].includes(kind)" class="rd-text-button"
+                    :href="localRoute(kind === 'sellers' ? 'account/overview' : 'apps/ecommerce/catalog/edit-product')">{{ cell.text[0] }}</a>
+                  <button v-else-if="i === 0" class="rd-text-button" @click="select(row)">
                     {{ cell.text[0] }}</button
                   ><b v-else :class="{ 'rd-badge': isBadge(cell.text[0]!) }">{{ cell.text[0] }}</b
                   ><small v-if="cell.text.length > 1">{{ cell.text.slice(1).join(' · ') }}</small></span

@@ -7,10 +7,10 @@
       "class": "sc-dialog-head u-justify-content-end u-border-0 u-pb-0",
       "children": [
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -27,7 +27,11 @@
             {
               "tag": "div",
               "class": "u-text-muted u-fw-semibold u-fs-5",
-              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Pricing Guidelines"]},". "]
+              "children": [
+                " If you need more info, please check ",
+                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/overview"},"children":["Pricing Guidelines"]},
+                ". "
+              ]
             }
           ]
         },
@@ -39,7 +43,12 @@
               "tag": "div",
               "class": "u-mx-auto",
               "children": [
-                {"tag":"button","class":"sc-action u-px-6 u-py-3 u-me-2 sc-active sc-btn-color-gray-500","action":{"kind":"price","value":"month"},"children":[" Monthly "]},
+                {
+                  "tag": "button",
+                  "class": "sc-action u-px-6 u-py-3 u-me-2 sc-active sc-btn-color-gray-500",
+                  "action": {"kind":"price","value":"month"},
+                  "children": [" Monthly "]
+                },
                 {"tag":"button","class":"sc-action u-px-6 u-py-3 sc-btn-color-gray-500","action":{"kind":"price","value":"annual"},"children":[" Annual "]}
               ]
             },
@@ -85,7 +94,7 @@
                               "children": [
                                 {"tag":"span","class":"u-mb-2","children":["$"]},
                                 {"tag":"span","class":"u-fs-3x u-fw-bold","attrs":{"data-month":"39","data-year":"399"},"children":[" 39 "]},
-                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"]}]}
+                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"],"attrs":{"data-price-period":""}}]}
                               ]
                             }
                           ]
@@ -120,7 +129,7 @@
                               "children": [
                                 {"tag":"span","class":"u-mb-2","children":["$"]},
                                 {"tag":"span","class":"u-fs-3x u-fw-bold","attrs":{"data-month":"339","data-year":"3399"},"children":[" 339 "]},
-                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"]}]}
+                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"],"attrs":{"data-price-period":""}}]}
                               ]
                             }
                           ]
@@ -159,7 +168,7 @@
                               "children": [
                                 {"tag":"span","class":"u-mb-2","children":["$"]},
                                 {"tag":"span","class":"u-fs-3x u-fw-bold","attrs":{"data-month":"999","data-year":"9999"},"children":[" 999 "]},
-                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"]}]}
+                                {"tag":"span","class":"u-fs-7 u-opacity-50","children":["/ ",{"tag":"span","children":["Mon"],"attrs":{"data-price-period":""}}]}
                               ]
                             }
                           ]
@@ -532,11 +541,13 @@
               "tag": "button",
               "class": "sc-action sc-button-primary",
               "attrs": {"id":"sec-kt_modal_upgrade_plan_btn","type":"submit"},
-              "children": [{"tag":"span","children":[" Upgrade Plan"]}]
+              "children": [{"tag":"span","children":[" Upgrade Plan"]}],
+              "action": {"kind":"submit"}
             }
           ]
         }
       ]
     }
-  ]
+  ],
+  "modal": {"extraLarge":true}
 }

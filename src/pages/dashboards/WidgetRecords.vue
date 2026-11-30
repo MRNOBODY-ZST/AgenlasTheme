@@ -13,22 +13,28 @@ import {
   Ship,
   Truck,
 } from '@lucide/vue'
-import { media, type Cell } from './types'
+import { media, localRoute, type Cell } from './types'
+import WidgetActionMenu from '../../components/WidgetActionMenu.vue'
 
 const props = defineProps<{ kind: string; rows: Cell[] }>()
-const emit = defineEmits<{ select: [title: string, details: string[]]; add: [] }>()
+const emit = defineEmits<{ select: [title: string, details: string[]] }>()
 const tones = ['var(--lime)', '#ffc700', 'var(--primary)', '#4f55da', 'var(--danger)', '#968e7e']
 const transport = [Ship, Truck, Truck, Plane]
 const fleetIcons = [Ship, Truck, Plane, BusFront]
+function rowLink(row: Cell) {
+  if (props.kind === 'recommended') return localRoute('pages/user-profile/overview')
+  if (props.kind === 'fleet' && row.text[0] === 'Add Vehicle') return localRoute('apps/ecommerce/catalog/add-product')
+}
 function select(row: Cell) {
-  if (props.kind === 'fleet' && row.text[0] === 'Add Vehicle') return emit('add')
   const title = row.text[props.kind === 'agenda' ? 2 : props.kind === 'recommended' ? 1 : 0] || 'Details'
   emit('select', title, row.text)
 }
 </script>
 <template>
   <div class="widget-records" :class="'records-' + kind">
-    <button v-for="(row, i) in rows" :key="i" class="widget-row" @click="select(row)">
+    <component :is="rowLink(row) ? 'a' : kind === 'products' ? 'div' : 'button'"
+      v-for="(row, i) in rows" :key="i" class="widget-row" :href="rowLink(row)"
+      @click="!rowLink(row) && kind !== 'products' && select(row)">
       <template v-if="kind === 'timeline'">
         <time>{{ row.text[0] }}</time
         ><i class="timeline-point" :style="{ color: tones[i % tones.length] }"></i>
@@ -112,11 +118,12 @@ function select(row: Cell) {
           }}</b
         >
         <ExternalLink v-else-if="kind === 'links'" class="record-end" :size="17" />
+        <WidgetActionMenu v-else-if="kind === 'products'" :label="'Actions for ' + row.text[0]" payments secondary="View details" @secondary="select(row)" />
         <span v-else class="record-action"
           ><component :is="kind === 'recommended' ? ArrowUpRight : ChevronRight" :size="15"
         /></span>
       </template>
-    </button>
+    </component>
   </div>
 </template>
 <style scoped>
@@ -151,6 +158,7 @@ function select(row: Cell) {
   object-fit: contain;
   flex: none;
 }
+.records-products .widget-menu-trigger { margin-inline-start:auto; }
 .record-copy {
   display: flex;
   flex-direction: column;

@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import { Search, Plus, Minus } from '@lucide/vue'
 import type { ProductOrder } from '../../types/commerce'
-import { media, money } from './presentation'
+import { media, money, productLink } from './presentation'
 
 const props = defineProps<{ orders: ProductOrder[] }>()
 const emit = defineEmits<{ select: [order: ProductOrder] }>()
@@ -37,7 +37,7 @@ function toggle(id: string) {
         <thead><tr><th scope="col">Order ID</th><th scope="col">Created</th><th scope="col">Customer</th><th scope="col">Total</th><th scope="col">Profit</th><th scope="col">Status</th><th scope="col"><span class="commerce-sr">Items</span></th></tr></thead>
         <tbody>
           <template v-for="order in filtered" :key="order.id">
-            <tr><td><button type="button" class="text-action emphasized" @click="emit('select', order)">{{ order.id }}</button></td><td>{{ order.created }}</td>
+            <tr><td><a class="text-action emphasized" :href="productLink(order.items[0]?.name || order.id)">{{ order.id }}</a></td><td>{{ order.created }}</td>
               <td><button type="button" class="text-action" @click="emit('select', order)">{{ order.customer }}</button></td>
               <td>{{ money(order.total) }}</td><td class="emphasized">{{ money(order.profit) }}</td>
               <td><span class="commerce-status" :data-status="order.status">{{ order.status }}</span></td>

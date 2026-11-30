@@ -50,7 +50,7 @@ export interface Widget {
   tabs?: DashboardTab[]
   initial?: number
   chart?: ChartData
-  actions?: { label: string; path?: string }[]
+  actions?: { label: string; path?: string; dialog?: string }[]
 }
 export interface Layout {
   card?: string

@@ -7,10 +7,10 @@
       "children": [
         {"tag":"h2","children":["Create Business Account"]},
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -74,7 +74,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-6",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/overview"},"children":["Help Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -89,7 +93,11 @@
                                   "tag": "div",
                                   "class": "u-col-lg-6",
                                   "children": [
-                                    {"tag":"input","attrs":{"id":"sec-kt_create_account_form_account_type_personal","name":"account_type","value":"personal","type":"radio","checked":true},"class":"sc-btn-check"},
+                                    {
+                                      "tag": "input",
+                                      "attrs": {"id":"sec-kt_create_account_form_account_type_personal","name":"account_type","value":"personal","type":"radio","checked":true},
+                                      "class": "sc-btn-check"
+                                    },
                                     {
                                       "tag": "label",
                                       "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-mb-10 sc-btn-outline-dashed sc-btn-active-light-primary",
@@ -112,7 +120,11 @@
                                   "tag": "div",
                                   "class": "u-col-lg-6",
                                   "children": [
-                                    {"tag":"input","attrs":{"id":"sec-kt_create_account_form_account_type_corporate","name":"account_type","value":"corporate","type":"radio"},"class":"sc-btn-check"},
+                                    {
+                                      "tag": "input",
+                                      "attrs": {"id":"sec-kt_create_account_form_account_type_corporate","name":"account_type","value":"corporate","type":"radio"},
+                                      "class": "sc-btn-check"
+                                    },
                                     {
                                       "tag": "label",
                                       "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center sc-btn-outline-dashed sc-btn-active-light-primary",
@@ -155,7 +167,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-6",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/overview"},"children":["Help Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -388,7 +404,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-6",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/overview"},"children":["Help Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -397,7 +417,11 @@
                           "class": "u-mb-10",
                           "children": [
                             {"tag":"label","class":"sc-label sc-required","children":["Business Name"]},
-                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"business_name","value":"Keenthemes Inc.","aria-label":"Business Name"}}
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field sc-form-control-lg",
+                              "attrs": {"name":"business_name","value":"Keenthemes Inc.","aria-label":"Business Name"}
+                            }
                           ]
                         },
                         {
@@ -412,7 +436,11 @@
                                 {"tag":"span","class":"u-lh-1 u-ms-1","children":[{"tag":"icon","icon":"information-5","class":"u-text-gray-500 u-fs-6"}]}
                               ]
                             },
-                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"business_descriptor","value":"KEENTHEMES","aria-label":"Shortened Descriptor"}},
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field sc-form-control-lg",
+                              "attrs": {"name":"business_descriptor","value":"KEENTHEMES","aria-label":"Shortened Descriptor"}
+                            },
                             {"tag":"div","children":[" Customers will see this shortened version of your statement descriptor "],"class":"sc-form-text"}
                           ]
                         },
@@ -450,7 +478,11 @@
                           "class": "u-mb-0",
                           "children": [
                             {"tag":"label","class":"u-fs-6 u-fw-semibold sc-label sc-required","children":["Contact Email"]},
-                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"business_email","value":"corp@support.com","aria-label":"Contact Email"}}
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field sc-form-control-lg",
+                              "attrs": {"name":"business_email","value":"corp@support.com","aria-label":"Contact Email"}
+                            }
                           ]
                         }
                       ]
@@ -473,7 +505,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-6",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-text-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-text-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/overview"},"children":["Help Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -494,7 +530,11 @@
                                 }
                               ]
                             },
-                            {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"card_name","placeholder":"","value":"Max Doe","type":"text","aria-label":"Name On Card"}}
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field",
+                              "attrs": {"name":"card_name","placeholder":"","value":"Max Doe","type":"text","aria-label":"Name On Card"}
+                            }
                           ]
                         },
                         {
@@ -614,7 +654,11 @@
                                   "class": "u-position-relative",
                                   "children": [
                                     {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"card_cvv","placeholder":"CVV","maxlength":"4","type":"text","aria-label":"CVV"}},
-                                    {"tag":"div","class":"u-position-absolute u-top-50 u-end-0 u-me-3 sc-translate-middle-y","children":[{"tag":"icon","icon":"credit-cart","class":"sc-fs-2hx"}]}
+                                    {
+                                      "tag": "div",
+                                      "class": "u-position-absolute u-top-50 u-end-0 u-me-3 sc-translate-middle-y",
+                                      "children": [{"tag":"icon","icon":"credit-cart","class":"sc-fs-2hx"}]
+                                    }
                                   ]
                                 }
                               ]
@@ -755,5 +799,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"width":1000}
 }

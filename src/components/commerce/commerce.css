@@ -7,16 +7,10 @@
 .commerce-heading h2 { margin: 0; color: var(--text); letter-spacing: -.025em; font-size: 17px; font-weight: 600; line-height: 1.4; }
 .commerce-heading p { margin: 2px 0 0; color: var(--muted); font-size: 14px; font-weight: 500; line-height: 1.5; }
 .commerce-board button, .commerce-board select { cursor: pointer; }
-.commerce-action-menu { position: relative; margin-left: auto; }
-.commerce-action-menu > summary { list-style: none; }
-.commerce-action-menu > summary::-webkit-details-marker { display: none; }
 .square-action, .expand-action { display: inline-flex; justify-content: center; align-items: center; border: 0; border-radius: 6px; cursor: pointer; padding: 0; }
 .square-action { width: 22px; height: 22px; background: var(--border); color: var(--muted); }
 .expand-action { width: 26px; height: 26px; background: var(--soft); color: var(--muted); }
 .square-action:hover, .expand-action:hover { color: var(--primary); }
-.action-list { position: absolute; z-index: 3; top: calc(100% + 8px); right: 0; width: max-content; min-width: 170px; padding: 5px; background: var(--page); border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 8px 22px #211f1c12; }
-.action-list button { display: block; width: 100%; padding: 10px; border: 0; border-radius: 6px; background: transparent; text-align: left; color: var(--text); }
-.action-list button:hover { background: var(--soft); }
 .recent-heading { margin-bottom: 31px; }
 .category-tabs { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 10px 19px; margin-bottom: 19px; }
 .category-tabs button { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: space-around; width: 80px; height: 85px; padding: 10px 4px 8px; border: 1px dashed var(--border); border-radius: 8px; background: transparent; color: var(--muted); font-size: 14px; font-weight: 600; overflow: hidden; }
@@ -139,3 +133,5 @@ button.commerce-product:hover, .text-action:hover { color: var(--primary); }
   .filter-bar > label:not(.commerce-search) { gap:3px; }
   .filter-bar select { height:32px; }
 }
+
+.delivery-line .widget-menu-trigger { width:32px; height:32px; }

@@ -413,6 +413,38 @@
 .land-gallery.reverse button:last-child { grid-column:3 / 5; grid-row:1 / 3; }
 .land-gallery.reverse button:nth-child(3) { grid-column:1 / 3; }
 .land-gallery img { height:100%; aspect-ratio:auto; }
+.land-plan-link { display: block; margin-top: .75rem; color: var(--primary); }
+.land-lightbox {
+  position: fixed; inset: 0; margin: 0; padding: 0; border: 0; border-radius: 0;
+  width: 100%; height: 100%; max-width: none; max-height: none; overflow: hidden;
+  background: linear-gradient(rgb(30 30 30 / .9), #000 1810%); color: #d7d7d7;
+}
+.land-lightbox[open] { display: grid; place-items: center; }
+.land-lightbox::backdrop { background: transparent; }
+:root:has(.land-lightbox[open]) { overflow: hidden; }
+.land-lightbox > img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; touch-action: pan-y; }
+.land-slide-count { position: absolute; top: 12px; left: 12px; margin: 0; font-size: 16px; }
+.land-slide-count span { margin-inline: 3px; color: #aaa; }
+.land-lightbox-tools { display: flex; position: absolute; top: 0; right: 0; z-index: 1; }
+.land-lightbox button {
+  display: grid; place-items: center; width: 45px; height: 45px; padding: 0; border: 0;
+  border-radius: 0; background: rgb(35 35 35 / .65); color: #ccc; cursor: pointer;
+}
+.land-lightbox button:is(:hover, :focus-visible) { color: #fff; background: #333; }
+.land-lightbox button:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+.land-lightbox button svg { width: 22px; height: 22px; }
+.land-lightbox :is(.land-slide-prev,.land-slide-next) { position: absolute; top: calc(50% - 22px); width: 44px; height: 44px; }
+.land-slide-prev { left: 6px; }
+.land-slide-next { right: 6px; }
+@media (max-width:575px) {
+  .land-lightbox :is(.land-slide-prev,.land-slide-next) { width:38px; height:38px; top:calc(50% - 19px); }
+  .land-slide-prev { left:3px; }
+  .land-slide-next { right:3px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .land-lightbox[open] > img { animation: land-slide-in .22s ease-out; }
+  @keyframes land-slide-in { from { opacity: .25; } }
+}
 @media (max-width:767px) {
   .land-shell { width:calc(100% - 18px); }
   .land-head > .land-shell { min-height:76px; gap:12px; }

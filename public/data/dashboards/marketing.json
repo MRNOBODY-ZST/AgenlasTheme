@@ -1269,7 +1269,8 @@
       ],
       "actions": [
         {
-          "label": "Try now"
+          "label": "Try now",
+          "dialog": "new-card"
         },
         {
           "label": "Learn more",

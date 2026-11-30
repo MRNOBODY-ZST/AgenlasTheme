@@ -4,6 +4,7 @@ import { ChevronDown, X } from '@lucide/vue'
 import { brand, homeUrl } from '../brand'
 import BrandLogo from './BrandLogo.vue'
 import GoodIcon from './GoodIcon.vue'
+import WidgetActionMenu from './WidgetActionMenu.vue'
 import { sidebarGroups, pageHref } from '../navigation'
 import SidebarBranch from './SidebarBranch.vue'
 import { usePreferencesStore } from '../stores/preferences'
@@ -19,26 +20,21 @@ const prefs = usePreferencesStore()
 const base = import.meta.env.BASE_URL
 const pane = ref<HTMLElement>()
 const closeControl = ref<HTMLButtonElement>()
-const paymentsButton = ref<HTMLButtonElement>()
 const profileButton = ref<HTMLButtonElement>()
-const popover = ref<'payments'|'profile'|null>(null)
+const popover = ref<'profile'|null>(null)
 const desktopHover=window.matchMedia('(min-width:992px) and (hover:hover)')
 let closeTimer:ReturnType<typeof setTimeout>|undefined
 function keepMenu() { clearTimeout(closeTimer) }
-function enterMenu(menu:'payments'|'profile', e:PointerEvent) {
+function enterMenu(menu:'profile', e:PointerEvent) {
   clearTimeout(closeTimer)
   if (desktopHover.matches && e.pointerType==='mouse') popover.value=menu
 }
 function leaveMenu() {
   if (desktopHover.matches) closeTimer=setTimeout(() => { popover.value=null },140)
 }
-function selectMenu(menu:'payments'|'profile') {
+function selectMenu(menu:'profile') {
   popover.value=desktopHover.matches || popover.value!==menu ? menu : null
 }
-const payments = [
-  ['Create Invoice','apps/invoices/create'],['Create Payment','account/billing'],['Generate Bill','apps/invoices/view/invoice-1'],
-  ['Subscription','apps/subscriptions/view'],['Plans','apps/subscriptions/list'],['Billing','account/billing'],['Statements','account/statements'],
-]
 const profileLinks = [
   ['My Profile','account/overview'],['My Projects','apps/projects/list'],['My Subscription','apps/subscriptions/view'],
   ['My Statements','account/statements'],['Account Settings','account/settings'],['Sign Out','authentication/sign-in/basic'],
@@ -62,9 +58,8 @@ watch(
 )
 function keyboard(e: KeyboardEvent) {
   if (popover.value && e.key === 'Escape') {
-    const button = popover.value === 'profile' ? profileButton : paymentsButton
     popover.value=null
-    button.value?.focus()
+    profileButton.value?.focus()
     return
   }
   if (!props.mobileOpen) return
@@ -127,14 +122,9 @@ onUnmounted(() => {
       <a :href="homeUrl" class="brand" :aria-label="brand.name + ' home'" @click="emit('close')">
         <BrandLogo />
       </a>
-      <button ref="paymentsButton" class="plain-icon layout-trigger" aria-label="Layout settings" :aria-expanded="popover==='payments'" @pointerenter="enterMenu('payments',$event)" @click="selectMenu('payments')">
+      <WidgetActionMenu sidebar payments label="Payments" secondary="Layout settings" @secondary="emit('open','layout')">
         <GoodIcon name="setting-2" :size="22.75" />
-      </button>
-      <div v-if="popover==='payments'" class="sidebar-popover sidebar-payments" @pointerenter="keepMenu">
-        <small>Payments</small>
-        <a v-for="[label,path] in payments" :key="label" :href="pageHref(path)" @click="popover=null; emit('close')">{{label}}</a>
-        <button @click="popover=null;emit('open','layout')">Layout settings</button>
-      </div>
+      </WidgetActionMenu>
       <button
         ref="closeControl"
         class="plain-icon close-nav"

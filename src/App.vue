@@ -5,6 +5,7 @@ import {
   ArrowUpRight,
   BookOpen,
   Boxes,
+  History,
   Headphones,
   LayoutPanelLeft,
   MessageSquare,
@@ -23,10 +24,11 @@ import DashboardHeader from './components/DashboardHeader.vue'
 import OverviewCards from './components/OverviewCards.vue'
 import CommerceBoard from './components/CommerceBoard.vue'
 import ShellDialog from './components/ShellDialog.vue'
+import { dismissTemplateDialog, openTemplateDialog, templateDialog } from './components/templateDialog'
 import { useDashboardStore } from './stores/dashboard'
 import { useCommerceStore } from './stores/commerce'
 import { usePreferencesStore, type Theme } from './stores/preferences'
-import { guideUrl, support, purchase, pageIndex, pageHref } from './navigation'
+import { support, purchase, pageIndex, pageHref } from './navigation'
 import { useRoute, useRouter } from 'vue-router'
 import { sectionTitles } from './pages/sections/titles'
 import appTitles from './pages/apps/titles.json'
@@ -86,8 +88,7 @@ const metrics = useDashboardStore(),
   prefs = usePreferencesStore()
 const board = ref<InstanceType<typeof CommerceBoard>>()
 const mobileOpen = ref(false),
-  panel = ref<Panel | null>(null),
-  projectName = ref('')
+  panel = ref<Exclude<Panel, 'project'> | null>(null)
 const showTop = ref(false),
   chatDraft = ref(''),
   chatBody = ref<HTMLElement>()
@@ -96,7 +97,6 @@ const messages = ref<{ from: string; text: string }[]>([
 ])
 const panelNames = {
   layout: 'Layout settings',
-  project: 'New project',
   profile: 'User profile',
   chat: 'Messages',
   help: 'Learn & Get Inspired',
@@ -112,9 +112,14 @@ function load() {
   return Promise.all([metrics.load(), commerce.load()])
 }
 function open(name: Panel) {
+  const navTrigger = mobileOpen.value ? document.querySelector<HTMLButtonElement>('[aria-label="Open navigation"]') : null
   mobileOpen.value = false
-  panel.value = name
-  projectName.value = ''
+  if (name === 'project') {
+    panel.value = null
+    openTemplateDialog('create-project', undefined, navTrigger)
+  } else {
+    panel.value = name
+  }
 }
 async function jump(id: string, update = true) {
   if (!isEcom.value) {
@@ -132,9 +137,6 @@ function restoreScroll() {
   const id = location.hash.slice(1)
   if (id && document.getElementById(id)) jump(id, false)
   else if (!id) window.scrollTo({ top: 0, behavior: 'instant' })
-}
-function createProject() {
-  if (prefs.addProject(projectName.value)) panel.value = null
 }
 async function sendMessage() {
   const value = chatDraft.value.trim()
@@ -174,6 +176,7 @@ watch(current, () => {
   expandMini.value = false
   mobileOpen.value = false
   panel.value = null
+  templateDialog.value = undefined
 })
 watch(
   () => route.hash,
@@ -321,25 +324,23 @@ onUnmounted(() => {
         <ArrowUp :size="17" />
       </button>
     </div>
+    <SectionPage
+      v-if="templateDialog"
+      :key="templateDialog.name"
+      path=""
+      :dialog-name="templateDialog.name"
+      @submitted="templateDialog?.onSubmit?.($event)"
+      @dismiss="dismissTemplateDialog"
+    />
     <ShellDialog
       v-if="panel"
       :key="panel"
       :title="panelNames[panel]"
+      :class="{ 'help-drawer': panel === 'help' }"
       :drawer="panel === 'help' || panel === 'chat'"
       @close="panel = null"
     >
-      <form v-if="panel === 'project'" class="project-form" @submit.prevent="createProject">
-        <label
-          >Project name<input
-            v-model="projectName"
-            autofocus
-            required
-            maxlength="60"
-            placeholder="Enter project name"
-        /></label>
-        <button class="primary-btn" type="submit" :disabled="!projectName.trim()">Create project</button>
-      </form>
-      <div v-else-if="panel === 'layout'" class="layout-settings">
+      <div v-if="panel === 'layout'" class="layout-settings">
         <strong>Appearance</strong>
         <div class="theme-choices">
           <button
@@ -371,12 +372,12 @@ onUnmounted(() => {
       <template v-else-if="panel === 'help'">
         <div class="help-intro">
           <Headphones :size="26" />
-          <h3>Support at devs.keenthemes.com</h3>
-          <p>Find answers and connect with the developers community.</p>
-          <a :href="support" target="_blank" rel="noopener noreferrer" class="primary-btn">Get Support</a>
+          <h3>Support at <a :href="support">devs.keenthemes.com</a></h3>
+          <p>Join our developers community to find answer to your question and help others.</p>
+          <div class="help-actions"><a href="https://keenthemes.com/licensing">FAQs</a><a :href="support" class="primary-btn">Get Support</a></div>
         </div>
-        <a class="help-link" :href="guideUrl" download
-          ><BookOpen /><span><strong>Documentation</strong><small>中文开发与使用手册 · Word</small></span
+        <a class="help-link" :href="pageHref('help/documentation')"
+          ><BookOpen /><span><strong>Documentation</strong><small>Guides, examples and the downloadable template manual.</small></span
           ><ArrowUpRight :size="17"
         /></a>
         <a class="help-link" :href="pageHref('help/components')"
@@ -384,11 +385,12 @@ onUnmounted(() => {
             ><strong>Plugins &amp; Components</strong><small>Browse the Good component reference</small></span
           ><ArrowUpRight :size="17"
         /></a>
-        <button class="help-link" @click="panel = 'layout'">
+        <a class="help-link" :href="pageHref('layout-builder')">
           <LayoutPanelLeft /><span
-            ><strong>Layout settings</strong><small>Adjust the sidebar and theme</small></span
+            ><strong>Layout Builder</strong><small>Build your layout and preview it.</small></span
           ><ArrowUpRight :size="17" />
-        </button>
+        </a>
+        <a class="help-link" :href="pageHref('help/changelog')"><History /><span><strong>What's New ?</strong><small>Latest features and improvements.</small></span><ArrowUpRight :size="17" /></a>
       </template>
       <div v-else-if="panel === 'chat'" class="conversation">
         <div class="conversation-person">

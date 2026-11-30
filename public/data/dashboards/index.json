@@ -191,7 +191,8 @@
       ],
       "actions": [
         {
-          "label": "Create App"
+          "label": "Create App",
+          "path": "pages/contact"
         }
       ]
     },

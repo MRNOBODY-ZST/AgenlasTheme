@@ -1,0 +1,181 @@
+viewportWidth,page,control,controlPath,steps,expectedDialog,openedDialog,result
+1868,apps/customers/getting-started,Add Customer,page.0.0.0.2,,kt_modal_add_customer,kt_modal_add_customer,pass
+1868,apps/customers/list,Export,page.0.0.1.0.2,,kt_customers_export_modal,kt_customers_export_modal,pass
+1868,apps/customers/list,Add Customer,page.0.0.1.0.3,,kt_modal_add_customer,kt_modal_add_customer,pass
+1868,apps/customers/view,Edit,page.0.0.0.0.1.1.0,,kt_modal_update_customer,kt_modal_update_customer,pass
+1868,apps/customers/view,Add payment,page.0.1.1.0.0.0.1.0,,kt_modal_add_payment,kt_modal_add_payment,pass
+1868,apps/customers/view,Add new method,page.0.1.1.0.1.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/customers/view,Options,page.0.1.1.0.1.1.0.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/customers/view,Options,page.0.1.1.0.1.1.2.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/customers/view,Options,page.0.1.1.0.1.1.4.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/customers/view,Adjust Balance,page.0.1.1.0.2.0.1.0,,kt_modal_adjust_balance,kt_modal_adjust_balance,pass
+1868,apps/ecommerce/customers/details,Add new address,page.0.1.1.1.1.0.1.0,tab: General Settings,kt_modal_add_address,kt_modal_add_address,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.1.1.1.0.0.0.1.0,tab: General Settings,kt_modal_update_address,kt_modal_update_address,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.1.1.1.0.1.0.1.0,tab: General Settings,kt_modal_update_address,kt_modal_update_address,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.1.1.1.0.2.0.1.0,tab: General Settings,kt_modal_update_address,kt_modal_update_address,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.2.0.1.0.0.row.0.2.0,tab: Advanced Settings,kt_modal_update_phone,kt_modal_update_phone,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.2.0.1.0.0.row.1.2.0,tab: Advanced Settings,kt_modal_update_password,kt_modal_update_password,pass
+1868,apps/ecommerce/customers/details,Use authenticator app,page.0.1.1.2.1.0.1.1.0.0,tab: Advanced Settings > menu: Add Authentication Step,kt_modal_add_auth_app,kt_modal_add_auth_app,pass
+1868,apps/ecommerce/customers/details,Enable one-time password,page.0.1.1.2.1.0.1.1.1.0,tab: Advanced Settings > menu: Add Authentication Step,kt_modal_add_one_time_password,kt_modal_add_one_time_password,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.2.1.1.0.1.0,tab: Advanced Settings,kt_modal_add_one_time_password,kt_modal_add_one_time_password,pass
+1868,apps/ecommerce/customers/details,Add new method,page.0.1.1.2.2.0.1.0,tab: Advanced Settings,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.2.2.1.0.0.0.1.0,tab: Advanced Settings,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.2.2.1.0.2.0.1.0,tab: Advanced Settings,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/ecommerce/customers/details,Options,page.0.1.1.2.2.1.0.4.0.1.0,tab: Advanced Settings,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/ecommerce/customers/listing,Export,page.0.0.1.0.1,,kt_customers_export_modal,kt_customers_export_modal,pass
+1868,apps/ecommerce/customers/listing,Add Customer,page.0.0.1.0.2,,kt_modal_add_customer,kt_modal_add_customer,pass
+1868,apps/projects/activity,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+1868,apps/projects/activity,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+1868,apps/projects/activity,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/projects/budget,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+1868,apps/projects/budget,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+1868,apps/projects/budget,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/projects/files,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+1868,apps/projects/files,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+1868,apps/projects/files,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/projects/list,+42,page.0.2.0.0.2.8,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/projects/list,All Clients,page.0.2.0.0.3.0,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/projects/list,Invite New,page.0.2.0.0.3.1,,kt_modal_users_search,kt_modal_users_search,pass
+1868,apps/projects/project,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+1868,apps/projects/project,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+1868,apps/projects/project,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/projects/settings,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+1868,apps/projects/settings,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+1868,apps/projects/settings,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/projects/targets,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+1868,apps/projects/targets,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+1868,apps/projects/targets,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/projects/targets,Create New Target,page.2.0.0.0.3,,kt_modal_new_target,kt_modal_new_target,pass
+1868,apps/projects/users,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+1868,apps/projects/users,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+1868,apps/projects/users,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+1868,apps/subscriptions/add,Change Customer,page.0.0.0.0.1.2.0,,kt_modal_customer_search,kt_modal_customer_search,pass
+1868,apps/subscriptions/add,Add Product,page.0.0.0.1.0.1.0,,kt_modal_add_product,kt_modal_add_product,pass
+1868,apps/subscriptions/add,New Method,page.0.0.0.2.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+1868,apps/subscriptions/list,Export,page.0.0.1.0.2,,kt_subscriptions_export_modal,kt_subscriptions_export_modal,pass
+1868,apps/support-center/contact,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+1868,apps/support-center/faq,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+1868,apps/support-center/licenses,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+1868,apps/support-center/overview,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+1868,apps/support-center/tickets/list,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+1868,apps/support-center/tickets/view,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+1868,apps/support-center/tutorials/list,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+1868,apps/support-center/tutorials/post,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+1868,apps/user-management/permissions,Add Permission,page.0.0.1.0,,kt_modal_add_permission,kt_modal_add_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.0.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.1.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.2.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.3.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.4.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.5.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.6.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.7.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/permissions,Options,page.0.1.0.row.8.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+1868,apps/user-management/roles/list,Edit Role,page.0.0.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+1868,apps/user-management/roles/list,Edit Role,page.0.1.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+1868,apps/user-management/roles/list,Edit Role,page.0.2.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+1868,apps/user-management/roles/list,Edit Role,page.0.3.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+1868,apps/user-management/roles/list,Edit Role,page.0.4.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+1868,apps/user-management/roles/list,Add New Role,page.0.5.0.0,,kt_modal_add_role,kt_modal_add_role,pass
+1868,apps/user-management/roles/view,Edit Role,page.0.0.0.2.0,,kt_modal_update_role,kt_modal_update_role,pass
+1868,apps/user-management/users/list,Export,page.0.0.1.0.2,,kt_modal_export_users,kt_modal_export_users,pass
+1868,apps/user-management/users/list,Add User,page.0.0.1.0.3,,kt_modal_add_user,kt_modal_add_user,pass
+1868,apps/user-management/users/view,Edit,page.0.0.0.0.1.1.0,,kt_modal_update_details,kt_modal_update_details,pass
+1868,apps/user-management/users/view,Add Schedule,page.0.1.1.0.0.0.1.0,,kt_modal_add_schedule,kt_modal_add_schedule,pass
+1868,apps/user-management/users/view,Add Task,page.0.1.1.0.1.0.1.0,,kt_modal_add_task,kt_modal_add_task,pass
+1868,apps/user-management/users/view,Options,page.0.1.1.1.0.1.0.0.row.0.2.0,tab: Security,kt_modal_update_email,kt_modal_update_email,pass
+1868,apps/user-management/users/view,Options,page.0.1.1.1.0.1.0.0.row.1.2.0,tab: Security,kt_modal_update_password,kt_modal_update_password,pass
+1868,apps/user-management/users/view,Options,page.0.1.1.1.0.1.0.0.row.2.2.0,tab: Security,kt_modal_update_role,kt_modal_update_role,pass
+1868,apps/user-management/users/view,Use authenticator app,page.0.1.1.1.1.0.1.1.0.0,tab: Security > menu: Add Authentication Step,kt_modal_add_auth_app,kt_modal_add_auth_app,pass
+1868,apps/user-management/users/view,Enable one-time password,page.0.1.1.1.1.0.1.1.1.0,tab: Security > menu: Add Authentication Step,kt_modal_add_one_time_password,kt_modal_add_one_time_password,pass
+1868,apps/user-management/users/view,Options,page.0.1.1.1.1.1.0.1.0,tab: Security,kt_modal_add_one_time_password,kt_modal_add_one_time_password,pass
+390,apps/customers/getting-started,Add Customer,page.0.0.0.2,,kt_modal_add_customer,kt_modal_add_customer,pass
+390,apps/customers/list,Export,page.0.0.1.0.2,,kt_customers_export_modal,kt_customers_export_modal,pass
+390,apps/customers/list,Add Customer,page.0.0.1.0.3,,kt_modal_add_customer,kt_modal_add_customer,pass
+390,apps/customers/view,Edit,page.0.0.0.0.1.1.0,,kt_modal_update_customer,kt_modal_update_customer,pass
+390,apps/customers/view,Add payment,page.0.1.1.0.0.0.1.0,,kt_modal_add_payment,kt_modal_add_payment,pass
+390,apps/customers/view,Add new method,page.0.1.1.0.1.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/customers/view,Options,page.0.1.1.0.1.1.0.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/customers/view,Options,page.0.1.1.0.1.1.2.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/customers/view,Options,page.0.1.1.0.1.1.4.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/customers/view,Adjust Balance,page.0.1.1.0.2.0.1.0,,kt_modal_adjust_balance,kt_modal_adjust_balance,pass
+390,apps/ecommerce/customers/details,Add new address,page.0.1.1.1.1.0.1.0,tab: General Settings,kt_modal_add_address,kt_modal_add_address,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.1.1.1.0.0.0.1.0,tab: General Settings,kt_modal_update_address,kt_modal_update_address,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.1.1.1.0.1.0.1.0,tab: General Settings,kt_modal_update_address,kt_modal_update_address,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.1.1.1.0.2.0.1.0,tab: General Settings,kt_modal_update_address,kt_modal_update_address,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.2.0.1.0.0.row.0.2.0,tab: Advanced Settings,kt_modal_update_phone,kt_modal_update_phone,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.2.0.1.0.0.row.1.2.0,tab: Advanced Settings,kt_modal_update_password,kt_modal_update_password,pass
+390,apps/ecommerce/customers/details,Use authenticator app,page.0.1.1.2.1.0.1.1.0.0,tab: Advanced Settings > menu: Add Authentication Step,kt_modal_add_auth_app,kt_modal_add_auth_app,pass
+390,apps/ecommerce/customers/details,Enable one-time password,page.0.1.1.2.1.0.1.1.1.0,tab: Advanced Settings > menu: Add Authentication Step,kt_modal_add_one_time_password,kt_modal_add_one_time_password,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.2.1.1.0.1.0,tab: Advanced Settings,kt_modal_add_one_time_password,kt_modal_add_one_time_password,pass
+390,apps/ecommerce/customers/details,Add new method,page.0.1.1.2.2.0.1.0,tab: Advanced Settings,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.2.2.1.0.0.0.1.0,tab: Advanced Settings,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.2.2.1.0.2.0.1.0,tab: Advanced Settings,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/ecommerce/customers/details,Options,page.0.1.1.2.2.1.0.4.0.1.0,tab: Advanced Settings,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/ecommerce/customers/listing,Export,page.0.0.1.0.1,,kt_customers_export_modal,kt_customers_export_modal,pass
+390,apps/ecommerce/customers/listing,Add Customer,page.0.0.1.0.2,,kt_modal_add_customer,kt_modal_add_customer,pass
+390,apps/projects/activity,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+390,apps/projects/activity,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+390,apps/projects/activity,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/projects/budget,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+390,apps/projects/budget,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+390,apps/projects/budget,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/projects/files,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+390,apps/projects/files,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+390,apps/projects/files,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/projects/list,+42,page.0.2.0.0.2.8,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/projects/list,All Clients,page.0.2.0.0.3.0,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/projects/list,Invite New,page.0.2.0.0.3.1,,kt_modal_users_search,kt_modal_users_search,pass
+390,apps/projects/project,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+390,apps/projects/project,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+390,apps/projects/project,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/projects/settings,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+390,apps/projects/settings,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+390,apps/projects/settings,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/projects/targets,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+390,apps/projects/targets,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+390,apps/projects/targets,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/projects/targets,Create New Target,page.2.0.0.0.3,,kt_modal_new_target,kt_modal_new_target,pass
+390,apps/projects/users,Add User,page.0.0.0.1.0.1.0,,kt_modal_users_search,kt_modal_users_search,pass
+390,apps/projects/users,Add Target,page.0.0.0.1.0.1.1,,kt_modal_new_target,kt_modal_new_target,pass
+390,apps/projects/users,+42,page.0.0.0.1.1.1.8,,kt_modal_view_users,kt_modal_view_users,pass
+390,apps/subscriptions/add,Change Customer,page.0.0.0.0.1.2.0,,kt_modal_customer_search,kt_modal_customer_search,pass
+390,apps/subscriptions/add,Add Product,page.0.0.0.1.0.1.0,,kt_modal_add_product,kt_modal_add_product,pass
+390,apps/subscriptions/add,New Method,page.0.0.0.2.0.1.0,,kt_modal_new_card,kt_modal_new_card,pass
+390,apps/subscriptions/list,Export,page.0.0.1.0.2,,kt_subscriptions_export_modal,kt_subscriptions_export_modal,pass
+390,apps/support-center/contact,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+390,apps/support-center/faq,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+390,apps/support-center/licenses,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+390,apps/support-center/overview,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+390,apps/support-center/tickets/list,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+390,apps/support-center/tickets/view,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+390,apps/support-center/tutorials/list,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+390,apps/support-center/tutorials/post,Create Ticket,page.0.0.1.1,,kt_modal_new_ticket,kt_modal_new_ticket,pass
+390,apps/user-management/permissions,Add Permission,page.0.0.1.0,,kt_modal_add_permission,kt_modal_add_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.0.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.1.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.2.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.3.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.4.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.5.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.6.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.7.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/permissions,Options,page.0.1.0.row.8.3.0,,kt_modal_update_permission,kt_modal_update_permission,pass
+390,apps/user-management/roles/list,Edit Role,page.0.0.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+390,apps/user-management/roles/list,Edit Role,page.0.1.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+390,apps/user-management/roles/list,Edit Role,page.0.2.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+390,apps/user-management/roles/list,Edit Role,page.0.3.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+390,apps/user-management/roles/list,Edit Role,page.0.4.0.2.1,,kt_modal_update_role,kt_modal_update_role,pass
+390,apps/user-management/roles/list,Add New Role,page.0.5.0.0,,kt_modal_add_role,kt_modal_add_role,pass
+390,apps/user-management/roles/view,Edit Role,page.0.0.0.2.0,,kt_modal_update_role,kt_modal_update_role,pass
+390,apps/user-management/users/list,Export,page.0.0.1.0.2,,kt_modal_export_users,kt_modal_export_users,pass
+390,apps/user-management/users/list,Add User,page.0.0.1.0.3,,kt_modal_add_user,kt_modal_add_user,pass
+390,apps/user-management/users/view,Edit,page.0.0.0.0.1.1.0,,kt_modal_update_details,kt_modal_update_details,pass
+390,apps/user-management/users/view,Add Schedule,page.0.1.1.0.0.0.1.0,,kt_modal_add_schedule,kt_modal_add_schedule,pass
+390,apps/user-management/users/view,Add Task,page.0.1.1.0.1.0.1.0,,kt_modal_add_task,kt_modal_add_task,pass
+390,apps/user-management/users/view,Options,page.0.1.1.1.0.1.0.0.row.0.2.0,tab: Security,kt_modal_update_email,kt_modal_update_email,pass
+390,apps/user-management/users/view,Options,page.0.1.1.1.0.1.0.0.row.1.2.0,tab: Security,kt_modal_update_password,kt_modal_update_password,pass
+390,apps/user-management/users/view,Options,page.0.1.1.1.0.1.0.0.row.2.2.0,tab: Security,kt_modal_update_role,kt_modal_update_role,pass
+390,apps/user-management/users/view,Use authenticator app,page.0.1.1.1.1.0.1.1.0.0,tab: Security > menu: Add Authentication Step,kt_modal_add_auth_app,kt_modal_add_auth_app,pass
+390,apps/user-management/users/view,Enable one-time password,page.0.1.1.1.1.0.1.1.1.0,tab: Security > menu: Add Authentication Step,kt_modal_add_one_time_password,kt_modal_add_one_time_password,pass
+390,apps/user-management/users/view,Options,page.0.1.1.1.1.1.0.1.0,tab: Security,kt_modal_add_one_time_password,kt_modal_add_one_time_password,pass

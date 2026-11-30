@@ -24,5 +24,6 @@
         {"tag":"button","class":"sc-action u-fw-semibold","action":{"kind":"close"},"attrs":{"type":"button"},"children":["Close"]}
       ]
     }
-  ]
+  ],
+  "modal": {}
 }

@@ -5,7 +5,15 @@
     {
       "tag": "div",
       "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
-      "children": [{"tag":"div","class":"sc-action sc-small-action sc-icon-action sc-btn-active-color-primary","children":[{"tag":"icon","icon":"cross","class":"u-fs-1"}]}]
+      "children": [
+        {
+          "tag": "button",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}],
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close","type":"button"}
+        }
+      ]
     },
     {
       "tag": "div",
@@ -23,7 +31,11 @@
                 {
                   "tag": "div",
                   "class": "u-text-muted u-fw-semibold u-fs-5",
-                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-fw-bold u-link-primary","attrs":{"href":"#"},"children":["Bidding Guidelines"]},". "]
+                  "children": [
+                    " If you need more info, please check ",
+                    {"tag":"a","class":"u-fw-bold u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Bidding Guidelines"]},
+                    ". "
+                  ]
                 }
               ]
             },
@@ -48,9 +60,27 @@
                   "tag": "div",
                   "class": "u-d-flex u-flex-stack u-gap-5 u-mb-3",
                   "children": [
-                    {"tag":"button","class":"sc-action sc-button-light-primary u-w-100","attrs":{"type":"button"},"children":["10"]},
-                    {"tag":"button","class":"sc-action sc-button-light-primary u-w-100","attrs":{"type":"button"},"children":["50"]},
-                    {"tag":"button","class":"sc-action sc-button-light-primary u-w-100","attrs":{"type":"button"},"children":["100"]}
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-button-light-primary u-w-100",
+                      "attrs": {"type":"button"},
+                      "children": ["10"],
+                      "action": {"kind":"payment-option","value":"10"}
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-button-light-primary u-w-100",
+                      "attrs": {"type":"button"},
+                      "children": ["50"],
+                      "action": {"kind":"payment-option","value":"50"}
+                    },
+                    {
+                      "tag": "button",
+                      "class": "sc-action sc-button-light-primary u-w-100",
+                      "attrs": {"type":"button"},
+                      "children": ["100"],
+                      "action": {"kind":"payment-option","value":"100"}
+                    }
                   ]
                 },
                 {"tag":"input","class":"sc-field sc-solid-field","attrs":{"name":"bid_amount","placeholder":"Enter Bid Amount","type":"text","aria-label":"Bid Amount"}}
@@ -107,7 +137,8 @@
                         {"tag":"option","attrs":{"value":"CHF"},"children":[{"tag":"b","children":["CHF"]}," - Swiss franc"]}
                       ]
                     }
-                  ]
+                  ],
+                  "attrs": {"data-currency":"dollar"}
                 },
                 {
                   "tag": "div",
@@ -126,7 +157,8 @@
                         {"tag":"option","attrs":{"value":"6"},"children":["Filecoin"]}
                       ]
                     }
-                  ]
+                  ],
+                  "attrs": {"data-currency":"crypto"}
                 }
               ]
             },
@@ -159,7 +191,7 @@
               "tag": "div",
               "class": "u-text-center",
               "children": [
-                {"tag":"button","class":"sc-action sc-button-light u-me-3","attrs":{"type":"reset"},"children":[" Cancel "]},
+                {"tag":"button","class":"sc-action sc-button-light u-me-3","attrs":{"type":"reset"},"children":[" Cancel "],"action":{"kind":"close"}},
                 {"tag":"button","class":"sc-action sc-button-primary","attrs":{"type":"submit"},"children":[{"tag":"span","children":[" Submit "]}]}
               ]
             }
@@ -167,5 +199,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"centered":true,"width":650}
 }

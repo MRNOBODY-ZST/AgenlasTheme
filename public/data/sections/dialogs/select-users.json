@@ -6,10 +6,10 @@
       "class": "sc-dialog-head u-pb-0 u-border-0 u-d-flex u-justify-content-end",
       "children": [
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -30,7 +30,11 @@
             {
               "tag": "div",
               "class": "u-text-muted u-fw-semibold u-fs-5",
-              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+              "children": [
+                " If you need more info, please check out ",
+                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/faq"},"children":["FAQ Page"]},
+                ". "
+              ]
             }
           ]
         },
@@ -136,7 +140,7 @@
                                 {"tag":"div","class":"sc-progress u-h-6px u-w-200px","children":[{"tag":"div","class":"sc-progress-fill u-bg-primary","style":"width:90%"}]}
                               ]
                             },
-                            {"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Select"]}
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-primary","attrs":{"type":"button"},"children":["Select"],"action":{"kind":"pick-user"}}
                           ]
                         }
                       ]
@@ -239,7 +243,7 @@
                                 {"tag":"div","class":"sc-progress u-h-6px u-w-200px","children":[{"tag":"div","class":"sc-progress-fill u-bg-success","style":"width:58%"}]}
                               ]
                             },
-                            {"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Select"]}
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-primary","attrs":{"type":"button"},"children":["Select"],"action":{"kind":"pick-user"}}
                           ]
                         }
                       ]
@@ -342,7 +346,7 @@
                                 {"tag":"div","class":"sc-progress u-h-6px u-w-200px","children":[{"tag":"div","class":"sc-progress-fill u-bg-warning","style":"width:86%"}]}
                               ]
                             },
-                            {"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Select"]}
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-primary","attrs":{"type":"button"},"children":["Select"],"action":{"kind":"pick-user"}}
                           ]
                         }
                       ]
@@ -445,7 +449,7 @@
                                 {"tag":"div","class":"sc-progress u-h-6px u-w-200px","children":[{"tag":"div","class":"sc-progress-fill u-bg-danger","style":"width:70%"}]}
                               ]
                             },
-                            {"tag":"a","class":"sc-action sc-small-action sc-button-primary","attrs":{"href":"#"},"children":["Select"]}
+                            {"tag":"button","class":"sc-action sc-small-action sc-button-primary","attrs":{"type":"button"},"children":["Select"],"action":{"kind":"pick-user"}}
                           ]
                         }
                       ]
@@ -458,5 +462,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"width":700}
 }

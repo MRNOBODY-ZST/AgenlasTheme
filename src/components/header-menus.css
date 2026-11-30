@@ -102,7 +102,7 @@
   font-weight: 500;
 }
 .flyout .notice-tabs button:hover,
-.flyout .notice-tabs button[aria-pressed='true'] {
+.flyout .notice-tabs button[aria-selected='true'] {
   color: #fff;
   background: transparent;
   border-bottom-color: white;
@@ -151,9 +151,12 @@
   text-align: center;
   padding: 2.5rem;
 }
-.notice-update i {
-  color: var(--primary);
-}
+.notice-update p { margin: .6rem auto 1.4rem; max-width: 20rem; color: var(--muted); line-height: 1.5; }
+.notice-update .primary-btn { display: inline-flex; width: auto; padding: .65rem 1.3rem; }
+.notice-update img { display: block; height: 11rem; max-width: 100%; object-fit: contain; margin: 1.5rem auto -2.5rem; }
+.search-tools { display: flex; align-items: center; }
+.search-tools strong { flex: 1; }
+.search-tools button { width: auto; padding: .5rem; }
 @media (max-width: 991px) {
   .shortcuts.rich-menu {
     width: 250px;

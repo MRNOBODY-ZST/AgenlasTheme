@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, inject, ref } from 'vue'
+import { computed, inject, ref, onBeforeUnmount, nextTick } from 'vue'
 import {
   ArrowUpRight,
   BriefcaseBusiness,
@@ -42,6 +42,12 @@ import AppImageInput from './AppImageInput.vue'
 import CatalogDescription from './CatalogDescription.vue'
 import SupportMap from './SupportMap.vue'
 import TicketCodeExample from './TicketCodeExample.vue'
+import TicketAttachments from './TicketAttachments.vue'
+import TicketDate from './TicketDate.vue'
+import DialogSelect from './DialogSelect.vue'
+import DialogTags from './DialogTags.vue'
+import GoodIcon from '../../components/GoodIcon.vue'
+import AppPopup from './AppPopup.vue'
 import TutorialVideo from './TutorialVideo.vue'
 import ProjectMemberCards from './ProjectMemberCards.vue'
 import { viewContext, type TableRow } from './context'
@@ -51,12 +57,32 @@ const ctx = inject(viewContext)!
 const item = computed(() => (typeof props.node === 'string' ? null : props.node))
 const base = import.meta.env.BASE_URL
 const fieldKey = computed(() => item.value?.name || item.value?.ident || props.scope)
+const stateKey = computed(() => item.value?.field === 'checkbox' && item.value.name === 'payment_type'
+  ? fieldKey.value + '[' + item.value.value + ']' : fieldKey.value)
 const parentScope = computed(() => props.scope.substring(0, props.scope.lastIndexOf('.')))
+const submenu = computed(() => item.value?.action === 'menu' && item.value.children?.find(
+  (node): node is Block => typeof node === 'object' && node.kind === 'popup'
+))
+const submenuTrigger = ref<HTMLButtonElement>()
+const submenuOpen = ref(false)
+let closeTimer: ReturnType<typeof setTimeout> | undefined
+function keepSubmenu() { clearTimeout(closeTimer); submenuOpen.value = true }
+function leaveSubmenu(event: PointerEvent) {
+  if (event.pointerType === 'mouse') closeTimer = setTimeout(() => { submenuOpen.value = false }, 180)
+}
+async function enterSubmenu() {
+  keepSubmenu()
+  await nextTick()
+  document.querySelector<HTMLElement>('.app-popup-child button, .app-popup-child a')?.focus()
+}
+onBeforeUnmount(() => clearTimeout(closeTimer))
+const hintTrigger = ref<HTMLButtonElement>()
+const hintOpen = ref(false)
 const model = computed({
   get() {
     const n = item.value
     return (
-      ctx.fields[fieldKey.value] ??
+      ctx.fields[stateKey.value] ??
       (n?.field === 'checkbox'
         ? !!n.checked
         : n?.field === 'radio'
@@ -69,7 +95,7 @@ const model = computed({
   set(value: string | boolean) {
     const n = item.value
     if (!n) return
-    ctx.fields[fieldKey.value] = value
+    ctx.fields[stateKey.value] = value
     if (
       n.field === 'select' &&
       !props.scope.includes('dialog') &&
@@ -183,22 +209,27 @@ function click(e: MouseEvent) {
   const n = item.value
   if (!n) return
   if (n.action === 'menu') {
-    const r = (e.currentTarget as HTMLElement).getBoundingClientRect()
-    ctx.menuPosition.value = {
-      left: Math.min(Math.max(8, r.right - 170), innerWidth - 180),
-      top: Math.max(8, Math.min(innerHeight - 180, r.bottom + 4)),
-    }
+    ctx.menuAnchor.value = e.currentTarget as HTMLElement
     ctx.menu.value = ctx.menu.value === parentScope.value ? '' : parentScope.value
     return
   }
   ctx.menu.value = ''
   if (n.action === 'save') {
     const form = (e.currentTarget as HTMLElement).closest('form')
-    if (form && !form.reportValidity()) return
     ctx.save(form)
     return
   }
   ctx.submitAction(n, props.scope, props.row)
+}
+function toggleRolePermissions(event: Event) {
+  const input = event.target as HTMLInputElement
+  const form = input.form
+  if (!form || !props.scope.match(/^dialog\.kt_modal_(add|update)_role\./)) return
+  const all = form.querySelector<HTMLInputElement>('input[name="kt_roles_select_all"]')
+  if (!all) return
+  const permissions = [...form.querySelectorAll<HTMLInputElement>('input[type="checkbox"][name]')].filter(box => box !== all)
+  if (input === all) permissions.forEach(box => { ctx.fields[box.name] = input.checked })
+  else ctx.fields[all.name] = permissions.every(box => box.checked)
 }
 </script>
 <template>
@@ -214,7 +245,11 @@ function click(e: MouseEvent) {
         <div><strong>{{ p.name }}</strong><span>Price: $ {{ p.price.toFixed(2) }}</span><small>SKU: {{ p.sku }}</small></div>
       </article>
     </div>
+    <TicketAttachments v-else-if="item.ident === 'kt_modal_create_ticket_attachments'" @change="files => ctx.fields.ticket_attachments = JSON.stringify(files)" />
     <AppTable v-else-if="item.kind === 'table'" :node="item" :scope="scope" />
+    <template v-else-if="item.kind === 'preference' && item.name">
+      <span v-if="ctx.preferences[item.name] ? ctx.preferences[item.name] === item.target : item.initial" :class="item.look">{{ plain(item) }}</span>
+    </template>
     <AppCollection v-else-if="item.kind === 'collection'" :node="item" :scope="scope" />
     <InvoiceItems v-else-if="item.kind === 'invoice-items'" />
     <template v-else-if="item.kind === 'cell'">
@@ -232,6 +267,7 @@ function click(e: MouseEvent) {
       :alt="item.alt || ''"
       :loading="item.src?.includes('/illustrations/') ? 'eager' : 'lazy'"
     />
+    <GoodIcon v-else-if="item.kind === 'icon' && item.text === 'element-11'" name="element-11" :size="13" />
     <component
       :is="icon"
       v-else-if="item.kind === 'icon'"
@@ -244,8 +280,10 @@ function click(e: MouseEvent) {
       ><Star v-for="i in 5" :key="i" :fill="i <= (item.rating || 0) ? 'currentColor' : 'none'"
     /></span>
     <template v-else-if="item.kind === 'field'">
+      <DialogSelect v-if="item.field === 'select' && item.selectMenu" v-model="textModel" :field="item" :name="fieldKey" />
+      <DialogTags v-else-if="item.ident === 'kt_modal_add_schedule_tagify'" v-model="textModel" :name="fieldKey" :id="item.ident" label="Add an event invitee" />
       <select
-        v-if="item.field === 'select'"
+        v-else-if="item.field === 'select'"
         v-model="model"
         :aria-label="item.text || item.name || 'Filter'"
         :name="fieldKey"
@@ -272,12 +310,15 @@ function click(e: MouseEvent) {
         :placeholder="item.text"
         :class="['control', item.look]"
         :required="item.required"
-        :rows="item.lines ?? 4"
+        :rows="item.lines ?? (scope.startsWith('dialog.') ? 2 : 4)"
       />
+      <TicketDate v-else-if="item.field === 'date' && item.name === 'due_date' && scope.startsWith('dialog.')"
+        v-model="textModel" :id="item.ident" :name="fieldKey" :placeholder="item.text" :look="item.look" :required="item.required" />
       <input
         v-else-if="item.field === 'checkbox'"
         v-model="model"
         type="checkbox"
+        @change="toggleRolePermissions"
         :aria-label="item.text || fieldKey"
         :id="item.ident"
         :name="fieldKey"
@@ -310,22 +351,19 @@ function click(e: MouseEvent) {
       />
     </template>
     <template v-else-if="item.kind === 'popup'">
-      <Teleport v-if="ctx.menu.value === parentScope" to="body"
-        ><div
-          class="app-view standalone-menu"
-          :style="{ left: ctx.menuPosition.value.left + 'px', top: ctx.menuPosition.value.top + 'px' }"
-          role="group"
-          aria-label="Actions"
-        >
+      <AppPopup v-if="ctx.menu.value === parentScope && ctx.menuAnchor.value" :anchor="ctx.menuAnchor.value" :look="item.look" label="Actions">
           <AppNode
             v-for="(child, i) in item.children"
             :key="i"
             :node="child"
             :scope="scope + '.' + i"
             :row="row"
-          /></div
-      ></Teleport>
+          />
+      </AppPopup>
     </template>
+    <a v-else-if="item.kind === 'external' && item.to" :href="item.to" :class="item.look" target="_blank" rel="noopener noreferrer">
+      <AppNode v-for="(child, i) in item.children" :key="i" :node="child" :scope="scope + '.' + i" />
+    </a>
     <a
       v-else-if="item.kind === 'link'"
       :href="
@@ -346,6 +384,27 @@ function click(e: MouseEvent) {
         :scope="scope + '.' + i"
         :row="row"
     /></a>
+    <template v-else-if="submenu">
+      <button ref="submenuTrigger" type="button" class="menu-link app-submenu-toggle" aria-haspopup="true" :aria-expanded="submenuOpen"
+        @pointerenter="keepSubmenu" @pointerleave="leaveSubmenu" @click="keepSubmenu" @keydown.right.prevent="enterSubmenu" @keydown.esc.stop="submenuOpen = false">
+        {{ plain(item.children?.[0] || '') }} <ChevronRight :size="14" />
+      </button>
+      <AppPopup v-if="submenuOpen && submenuTrigger" :anchor="submenuTrigger" :look="submenu.look" :label="plain(item.children?.[0] || '')" nested>
+        <div @pointerenter="keepSubmenu" @pointerleave="leaveSubmenu" @keydown.left.prevent="submenuOpen = false; submenuTrigger?.focus()" @keydown.esc.stop="submenuOpen = false; submenuTrigger?.focus()">
+          <AppNode v-for="(child, i) in submenu.children" :key="i" :node="child" :scope="scope + '.submenu.' + i" :row="row" />
+        </div>
+      </AppPopup>
+    </template>
+    <template v-else-if="item.action === 'popover'">
+      <button ref="hintTrigger" type="button" :class="item.look" :aria-label="item.hint || 'More information'"
+        :aria-expanded="hintOpen" @focus="hintOpen = true" @blur="hintOpen = false" @pointerenter="hintOpen = true"
+        @pointerleave="hintOpen = false" @click="hintOpen = true" @keydown.esc.stop="hintOpen = false">
+        <AppNode v-for="(child, i) in item.children" :key="i" :node="child" :scope="scope + '.' + i" />
+      </button>
+      <AppPopup v-if="hintOpen && hintTrigger" :anchor="hintTrigger" label="More information">
+        <p class="app-hint" role="tooltip">{{ item.hint }}</p>
+      </AppPopup>
+    </template>
     <component
       :is="item.action === 'tooltip' ? 'span' : 'button'"
       v-else-if="item.kind === 'action'"
@@ -354,7 +413,8 @@ function click(e: MouseEvent) {
       :style="style"
       :title="item.hint"
       :aria-expanded="item.action === 'collapse' && item.target ? !!ctx.openSections[item.target] : undefined"
-      :aria-label="plain(item) || item.hint || 'Options'"
+      :aria-haspopup="item.action === 'menu' ? 'true' : undefined"
+      :aria-label="plain(item) ? undefined : item.hint || 'Options'"
       @click="click"
     >
       <AppNode
@@ -373,6 +433,7 @@ function click(e: MouseEvent) {
       :class="[item.look, { 'has-art': !!item.background }]"
       :style="style"
       :for="item.forId"
+      :novalidate="item.kind === 'form' && scope.startsWith('dialog.') ? true : undefined"
       :data-scope="scope"
       @submit="item.kind === 'form' && ($event.preventDefault(), ctx.save($event.target))"
     >

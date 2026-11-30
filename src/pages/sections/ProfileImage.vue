@@ -3,7 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { Pencil, RotateCcw, X } from '@lucide/vue'
 import { assetPath } from './model'
 
-const props = defineProps<{ image: string; placeholder: string }>()
+const props = defineProps<{ image: string; placeholder: string; label?: string }>()
 const picker = ref<HTMLInputElement>()
 const selected = ref('')
 const removed = ref(false)
@@ -42,15 +42,15 @@ onBeforeUnmount(() => {
 
 <template>
   <span class="sc-profile-image">
-    <img :src="preview" alt="Profile avatar" width="125" height="125">
-    <label class="sc-profile-image-edit" title="Change avatar">
+    <img :src="preview" :alt="label || 'Profile avatar'" width="125" height="125">
+    <label class="sc-profile-image-edit" :title="label ? 'Choose ' + label : 'Change avatar'">
       <Pencil :size="13" aria-hidden="true" />
-      <input ref="picker" type="file" name="avatar" accept=".png,.jpg,.jpeg" aria-label="Change avatar" @change="choose">
+      <input ref="picker" type="file" name="avatar" accept=".png,.jpg,.jpeg" :aria-label="label ? 'Choose ' + label : 'Change avatar'" @change="choose">
     </label>
     <button v-if="selected || removed" type="button" title="Restore avatar" aria-label="Restore avatar" @click="reset">
       <RotateCcw :size="14" />
     </button>
-    <button v-else type="button" title="Remove avatar" aria-label="Remove avatar" @click="remove"><X :size="16" /></button>
+    <button v-else-if="image !== placeholder" type="button" title="Remove avatar" aria-label="Remove avatar" @click="remove"><X :size="16" /></button>
     <input type="hidden" name="avatar_remove" :value="removed ? '1' : ''">
   </span>
 </template>

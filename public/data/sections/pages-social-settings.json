@@ -369,7 +369,7 @@
                 {
                   "tag": "div",
                   "class": "sc-sheet-head u-border-0 u-cursor-pointer",
-                  "action": {"kind":"collapse","target":"kt_account_connected_accounts"},
+                  "action": {"kind":"collapse","target":"kt_account_settings_connected_accounts"},
                   "attrs": {"aria-controls":"sec-kt_account_connected_accounts","aria-expanded":"true"},
                   "children": [{"tag":"div","class":"sc-sheet-title u-m-0","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Connected Accounts"]}]}]
                 },
@@ -543,7 +543,7 @@
                 {
                   "tag": "div",
                   "class": "sc-sheet-head u-border-0 u-cursor-pointer",
-                  "action": {"kind":"collapse","target":"kt_account_notifications"},
+                  "action": {"kind":"collapse","target":"kt_account_settings_notifications"},
                   "attrs": {"aria-controls":"sec-kt_account_notifications","aria-expanded":"true"},
                   "children": [{"tag":"div","class":"sc-sheet-title u-m-0","children":[{"tag":"h3","class":"u-fw-bold u-m-0","children":["Notifications"]}]}]
                 },

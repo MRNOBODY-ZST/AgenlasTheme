@@ -1183,7 +1183,7 @@
 .rd-bonus .rd-promotion { min-height:204px; }
 .rd-bonus .rd-promotion h2 { font-size:23px; }
 .rd-plan-features span { display:flex; justify-content:space-between; gap:12px; }
-.rd-task-banner { min-height:250px; padding:26px 29px; }
+.rd-task-banner { position:relative; min-height:250px; padding:26px 29px; }
 .rd-task-grid { margin-top:-65px; padding:0 29px 26px; gap:17px; }
 .rd-task-grid button { min-height:106px; border-style:dashed; padding:18px; }
 .rd-task-grid b { font-size:26px; }
@@ -1488,3 +1488,13 @@
   .rd-project-table .rd-table td { padding-block: 15.5px; }
   .rd-learn { padding-bottom: 15px; }
 }
+
+.rd-task-banner .widget-menu-trigger { position:absolute; top:15px; right:18px; }
+.rd-facebook-title .widget-menu-trigger { margin-inline-start:auto; }
+.rd-card :is(.rd-art-info,.rd-task-banner,.rd-promotion) h2 a,
+.rd-art-creds a, .rd-task-banner p a { color:inherit; }
+.rd-card :is(.rd-art-info,.rd-task-banner,.rd-promotion) a:hover { color:var(--primary); }
+
+.rd-logistics-hint { position:relative; }
+.rd-logistics-hint [role="tooltip"] { position:absolute; bottom:calc(100% + 7px); right:0; z-index:2; padding:7px 11px; border-radius:7px; background:#211f1c; color:white; font-size:12px; white-space:nowrap; }
+.rd-logistics-hint [role="tooltip"]::after { content:""; position:absolute; top:100%; right:22px; border:5px solid transparent; border-top-color:#211f1c; }

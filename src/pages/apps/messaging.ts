@@ -1,4 +1,4 @@
-import { computed, ref, watch } from 'vue'
+import { computed, onScopeDispose, ref, watch, type ObjectDirective } from 'vue'
 import { defineStore } from 'pinia'
 import { api } from '../../services/api'
 
@@ -28,7 +28,7 @@ export interface Mail extends Person {
 export interface ThreadItem extends Person { time: string; date: string; preview: string; body: string[]; details: Record<string, string> }
 interface Fixture { contacts: Contact[]; messages: Message[]; mail: Mail[]; thread: ThreadItem[] }
 interface MailFlags { read?: boolean; starred?: boolean; important?: boolean; folder?: string; label?: string }
-export interface Draft { to: string; cc: string; bcc: string; subject: string; body: string; files: Attachment[]; format?: string }
+export interface Draft { scheduledAt?: number; replyThread?:string; to: string; cc: string; bcc: string; subject: string; body: string; files: Attachment[]; format?: string }
 interface Saved {
   chats: Record<string, Message[]>
   seen: Record<string, boolean>
@@ -98,14 +98,44 @@ export const useMessaging = defineStore('messaging', () => {
   function flag(id: string, update: MailFlags) {
     saved.value.flags[id] = { ...saved.value.flags[id], ...update }
   }
-  function sendMail(draft: Draft, threadId?: string) {
+  function sendMail(draft: Draft, threadId?: string, draftKey = threadId || 'compose') {
     const item: Mail = { ...me, ...draft, files:[...draft.files], id:'sent-'+crypto.randomUUID(), time:'Just now', tags:[] }
     saved.value.sent.unshift(item)
     if (threadId) (saved.value.replies[threadId] ||= []).push(item)
-    delete saved.value.drafts[threadId || 'compose']
+    delete saved.value.drafts[draftKey]
+    delete saved.value.flags['draft:'+draftKey]
     return item
   }
-  return { fixture, error, saved, mail, flags, flag, load, sendMail }
+  function sendChat(thread: string, body: string, files: Attachment[]) {
+    saved.value.chats[thread] ||= []
+    const history=saved.value.chats[thread]
+    history.push({ own:true, time:'Just now', body, files:[...files] })
+    window.setTimeout(() => {
+      history.push({ own:false, time:'Just now', body:'Thank you for your awesome support!' })
+    }, 2000)
+  }
+  let deliveryTimer: number | undefined
+  watch(() => Object.entries(saved.value.drafts).filter(([, d]) => d.scheduledAt).map(([key, d]) => [key, d.scheduledAt!] as const), jobs => {
+    clearTimeout(deliveryTimer)
+    if (!jobs.length) return
+    const first = Math.min(...jobs.map(([, due]) => due))
+    const deliver = () => {
+      if (first>Date.now()) {
+        deliveryTimer=window.setTimeout(deliver,Math.min(2147483647,first-Date.now()))
+        return
+      }
+      for (const [key, due] of jobs) {
+        const draft=saved.value.drafts[key]
+        if (draft?.scheduledAt===due && due<=Date.now()) {
+          const { scheduledAt,replyThread,...message }=draft
+          sendMail(message,replyThread,key)
+        }
+      }
+    }
+    deliveryTimer=window.setTimeout(deliver,Math.min(2147483647,Math.max(0,first-Date.now())))
+  }, { immediate:true })
+  onScopeDispose(()=>clearTimeout(deliveryTimer))
+  return { fixture, error, saved, mail, flags, flag, load, sendMail, sendChat }
 })
 
 function database(): Promise<IDBDatabase> {
@@ -143,4 +173,26 @@ export async function downloadAttachment(item: Attachment) {
     link.href = url; link.download = item.name; link.click()
     setTimeout(() => URL.revokeObjectURL(url), 1000)
   } finally { db.close() }
+}
+
+const popupCleanups = new WeakMap<HTMLElement, () => void>()
+export const vDismissPopup: ObjectDirective<HTMLElement, () => void> = {
+  mounted(el, binding) {
+    const wrapper = el.parentElement
+    function pointerDown(event: PointerEvent) {
+      if (event.target instanceof Node && !wrapper?.contains(event.target)) binding.value()
+    }
+    function escape(event: KeyboardEvent) {
+      if (event.key !== 'Escape') return
+      binding.value()
+      wrapper?.querySelector<HTMLElement>('button')?.focus()
+    }
+    document.addEventListener('pointerdown', pointerDown, true)
+    document.addEventListener('keydown', escape)
+    popupCleanups.set(el, () => {
+      document.removeEventListener('pointerdown', pointerDown, true)
+      document.removeEventListener('keydown', escape)
+    })
+  },
+  unmounted(el) { popupCleanups.get(el)?.(); popupCleanups.delete(el) },
 }

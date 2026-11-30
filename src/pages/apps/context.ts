@@ -7,14 +7,16 @@ export interface TableRow {
   remove: () => void
 }
 export interface AppViewContext {
+  exportTables: Map<string, () => Block>
   path: string
   query: Ref<string>
   filters: Record<string, string>
   fields: Record<string, string | boolean>
+  preferences: Record<string, string>
   activePanes: Record<string, string>
   openSections: Record<string, boolean>
   paneGroups: Record<string, string>
-  menuPosition: Ref<{ left: number; top: number }>
+  menuAnchor: Ref<HTMLElement | null>
   menu: Ref<string>
   contextItem: string
   dialogs: Record<string, DialogContent>

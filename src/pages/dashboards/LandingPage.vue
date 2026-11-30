@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { onMounted, ref, useTemplateRef } from 'vue'
-import { BookOpen, Check, FileText, Menu, Minus, MousePointer2, Star, X } from '@lucide/vue'
+import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef } from 'vue'
+import { ArrowLeft, ArrowRight, BookOpen, Check, FileText, Maximize, Menu, Minimize, Minus, MousePointer2, Star, X } from '@lucide/vue'
 import { localRoute, media } from './types'
 import BrandLogo from '../../components/BrandLogo.vue'
 import { brand, homeUrl } from '../../brand'
@@ -9,10 +9,12 @@ import './landing.css'
 const openMenu = ref(false),
   annual = ref(false),
   gallery = ref(0)
-const modal = useTemplateRef<HTMLDialogElement>('modal'),
-  popup = ref(''),
-  picture = ref(''),
-  selectedPlan = ref('')
+const lightbox = useTemplateRef<HTMLDialogElement>('lightbox')
+const slide = ref(0)
+const fullscreen = ref(false)
+const canFullscreen = document.fullscreenEnabled
+const selectedPlan = ref('')
+let swipeX: number | undefined
 const asset = (p: string) => media('dashboards/' + p)
 const nav = [
   ['Home', 'home'],
@@ -50,6 +52,11 @@ const projectTabs = ['All Items', 'Web Design', 'Mobile Apps', 'Development'],
     [16, 12, 15, 23],
     [15, 22, 21, 14],
   ]
+const slides = galleryIds.flatMap((group, g) => group.map((id, i) => {
+  const size = (g === 2 ? i === 2 : i === 3) ? '600x400' : '600x600'
+  return { id, src: asset('stock/' + size + '/img-' + id + '.jpg') }
+}))
+const activeSlide = computed(() => slides[slide.value]!)
 const reviews = [
   ['Paul Miles', 'Development Lead', 'avatars/300-1.jpg'],
   ['Janya Clebert', 'Designer', 'avatars/300-2.jpg'],
@@ -78,19 +85,34 @@ const footerGroups = [
     ],
   },
 ] as const
+function trackFullscreen() {
+  fullscreen.value = Boolean(document.fullscreenElement)
+}
 onMounted(() => {
+  document.addEventListener('fullscreenchange', trackFullscreen)
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView()
 })
-function viewArt(id: number) {
-  picture.value = asset('stock/600x600/img-' + id + '.jpg')
-  popup.value = 'Project preview'
-  modal.value?.showModal()
+onBeforeUnmount(() => document.removeEventListener('fullscreenchange', trackFullscreen))
+function viewArt(index: number) {
+  slide.value = gallery.value * 4 + index
+  lightbox.value?.showModal()
 }
-function choose(name: string) {
-  selectedPlan.value = name
-  picture.value = ''
-  popup.value = name + ' plan'
-  modal.value?.showModal()
+function moveSlide(by: number) {
+  slide.value = (slide.value + by + slides.length) % slides.length
+}
+function finishSwipe(event: TouchEvent) {
+  const touch = event.changedTouches[0]
+  if (swipeX !== undefined && touch && Math.abs(touch.clientX - swipeX) > 45) {
+    moveSlide(touch.clientX < swipeX ? 1 : -1)
+  }
+  swipeX = undefined
+}
+async function toggleFullscreen() {
+  if (document.fullscreenElement) await document.exitFullscreen()
+  else await document.documentElement.requestFullscreen()
+}
+function closeLightbox() {
+  if (document.fullscreenElement) void document.exitFullscreen()
 }
 </script>
 <template>
@@ -232,7 +254,8 @@ function choose(name: string) {
               {{ item }}<component :is="i < plan.count ? Check : Minus" :size="16" />
             </li>
           </ul>
-          <button class="land-btn land-primary" @click="choose(plan.name)">Select</button>
+          <button class="land-btn land-primary" :aria-pressed="selectedPlan === plan.name" @click="selectedPlan = plan.name">{{ selectedPlan === plan.name ? 'Selected' : 'Select' }}</button>
+          <a v-if="selectedPlan === plan.name" class="land-plan-link" :href="localRoute('index')">Explore the dashboard</a>
         </article>
       </div>
     </section>
@@ -275,12 +298,12 @@ function choose(name: string) {
       </div>
       <div class="land-gallery" :class="{ reverse: gallery === 2 }">
         <button
-          v-for="id in galleryIds[gallery]"
+          v-for="(id, i) in galleryIds[gallery]"
           :key="id"
-          @click="viewArt(id)"
+          @click="viewArt(i)"
           :aria-label="'Open project image ' + id"
         >
-          <img :src="asset('stock/600x600/img-' + id + '.jpg')" alt="" loading="lazy" />
+          <img :src="slides[gallery * 4 + i]!.src" alt="" loading="lazy" />
         </button>
       </div>
     </section>
@@ -317,17 +340,18 @@ function choose(name: string) {
         </div>
       </div>
     </footer>
-    <dialog ref="modal" class="rd-dialog" @click.self="modal?.close()">
-      <article>
-        <header>
-          <h2>{{ popup }}</h2>
-          <button aria-label="Close dialog" class="rd-icon" @click="modal?.close()"><X :size="17" /></button>
-        </header>
-        <img v-if="picture" :src="picture" alt="Selected project design" style="width: 100%" /><template v-else
-          ><p>{{ selectedPlan }} · {{ annual ? 'Annual' : 'Monthly' }} billing</p>
-          <a :href="localRoute('index')" class="land-btn land-primary">Explore the dashboard</a></template
-        >
-      </article>
+    <dialog ref="lightbox" class="land-lightbox" aria-label="Project gallery"
+      @keydown.left.prevent="moveSlide(-1)" @keydown.right.prevent="moveSlide(1)"
+      @touchstart.passive="swipeX = $event.touches[0]?.clientX" @touchend.passive="finishSwipe"
+      @click.self="lightbox?.close()" @close="closeLightbox">
+      <p class="land-slide-count" aria-live="polite">{{ slide + 1 }} <span>/</span> {{ slides.length }}</p>
+      <div class="land-lightbox-tools">
+        <button v-if="canFullscreen" type="button" :aria-label="fullscreen ? 'Exit fullscreen' : 'Enter fullscreen'" @click="toggleFullscreen"><component :is="fullscreen ? Minimize : Maximize" /></button>
+        <button type="button" aria-label="Close gallery" autofocus @click="lightbox?.close()"><X /></button>
+      </div>
+      <img :key="activeSlide.src" :src="activeSlide.src" :alt="'Project image ' + activeSlide.id" draggable="false">
+      <button type="button" class="land-slide-prev" aria-label="Previous slide" @click="moveSlide(-1)"><ArrowLeft /></button>
+      <button type="button" class="land-slide-next" aria-label="Next slide" @click="moveSlide(1)"><ArrowRight /></button>
     </dialog>
   </main>
 </template>

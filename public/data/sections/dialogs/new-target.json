@@ -7,10 +7,10 @@
       "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
       "children": [
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -31,7 +31,11 @@
                 {
                   "tag": "div",
                   "class": "u-text-muted u-fw-semibold u-fs-5",
-                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-fw-bold u-link-primary","attrs":{"href":"#"},"children":["Project Guidelines"]},". "]
+                  "children": [
+                    " If you need more info, please check ",
+                    {"tag":"a","class":"u-fw-bold u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Project Guidelines"]},
+                    ". "
+                  ]
                 }
               ]
             },
@@ -93,7 +97,7 @@
                       "class": "u-position-relative u-d-flex u-align-items-center",
                       "children": [
                         {"tag":"icon","icon":"calendar-8","class":"u-fs-2 u-position-absolute u-mx-4"},
-                        {"tag":"input","class":"sc-field sc-solid-field u-ps-12","attrs":{"name":"due_date","placeholder":"Select a date","aria-label":"Due Date"}}
+                        {"tag":"input","class":"sc-field sc-solid-field u-ps-12","attrs":{"name":"due_date","placeholder":"Select a date","aria-label":"Due Date","type":"date"}}
                       ]
                     }
                   ]
@@ -219,5 +223,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"centered":true,"width":650}
 }

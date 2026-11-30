@@ -7,10 +7,10 @@
       "children": [
         {"tag":"h2","children":["Create Project"]},
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -92,7 +92,10 @@
                                 {
                                   "tag": "div",
                                   "class": "u-text-muted u-fw-semibold u-fs-4",
-                                  "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]}]
+                                  "children": [
+                                    " If you need more info, please check out ",
+                                    {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/faq"},"children":["FAQ Page"]}
+                                  ]
                                 }
                               ]
                             },
@@ -126,7 +129,11 @@
                                   "tag": "label",
                                   "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                                   "children": [
-                                    {"tag":"input","attrs":{"name":"project_type","value":"2","type":"radio","aria-label":"Personal Project If you need more info, please check it out"},"class":"sc-btn-check"},
+                                    {
+                                      "tag": "input",
+                                      "attrs": {"name":"project_type","value":"2","type":"radio","aria-label":"Personal Project If you need more info, please check it out"},
+                                      "class": "sc-btn-check"
+                                    },
                                     {
                                       "tag": "span",
                                       "class": "u-d-flex",
@@ -154,7 +161,8 @@
                                   "tag": "button",
                                   "class": "sc-action sc-large-action sc-button-primary",
                                   "attrs": {"type":"button"},
-                                  "children": [{"tag":"span","children":[" Project Settings "]}]
+                                  "children": [{"tag":"span","children":[" Project Settings "]}],
+                                  "action": {"kind":"wizard","value":"next"}
                                 }
                               ]
                             }
@@ -178,7 +186,10 @@
                                 {
                                   "tag": "div",
                                   "class": "u-text-muted u-fw-semibold u-fs-4",
-                                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Project Guidelines"]}]
+                                  "children": [
+                                    " If you need more info, please check ",
+                                    {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Project Guidelines"]}
+                                  ]
                                 }
                               ]
                             },
@@ -187,8 +198,8 @@
                               "class": "u-mb-8",
                               "children": [
                                 {
-                                  "tag": "div",
-                                  "attrs": {"id":"sec-kt_modal_create_project_settings_logo"},
+                                  "tag": "file-drop",
+                                  "attrs": {"id":"sec-kt_modal_create_project_settings_logo","name":"project_logo"},
                                   "children": [
                                     {
                                       "tag": "div",
@@ -271,7 +282,7 @@
                                     {
                                       "tag": "input",
                                       "class": "sc-field sc-solid-field u-ps-12",
-                                      "attrs": {"name":"settings_release_date","placeholder":"Pick date range","aria-label":"Release Date"}
+                                      "attrs": {"name":"settings_release_date","placeholder":"Pick date range","aria-label":"Release Date","type":"date"}
                                     }
                                   ]
                                 }
@@ -331,8 +342,20 @@
                               "tag": "div",
                               "class": "u-d-flex u-flex-stack",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Project Type "]},
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Budget "]}]}
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-light u-me-3",
+                                  "attrs": {"type":"button"},
+                                  "children": [" Project Type "],
+                                  "action": {"kind":"wizard","value":"previous"}
+                                },
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-primary",
+                                  "attrs": {"type":"button"},
+                                  "children": [{"tag":"span","children":[" Budget "]}],
+                                  "action": {"kind":"wizard","value":"next"}
+                                }
                               ]
                             }
                           ]
@@ -355,7 +378,10 @@
                                 {
                                   "tag": "div",
                                   "class": "u-text-muted u-fw-semibold u-fs-4",
-                                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Project Guidelines"]}]
+                                  "children": [
+                                    " If you need more info, please check ",
+                                    {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Project Guidelines"]}
+                                  ]
                                 }
                               ]
                             },
@@ -380,7 +406,8 @@
                                       "tag": "button",
                                       "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0 sc-translate-middle-y",
                                       "attrs": {"type":"button"},
-                                      "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}]
+                                      "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}],
+                                      "action": {"kind":"dial","value":"decrease"}
                                     },
                                     {
                                       "tag": "input",
@@ -391,7 +418,8 @@
                                       "tag": "button",
                                       "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0 sc-translate-middle-y",
                                       "attrs": {"type":"button"},
-                                      "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}]
+                                      "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}],
+                                      "action": {"kind":"dial","value":"increase"}
                                     }
                                   ]
                                 }
@@ -492,8 +520,20 @@
                               "tag": "div",
                               "class": "u-d-flex u-flex-stack",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Project Settings "]},
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Build Team "]}]}
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-light u-me-3",
+                                  "attrs": {"type":"button"},
+                                  "children": [" Project Settings "],
+                                  "action": {"kind":"wizard","value":"previous"}
+                                },
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-primary",
+                                  "attrs": {"type":"button"},
+                                  "children": [{"tag":"span","children":[" Build Team "]}],
+                                  "action": {"kind":"wizard","value":"next"}
+                                }
                               ]
                             }
                           ]
@@ -516,7 +556,10 @@
                                 {
                                   "tag": "div",
                                   "class": "u-text-muted u-fw-semibold u-fs-4",
-                                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Project Guidelines"]}]
+                                  "children": [
+                                    " If you need more info, please check ",
+                                    {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Project Guidelines"]}
+                                  ]
                                 }
                               ]
                             },
@@ -1248,8 +1291,20 @@
                               "tag": "div",
                               "class": "u-d-flex u-flex-stack",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Budget "]},
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Set Target "]}]}
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-light u-me-3",
+                                  "attrs": {"type":"button"},
+                                  "children": [" Budget "],
+                                  "action": {"kind":"wizard","value":"previous"}
+                                },
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-primary",
+                                  "attrs": {"type":"button"},
+                                  "children": [{"tag":"span","children":[" Set Target "]}],
+                                  "action": {"kind":"wizard","value":"next"}
+                                }
                               ]
                             }
                           ]
@@ -1272,7 +1327,10 @@
                                 {
                                   "tag": "div",
                                   "class": "u-text-muted u-fw-semibold u-fs-4",
-                                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Project Guidelines"]}]
+                                  "children": [
+                                    " If you need more info, please check ",
+                                    {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Project Guidelines"]}
+                                  ]
                                 }
                               ]
                             },
@@ -1322,7 +1380,11 @@
                                       "class": "u-position-relative u-d-flex u-align-items-center",
                                       "children": [
                                         {"tag":"icon","icon":"calendar-8","class":"u-fs-2 u-position-absolute u-mx-4"},
-                                        {"tag":"input","class":"sc-field sc-solid-field u-ps-12","attrs":{"name":"target_due_date","placeholder":"Pick date range","aria-label":"Due Date"}}
+                                        {
+                                          "tag": "input",
+                                          "class": "sc-field sc-solid-field u-ps-12",
+                                          "attrs": {"name":"target_due_date","placeholder":"Pick date range","aria-label":"Due Date","type":"date"}
+                                        }
                                       ]
                                     }
                                   ]
@@ -1432,8 +1494,20 @@
                               "tag": "div",
                               "class": "u-d-flex u-flex-stack",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Build a Team "]},
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Upload Files "]}]}
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-light u-me-3",
+                                  "attrs": {"type":"button"},
+                                  "children": [" Build a Team "],
+                                  "action": {"kind":"wizard","value":"previous"}
+                                },
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-primary",
+                                  "attrs": {"type":"button"},
+                                  "children": [{"tag":"span","children":[" Upload Files "]}],
+                                  "action": {"kind":"wizard","value":"next"}
+                                }
                               ]
                             }
                           ]
@@ -1456,7 +1530,10 @@
                                 {
                                   "tag": "div",
                                   "class": "u-text-muted u-fw-semibold u-fs-4",
-                                  "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Project Guidelines"]}]
+                                  "children": [
+                                    " If you need more info, please check ",
+                                    {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Project Guidelines"]}
+                                  ]
                                 }
                               ]
                             },
@@ -1465,8 +1542,8 @@
                               "class": "u-mb-8",
                               "children": [
                                 {
-                                  "tag": "div",
-                                  "attrs": {"id":"sec-kt_modal_create_project_files_upload"},
+                                  "tag": "file-drop",
+                                  "attrs": {"id":"sec-kt_modal_create_project_files_upload","name":"attachments"},
                                   "children": [
                                     {
                                       "tag": "div",
@@ -1741,8 +1818,20 @@
                               "tag": "div",
                               "class": "u-d-flex u-flex-stack",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Set First Target "]},
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Complete "]}]}
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-light u-me-3",
+                                  "attrs": {"type":"button"},
+                                  "children": [" Set First Target "],
+                                  "action": {"kind":"wizard","value":"previous"}
+                                },
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-primary",
+                                  "attrs": {"type":"button"},
+                                  "children": [{"tag":"span","children":[" Complete "]}],
+                                  "action": {"kind":"wizard","value":"submit"}
+                                }
                               ]
                             }
                           ]
@@ -1769,7 +1858,13 @@
                               "tag": "div",
                               "class": "u-d-flex u-flex-center u-pb-20",
                               "children": [
-                                {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Create New Project "]},
+                                {
+                                  "tag": "button",
+                                  "class": "sc-action sc-large-action sc-button-light u-me-3",
+                                  "attrs": {"type":"button"},
+                                  "children": [" Create New Project "],
+                                  "action": {"kind":"wizard","value":"restart"}
+                                },
                                 {"tag":"a","class":"sc-action sc-large-action sc-button-primary","attrs":{"title":"Coming Soon","href":"#"},"children":[" View Project "]}
                               ]
                             },
@@ -1790,5 +1885,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"fullscreen":true}
 }

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, reactive, ref, useTemplateRef } from 'vue'
-import { Search, X } from '@lucide/vue'
+import { X } from '@lucide/vue'
 import DiscountSales from './DiscountSales.vue'
 import RecentOrders from './commerce/RecentOrders.vue'
 import ProductOrders from './commerce/ProductOrders.vue'
@@ -16,13 +16,8 @@ defineProps<{ metrics: DashboardMetrics }>()
 const store = useCommerceStore()
 const dialog = useTemplateRef<HTMLDialogElement>('dialog')
 const stockReport = useTemplateRef<InstanceType<typeof StockReport>>('stockReport')
-const mode = ref<'detail' | 'create' | 'inventory'>('detail')
+const mode = ref<'detail' | 'create'>('detail')
 const selection = ref<Detail>({ title: '', rows: [] })
-const search = ref('')
-const stockQuery = computed(() => {
-  const value = search.value.trim().toLowerCase()
-  return store.stockItems.filter(row => [row.name, row.id, row.category, row.status].join(' ').toLowerCase().includes(value))
-})
 const categories = computed(() => [...new Set(['Category A','Category B',...store.stockItems.map(item => item.category)])].sort())
 const blankDraft = (): NewProduct => ({ name: '', id: '', category: 'Category A', price: 0, quantity: 0 })
 const draft = reactive(blankDraft())
@@ -49,7 +44,6 @@ function newProduct() {
   feedback.value = ''
   void present('create')
 }
-function showInventory() { search.value = ''; void present('inventory') }
 function saveProduct() {
   try {
     const item = store.addProduct(draft)
@@ -65,7 +59,7 @@ defineExpose({ openOrder, openStock, newProduct })
 <template>
   <div v-if="store.data" class="commerce-board">
     <div class="commerce-row commerce-halves">
-      <RecentOrders :items="store.data.recentItems" :categories="store.data.categories" @detail="openDetail" @create="newProduct"/>
+      <RecentOrders :items="store.data.recentItems" :categories="store.data.categories" @create="newProduct"/>
       <DiscountSales :metrics="metrics"/>
     </div>
     <div class="commerce-row commerce-thirds">
@@ -80,12 +74,12 @@ defineExpose({ openOrder, openStock, newProduct })
     </div>
     <div class="commerce-row commerce-thirds">
       <DeliveryList :deliveries="store.data.deliveries" @detail="openDetail"/>
-      <StockReport ref="stockReport" :items="store.stockItems" :total="store.stockCount" @select="openStock" @inventory="showInventory"/>
+      <StockReport ref="stockReport" :items="store.stockItems" :total="store.stockCount"/>
     </div>
     <dialog ref="dialog" class="commerce-dialog" aria-labelledby="commerce-dialog-title" @click.self="dialog?.close()">
       <div class="commerce-dialog-content">
         <header class="commerce-heading">
-          <h2 id="commerce-dialog-title">{{ mode === 'create' ? 'New Product' : mode === 'inventory' ? 'Stock Inventory' : selection.title }}</h2>
+          <h2 id="commerce-dialog-title">{{ mode === 'create' ? 'New Product' : selection.title }}</h2>
           <button type="button" class="expand-action" aria-label="Close dialog" @click="dialog?.close()"><X :size="16"/></button>
         </header>
         <form v-if="mode === 'create'" class="product-form" @submit.prevent="saveProduct">
@@ -98,12 +92,6 @@ defineExpose({ openOrder, openStock, newProduct })
           <div class="form-actions"><button class="commerce-button light-button" type="button" @click="dialog?.close()">Cancel</button>
             <button class="commerce-button primary-button" type="submit">Save product</button></div>
         </form>
-        <template v-else-if="mode === 'inventory'">
-          <label class="commerce-search inventory-search"><Search :size="16"/><input v-model="search" type="search" placeholder="Search inventory" aria-label="Search inventory"></label>
-          <ul class="inventory-items"><li v-for="item in stockQuery" :key="item.id + item.name">
-            <button type="button" @click="openStock(item)"><span>{{ item.name }}<small>{{ item.id }}</small></span><b>{{ item.quantity }} PCS</b></button>
-          </li></ul><p v-if="!stockQuery.length" class="empty-result">No matching products.</p>
-        </template>
         <template v-else>
           <img v-if="selection.image" class="detail-image" :src="media(selection.image)" width="100" height="100" alt="">
           <dl class="commerce-detail"><div v-for="([key, value], index) in selection.rows" :key="index"><dt>{{ key }}</dt><dd>{{ value }}</dd></div></dl>

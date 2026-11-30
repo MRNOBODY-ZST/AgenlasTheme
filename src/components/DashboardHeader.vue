@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref, nextTick, watch } from 'vue'
-import { Check, ChevronRight, Package, ShoppingBag, ChartNoAxesCombined, Bell } from '@lucide/vue'
+import { Check, ChevronRight, Package, ShoppingBag, ChartNoAxesCombined, Bell, Settings2, SlidersHorizontal } from '@lucide/vue'
 import { brand, homeUrl } from '../brand'
 import BrandLogo from './BrandLogo.vue'
 import GoodIcon from './GoodIcon.vue'
+import HeaderSearchOptions from './HeaderSearchOptions.vue'
+import { openTemplateDialog } from './templateDialog'
 import type { ShellGlyph } from './shellGlyphs'
 import { sections, pageHref, pageList } from '../navigation'
 import { useRouter } from 'vue-router'
@@ -28,12 +30,15 @@ const emit = defineEmits<{
 }>()
 const prefs = usePreferencesStore(),
   commerce = useCommerceStore()
+const notificationTrigger = ref<HTMLButtonElement>()
 const root = ref<HTMLElement>(),
   searchInput = ref<HTMLInputElement>()
 const open = ref<Popover | null>(null),
   query = ref(''),
   index = ref(0)
 const base = import.meta.env.BASE_URL
+const searchPanel = ref<'main' | 'advanced' | 'preferences'>('main')
+watch(open, value => { if (value !== 'search') searchPanel.value = 'main' })
 const desktopHover = window.matchMedia('(min-width:992px) and (hover:hover)')
 let themeTimer: ReturnType<typeof setTimeout> | undefined
 function hoverTheme(e: PointerEvent) {
@@ -55,19 +60,23 @@ const shortcuts = [
   { title:'Customers', detail:'Latest cases', path:'apps/projects/users', icon:'briefcase' },
 ] as const
 const tabs = ['Alerts','Updates','Logs'] as const
-const notificationTab = ref<typeof tabs[number]>('Alerts')
+const notificationTab = ref<typeof tabs[number]>('Updates')
 const notifications = ref([
-  { title:'Project Alice', subtitle:'Phase 1 development', time:'1 hr', path:'apps/projects/project', read:false },
-  { title:'HR Confidential', subtitle:'Confidential staff documents', time:'2 hrs', path:'apps/projects/files', read:false },
-  { title:'Company HR', subtitle:'Corporate staff profiles', time:'5 hrs', path:'apps/projects/users', read:false },
-  { title:'Project Redux', subtitle:'New frontend admin theme', time:'2 days', path:'apps/projects/list', read:true },
-  { title:'Project Briefing', subtitle:'Product launch status update', time:'21 Jan', path:'apps/projects/activity', read:true },
+  { title:'Project Alice', subtitle:'Phase 1 development', time:'1 hr', read:false },
+  { title:'HR Confidential', subtitle:'Confidential staff documents', time:'2 hrs', read:false },
+  { title:'Company HR', subtitle:'Corporate staff profiles', time:'5 hrs', read:false },
+  { title:'Project Redux', subtitle:'New frontend admin theme', time:'2 days', read:true },
+  { title:'Project Briefing', subtitle:'Product launch status update', time:'21 Jan', read:true },
+  { title:'Banner Assets', subtitle:'Collection of banner images', time:'21 Jan', read:true },
+  { title:'Icon Assets', subtitle:'Collection of SVG icons', time:'20 March', read:true },
 ])
 const logs = [
-  ['200 OK','New order','Just now','apps/ecommerce/sales/listing'],
-  ['500 ERR','New customer','2 hrs','apps/customers/list'],
-  ['200 OK','Payment process','5 hrs','account/billing'],
-  ['300 WRN','Search query','2 days','account/logs'],
+  ['200 OK','New order','Just now'], ['500 ERR','New customer','2 hrs'],
+  ['200 OK','Payment process','5 hrs'], ['300 WRN','Search query','2 days'],
+  ['200 OK','API connection','1 week'], ['200 OK','Database restore','Mar 5'],
+  ['300 WRN','System update','May 15'], ['300 WRN','Server OS update','Apr 3'],
+  ['300 WRN','API rollback','Jun 30'], ['500 ERR','Refund process','Jul 10'],
+  ['500 ERR','Withdrawal process','Sep 10'], ['500 ERR','Mail tasks','Dec 10'],
 ]
 const unread = computed(() => notifications.value.filter((item) => !item.read).length)
 const results = computed<SearchResult[]>(() => {
@@ -82,7 +91,7 @@ const results = computed<SearchResult[]>(() => {
     { kind:'Page', title:'BoomApp by Keenthemes', detail:'#45789', path:'apps/projects/project' },
     { kind:'Page', title:'Kept API Project Meeting', detail:'#84050', path:'apps/calendar' },
     { kind:'Page', title:'KPI Monitoring App Launch', detail:'#84250', path:'dashboards/marketing' },
-    { kind:'Page', title:'Project Reference FAQ', detail:'#67945', path:'pages/corporate/faq' },
+    { kind:'Page', title:'Project Reference FAQ', detail:'#67945', path:'pages/faq' },
     { kind:'Page', title:'FitPro App Development', detail:'#84250', path:'apps/projects/list' },
   ]
   for (const p of pageList)
@@ -181,7 +190,7 @@ onUnmounted(() => {
             role="combobox"
             :aria-expanded="open === 'search'"
             aria-controls="dashboard-results"
-            :aria-activedescendant="open === 'search' && results.length ? 'result-' + index : undefined"
+            :aria-activedescendant="open === 'search' && searchPanel === 'main' && results.length ? 'result-' + index : undefined"
             @focus="open = 'search'"
             @click="open = 'search'"
             @keydown.down.prevent="step(1)"
@@ -189,7 +198,12 @@ onUnmounted(() => {
             @keydown.enter.prevent="choose(results[index])"
         /></label>
         <div v-if="open === 'search'" class="flyout search-results">
-          <strong class="fly-heading">{{ query.trim() ? 'Search results' : 'Recently Searched:' }}</strong>
+          <HeaderSearchOptions v-if="searchPanel !== 'main'" :mode="searchPanel" @back="searchPanel='main'" @done="open=null" />
+          <template v-else>
+          <div class="search-tools"><strong class="fly-heading">{{ query.trim() ? 'Search results' : 'Recently Searched:' }}</strong>
+            <button aria-label="Show search preferences" @click="searchPanel='preferences'"><Settings2 :size="16" /></button>
+            <button aria-label="Show more search options" @click="searchPanel='advanced'"><SlidersHorizontal :size="16" /></button>
+          </div>
           <div id="dashboard-results" role="listbox" aria-label="Search results">
             <button
               v-for="(item, i) in results"
@@ -214,6 +228,7 @@ onUnmounted(() => {
             </button>
           </div>
           <p v-if="!results.length" class="empty-message">No matching sections, orders or products.</p>
+          </template>
         </div>
       </div>
       <div class="tool-wrap">
@@ -272,6 +287,7 @@ onUnmounted(() => {
       <div class="tool-wrap">
         <button
           class="tool-button notification-button"
+          ref="notificationTrigger"
           :aria-label="'Notifications, ' + unread + ' unread'"
           :aria-expanded="open === 'notifications'"
           @click="toggle('notifications')"
@@ -280,19 +296,23 @@ onUnmounted(() => {
         </button>
         <div v-if="open === 'notifications'" class="flyout notification-menu rich-menu">
           <div class="menu-cover notification-cover"><h2>Notifications <small>24 reports</small></h2>
-            <div class="notice-tabs" role="group" aria-label="Notification sections">
-              <button v-for="tab in tabs" :key="tab" :aria-pressed="notificationTab===tab" @click="notificationTab=tab">{{tab}}</button>
+            <div class="notice-tabs" role="tablist" aria-label="Notification sections">
+              <button v-for="tab in tabs" :key="tab" role="tab" :aria-selected="notificationTab===tab" @click="notificationTab=tab">{{tab}}</button>
             </div>
           </div>
           <div v-if="notificationTab==='Alerts'" class="notice-list">
-            <a v-for="n in notifications" :key="n.title" :href="pageHref(n.path)" @click="n.read=true; open=null">
+            <a v-for="n in notifications" :key="n.title" href="#" @click.prevent="n.read=true">
               <span class="notice-symbol"><Bell :size="18"/></span><span><b>{{n.title}}</b><small>{{n.subtitle}}</small></span><time>{{n.time}}</time>
             </a>
             <button class="text-button read-all" :disabled="!unread" @click="notifications.forEach(n => n.read=true)">Mark all read</button>
           </div>
-          <div v-else-if="notificationTab==='Updates'" class="notice-update"><GoodIcon name="rocket" :size="40"/><h3>Project updates</h3><a :href="pageHref('apps/projects/activity')" @click="open=null">View project activity</a></div>
-          <div v-else class="notice-list"><a v-for="[status,name,time,path] in logs" :key="name" :href="pageHref(path)" @click="open=null"><em>{{status}}</em><b>{{name}}</b><time>{{time}}</time></a></div>
-          <a class="menu-footer-link" :href="pageHref('pages/user-profile/activity')" @click="open=null">View All <ChevronRight :size="14"/></a>
+          <div v-else-if="notificationTab==='Updates'" class="notice-update">
+            <h3>Get Pro Access</h3><p>Outlines keep you honest. They stop you from losing direction.</p>
+            <button class="primary-btn" @click="open=null; openTemplateDialog('upgrade-plan', undefined, notificationTrigger)">Upgrade</button>
+            <img :src="base+'media/sections/illustrations-sketchy-1-1.webp'" alt="" />
+          </div>
+          <div v-else class="notice-list"><a v-for="[status,name,time] in logs" :key="name" href="#" @click.prevent><em>{{status}}</em><b>{{name}}</b><time>{{time}}</time></a></div>
+          <a v-if="notificationTab!=='Updates'" class="menu-footer-link" :href="pageHref('pages/user-profile/activity')" @click="open=null">View All <ChevronRight :size="14"/></a>
         </div>
       </div>
       <a v-if="showProfile" :href="pageHref('account/overview')" class="header-profile"

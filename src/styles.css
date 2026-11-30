@@ -161,7 +161,6 @@ main > :first-child:not(.mobile-title), .mobile-title + * { margin-top: 0; }
 .profile-trigger small { color:var(--shell-label); font-size:.9rem; }
 .brand-row,.profile-row { position:relative; }
 .sidebar-popover { position:absolute; z-index:3; width:200px; max-height:min(410px,65dvh); overflow:auto; border-radius:.95rem; padding:.75rem; box-shadow:var(--shadow); background:var(--page); color:var(--text); }
-.sidebar-payments { top:calc(50% + 18px); right:1.25rem; }
 .sidebar-account { bottom:calc(100% - 8px); left:1.25rem; width:260px; }
 .sidebar-popover > small { display:block; padding:.4rem .75rem; color:var(--muted); font-size:.9rem; text-transform:uppercase; }
 .sidebar-popover > a,.sidebar-popover > button { display:flex; justify-content:space-between; width:100%; text-align:left; border-radius:.5rem; padding:.65rem .75rem; font-weight:500; }
@@ -220,6 +219,11 @@ main > :first-child:not(.mobile-title), .mobile-title + * { margin-top: 0; }
 .profile-details > div strong { text-transform:capitalize; }
 .help-intro { border-radius:12px; background:var(--soft); padding:20px; margin-bottom:16px; }
 .help-intro .primary-btn { margin-top:15px; }
+.shell-dialog.help-drawer { width:min(350px,100vw); border-radius:0; }
+@media (min-width:768px) { .shell-dialog.help-drawer { width:525px; } }
+.help-actions { display:flex; align-items:center; gap:16px; margin-top:15px; }
+.help-actions .primary-btn { margin:0; }
+.help-actions a:first-child,.help-intro h3 a { color:var(--focus); }
 .help-link { display:flex; width:100%; gap:13px; align-items:center; text-align:left; padding:18px 0; border-bottom:1px dashed var(--border); }
 .help-link > svg:first-child { color:var(--icon); }
 .help-link > span { flex:1; }

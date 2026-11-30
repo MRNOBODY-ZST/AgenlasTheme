@@ -141,7 +141,8 @@
       ],
       "actions": [
         {
-          "label": "Start Now"
+          "label": "Start Now",
+          "dialog": "bidding"
         },
         {
           "label": "Quick Guide",

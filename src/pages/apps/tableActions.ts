@@ -75,6 +75,10 @@ export async function exportTable(
     row.map(plain).join(' ').toLowerCase().includes(query.trim().toLowerCase())
   )
   const rows = [columns.map((c) => c.label), ...selected.map((r) => columns.map((c) => plain(r[c.i] || '')))]
+  if (format === 'copy') {
+    await navigator.clipboard.writeText(rows.map(r => r.join('\t')).join('\n'))
+    return
+  }
   if (format === 'pdf') {
     window.print()
     return

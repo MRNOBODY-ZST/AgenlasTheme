@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, useId, watch } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref, useId, watch } from 'vue';
 import type { SalesSeries } from '../types/metrics';
+import WidgetActionMenu from './WidgetActionMenu.vue';
 import MetricValue from './MetricValue.vue';
 import ChartTooltip from './ChartTooltip.vue';
 import { curvePath, useChartCursor, useChartEntrance, useChartSize } from './chartMotion';
@@ -14,8 +15,6 @@ const props = defineProps<{
 }>();
 
 const gradientId = 'chart-fill-' + useId();
-const menu = ref<HTMLDetailsElement>();
-const trigger = ref<HTMLElement>();
 const chart = ref<HTMLElement>();
 const { width: plotWidth, height: plotHeight } = useChartSize(chart);
 const showTable = ref(false);
@@ -110,18 +109,12 @@ function move(event: KeyboardEvent) {
   finish();
   keyDown(event);
 }
-function closeMenu() {
-  if (menu.value) menu.value.open = false;
-}
-function dismissMenu(event: PointerEvent) {
-  if (!menu.value?.contains(event.target as Node)) closeMenu();
+function clearOutsidePlot(event: PointerEvent) {
   if (!chart.value?.contains(event.target as Node)) clear();
 }
 function toggleView() {
   showTable.value = !showTable.value;
   clear();
-  closeMenu();
-  nextTick(() => trigger.value?.focus());
 }
 function exportCsv() {
   // Dates use the API's ISO date format. Values are numeric USD.
@@ -134,11 +127,9 @@ function exportCsv() {
   link.download = props.variant + '-sales.csv';
   link.click();
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-  closeMenu();
-  trigger.value?.focus();
 }
-onMounted(() => document.addEventListener('pointerdown', dismissMenu));
-onBeforeUnmount(() => document.removeEventListener('pointerdown', dismissMenu));
+onMounted(() => document.addEventListener('pointerdown', clearOutsidePlot));
+onBeforeUnmount(() => document.removeEventListener('pointerdown', clearOutsidePlot));
 </script>
 
 <template>
@@ -148,29 +139,8 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', dismissMenu));
         <h2>{{ title }}</h2>
         <p>Users from all channels</p>
       </div>
-      <details
-        ref="menu"
-        class="chart-menu"
-        @keydown.esc.prevent="
-          closeMenu();
-          trigger?.focus();
-        "
-      >
-        <summary ref="trigger" role="button" :aria-label="title + ' options'">
-          <svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true">
-            <rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor" opacity=".32" />
-            <g fill="currentColor">
-              <circle cx="7.3" cy="12" r="1.25" />
-              <circle cx="12" cy="12" r="1.25" />
-              <circle cx="16.7" cy="12" r="1.25" />
-            </g>
-          </svg>
-        </summary>
-        <div class="menu-items">
-          <button type="button" @click="toggleView">{{ showTable ? 'View chart' : 'View data' }}</button>
-          <button type="button" @click="exportCsv">Download CSV</button>
-        </div>
-      </details>
+      <WidgetActionMenu :label="title + ' options'" :secondary="showTable ? 'View chart' : 'View data'" report
+        @secondary="toggleView" @report="exportCsv" />
     </header>
     <div class="sales-summary">
       <MetricValue :value="numbers.format(series.amount)" money :change="change" favorable />
@@ -357,55 +327,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', dismissMenu));
 .sales-summary p {
   margin-top: 5px;
 }
-.chart-menu {
-  position: relative;
-}
-.chart-menu summary {
-  display: grid;
-  width: 41px;
-  height: 41px;
-  place-items: center;
-  color: var(--muted);
-  border-radius: 8px;
-  cursor: pointer;
-  list-style: none;
-}
-.chart-menu summary::-webkit-details-marker {
-  display: none;
-}
-.chart-menu summary:hover,
-.chart-menu[open] summary {
-  color: var(--primary);
-  background: var(--soft);
-}
-.menu-items {
-  position: absolute;
-  z-index: 5;
-  right: 0;
-  top: calc(100% + 3px);
-  min-width: 158px;
-  padding: 7px;
-  border-radius: 8px;
-  background: var(--page);
-  border: 1px solid var(--border);
-  box-shadow: 0 8px 24px rgb(40 32 20 / 10%);
-}
-.menu-items button {
-  width: 100%;
-  padding: 9px 11px;
-  text-align: left;
-  color: var(--text);
-  border: none;
-  background: transparent;
-  font: inherit;
-  font-weight: 500;
-  border-radius: 5px;
-  cursor: pointer;
-}
-.menu-items button:hover,
-.menu-items button:focus-visible {
-  background: var(--soft);
-}
+
 .chart-frame {
   position: relative;
   height: 300px;

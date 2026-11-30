@@ -3,16 +3,15 @@ import { ArrowUpRight } from '@lucide/vue'
 import GoodIcon from '../../components/GoodIcon.vue'
 import { localRoute, media, type Widget } from './types'
 defineProps<{ widget: Widget; data: string[] }>()
-const emit = defineEmits<{ inspect: [] }>()
 </script>
 <template>
   <div class="project-feature">
-    <button
+    <a
       v-if="widget.images?.[0]"
       class="feature-art"
       :style="{ backgroundImage: 'url(' + media(widget.images[0]) + ')' }"
       :aria-label="'View ' + widget.title"
-      @click="emit('inspect')"
+      :href="localRoute('apps/projects/project')"
     />
     <div class="feature-info">
       <div class="feature-heading">
@@ -26,7 +25,7 @@ const emit = defineEmits<{ inspect: [] }>()
         <div>
           <img v-if="widget.images?.[1]" :src="media(widget.images[1])" alt="" /><span
             ><small>{{ data[3] }}</small
-            ><b>{{ data[4] }}</b></span
+            ><b><a :href="localRoute('pages/user-profile/overview')">{{ data[4] }}</a></b></span
           >
         </div>
         <div>

@@ -4,7 +4,7 @@
 
 下载版文档见 [中文 Word 手册](docs/电商仪表盘开发与使用手册.docx)。按菜单查页请参阅 [162 页目录](docs/PAGES.md)。
 
-本轮[手机与桌面复测](docs/RESPONSIVE-AUDIT.md)拆解了许可证页多出的 16 行文字，附修订前后截图与[按手机误差排序的逐页数据](docs/route-fidelity.csv)。更早的比对可查阅[长页面区块校准](docs/LONG-PAGES.md)和[全站视觉对照](docs/VISUAL-AUDIT.md)。
+按钮、可点击标题、表格行、抽屉及表单的实际响应见[交互对照与复测指南](docs/INTERACTIONS.md)，含工单弹窗三版截图和可重复运行的测试。页面尺寸与换行记录见[手机与桌面复测](docs/RESPONSIVE-AUDIT.md)、[逐页数据](docs/route-fidelity.csv)、[长页面区块校准](docs/LONG-PAGES.md)和[全站视觉对照](docs/VISUAL-AUDIT.md)。
 
 ## 启动模板
 
@@ -69,7 +69,7 @@ npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
 
 进入 **Help → Documentation** 可阅读安装说明，搜索文档章节，或下载中文手册。**Help → Components** 提供色板、间距、字号和本地组件示例；手机上使用文档顶栏的菜单按钮切换章节。
 
-Select Project 可切换项目名称或添加名称。各名称展示同一份演示业务数据。明暗主题、侧栏和项目选择保存在当前浏览器。顶栏的快捷聊天与通知用于本次浏览，应用区的 Chat 和 Inbox 另有持久化记录。
+Select Project 切换当前项目；旁边的加号打开 Create Project 分步向导，完成后新名称出现在选择器中。各名称展示同一份演示业务数据。明暗主题、侧栏和项目选择保存在当前浏览器。顶栏的快捷聊天与通知用于本次浏览，应用区的 Chat 和 Inbox 另有持久化记录。
 
 ### 独立页面
 
@@ -218,16 +218,16 @@ const segments = ref([
 
 ### 查看指标和图表
 
-Expected Earnings、Orders This Month、Average Daily Sales 和新客卡片展示主要指标。悬停 Sales This Months 或 Discounted Product Sales 的曲线，可读取当天日期和 Sales 金额。竖向虚线连接曲线点和横轴日期。用 Tab 聚焦曲线后，左右方向键可逐点阅读。图表右上角菜单中的 View data 切换到数据表，Download CSV 导出整条时间序列。
+Expected Earnings、Orders This Month、Average Daily Sales 和新客卡片展示主要指标。悬停 Sales This Months 或 Discounted Product Sales 的曲线，可读取当天日期和 Sales 金额。竖向虚线连接曲线点和横轴日期。用 Tab 聚焦曲线后，左右方向键可逐点阅读。图表右上角菜单中的 View data 切换到数据表，Generate Reports 导出整条时间序列。
 
 点击新客头像末尾的 +42 可打开客户名单。数值、姓名和日期均来自样例，可替换为实际统计口径。
 
 ### 查询订单、配送与库存
 
-1. **Recent Orders** 支持切换 T-shirt、Gaming、Watch、Gloves、Shoes。点商品看明细，打开卡片菜单并选 Export selected orders 可导出当前分类。
-2. **Product Orders** 支持组合 Category、Status 和搜索。输入订单号或客户名可缩小范围，行末加号展开商品、数量与小计，订单号打开详情。
-3. **Product Delivery** 中可点商品、收件人或操作按钮查看配送详情。Order Details 可定位订单列表。
-4. **Stock Report** 可按分类、库存状态过滤。点商品看详情，View Stock 打开可搜索的库存清单。
+1. **Recent Orders** 支持切换 T-shirt、Gaming、Watch、Gloves、Shoes。点商品进入商品页，打开卡片菜单并选 Generate Reports 可导出当前分类。
+2. **Product Orders** 支持组合 Category、Status 和搜索。输入订单号或客户名可缩小范围，行末加号展开商品、数量与小计，点客户名打开订单摘要。
+3. **Product Delivery** 的商品名进入商品页。收件人和 Order Details 进入订单详情。行菜单的 Shipment details 显示配送摘要。
+4. **Stock Report** 可按分类、库存状态过滤。点商品进入对应商品页，View Stock 打开商品目录。
 
 ### 选择录入入口
 
@@ -241,7 +241,7 @@ Expected Earnings、Orders This Month、Average Daily Sales 和新客卡片展�
 
 - **Calendar** 初始提供 15 个示例事件。Month 浏览整月，Week 和 Day 按小时显示，List 集中列出日程。点时段或 Add Event 新建。点事件打开详情，可编辑时间、地点和说明，或选择 Delete 并确认。
 - **Chat** 提供私聊、群聊和侧滑会话入口。选择联系人或会话，输入消息并发送，也可附上文件。同一浏览器可再次查看已发送内容。
-- **Inbox** 提供邮件列表、写信与会话详情。可保存草稿、回复、添加附件、标星或移动邮件。发送后可在 Sent 查看本地记录。收件箱的草稿、发送正文和邮件标签都在本机更新。
+- **Inbox** 点整行打开会话，展开具体一封邮件的信头后可回复发件人或转发引文。Send 旁的菜单支持 Save & archive 和 Schedule send。Scheduled 保存待发送记录，应用在打开时处理已到期的记录，并将其移入 Sent。
 
 应用区的商品、分类和订单表单支持新增及编辑。表格依页面支持搜索、分页、排序、行选择或操作菜单。账户页和工具页提供本地表单、选择器与分步向导。Layout Builder 可导出 `good-layout.json`。地点选择演示使用本地街区图。点击后返回该图上的坐标。
 
@@ -264,7 +264,9 @@ Expected Earnings、Orders This Month、Average Daily Sales 和新客卡片展�
 
 ### 在浏览器管理文件
 
-进入 Apps → File Manager。点 New Folder 并输入名称，可建立本地文件夹。打开文件夹后点 Upload Files，可以拖入文件或使用系统文件选择器，点击 Upload 后再打开文件详情核对名称和大小。
+进入 Apps → File Manager。点 New Folder，在表格首行输入名称，按 Enter 保存，按 Esc 取消。打开文件夹后点 Upload Files，拖入文件或点 Attach files 选择，每个文件上限 1 MiB；队列出现后可逐个上传、移除，或用 Upload All 一次保存。
+
+文件行末的链接图标打开分享面板，可复制地址。右侧省略号菜单含 Download File、Rename、Move to folder 和 Delete。Rename 在原行编辑名称；Move to folder 选择目标目录并保存；Delete 需要再次确认。打开自己的文件链接时使用保存该文件的浏览器。
 
 上传文件可直接下载，下载文件夹或多个项目时会生成 ZIP。样例目录中的参考文件提供演示下载内容；自己上传的文件保留原始内容。这些文件夹、文件记录和上传的内容保存在当前站点 IndexedDB 的 `good-file-manager-v1` 数据库中，刷新后仍可使用。若需要让其他成员访问上传文件，请接入服务端文件存储和权限校验。
 

@@ -230,7 +230,8 @@
       ],
       "actions": [
         {
-          "label": "Try now"
+          "label": "Try now",
+          "dialog": "create-app"
         },
         {
           "label": "Learn more",

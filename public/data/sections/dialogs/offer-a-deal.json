@@ -7,10 +7,10 @@
       "children": [
         {"tag":"h2","children":["Offer a Deal"]},
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -71,7 +71,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-5",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/faq"},"children":["FAQ Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -105,7 +109,11 @@
                               "tag": "label",
                               "class": "sc-action sc-outline u-d-flex u-text-start u-p-6 sc-btn-outline-dashed sc-btn-active-light-primary",
                               "children": [
-                                {"tag":"input","attrs":{"name":"offer_type","value":"2","type":"radio","aria-label":"Personal Deal If you need more info, please check it out"},"class":"sc-btn-check"},
+                                {
+                                  "tag": "input",
+                                  "attrs": {"name":"offer_type","value":"2","type":"radio","aria-label":"Personal Deal If you need more info, please check it out"},
+                                  "class": "sc-btn-check"
+                                },
                                 {
                                   "tag": "span",
                                   "class": "u-d-flex",
@@ -129,7 +137,13 @@
                           "tag": "div",
                           "class": "u-d-flex u-justify-content-end",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Offer Details "]}]}
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-large-action sc-button-primary",
+                              "attrs": {"type":"button"},
+                              "children": [{"tag":"span","children":[" Offer Details "]}],
+                              "action": {"kind":"wizard","value":"next"}
+                            }
                           ]
                         }
                       ]
@@ -152,7 +166,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-5",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/faq"},"children":["FAQ Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -211,7 +229,7 @@
                                 {
                                   "tag": "input",
                                   "class": "sc-field sc-solid-field u-ps-12",
-                                  "attrs": {"name":"details_activation_date","placeholder":"Pick date range","aria-label":"Activation Date"}
+                                  "attrs": {"name":"details_activation_date","placeholder":"Pick date range","aria-label":"Activation Date","type":"date"}
                                 }
                               ]
                             }
@@ -271,8 +289,20 @@
                           "tag": "div",
                           "class": "u-d-flex u-flex-stack",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Deal Type "]},
-                            {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Financing "]}]}
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-large-action sc-button-light u-me-3",
+                              "attrs": {"type":"button"},
+                              "children": [" Deal Type "],
+                              "action": {"kind":"wizard","value":"previous"}
+                            },
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-large-action sc-button-primary",
+                              "attrs": {"type":"button"},
+                              "children": [{"tag":"span","children":[" Financing "]}],
+                              "action": {"kind":"wizard","value":"next"}
+                            }
                           ]
                         }
                       ]
@@ -295,7 +325,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-5",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/faq"},"children":["FAQ Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -320,7 +354,8 @@
                                   "tag": "button",
                                   "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-start-0 sc-translate-middle-y",
                                   "attrs": {"type":"button"},
-                                  "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}]
+                                  "children": [{"tag":"icon","icon":"minus-circle","class":"u-fs-1"}],
+                                  "action": {"kind":"dial","value":"decrease"}
                                 },
                                 {
                                   "tag": "input",
@@ -331,7 +366,8 @@
                                   "tag": "button",
                                   "class": "sc-action sc-icon-action u-position-absolute u-top-50 u-end-0 sc-translate-middle-y",
                                   "attrs": {"type":"button"},
-                                  "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}]
+                                  "children": [{"tag":"icon","icon":"plus-circle","class":"u-fs-1"}],
+                                  "action": {"kind":"dial","value":"increase"}
                                 }
                               ]
                             }
@@ -432,8 +468,20 @@
                           "tag": "div",
                           "class": "u-d-flex u-flex-stack",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Project Settings "]},
-                            {"tag":"button","class":"sc-action sc-large-action sc-button-primary","attrs":{"type":"button"},"children":[{"tag":"span","children":[" Build Team "]}]}
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-large-action sc-button-light u-me-3",
+                              "attrs": {"type":"button"},
+                              "children": [" Project Settings "],
+                              "action": {"kind":"wizard","value":"previous"}
+                            },
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-large-action sc-button-primary",
+                              "attrs": {"type":"button"},
+                              "children": [{"tag":"span","children":[" Build Team "]}],
+                              "action": {"kind":"wizard","value":"submit"}
+                            }
                           ]
                         }
                       ]
@@ -456,7 +504,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-5",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["FAQ Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/faq"},"children":["FAQ Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -464,7 +516,13 @@
                           "tag": "div",
                           "class": "u-d-flex u-flex-center u-pb-20",
                           "children": [
-                            {"tag":"button","class":"sc-action sc-large-action sc-button-light u-me-3","attrs":{"type":"button"},"children":[" Create New Deal "]},
+                            {
+                              "tag": "button",
+                              "class": "sc-action sc-large-action sc-button-light u-me-3",
+                              "attrs": {"type":"button"},
+                              "children": [" Create New Deal "],
+                              "action": {"kind":"wizard","value":"restart"}
+                            },
                             {"tag":"a","class":"sc-action sc-large-action sc-button-primary","attrs":{"title":"Coming Soon","href":"#"},"children":[" View Deal "]}
                           ]
                         },
@@ -483,5 +541,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"centered":true,"width":1000}
 }

@@ -1,27 +1,34 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
-import { Ellipsis, FileUp, Paperclip, Users, X } from '@lucide/vue'
+import { FileUp, Paperclip, X } from '@lucide/vue'
+import WidgetActionMenu from '../../components/WidgetActionMenu.vue'
+import { openTemplateDialog } from '../../components/templateDialog'
 import MessageAvatar from './MessageAvatar.vue'
 import { downloadAttachment, me, saveAttachments, useMessaging, type Attachment, type Contact } from './messaging'
 
 const props = defineProps<{ contact: Contact; group?: boolean; drawer?: boolean }>()
-const emit = defineEmits<{ close:[]; contacts:[] }>()
+const emit = defineEmits<{ close:[] }>()
 const store = useMessaging(), draft = ref(''), files = ref<Attachment[]>([]), error = ref('')
 const log = ref<HTMLElement>(), fileInput = ref<HTMLInputElement>(), messageInput = ref<HTMLTextAreaElement>()
-const options = ref(false), saving = ref(false)
+const saving = ref(false)
 const thread = computed(() => props.group ? 'group:default' : 'private:'+props.contact.name)
 const seeded = computed(() => props.group || props.contact.name === 'Brian Cox' ? store.fixture?.messages || [] : [])
 const messages = computed(() => [...seeded.value, ...(store.saved.chats[thread.value] || [])])
 const members = computed(() => [3,4,5,6,7,8,9].map(i => store.fixture?.contacts[i]).filter((c):c is Contact=>!!c))
 watch(thread, async () => {
-  draft.value=''; files.value=[]; error.value=''; options.value=false
+  draft.value=''; files.value=[]; error.value=''
   await nextTick()
   if (log.value) log.value.scrollTop = store.saved.chats[thread.value]?.length ? log.value.scrollHeight : 0
 }, { immediate:true })
+watch(() => messages.value.length, async (count, before) => {
+  if (count<=before) return
+  await nextTick()
+  if (log.value) log.value.scrollTop=log.value.scrollHeight
+})
 async function send() {
   const text=draft.value.trim()
   if ((!text && !files.value.length) || saving.value) return
-  ;(store.saved.chats[thread.value] ||= []).push({ own:true, time:'Just now', body:text, files:[...files.value] })
+  store.sendChat(thread.value,text,files.value)
   draft.value=''; files.value=[]
   await nextTick()
   if(log.value) log.value.scrollTop=log.value.scrollHeight
@@ -44,14 +51,13 @@ function enter(e: KeyboardEvent) {
 <template>
   <section class="chat-thread panel" :class="{inDrawer:drawer}" :aria-label="group?'Group chat':'Chat with '+contact.name">
     <header class="chat-head">
-      <button v-if="group" class="member-stack" title="View group members" aria-label="View group members" @click="emit('contacts')">
+      <button v-if="group" class="member-stack" title="View group members" aria-label="View group members" @click="openTemplateDialog('view-users')">
         <MessageAvatar v-for="m in members" :key="m.name" :person="m" :size="35"/><span>+42</span>
       </button>
       <div v-else><h2>{{contact.name}}</h2><small><i class="active-dot"></i>Active</small></div>
       <div class="thread-options">
-        <button v-if="!drawer" class="messaging-icon" aria-label="Conversation options" :aria-expanded="options" @click="options=!options" @keydown.esc="options=false"><Ellipsis/></button>
+        <WidgetActionMenu v-if="!drawer" label="Conversation options" contacts />
         <button v-else class="messaging-icon" aria-label="Close conversation" @click="emit('close')"><X/></button>
-        <div v-if="options" class="messaging-popup" @keydown.esc="options=false"><button @click="options=false;emit('contacts')"><Users :size="16"/>{{ group ? 'View group members' : 'View contacts' }}</button></div>
       </div>
     </header>
     <div ref="log" class="chat-log" role="log" aria-label="Message history" aria-live="polite">

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, nextTick, ref, watch } from 'vue';
-import { CalendarDays, ChevronLeft, ChevronRight, Clock, MapPin, Pencil, Plus, Trash2 } from '@lucide/vue';
+import { computed, nextTick, ref, useId, watch } from 'vue';
+import { CalendarDays, ChevronLeft, ChevronRight, MapPin, Pencil, Plus, Trash2 } from '@lucide/vue';
 import ShellDialog from '../../components/ShellDialog.vue';
 import { readLocal, saveLocal } from './model';
 
@@ -28,6 +28,7 @@ const editing = ref<EventItem>(),
   removing = ref(false),
   status = ref(''),
   formError = ref('');
+const eventFormId = useId();
 const timeScroll = ref<HTMLElement>(),
   weekdays = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const colors = {
@@ -546,12 +547,19 @@ function showDay(day: string) {
     >
     <ShellDialog
       v-if="detail"
+      variant="form"
+      class="calendar-detail-dialog"
+      :hide-title="!removing"
       :title="removing ? 'Delete event' : detail.title"
       @close="() => {
         detail = undefined;
         removing = false;
       }"
     >
+      <template v-if="!removing" #tools>
+        <button type="button" class="plain-icon" aria-label="Edit Event" @click="editEvent"><Pencil :size="17" /></button>
+        <button type="button" class="plain-icon" aria-label="Delete event" @click="removing = true"><Trash2 :size="17" /></button>
+      </template>
       <div v-if="removing" class="event-details">
         <p>Delete “{{ detail.title }}” from your calendar?</p>
         <div class="modal-actions">
@@ -559,37 +567,29 @@ function showDay(day: string) {
           ><button class="calendar-danger" @click="remove">Delete event</button>
         </div>
       </div>
-      <div v-else class="event-details">
-        <p v-if="detail.description">{{ detail.description }}</p>
-        <p>
-          <CalendarDays />{{ formatDay(detail.day, { month: 'long', day: 'numeric', year: 'numeric' })
-          }}<template v-if="detail.day !== detail.endDay">
-            – {{ formatDay(detail.endDay, { month: 'long', day: 'numeric', year: 'numeric' }) }}</template
-          >
-        </p>
-        <p>
-          <Clock />{{ detail.allDay ? 'All day' : shortTime(detail.start) + ' – ' + shortTime(detail.end) }}
-        </p>
-        <p v-if="detail.location"><MapPin />{{ detail.location }}</p>
-        <div class="modal-actions">
-          <button class="calendar-secondary" @click="removing = true"><Trash2 :size="15" />Delete</button
-          ><button class="calendar-primary" @click="editEvent"><Pencil :size="15" />Edit Event</button>
-        </div>
+      <div v-else class="calendar-event-summary">
+        <div class="calendar-event-title"><CalendarDays aria-hidden="true" /><div><h3>{{ detail.title }}</h3>
+          <span v-if="detail.allDay" class="event-all-day">All Day</span>
+          <p v-if="detail.description">{{ detail.description }}</p></div></div>
+        <p class="summary-date"><i aria-hidden="true"></i><span><b>Starts</b> {{ formatDay(detail.day, { month: 'long', day: 'numeric', year: 'numeric' }) }} {{ detail.allDay ? '' : shortTime(detail.start) }}</span></p>
+        <p class="summary-date end-date"><i aria-hidden="true"></i><span><b>Ends</b> {{ formatDay(detail.endDay, { month: 'long', day: 'numeric', year: 'numeric' }) }} {{ detail.allDay ? '' : shortTime(detail.end) }}</span></p>
+        <p v-if="detail.location" class="event-place"><MapPin aria-hidden="true" />{{ detail.location }}</p>
       </div>
     </ShellDialog>
     <ShellDialog
       v-if="editing"
+      variant="form"
       :title="events.some((e) => e.key === editing?.key) ? 'Edit Event' : 'Add a New Event'"
       @close="editing = undefined"
     >
-      <form class="event-form" @submit.prevent="save">
-        <label>Event Name<input v-model="editing.title" autofocus required maxlength="150" /></label
-        ><label>Event Description<textarea v-model="editing.description" rows="2"></textarea></label
+      <form :id="eventFormId" class="event-form" @submit.prevent="save">
+        <label><span>Event Name <em>*</em></span><input v-model="editing.title" required maxlength="150" /></label
+        ><label>Event Description<input v-model="editing.description" /></label
         ><label>Event Location<input v-model="editing.location" /></label>
         <label class="all-day-choice"><input v-model="editing.allDay" type="checkbox" /> All Day</label>
         <div class="event-fields">
           <label
-            >Event Start Date<input
+            ><span>Event Start Date <em>*</em></span><input
               :value="editing.day"
               type="date"
               required
@@ -597,18 +597,20 @@ function showDay(day: string) {
           ><label v-if="!editing.allDay"
             >Event Start Time<input v-model="editing.start" type="time" required
           /></label>
+        </div>
+        <div class="event-fields">
           <label
-            >Event End Date<input v-model="editing.endDay" :min="editing.day" type="date" required /></label
+            ><span>Event End Date <em>*</em></span><input v-model="editing.endDay" :min="editing.day" type="date" required /></label
           ><label v-if="!editing.allDay"
             >Event End Time<input v-model="editing.end" type="time" required
           /></label>
         </div>
         <p v-if="formError" role="alert" class="error">{{ formError }}</p>
-        <div class="modal-actions">
-          <button type="button" class="calendar-secondary" @click="editing = undefined">Cancel</button
-          ><button class="calendar-primary">Submit</button>
-        </div>
       </form>
+      <template #footer>
+        <button type="button" class="calendar-secondary event-action" @click="editing = undefined">Cancel</button>
+        <button type="submit" :form="eventFormId" class="calendar-primary event-action">Submit</button>
+      </template>
     </ShellDialog>
   </section>
 </template>
@@ -1007,23 +1009,29 @@ function showDay(day: string) {
 }
 .event-form {
   display: grid;
-  gap: 1.15rem;
+  gap: calc(2.25 * var(--dialog-unit));
+  padding-bottom: calc(2.25 * var(--dialog-unit));
 }
 .event-form label {
   display: grid;
-  gap: 0.45rem;
-  font-weight: 600;
+  min-width: 0;
+  gap: calc(.5 * var(--dialog-unit));
+  font-size: calc(1.075 * var(--dialog-unit));
+  line-height: 1.5;
+  font-weight: 500;
 }
-.event-form label input:not([type='checkbox']),
-.event-form textarea {
+.event-form em { font-style: normal; color: var(--danger); }
+.event-form label input:not([type='checkbox']) {
   width: 100%;
   min-width: 0;
-  padding: 0.8rem 0.85rem;
-  border: 1px solid var(--border);
-  border-radius: 0.55rem;
-  background: var(--soft);
+  height: calc(3.05 * var(--dialog-unit) + 2px);
+  padding: calc(.775 * var(--dialog-unit)) var(--dialog-unit);
+  border: 1px solid transparent;
+  border-radius: calc(.95 * var(--dialog-unit));
+  background: var(--sidebar);
   color: var(--text);
-  font: inherit;
+  font-size: var(--dialog-unit);
+  line-height: 1.5;
 }
 .event-form .all-day-choice {
   display: flex;
@@ -1031,15 +1039,28 @@ function showDay(day: string) {
   gap: 0.6rem;
 }
 .all-day-choice input {
-  width: 16px;
-  height: 16px;
+  width: calc(1.75 * var(--dialog-unit));
+  height: calc(1.75 * var(--dialog-unit));
+  margin: 0;
   accent-color: var(--primary);
 }
 .event-fields {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(2.5 * var(--dialog-unit));
 }
+.event-action { padding: calc(.775 * var(--dialog-unit)) calc(1.5 * var(--dialog-unit)); border: 1px solid transparent; font-size: var(--dialog-unit); line-height: 1.5; border-radius: calc(.95 * var(--dialog-unit)); font-weight: 500; }
+.calendar-event-summary { display: grid; gap: calc(.5 * var(--dialog-unit)); }
+.calendar-event-title, .summary-date, .event-place { display: flex; align-items: center; gap: calc(1.25 * var(--dialog-unit)); }
+.calendar-event-title { align-items: flex-start; margin-bottom: calc(1.75 * var(--dialog-unit)); }
+.calendar-event-title h3 { display: inline; font-size: calc(1.35 * var(--dialog-unit)); }
+.calendar-event-title svg,.event-place svg { color: var(--icon); }
+.event-all-day { margin-inline-start: .75em; border-radius: .45em; background: var(--selected); color: var(--focus); padding: .25em .5em; }
+.summary-date i { flex: 0 0 10px; height: 10px; margin-inline: 6px; border-radius: 50%; background: var(--lime); }
+.end-date { margin-bottom: calc(1.75 * var(--dialog-unit)); }
+.end-date i { background: var(--danger); }
+:global(.calendar-detail-dialog .dialog-surface header:has(.sr-only)) { border: 0; justify-content: flex-end; }
+:global(.calendar-detail-dialog .dialog-surface:has(.sr-only) .dialog-content) { padding-block: 0 calc(5 * var(--dialog-unit)); }
 .modal-actions {
   justify-content: flex-end;
   gap: 0.65rem;
@@ -1148,9 +1169,6 @@ function showDay(day: string) {
   }
   .agenda-list time {
     width: 72px;
-  }
-  .event-fields {
-    gap: 0.65rem;
   }
 }
 </style>

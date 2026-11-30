@@ -7,10 +7,10 @@
       "children": [
         {"tag":"h2","children":["Create Campaign"]},
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -89,7 +89,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-6",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/overview"},"children":["Help Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -98,7 +102,11 @@
                           "class": "u-mb-10",
                           "children": [
                             {"tag":"label","class":"sc-required sc-label u-mb-3","children":["Campaign Name"]},
-                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"campaign_name","placeholder":"","value":"","type":"text","aria-label":"Campaign Name"}}
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field sc-form-control-lg",
+                              "attrs": {"name":"campaign_name","placeholder":"","value":"","type":"text","aria-label":"Campaign Name"}
+                            }
                           ]
                         },
                         {
@@ -119,34 +127,10 @@
                               ]
                             },
                             {
-                              "tag": "div",
-                              "class": "sc-image-input sc-image-input-empty sc-image-input-outline sc-image-input-placeholder",
-                              "children": [
-                                {"tag":"div","class":"sc-image-preview u-w-125px u-h-125px"},
-                                {
-                                  "tag": "label",
-                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
-                                  "attrs": {"title":"Change avatar"},
-                                  "children": [
-                                    {"tag":"icon","icon":"pencil","class":"u-fs-7"},
-                                    {"tag":"input","attrs":{"name":"avatar","accept":".png, .jpg, .jpeg","type":"file","aria-label":"Avatar"}},
-                                    {"tag":"input","attrs":{"name":"avatar_remove","type":"hidden","aria-label":"Avatar Remove"}}
-                                  ]
-                                },
-                                {
-                                  "tag": "span",
-                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
-                                  "action": {"kind":"close"},
-                                  "attrs": {"title":"Cancel avatar","aria-label":"Close"},
-                                  "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
-                                },
-                                {
-                                  "tag": "span",
-                                  "class": "sc-action sc-icon-action u-w-25px u-h-25px u-bg-body sc-btn-active-color-primary",
-                                  "attrs": {"title":"Remove avatar"},
-                                  "children": [{"tag":"icon","icon":"cross","class":"u-fs-2"}]
-                                }
-                              ]
+                              "tag": "profile-image",
+                              "image": "media/sections/svg-avatars-blank.svg",
+                              "background": "media/sections/svg-avatars-blank.svg",
+                              "attrs": {"aria-label":"company logo"}
                             },
                             {"tag":"div","children":["Allowed file types: png, jpg, jpeg."],"class":"sc-form-text"}
                           ]
@@ -296,7 +280,10 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-4",
-                              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Campaign Guidelines"]}]
+                              "children": [
+                                " If you need more info, please check ",
+                                {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Campaign Guidelines"]}
+                              ]
                             }
                           ]
                         },
@@ -305,8 +292,8 @@
                           "class": "u-mb-10",
                           "children": [
                             {
-                              "tag": "div",
-                              "attrs": {"id":"sec-kt_modal_create_campaign_files_upload"},
+                              "tag": "file-drop",
+                              "attrs": {"id":"sec-kt_modal_create_campaign_files_upload","name":"attachments"},
                               "children": [
                                 {
                                   "tag": "div",
@@ -611,7 +598,10 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-4",
-                              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Campaign Guidelines"]}]
+                              "children": [
+                                " If you need more info, please check ",
+                                {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Campaign Guidelines"]}
+                              ]
                             }
                           ]
                         },
@@ -762,7 +752,10 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-4",
-                              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Campaign Guidelines"]}]
+                              "children": [
+                                " If you need more info, please check ",
+                                {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Campaign Guidelines"]}
+                              ]
                             }
                           ]
                         },
@@ -791,17 +784,23 @@
                                   "tag": "button",
                                   "class": "sc-action sc-outline sc-active sc-btn-outline-dashed sc-btn-active-light-primary",
                                   "attrs": {"id":"sec-kt_modal_create_campaign_duration_all","type":"button"},
-                                  "children": [" Continuous duration",{"tag":"br"},{"tag":"span","class":"u-fs-7","children":["Your ad will run continuously for a daily budget."]}]
+                                  "children": [" Continuous duration",{"tag":"br"},{"tag":"span","class":"u-fs-7","children":["Your ad will run continuously for a daily budget."]}],
+                                  "action": {"kind":"duration","value":"continuous"}
                                 },
                                 {
                                   "tag": "button",
                                   "class": "sc-action sc-outline sc-btn-outline-dashed sc-btn-active-light-primary",
                                   "attrs": {"id":"sec-kt_modal_create_campaign_duration_fixed","type":"button"},
-                                  "children": [" Fixed duration",{"tag":"br"},{"tag":"span","class":"u-fs-7","children":["Your ad will run on the specified dates only."]}]
+                                  "children": [" Fixed duration",{"tag":"br"},{"tag":"span","class":"u-fs-7","children":["Your ad will run on the specified dates only."]}],
+                                  "action": {"kind":"duration","value":"fixed"}
                                 }
                               ]
                             },
-                            {"tag":"input","class":"sc-field sc-solid-field u-d-none","attrs":{"id":"sec-kt_modal_create_campaign_datepicker","placeholder":"Pick date & time"}}
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field u-d-none",
+                              "attrs": {"id":"sec-kt_modal_create_campaign_datepicker","placeholder":"Pick date & time","name":"campaign_date","type":"datetime-local"}
+                            }
                           ]
                         },
                         {
@@ -867,7 +866,8 @@
                               "tag": "button",
                               "class": "sc-action sc-large-action sc-button-light u-me-3",
                               "attrs": {"id":"sec-kt_modal_create_campaign_create_new","type":"button"},
-                              "children": [" Create New Campaign "]
+                              "children": [" Create New Campaign "],
+                              "action": {"kind":"wizard","value":"restart"}
                             },
                             {"tag":"a","class":"sc-action sc-large-action sc-button-primary","attrs":{"title":"Coming Soon","href":"#"},"children":[" View Campaign "]}
                           ]
@@ -925,5 +925,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"fullscreen":true}
 }

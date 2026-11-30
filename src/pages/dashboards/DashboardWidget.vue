@@ -18,7 +18,9 @@ import {
   Users,
   X,
 } from '@lucide/vue'
+import { openTemplateDialog } from '../../components/templateDialog'
 import WidgetChart from './WidgetChart.vue'
+import WidgetActionMenu from '../../components/WidgetActionMenu.vue'
 import FeaturedProject from './FeaturedProject.vue'
 import ChartRing from '../../components/ChartRing.vue'
 import WidgetSchedule from './WidgetSchedule.vue'
@@ -28,6 +30,13 @@ import { localRoute, media, type Widget, type Cell } from './types'
 const props = defineProps<{ widget: Widget }>()
 const w = computed(() => props.widget),
   k = computed(() => w.value.type)
+const quickActions = new Set([
+  'index-2', 'index-3', 'index-4', 'index-8', 'index-9',
+  'marketing-0', 'marketing-2', 'marketing-4', 'marketing-5',
+  'social-0', 'social-6', 'social-8', 'social-10', 'bidding-3', 'projects-8', 'online-courses-0',
+])
+const paymentsMenu = computed(() => ['index-6', 'index-10', 'marketing-1'].includes(w.value.key))
+const hasActionMenu = computed(() => paymentsMenu.value || quickActions.has(w.value.key))
 const tab = ref(w.value.initial || 0)
 const active = computed(() => w.value.tabs?.[tab.value])
 const data = computed(() => active.value?.text ?? w.value.text ?? [])
@@ -52,9 +61,8 @@ const chart = computed(() => active.value?.chart ?? w.value.chart)
 const modal = useTemplateRef<HTMLDialogElement>('modal')
 const menu = useTemplateRef<HTMLDetailsElement>('menu')
 const detail = ref({ title: '', lines: [] as string[] })
-const formType = ref(''),
-  entry = ref<string | number>(''),
-  issue = ref('')
+const notice = ref('')
+const logisticsHint = ref(false)
 const key = 'good.dashboard.' + w.value.key
 function readRecords(): { label: string; value: string; group?: string }[] {
   try {
@@ -79,7 +87,10 @@ const rows = computed<Cell[]>(() => {
     ...original.filter((row) => row.text[0] === 'Add Vehicle'),
   ]
 })
-const lastBid = computed(() => records.value.find((record) => record.label === 'Place a Bid')?.value)
+const lastBid = computed(() => {
+  const saved = records.value.find((record) => record.label === 'Place a Bid')?.value
+  return saved && (/^[\d.]+$/.test(saved) ? saved + ' ETH' : saved)
+})
 const completedAction = (label: string) =>
   ['Get Reward', 'Join Event', 'Continue'].includes(label) &&
   records.value.some((record) => record.label === label && record.value === (data.value[0] || w.value.title))
@@ -169,79 +180,61 @@ const tileAction = computed(() =>
         }[k.value]
 )
 async function show(title: string, lines: string[] = []) {
-  formType.value = ''
   detail.value = { title, lines: lines.filter(Boolean) }
   if (menu.value) menu.value.open = false
   await nextTick()
   if (!modal.value?.open) modal.value?.showModal()
 }
-function edit(label: string) {
-  entry.value = ''
-  issue.value = ''
-  formType.value = label
-  detail.value = { title: label, lines: [] }
-  if (menu.value) menu.value.open = false
-  if (!modal.value?.open) modal.value?.showModal()
+function recordAction(label: string, value: string) {
+  const updated = [{ label, value, group: active.value?.label }, ...records.value]
+  try {
+    localStorage.setItem(key, JSON.stringify(updated))
+    records.value = updated
+    notice.value = ''
+  } catch {
+    notice.value = 'Could not save this change in your browser.'
+  }
 }
-function perform(label: string, path?: string) {
-  if (path) {
-    window.location.assign(localRoute(path))
-    return
-  }
-  if (['Create App', 'Create Campaign', 'Add Vehicle', 'Start Now', 'Place a Bid'].includes(label)) {
-    edit(label)
-    return
-  }
+function openAction(dialog: string, label: string) {
+  openTemplateDialog(dialog, (values) => {
+    if (label === 'Create Campaign' && typeof values.campaign_name === 'string') {
+      recordAction(label, values.campaign_name.trim())
+    } else if (label === 'Place a Bid' && typeof values.bid_amount === 'string') {
+      const amount = Number(values.bid_amount)
+      if (!Number.isFinite(amount) || amount <= 0) return
+      const coins: Record<string, string> = { '1': 'BTC', '2': 'BNB', '3': 'LINK', '4': 'Coin', '5': 'ETH', '6': 'FIL' }
+      const currency = values.currency_type === 'crypto'
+        ? coins[String(values.currency_crypto)]
+        : String(values.currency_dollar || 'USD')
+      recordAction(label, amount + ' ' + currency)
+    } else if (['Continue', 'Join Event', 'Get Reward'].includes(label)) {
+      recordAction(label, data.value[0] || w.value.title)
+    }
+  })
+}
+function perform(label: string, dialog?: string) {
+  if (dialog) return openAction(dialog, label)
+  if (label === 'Create Campaign' || label === 'Join Event') return openAction('create-campaign', label)
+  if (label === 'Continue') return openAction('create-app', label)
   if (label === 'Skip This') {
     tab.value = (tab.value + 1) % (w.value.tabs?.length || 1)
     return
   }
-  if (label === 'Join Event' || label === 'Continue' || label === 'Get Reward') {
-    saveAction(label, data.value[0] || w.value.title, true)
-    return
-  }
-  if (label === 'Upgrade Plan') {
-    edit(label)
+  const path = label === 'History' ? 'apps/ecommerce/catalog/add-product'
+    : ['logistics-6', 'logistics-7'].includes(w.value.key) && label === 'View All' ? 'apps/ecommerce/sales/listing' : ''
+  if (path) {
+    window.location.assign(localRoute(path))
     return
   }
   void show(label === 'View Item' ? w.value.title : label, [
     w.value.title,
-    ...(rows.value.length
-      ? rows.value.map((r) => r.text.join(' · '))
-      : (active.value?.text ?? w.value.text ?? []).filter((v) => v !== label)),
-    ...(tableRows.value.length ? tableRows.value.map((r) => r[0]?.text.join(' · ') ?? '') : []),
+    ...(rows.value.length ? rows.value.map((r) => r.text.join(' · ')) : data.value.filter((v) => v !== label)),
+    ...tableRows.value.map((r) => r[0]?.text.join(' · ') ?? ''),
   ])
 }
-function saveAction(label: string, value: string | number, immediate = false) {
-  const clean = String(value).trim()
-  if (!clean) {
-    issue.value = 'Enter a value to continue.'
-    return
-  }
-  if (label === 'Place a Bid') {
-    const previous = Number.parseFloat(
-      lastBid.value ?? (k.value === 'auction' ? data.value[7] : undefined) ?? '0'
-    )
-    if (!Number.isFinite(Number(clean)) || Number(clean) <= previous) {
-      issue.value = 'Enter a bid greater than ' + previous + ' ETH.'
-      return
-    }
-  }
-  const updated = [{ label, value: clean, group: active.value?.label }, ...records.value]
-  try {
-    localStorage.setItem(key, JSON.stringify(updated))
-  } catch {
-    issue.value = 'Could not save this change in your browser.'
-    return
-  }
-  records.value = updated
-  void show(
-    immediate
-      ? { 'Join Event': 'Event joined', Continue: 'Lesson opened', 'Get Reward': 'Reward claimed' }[label] ||
-          label
-      : label + ' saved',
-    [clean, 'Saved in this browser.']
-  )
+function inspectRecord(title: string, lines: string[]) {
+  if (k.value === 'agenda') openTemplateDialog('create-project')
+  else void show(title, lines)
 }
 function exportRows() {
   const values = tableRows.value.length
@@ -286,17 +279,6 @@ const toolbarTabs = computed(() =>
   ['agent', 'schedule', 'performance', 'course', 'event'].includes(k.value)
 )
 const labelParts = (text: string) => text.split(' ')
-const promptLabel = computed(
-  () =>
-    ({
-      'Place a Bid': 'Bid amount (ETH)',
-      'Start Now': 'Shipment reference',
-      'Create App': 'App name',
-      'Create Campaign': 'Campaign name',
-      'Add Vehicle': 'Vehicle name',
-      'Upgrade Plan': 'Plan name',
-    })[formType.value] || 'Name'
-)
 </script>
 
 <template>
@@ -309,6 +291,7 @@ const promptLabel = computed(
         <small v-if="k === 'plan'">{{ data[0] }}</small>
         <h2 v-if="k === 'mobile'">Have you tried new<br /><b>Mobile Application ?</b></h2>
         <h2 v-else-if="k === 'invoice'">Have your tried new<br /><b>Invoice Manager?</b></h2>
+        <h2 v-else-if="k === 'bonus'">{{ data[0] }} <a :href="localRoute('pages/user-profile/overview')">{{ data[1] }}</a> {{ data[2] }}</h2>
         <h2 v-else>{{ w.title }}</h2>
         <p v-if="k === 'bonus'">{{ data[3] }}</p>
         <p v-if="k === 'plan'">{{ data[2] }}</p>
@@ -327,7 +310,7 @@ const promptLabel = computed(
               class="rd-button"
               :class="{ primary: i === 0 }"
               :disabled="completedAction(a.label)"
-              @click="perform(a.label)"
+              @click="perform(a.label, a.dialog)"
             >
               {{ actionText(a.label) }}
             </button></template
@@ -335,7 +318,7 @@ const promptLabel = computed(
         </div>
       </div>
     </template>
-    <FeaturedProject v-else-if="k === 'featured'" :widget="w" :data="data" @inspect="show(w.title,data)" />
+    <FeaturedProject v-else-if="k === 'featured'" :widget="w" :data="data" />
     <template v-else-if="['auction','nft'].includes(k)">
       <div class="rd-art-block">
         <button
@@ -347,22 +330,22 @@ const promptLabel = computed(
         ></button>
         <div class="rd-art-info">
           <small v-if="k !== 'nft'">{{ data[0] }}</small>
-          <h2>{{ w.title }}</h2>
+          <h2><a v-if="k === 'auction'" :href="localRoute('apps/projects/users')">{{ w.title }}</a><template v-else>{{ w.title }}</template></h2>
           <template v-if="k === 'auction'"
             ><div class="rd-art-creds">
-              <span>Creator <strong>Robert Fox</strong></span
+              <span>Creator <strong><a :href="localRoute('apps/projects/users')">Robert Fox</a></strong></span
               ><span>Instant Price <strong>4.2 ETH</strong></span>
             </div>
             <div class="rd-art-stats">
               <span
-                >Last Bid <b>{{ lastBid ? lastBid + ' ETH' : data[7] }}</b
-                ><small>{{ data[8] }}</small></span
+                >Last Bid <b>{{ lastBid || data[7] }}</b
+                ><small v-if="!lastBid">{{ data[8] }}</small></span
               ><span>Ending in <b>06h 52m 47s</b></span>
             </div></template
           >
           <template v-else
             ><p>
-              {{ data[1] }} <b>{{ lastBid ? lastBid + ' ETH' : data[2] }}</b>
+              {{ lastBid ? 'Last Bid:' : data[1] }} <b>{{ lastBid || data[2] }}</b>
             </p></template
           >
           <div class="rd-actions">
@@ -375,7 +358,7 @@ const promptLabel = computed(
                 class="rd-button"
                 :class="{ primary: i === 0 }"
                 :disabled="completedAction(a.label)"
-                @click="perform(a.label)"
+                @click="perform(a.label, a.dialog)"
               >
                 {{ actionText(a.label) }}
               </button></template
@@ -394,7 +377,8 @@ const promptLabel = computed(
         <template v-if="k === 'tasks'"
           ><div class="rd-task-banner" :style="{ backgroundImage: 'url(' + media(w.images?.[0] || '') + ')' }">
             <h2>My Tasks</h2>
-            <p>You have 4 tasks to complete</p>
+            <p>You have <a :href="localRoute('pages/user-profile/projects')">4 tasks</a> to complete</p>
+            <WidgetActionMenu :label="w.title + ' actions'" report @report="exportRows" />
           </div>
           <div class="rd-task-grid">
             <button
@@ -410,6 +394,7 @@ const promptLabel = computed(
         <template v-else-if="k === 'facebook'"
           ><div class="rd-facebook-title">
             <b>f</b><span>Facebook Campaign <small>Active</small></span>
+            <WidgetActionMenu :label="w.title + ' actions'" report @report="exportRows" />
           </div>
           <div class="rd-facebook-values">
             <span
@@ -447,18 +432,7 @@ const promptLabel = computed(
           </div>
           <div v-if="k === 'heroes'" class="rd-heroes">
             <b>Today’s Heroes</b
-            ><button
-              @click="
-                () => {
-                  show('Today’s Heroes', [
-                    'Michael Eberon',
-                    'Melody Macy',
-                    'Barry Walter',
-                    '42 more professionals',
-                  ])
-                }
-              "
-            >
+            ><button aria-label="Browse users" @click="openTemplateDialog('view-users')">
               <span>A</span><img v-if="w.images?.[0]" :src="media(w.images[0])" alt="" /><span>S</span
               ><img v-if="w.images?.[1]" :src="media(w.images[1])" alt="" /><span>P</span
               ><img v-if="w.images?.[2]" :src="media(w.images[2])" alt="" /><span>+42</span>
@@ -508,6 +482,13 @@ const promptLabel = computed(
             ><label>To<input type="date" v-model="rangeTo" :min="rangeFrom" /></label>
           </div>
         </details>
+        <span v-else-if="w.key === 'logistics-5' || w.key === 'logistics-9'" class="rd-logistics-hint"
+          @pointerenter="logisticsHint = true" @pointerleave="logisticsHint = false">
+          <button type="button" class="rd-button" :aria-describedby="logisticsHint ? w.key + '-tip' : undefined"
+            @focus="logisticsHint = true" @blur="logisticsHint = false" @click="logisticsHint = true"
+            @keydown.esc="logisticsHint = false">{{ tileAction }}</button>
+          <span v-if="logisticsHint" :id="w.key + '-tip'" role="tooltip">Logistics App is coming soon</span>
+        </span>
         <button
           v-else-if="tileAction"
           class="rd-button"
@@ -516,6 +497,7 @@ const promptLabel = computed(
         >
           {{ tileAction }}
         </button>
+        <WidgetActionMenu v-else-if="hasActionMenu" :label="w.title + ' actions'" :payments="paymentsMenu" :report="!paymentsMenu" @report="exportRows" />
         <details v-else ref="menu" class="rd-menu">
           <summary class="rd-icon" :aria-label="w.title + ' actions'"><Ellipsis :size="15" /></summary>
           <div>
@@ -524,6 +506,7 @@ const promptLabel = computed(
             ><button @click="exportRows()">Download CSV</button>
           </div>
         </details>
+        <WidgetActionMenu v-if="k === 'agent'" :label="w.title + ' actions'" report @report="exportRows" />
       </header>
       <div
         v-if="w.tabs?.length && k !== 'campaigns' && k !== 'social-stats' && !toolbarTabs"
@@ -554,7 +537,7 @@ const promptLabel = computed(
           v-if="k === 'featured-campaigns'"
           class="rd-add-campaign"
           aria-label="Create featured campaign"
-          @click="edit('Create Campaign')"
+          @click="perform('Create Campaign')"
         >
           <SquarePlus :size="27" />
         </button>
@@ -581,7 +564,7 @@ const promptLabel = computed(
         @select="show"
       />
       <WidgetSchedule v-if="k === 'schedule'" :period="tab" @select="show" />
-      <WidgetRecords v-if="listKind" :kind="k" :rows="rows" @select="show" @add="edit('Add Vehicle')" />
+      <WidgetRecords v-if="listKind" :kind="k" :rows="rows" @select="inspectRecord" />
       <WidgetChart v-if="chart && k === 'networks'" :chart="chart" compact />
       <template v-if="k === 'course' || k === 'event'"
         ><div class="rd-course-content">
@@ -625,26 +608,14 @@ const promptLabel = computed(
         <button v-for="(slide, i) in w.tabs" :key="slide.label" :aria-label="slide.label" :aria-pressed="tab === i" @click="tab = i">{{ slide.label }}</button>
       </div>
     </template>
-    <dialog ref="modal" class="rd-dialog" @click.self="modal?.close()">
+    <p v-if="notice" role="status">{{ notice }}</p>
+    <dialog ref="modal" class="rd-dialog" :aria-label="detail.title" @click.self="modal?.close()">
       <article>
         <header>
           <h2>{{ detail.title }}</h2>
           <button class="rd-icon" aria-label="Close dialog" @click="modal?.close()"><X :size="16" /></button>
         </header>
-        <form v-if="formType" @submit.prevent="saveAction(formType, entry)">
-          <label
-            >{{ promptLabel
-            }}<input
-              v-model="entry"
-              required
-              :type="formType === 'Place a Bid' ? 'number' : 'text'"
-              :step="formType === 'Place a Bid' ? 'any' : undefined"
-              maxlength="100"
-          /></label>
-          <p v-if="issue" role="alert">{{ issue }}</p>
-          <button class="rd-button primary">Save locally</button>
-        </form>
-        <div v-else>
+        <div>
           <p v-for="(item, i) in detail.lines" :key="i">{{ item }}</p>
           <button class="rd-button" @click="modal?.close()">Close</button>
         </div>

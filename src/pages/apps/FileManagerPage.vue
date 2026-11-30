@@ -1,11 +1,13 @@
 <script setup lang="ts">
-import { computed, ref, watch, onBeforeUnmount, useTemplateRef } from 'vue'
+import { computed, nextTick, ref, shallowRef, watch, onMounted, onBeforeUnmount, useTemplateRef } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import {
   ArrowUpFromLine,
+  Check,
   ChevronLeft,
   ChevronRight,
   Download,
+  Ellipsis,
   FileText,
   Folder,
   FolderOpen,
@@ -16,12 +18,17 @@ import {
   X,
 } from '@lucide/vue'
 import AppNode from './AppNode.vue'
+import AppPopup from './AppPopup.vue'
+import ShellDialog from '../../components/ShellDialog.vue'
 import PageButtons from './PageButtons.vue'
 import type { ApplicationPage } from './model'
 import {
   addEntries,
+  changeEntry,
+  prepareFileManager,
   fileContent,
   fixtureEntries,
+  fileSize,
   localEntries,
   saveDownload,
   validName,
@@ -55,11 +62,42 @@ const search = ref(''),
 const selected = ref<string[]>([]),
   entryName = ref(''),
   pending = ref<File[]>([]),
-  form = ref<'new' | 'upload' | 'info'>('new'),
+  form = ref<'new' | 'upload' | 'info' | 'rename' | 'move' | 'delete'>(),
   detail = ref<FileEntry>(),
   busy = ref(false)
-const dialog = useTemplateRef<HTMLDialogElement>('dialog'),
+const folderInput = useTemplateRef<HTMLInputElement>('folderInput'),
   input = useTemplateRef<HTMLInputElement>('input')
+const menu = shallowRef<{ item: FileEntry; anchor: HTMLElement; share: boolean }>()
+const shareReady = ref(false)
+const destination = ref(''), folders = ref<FileEntry[]>([])
+let shareTimer: ReturnType<typeof setTimeout>
+function fileMenu(event: MouseEvent, item: FileEntry, share = false) {
+  const anchor = event.currentTarget as HTMLElement
+  clearTimeout(shareTimer)
+  if (menu.value?.anchor === anchor) { menu.value = undefined; return }
+  menu.value = { item, anchor, share }
+  shareReady.value = false
+  if (share) shareTimer = setTimeout(() => {
+    shareReady.value = true
+    if (event.detail === 0) nextTick(() => document.querySelector<HTMLInputElement>('.fm-share input')?.focus())
+  }, 350)
+  else if (event.detail === 0) nextTick(() => document.querySelector<HTMLButtonElement>('.fm-popover button')?.focus())
+}
+function outsideMenu(event: PointerEvent) {
+  if (menu.value && event.target instanceof Element && !event.target.closest('.fm-icons,.fm-popover')) menu.value = undefined
+}
+function closeMenuOnEscape(event: KeyboardEvent) {
+  if (menu.value && event.key === 'Escape') { menu.value.anchor.focus(); menu.value = undefined }
+}
+onMounted(() => {
+  document.addEventListener('pointerdown', outsideMenu)
+  document.addEventListener('keydown', closeMenuOnEscape)
+})
+onBeforeUnmount(() => {
+  clearTimeout(shareTimer)
+  document.removeEventListener('pointerdown', outsideMenu)
+  document.removeEventListener('keydown', closeMenuOnEscape)
+})
 let serial = 0,
   timer: ReturnType<typeof setTimeout>
 function say(msg: string) {
@@ -83,10 +121,11 @@ async function refresh() {
     here = directory.value
   loading.value = true
   try {
+    await prepareFileManager()
     const result = await localEntries(here)
-    if (n === serial) local.value = result.reverse()
+    if (n === serial) local.value = [...result.filter(i => i.local).reverse(), ...result.filter(i => !i.local)]
   } catch {
-    if (n === serial) say('Browser storage is unavailable. Sample items are still available.')
+    if (n === serial) { local.value = original.value; say('Browser storage is unavailable. Sample items are still available.') }
   } finally {
     if (n === serial) loading.value = false
   }
@@ -94,6 +133,9 @@ async function refresh() {
 watch(
   [directory, mode],
   () => {
+    form.value = undefined
+    menu.value = undefined
+    pending.value = []
     selected.value = []
     page.value = 1
     search.value = ''
@@ -102,7 +144,7 @@ watch(
   },
   { immediate: true },
 )
-const entries = computed(() => [...local.value, ...original.value])
+const entries = computed(() => local.value)
 const visible = computed(() => {
   const result = entries.value.filter((e) => e.name.toLowerCase().includes(search.value.trim().toLowerCase()))
   const key = sortedBy.value
@@ -149,24 +191,59 @@ function open(path: string) {
 function childPath(entry: FileEntry) {
   return [entry.parent, entry.name].filter(Boolean).join('/')
 }
-function show(kind: 'new' | 'upload' | 'info', item?: FileEntry) {
+function show(kind: NonNullable<typeof form.value>, item?: FileEntry) {
   form.value = kind
-  entryName.value = ''
+  menu.value = undefined
+  entryName.value = kind === 'rename' && item ? item.name : ''
   pending.value = []
   error.value = ''
   detail.value = item
-  dialog.value?.showModal()
+  if (kind === 'new' || kind === 'rename') void nextTick(() => {
+    const field = folderInput.value ?? document.querySelector<HTMLInputElement>('.fm-folder-form input')
+    field?.focus()
+    field?.select()
+  })
+  if (kind === 'move') {
+    destination.value = ''
+    folders.value = []
+    void localEntries('').then(rows => {
+      const unique = new Map(rows.filter(row => row.type === 'folder' && row.name !== item?.name).map(row => [row.name,row]))
+      folders.value = [...unique.values()]
+    }).catch(() => { error.value = 'Could not read the folder list.' })
+  }
+}
+async function change() {
+  if (!detail.value || busy.value) return
+  const action = form.value
+  busy.value = true
+  try {
+    const item = detail.value
+    await changeEntry(item, action === 'delete' ? undefined : {
+      name: action === 'rename' ? entryName.value : item.name,
+      parent: action === 'move' ? destination.value : item.parent,
+    })
+    await refresh()
+    selected.value = []
+    form.value = undefined
+    say(action === 'delete' ? 'Item deleted.' : action === 'move' ? 'Item moved.' : 'Item renamed.')
+  } catch (e) { error.value = e instanceof Error ? e.message : 'The item could not be updated.' }
+  finally { busy.value = false }
+}
+function enqueue(files: File[]) {
+  const allowed = files.filter(file => file.size <= 1024 * 1024)
+  pending.value.push(...allowed)
+  error.value = allowed.length === files.length ? '' : 'Each file must be 1 MB or smaller.'
 }
 function choose(e: Event) {
   const control = e.target as HTMLInputElement
-  pending.value.push(...Array.from(control.files || []))
+  enqueue(Array.from(control.files || []))
   control.value = ''
 }
-async function store() {
+async function store(batch?: File[]) {
   if (busy.value) return
   error.value = ''
   try {
-    const items = form.value === 'new' ? [validName(entryName.value)] : pending.value
+    const items = form.value === 'new' ? [validName(entryName.value)] : batch ?? pending.value
     if (!items.length) throw new Error('Choose at least one file.')
     const known = new Set(entries.value.map((i) => i.name.toLowerCase()))
     for (const item of items) {
@@ -179,8 +256,9 @@ async function store() {
     await refresh()
     search.value = ''
     page.value = 1
-    dialog.value?.close()
     say(form.value === 'new' ? 'Folder created.' : 'Files uploaded.')
+    if (batch) pending.value = pending.value.filter(file => !batch.includes(file))
+    if (!batch || !pending.value.length) form.value = undefined
   } catch (e) {
     error.value = e instanceof Error ? e.message : 'The files could not be saved.'
   } finally {
@@ -201,19 +279,6 @@ async function archive(items: FileEntry[]) {
     files.push({ name, blob: new Blob([]) })
     const path = childPath(entry),
       children = await localEntries(path)
-    if (
-      !entry.local &&
-      (!entry.parent || entry.parent === 'demo1') &&
-      ['account', 'assets', 'widgets', 'media'].includes(entry.name)
-    ) {
-      const url = import.meta.env.BASE_URL + 'data/apps/file-manager/files.json'
-      const sample = (await (await fetch(url)).json()) as ApplicationPage
-      let seeded = fixtureEntries(sample, path)
-      if (entry.name === 'widgets') seeded = seeded.filter((e) => /^widgets-/.test(e.name))
-      if (entry.name === 'assets' || entry.name === 'media')
-        seeded = seeded.filter((e) => e.name.endsWith('.jpg'))
-      children.push(...seeded)
-    }
     for (const child of children) await collect(child, name)
   }
   for (const item of items) await collect(item)
@@ -233,11 +298,14 @@ async function download(items: FileEntry[]) {
     busy.value = false
   }
 }
-async function share(item: FileEntry) {
+function shareUrl(item: FileEntry) {
   const link = new URL(folderLink(item.type === 'folder' ? childPath(item) : item.parent), location.href)
   if (item.type === 'file') link.searchParams.set('file', item.name)
+  return link.href
+}
+async function share(item: FileEntry) {
   try {
-    await navigator.clipboard.writeText(link.href)
+    await navigator.clipboard.writeText(shareUrl(item))
     say('Link copied. Local uploads are available in this browser.')
   } catch {
     say('Your browser could not copy the link.')
@@ -247,7 +315,7 @@ watch(
   [entries, () => route.query.file],
   () => {
     const item = entries.value.find((e) => e.type === 'file' && e.name === route.query.file)
-    if (item && !dialog.value?.open) show('info', item)
+    if (item && !form.value) show('info', item)
   },
   { flush: 'post' },
 )
@@ -327,6 +395,18 @@ watch(
             </tr>
           </thead>
           <tbody>
+            <tr v-if="form === 'new'">
+              <td></td>
+              <td colspan="4">
+                <form class="fm-folder-form" @submit.prevent="store()" @keydown.esc.stop="form = undefined">
+                  <Folder :size="22" />
+                  <input ref="folderInput" v-model="entryName" maxlength="160" required autocomplete="off" aria-label="Folder name" placeholder="Enter the folder name" />
+                  <button type="submit" class="fm-icon" aria-label="Create folder" :disabled="busy"><Check :size="17" /></button>
+                  <button type="button" class="fm-icon" aria-label="Cancel new folder" :disabled="busy" @click="form = undefined"><X :size="16" /></button>
+                </form>
+                <span v-if="error" role="alert">{{ error }}</span>
+              </td>
+            </tr>
             <tr v-for="item in rows" :key="item.id">
               <td>
                 <input
@@ -337,8 +417,14 @@ watch(
                 />
               </td>
               <td>
+                <form v-if="form === 'rename' && detail?.id === item.id" class="fm-folder-form" @submit.prevent="change" @keydown.esc.stop="form = undefined">
+                  <input v-model="entryName" required maxlength="160" aria-label="New name" />
+                  <button class="fm-icon" type="submit" :disabled="busy" aria-label="Save name"><Check :size="16" /></button>
+                  <button class="fm-icon" type="button" :disabled="busy" aria-label="Cancel rename" @click="form = undefined"><X :size="16" /></button>
+                  <span v-if="error" role="alert">{{ error }}</span>
+                </form>
                 <a
-                  v-if="item.type === 'folder'"
+                  v-else-if="item.type === 'folder'"
                   class="fm-name"
                   :href="folderLink(childPath(item))"
                   @click.prevent="open(childPath(item))"
@@ -351,15 +437,16 @@ watch(
               <td>{{ item.modified }}</td>
               <td>
                 <div class="fm-icons">
-                  <button class="fm-icon" :aria-label="'Copy link to ' + item.name" @click="share(item)">
+                  <button class="fm-icon" :aria-label="'Share link to ' + item.name" :aria-expanded="menu?.item.id === item.id && menu.share" @click="fileMenu($event,item,true)">
                     <Link :size="15" /></button
                   ><button
                     class="fm-icon"
-                    :aria-label="'Download ' + item.name"
+                    :aria-label="'Actions for ' + item.name"
+                    :aria-expanded="menu?.item.id === item.id && !menu.share"
                     :disabled="busy"
-                    @click="download([item])"
+                    @click="fileMenu($event,item)"
                   >
-                    <Download :size="15" />
+                    <Ellipsis :size="15" />
                   </button>
                 </div>
               </td>
@@ -390,61 +477,66 @@ watch(
         </template>
       </div>
     </div>
-    <dialog
-      ref="dialog"
-      class="fm-dialog"
-      :aria-label="form === 'new' ? 'New Folder' : form === 'upload' ? 'Upload Files' : 'File details'"
-      @click.self="!busy && dialog?.close()"
-    >
-      <header>
-        <h2>{{ form === 'new' ? 'New Folder' : form === 'upload' ? 'Upload Files' : detail?.name }}</h2>
-        <button class="fm-icon" aria-label="Close dialog" :disabled="busy" @click="dialog?.close()">
-          <X :size="16" />
-        </button>
-      </header>
-      <form v-if="form !== 'info'" @submit.prevent="store">
-        <label v-if="form === 'new'" class="fm-field"
-          >Folder name<input v-model="entryName" maxlength="160" required autofocus autocomplete="off"
-        /></label>
-        <template v-else
-          ><label
-            class="fm-drop"
-            @dragover.prevent
-            @drop.prevent="pending.push(...Array.from($event.dataTransfer?.files || []))"
-            ><UploadCloud :size="24" /><strong>Drop files here or choose files</strong
-            ><input ref="input" type="file" multiple aria-label="Choose files" @change="choose"
-          /></label>
-          <ul v-if="pending.length">
-            <li v-for="(f, i) in pending" :key="i">
-              {{ f.name
-              }}<button
-                type="button"
-                class="fm-icon"
-                :aria-label="'Remove ' + f.name"
-                @click="pending.splice(i, 1)"
-              >
-                <X :size="13" />
-              </button>
-            </li></ul
-        ></template>
+    <AppPopup v-if="menu" :key="menu.item.id + ':' + menu.share" :anchor="menu.anchor" :label="menu.share ? 'Share file link' : 'File actions'" look="fm-popover">
+      <template v-if="menu.share">
+        <div v-if="!shareReady" class="fm-share">Generating Share Link…</div>
+        <div v-else class="fm-share">
+          <strong>Share Link Generated</strong>
+          <input :value="shareUrl(menu.item)" aria-label="Share link" readonly @focus="($event.target as HTMLInputElement).select()" />
+          <small>Read only. <a :href="'?page=apps/file-manager/settings'">Change permissions</a></small>
+          <button class="fm-btn" @click="share(menu.item)">Copy link</button>
+        </div>
+      </template>
+      <template v-else>
+        <button @click="download([menu.item]); menu = undefined">Download File</button>
+        <button @click="show('rename',menu.item)">Rename</button>
+        <button @click="show('move',menu.item)">Move to folder</button>
+        <button class="fm-danger" @click="show('delete',menu.item)">Delete</button>
+      </template>
+    </AppPopup>
+    <ShellDialog v-if="form === 'move'" variant="form" title="Move to folder" :busy="busy" @close="form = undefined">
+      <form class="fm-move-form" @submit.prevent="change">
+        <div class="fm-destinations">
+          <label v-if="directory"><input type="radio" name="move-destination" value="" v-model="destination" /><Folder :size="20" />html</label>
+          <label v-for="folder in folders" :key="folder.id"><input type="radio" name="move-destination" :value="folder.name" v-model="destination" /><Folder :size="20" />{{ folder.name }}</label>
+        </div>
         <p v-if="error" role="alert">{{ error }}</p>
-        <footer>
-          <button type="button" class="fm-btn" :disabled="busy" @click="dialog?.close()">Cancel</button
-          ><button class="fm-btn fm-primary" :disabled="busy || (form === 'upload' && !pending.length)">
-            {{ form === 'new' ? 'Create folder' : 'Upload' }}
-          </button>
-        </footer>
+        <button class="fm-btn fm-primary" :disabled="busy || destination === directory">Save</button>
       </form>
-      <template v-else-if="detail"
-        ><p>{{ detail.size }} · {{ detail.modified }}</p>
-        <p v-if="!detail.local">Reference listing. Download a local sample of this file.</p>
-        <footer>
-          <button class="fm-btn fm-primary" :disabled="busy" @click="download([detail!])">
-            <Download :size="15" />Download file
-          </button>
-        </footer></template
-      >
-    </dialog>
+    </ShellDialog>
+    <ShellDialog v-else-if="form === 'delete' && detail" title="Delete item" :busy="busy" @close="form = undefined">
+      <p>Are you sure you want to delete {{ detail.name }}?</p>
+      <p v-if="error" role="alert">{{ error }}</p>
+      <div class="fm-upload-actions"><button class="fm-btn" :disabled="busy" @click="form = undefined">No, cancel</button><button class="fm-btn fm-danger" :disabled="busy" @click="change">Yes, delete!</button></div>
+    </ShellDialog>
+    <ShellDialog v-else-if="form === 'upload'" variant="form" title="Upload files" class="file-upload-dialog" :busy="busy" @close="form = undefined">
+      <div class="fm-upload-queue" @dragover.prevent @drop.prevent="enqueue(Array.from($event.dataTransfer?.files || []))">
+        <div class="fm-upload-actions">
+          <button type="button" class="fm-btn fm-primary" :disabled="busy" @click="input?.click()">Attach files</button>
+          <input ref="input" class="sr-only" tabindex="-1" type="file" multiple aria-label="Choose files" @change="choose" />
+          <template v-if="pending.length">
+            <button type="button" class="fm-btn" :disabled="busy" @click="store()">Upload All</button>
+            <button type="button" class="fm-btn" :disabled="busy" @click="pending = []; error = ''">Remove All</button>
+          </template>
+        </div>
+        <ul v-if="pending.length">
+          <li v-for="(f, i) in pending" :key="i">
+            <span>{{ f.name }} <small>({{ fileSize(f.size) }})</small></span>
+            <button type="button" class="fm-icon" :aria-label="'Upload ' + f.name" :disabled="busy" @click="store([f])"><UploadCloud :size="16" /></button>
+            <button type="button" class="fm-icon" :aria-label="'Remove ' + f.name" :disabled="busy" @click="pending.splice(i, 1)"><X :size="16" /></button>
+          </li>
+        </ul>
+        <p>Max file size is 1MB per file.</p>
+        <span v-if="error" role="alert">{{ error }}</span>
+      </div>
+    </ShellDialog>
+    <ShellDialog v-else-if="form === 'info' && detail" :title="detail.name" :busy="busy" @close="form = undefined">
+      <p>{{ detail.size }} · {{ detail.modified }}</p>
+      <p v-if="!detail.local">Reference listing. Download a local sample of this file.</p>
+      <button class="fm-btn fm-primary" :disabled="busy" @click="download([detail])">
+        <Download :size="15" />Download file
+      </button>
+    </ShellDialog>
     <p v-if="notice" class="app-toast" role="status">{{ notice }}</p>
   </section>
 </template>

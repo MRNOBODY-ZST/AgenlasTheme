@@ -6,10 +6,10 @@
       "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
       "children": [
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -109,5 +109,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"centered":true,"width":800}
 }

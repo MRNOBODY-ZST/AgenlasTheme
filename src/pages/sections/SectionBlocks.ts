@@ -9,6 +9,8 @@ import LocalLocation from './LocalLocation.vue'
 import SocialDrawer from './SocialDrawer.vue'
 import CorporateMetric from './CorporateMetric.vue'
 import ProfileImage from './ProfileImage.vue'
+import ModalFiles from './ModalFiles.vue'
+import { sectionMenuHref } from './sectionActions'
 
 const voidTags = new Set(['img', 'input', 'br', 'hr'])
 const permitted = new Set(
@@ -19,8 +21,10 @@ const permitted = new Set(
 
 function renderNode(node: ContentNode | string, index: number): string | VNode {
   if (typeof node === 'string') return node
+  if (node.tag === 'file-drop')
+    return h(ModalFiles, {key:index, name:String(node.attrs?.name), id:String(node.attrs?.id)}, () => (node.children ?? []).map(renderNode))
   if (node.tag === 'profile-image' && node.image && node.background) {
-    return h(ProfileImage, { key: index, image: node.image, placeholder: node.background })
+    return h(ProfileImage, { key: index, image: node.image, placeholder: node.background, label: node.attrs?.['aria-label']?.toString() })
   }
   if (node.tag === 'counter') {
     return h(CorporateMetric, { key: index, class: node.class, value: Number(node.attrs?.value), prefix: String(node.attrs?.prefix ?? '') })
@@ -64,6 +68,11 @@ function renderNode(node: ContentNode | string, index: number): string | VNode {
   }
   if (node.next) attrs['data-next'] = node.next
   if (tag === 'a' && typeof attrs.href === 'string') {
+    if (attrs.href === '#' && !node.action) {
+      const label = (node.children ?? []).filter(child => typeof child === 'string').join('').trim()
+      if (node.class?.split(' ').includes('sc-menu-link') || label === 'Help Page' || label === 'Generate Reports')
+        attrs.href = sectionMenuHref(label)
+    }
     if (attrs.href === '?page=landing') attrs.href = homeUrl
     if (attrs.href.startsWith('media/')) attrs.href = assetPath(attrs.href)
     if (attrs.href.startsWith('https://')) {

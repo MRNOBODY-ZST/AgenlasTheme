@@ -1,5 +1,6 @@
 import type { ProductOrder } from '../../types/commerce'
 
+export const productLink = (name: string) => '?page=apps/ecommerce/catalog/edit-product&item=' + encodeURIComponent(name)
 export function media(path: string) {
   return import.meta.env.BASE_URL + 'media/' + path
 }

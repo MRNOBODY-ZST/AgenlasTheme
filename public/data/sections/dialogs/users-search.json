@@ -6,10 +6,10 @@
       "class": "sc-dialog-head u-pb-0 u-border-0 u-justify-content-end",
       "children": [
         {
-          "tag": "div",
+          "tag": "button",
           "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
           "action": {"kind":"close"},
-          "attrs": {"aria-label":"Close"},
+          "attrs": {"aria-label":"Close","type":"button"},
           "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}]
         }
       ]
@@ -43,9 +43,11 @@
                 },
                 {"tag":"span","class":"u-position-absolute u-top-50 u-end-0 u-d-none u-me-5 sc-translate-middle-y"},
                 {
-                  "tag": "span",
+                  "tag": "button",
                   "class": "sc-action u-position-absolute u-top-50 u-end-0 u-me-5 u-d-none sc-btn-active-color-primary sc-translate-middle-y",
-                  "children": [{"tag":"icon","icon":"cross","class":"u-fs-2 u-fs-lg-1 u-me-0"}]
+                  "children": [{"tag":"icon","icon":"cross","class":"u-fs-2 u-fs-lg-1 u-me-0"}],
+                  "attrs": {"type":"button","aria-label":"Clear search"},
+                  "action": {"kind":"clear-user-search"}
                 }
               ]
             },
@@ -163,7 +165,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "attrs": {"data-search-state":"suggestions"}
                 },
                 {
                   "tag": "div",
@@ -184,7 +187,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"0","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"0","type":"checkbox","aria-label":"Emma Smithsmith"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -216,7 +219,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -230,7 +234,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"1","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"1","type":"checkbox","aria-label":"MMelody Macymelody"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -262,7 +266,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -276,7 +281,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"2","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"2","type":"checkbox","aria-label":"Max Smithmax"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -308,7 +313,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -322,7 +328,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"3","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"3","type":"checkbox","aria-label":"Sean Beansean"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -354,7 +360,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -368,7 +375,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"4","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"4","type":"checkbox","aria-label":"Brian Coxbrian"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -400,7 +407,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -414,7 +422,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"5","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"5","type":"checkbox","aria-label":"CMikaela Collinsmik"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -446,7 +454,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -460,7 +469,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"6","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"6","type":"checkbox","aria-label":"Francis Mitchamf.mit"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -492,7 +501,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -506,7 +516,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"7","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"7","type":"checkbox","aria-label":"OOlivia Wildolivia"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -538,7 +548,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -552,7 +563,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"8","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"8","type":"checkbox","aria-label":"NNeil Owenowen.neil"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -584,7 +595,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -598,7 +610,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"9","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"9","type":"checkbox","aria-label":"Dan Wilsondam"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -630,7 +642,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -644,7 +657,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"10","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"10","type":"checkbox","aria-label":"EEmma Boldemma"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -676,7 +689,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -690,7 +704,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"11","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"11","type":"checkbox","aria-label":"Ana Crownana.cf"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -722,7 +736,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -736,7 +751,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"12","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"12","type":"checkbox","aria-label":"ARobert Doerobert"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -768,7 +783,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -782,7 +798,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"13","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"13","type":"checkbox","aria-label":"John Millermiller"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -814,7 +830,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -828,7 +845,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"14","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"14","type":"checkbox","aria-label":"LLucy Kuniclucy.m"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -860,7 +877,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -874,7 +892,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"15","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"15","type":"checkbox","aria-label":"Ethan Wilderethan"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -906,7 +924,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         },
                         {"tag":"div","class":"u-border-bottom u-border-gray-300 sc-border-bottom-dashed"},
                         {
@@ -920,7 +939,7 @@
                                 {
                                   "tag": "label",
                                   "class": "sc-check sc-inline-check u-me-5 sc-form-check-custom sc-form-check-solid",
-                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"16","type":"checkbox","aria-label":"Users"}}]
+                                  "children": [{"tag":"input","class":"sc-check-input","attrs":{"name":"users","value":"16","type":"checkbox","aria-label":"Ethan Wilderethan"}}]
                                 },
                                 {
                                   "tag": "div",
@@ -952,7 +971,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-user-row":"result"}
                         }
                       ]
                     },
@@ -971,11 +991,13 @@
                           "tag": "button",
                           "class": "sc-action sc-button-primary",
                           "attrs": {"id":"sec-kt_modal_users_search_submit","type":"submit"},
-                          "children": [" Add Selected Users "]
+                          "children": [" Add Selected Users "],
+                          "action": {"kind":"add-users"}
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "attrs": {"data-search-state":"results"}
                 },
                 {
                   "tag": "div",
@@ -994,7 +1016,8 @@
                       "class": "u-text-center u-px-5",
                       "children": [{"tag":"img","class":"u-w-100 u-h-200px u-h-sm-325px","image":"media/sections/illustrations-sketchy-1-1.webp","attrs":{"alt":"","loading":"lazy"}}]
                     }
-                  ]
+                  ],
+                  "attrs": {"data-search-state":"empty"}
                 }
               ]
             }
@@ -1002,5 +1025,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"centered":true,"width":650}
 }

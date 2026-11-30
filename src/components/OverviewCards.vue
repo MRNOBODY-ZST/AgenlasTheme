@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue';
+import { computed } from 'vue';
+import { openTemplateDialog } from './templateDialog';
 import type { DashboardMetrics } from '../types/metrics';
 import SalesChart from './SalesChart.vue';
 import MetricValue from './MetricValue.vue';
@@ -10,7 +11,6 @@ import type { ChartData } from '../pages/dashboards/types';
 const props = defineProps<{ metrics: DashboardMetrics }>();
 const numbers = new Intl.NumberFormat('en-US');
 const compact = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 });
-const people = ref<HTMLDialogElement>();
 const baseUrl = import.meta.env.BASE_URL;
 const roster = computed(() => [
   ...props.metrics.customers.heroes,
@@ -32,12 +32,6 @@ const dailyChart = computed<ChartData>(() => ({
   names: ['Sales'],
   unit: '%',
 }));
-function closeOutside(event: MouseEvent) {
-  if (event.target !== people.value || !people.value) return;
-  const { top, bottom, left, right } = people.value.getBoundingClientRect();
-  if (event.clientY < top || event.clientY > bottom || event.clientX < left || event.clientX > right)
-    people.value.close();
-}
 </script>
 
 <template>
@@ -128,7 +122,7 @@ function closeOutside(event: MouseEvent) {
             v-if="metrics.customers.additional.length"
             class="face more-people"
             type="button"
-            @click="people?.showModal()"
+            @click="openTemplateDialog('view-users')"
             :aria-label="'View ' + roster.length + ' customers'"
           >
             +{{ metrics.customers.additional.length }}
@@ -136,33 +130,6 @@ function closeOutside(event: MouseEvent) {
         </div>
         <p v-else class="empty-roster">No customers for this period.</p>
       </div>
-      <dialog ref="people" class="people" aria-label="Customers this month" @click="closeOutside">
-        <div class="people-heading">
-          <h3>Customers This Month</h3>
-          <form method="dialog">
-            <button type="submit" aria-label="Close customers">
-              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path
-                  d="m5 5 10 10M15 5 5 15"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  stroke-linecap="round"
-                />
-              </svg>
-            </button>
-          </form>
-        </div>
-        <ul class="people-list">
-          <li v-for="person in roster" :key="person.name">
-            <span class="face" :style="{ background: person.color }"
-              ><img v-if="person.avatar" :src="baseUrl + person.avatar" alt="" width="35" height="35" /><span
-                v-else
-                >{{ person.name[0] }}</span
-              ></span
-            >{{ person.name }}
-          </li>
-        </ul>
-      </dialog>
     </article>
     <SalesChart
       id="monthly-sales"
@@ -357,59 +324,6 @@ function closeOutside(event: MouseEvent) {
 }
 .more-people:hover {
   color: var(--text);
-}
-.people {
-  box-sizing: border-box;
-  padding: 0;
-  width: min(420px, 90vw);
-  max-height: min(550px, 80vh);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--page);
-  color: var(--text);
-}
-.people::backdrop {
-  background: rgb(24 21 18 / 40%);
-}
-.people-heading {
-  position: sticky;
-  top: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 16px 22px;
-  background: var(--page);
-  border-bottom: 1px solid var(--border);
-}
-.people-heading h3 {
-  margin: 0;
-  font-size: 17px;
-}
-.people-heading button {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border: none;
-  border-radius: 6px;
-  background: var(--soft);
-  color: var(--text);
-  cursor: pointer;
-}
-.people-list {
-  padding: 0 22px;
-  margin: 0;
-  list-style: none;
-}
-.people-list li {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 0;
-  font-weight: 500;
-}
-.people-list li + li {
-  border-top: 1px dashed var(--border);
 }
 @media (min-width: 1400px) {
   .hero-group {

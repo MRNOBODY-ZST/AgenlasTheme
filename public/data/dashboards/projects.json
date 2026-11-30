@@ -711,10 +711,12 @@
       ],
       "actions": [
         {
-          "label": "Upgrade Plan"
+          "label": "Upgrade Plan",
+          "dialog": "upgrade-plan"
         },
         {
-          "label": "Read Guides"
+          "label": "Read Guides",
+          "dialog": "create-app"
         }
       ]
     },
@@ -1587,7 +1589,8 @@
       ],
       "actions": [
         {
-          "label": "Try Now"
+          "label": "Try Now",
+          "dialog": "new-address"
         },
         {
           "label": "Learn More",

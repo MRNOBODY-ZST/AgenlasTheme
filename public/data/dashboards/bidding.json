@@ -136,10 +136,12 @@
       ],
       "actions": [
         {
-          "label": "Place a Bid"
+          "label": "Place a Bid",
+          "dialog": "bidding"
         },
         {
-          "label": "View Item"
+          "label": "View Item",
+          "dialog": "users-search"
         }
       ]
     },
@@ -159,7 +161,8 @@
       ],
       "actions": [
         {
-          "label": "Place a Bid"
+          "label": "Place a Bid",
+          "dialog": "bidding"
         },
         {
           "label": "View Item",
@@ -183,7 +186,8 @@
       ],
       "actions": [
         {
-          "label": "Place a Bid"
+          "label": "Place a Bid",
+          "dialog": "bidding"
         },
         {
           "label": "View Item",
@@ -1269,7 +1273,8 @@
       ],
       "actions": [
         {
-          "label": "Try Now"
+          "label": "Try Now",
+          "dialog": "create-app"
         },
         {
           "label": "Learn More",

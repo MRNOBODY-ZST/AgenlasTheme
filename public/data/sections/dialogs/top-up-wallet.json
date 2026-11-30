@@ -6,7 +6,13 @@
       "class": "sc-dialog-head u-py-7 u-d-flex u-justify-content-between",
       "children": [
         {"tag":"h2","children":["Top Up Wallet"]},
-        {"tag":"div","class":"sc-action sc-small-action sc-icon-action sc-btn-active-color-primary","children":[{"tag":"icon","icon":"cross","class":"u-fs-1"}]}
+        {
+          "tag": "button",
+          "class": "sc-action sc-small-action sc-icon-action sc-btn-active-color-primary",
+          "children": [{"tag":"icon","icon":"cross","class":"u-fs-1"}],
+          "action": {"kind":"close"},
+          "attrs": {"aria-label":"Close","type":"button"}
+        }
       ]
     },
     {
@@ -67,7 +73,11 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-6",
-                              "children": [" If you need more info, please check out ",{"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"#"},"children":["Help Page"]},". "]
+                              "children": [
+                                " If you need more info, please check out ",
+                                {"tag":"a","class":"u-link-primary u-fw-bold","attrs":{"href":"?page=apps/support-center/overview"},"children":["Help Page"]},
+                                ". "
+                              ]
                             }
                           ]
                         },
@@ -76,7 +86,11 @@
                           "class": "u-mb-10",
                           "children": [
                             {"tag":"label","class":"sc-label u-mb-3","children":[{"tag":"span","class":"sc-required","children":["Top Up Amount"]}]},
-                            {"tag":"input","class":"sc-field sc-solid-field sc-form-control-lg","attrs":{"name":"top_up_amount","placeholder":"","value":"","type":"text","aria-label":"Top Up Amount"}}
+                            {
+                              "tag": "input",
+                              "class": "sc-field sc-solid-field sc-form-control-lg",
+                              "attrs": {"name":"top_up_amount","placeholder":"","value":"","type":"text","aria-label":"Top Up Amount"}
+                            }
                           ]
                         },
                         {
@@ -92,7 +106,11 @@
                                   "tag": "div",
                                   "class": "sc-column",
                                   "children": [
-                                    {"tag":"input","attrs":{"id":"sec-kt_radio_buttons_2_option_1","name":"currency_type","value":"dollar","type":"radio","checked":true},"class":"sc-btn-check"},
+                                    {
+                                      "tag": "input",
+                                      "attrs": {"id":"sec-kt_radio_buttons_2_option_1","name":"currency_type","value":"dollar","type":"radio","checked":true},
+                                      "class": "sc-btn-check"
+                                    },
                                     {
                                       "tag": "label",
                                       "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-center u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
@@ -158,7 +176,10 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-6",
-                              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Top Up Guidelines"]}]
+                              "children": [
+                                " If you need more info, please check ",
+                                {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Top Up Guidelines"]}
+                              ]
                             }
                           ]
                         },
@@ -178,7 +199,11 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_0","name":"payment_methods","value":"dollar","type":"radio","checked":true},"class":"sc-btn-check"},
+                                        {
+                                          "tag": "input",
+                                          "attrs": {"id":"sec-kt_modal_top_up_wallet_payment_method_option_0","name":"payment_methods","value":"dollar","type":"radio","checked":true},
+                                          "class": "sc-btn-check"
+                                        },
                                         {
                                           "tag": "label",
                                           "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
@@ -206,7 +231,11 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_1","name":"payment_methods","value":"dollar","type":"radio"},"class":"sc-btn-check"},
+                                        {
+                                          "tag": "input",
+                                          "attrs": {"id":"sec-kt_modal_top_up_wallet_payment_method_option_1","name":"payment_methods","value":"dollar","type":"radio"},
+                                          "class": "sc-btn-check"
+                                        },
                                         {
                                           "tag": "label",
                                           "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
@@ -230,7 +259,11 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_payment_method_option_2","name":"payment_methods","value":"dollar","type":"radio"},"class":"sc-btn-check"},
+                                        {
+                                          "tag": "input",
+                                          "attrs": {"id":"sec-kt_modal_top_up_wallet_payment_method_option_2","name":"payment_methods","value":"dollar","type":"radio"},
+                                          "class": "sc-btn-check"
+                                        },
                                         {
                                           "tag": "label",
                                           "class": "sc-action sc-outline u-p-7 u-d-flex u-align-items-start u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
@@ -266,7 +299,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-currency":"dollar"}
                         },
                         {
                           "tag": "div",
@@ -285,7 +319,11 @@
                                       "tag": "div",
                                       "class": "sc-column",
                                       "children": [
-                                        {"tag":"input","attrs":{"id":"sec-kt_modal_top_up_wallet_coin_option_0","name":"select_coin","value":"dollar","type":"radio","checked":true},"class":"sc-btn-check"},
+                                        {
+                                          "tag": "input",
+                                          "attrs": {"id":"sec-kt_modal_top_up_wallet_coin_option_0","name":"select_coin","value":"dollar","type":"radio","checked":true},
+                                          "class": "sc-btn-check"
+                                        },
                                         {
                                           "tag": "label",
                                           "class": "sc-action sc-outline u-p-7 u-d-flex u-flex-column u-flex-center u-gap-5 u-h-100 sc-btn-outline-dashed sc-btn-active-light-primary",
@@ -381,7 +419,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "attrs": {"data-currency":"crypto"}
                         }
                       ]
                     }
@@ -403,7 +442,10 @@
                             {
                               "tag": "div",
                               "class": "u-text-muted u-fw-semibold u-fs-6",
-                              "children": [" If you need more info, please check ",{"tag":"a","class":"u-link-primary","attrs":{"href":"#"},"children":["Top Up Guidelines"]}]
+                              "children": [
+                                " If you need more info, please check ",
+                                {"tag":"a","class":"u-link-primary","attrs":{"href":"?page=apps/support-center/overview"},"children":["Top Up Guidelines"]}
+                              ]
                             }
                           ]
                         },
@@ -490,7 +532,8 @@
                               "tag": "button",
                               "class": "sc-action sc-large-action sc-button-light u-me-3",
                               "attrs": {"id":"sec-kt_modal_top_up_wallet_create_new","type":"button"},
-                              "children": [" Top Up Wallet "]
+                              "children": [" Top Up Wallet "],
+                              "action": {"kind":"wizard","value":"restart"}
                             },
                             {"tag":"a","class":"sc-action sc-large-action sc-button-primary","attrs":{"title":"Coming Soon","href":"#"},"children":[" View Wallet "]}
                           ]
@@ -548,5 +591,6 @@
         }
       ]
     }
-  ]
+  ],
+  "modal": {"fullscreen":true}
 }

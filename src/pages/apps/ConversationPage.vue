@@ -1,29 +1,30 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { useRoute,useRouter } from 'vue-router'
 import { Search } from '@lucide/vue'
-import ShellDialog from '../../components/ShellDialog.vue'
 import ChatThread from './ChatThread.vue'
 import PageButtons from './PageButtons.vue'
 import MessageAvatar from './MessageAvatar.vue'
 import { useMessaging, type Contact } from './messaging'
 import './messaging.css'
 const props=defineProps<{path:string}>(), store=useMessaging(), route=useRoute(), router=useRouter()
-const query=ref(''), contactList=ref(false), directoryFilter=ref('Online'), drawer=ref<Contact>()
+const query=ref(''), directoryFilter=ref('Online'), drawer=ref<Contact>()
 const mode=computed(() => props.path.split('/').pop()), group=computed(()=>mode.value==='group')
 const people=computed(()=>store.fixture?.contacts || [])
 const current=computed(()=> people.value.find(p=>p.name===route.query.contact) || people.value.find(p=>p.name==='Brian Cox'))
 const contacts=computed(()=>people.value.filter(c=>c.private && (c.name+' '+c.email).toLowerCase().includes(query.value.trim().toLowerCase())))
-const groupMembers=computed(()=>[3,4,5,6,7,8,9].map(i=>people.value[i]).filter((c):c is Contact=>!!c))
 const directoryPage=ref(1), perPage=12
 const pageContacts=computed(()=>people.value.slice((directoryPage.value-1)*perPage,directoryPage.value*perPage))
 const directoryPages=computed(()=>Math.max(1,Math.ceil(people.value.length/perPage)))
-function choose(c:Contact) {
-  contactList.value=false
+const conversation = ref<HTMLElement>()
+async function choose(c:Contact) {
   store.saved.seen[(group.value?'group:':'private:')+c.name]=true
-  void router.push({query:{page:'apps/chat/private',contact:c.name}})
+  await router.push({query:{page:'apps/chat/private',contact:c.name}})
+  await nextTick()
+  if (matchMedia('(max-width:991px)').matches) conversation.value?.scrollIntoView({block:'start'})
+
 }
-watch(()=>props.path,()=>{ query.value='';contactList.value=false;drawer.value=undefined;directoryFilter.value='Online' })
+watch(()=>props.path,()=>{ query.value='';drawer.value=undefined;directoryFilter.value='Online' })
 onMounted(store.load)
 </script>
 <template>
@@ -52,7 +53,7 @@ onMounted(store.load)
       <section class="chat-contacts panel" aria-label="Contacts">
         <div class="contacts-search"><Search :size="20"/><input v-model="query" type="search" placeholder="Search by username or email..." aria-label="Search by username or email"/></div>
         <div class="contact-list">
-          <button v-for="c in contacts" :key="c.name" class="contact-row" :aria-label="'Chat with '+c.name" @click="choose(c)">
+          <button v-for="c in contacts" :key="c.name" class="contact-row" :aria-current="!group && c.name===current.name ? 'true' : undefined" :aria-label="'Chat with '+c.name" @click="choose(c)">
             <span class="presence-wrap"><MessageAvatar :person="c" :size="45"/><i v-if="c.presence" class="presence-dot"></i></span>
             <span class="contact-name"><strong>{{c.name}}</strong><small>{{c.email}}</small></span>
             <span class="contact-time"><time>{{c[group?'group':'private']?.time}}</time><b v-if="c[group?'group':'private']?.unread && !store.saved.seen[(group?'group:':'private:')+c.name]">{{c[group?'group':'private']?.unread}}</b></span>
@@ -60,10 +61,8 @@ onMounted(store.load)
           <p v-if="!contacts.length" class="messaging-empty">No contacts found.</p>
         </div>
       </section>
-      <ChatThread :contact="current" :group="group" @contacts="contactList=true"/>
+      <div ref="conversation" class="chat-conversation"><ChatThread :contact="current" :group="group"/></div>
     </div>
-    <ShellDialog v-if="contactList" :title="group?'Group members':'Contacts'" @close="contactList=false">
-      <div class="messaging-page"><button v-for="p in group?groupMembers:people" :key="p.name" class="contact-row" @click="choose(p)"><MessageAvatar :person="p" :size="35"/><span class="contact-name"><strong>{{p.name}}</strong><small>{{p.email}}</small></span></button></div>
-    </ShellDialog>
+
   </div>
 </template>

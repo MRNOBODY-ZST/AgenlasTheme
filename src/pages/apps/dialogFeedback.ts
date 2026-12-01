@@ -27,6 +27,13 @@ const rules: Record<string,string[]> = {
   kt_modal_update_role: [],
 }
 export function usesFeedback(id: string) { return Object.hasOwn(rules, id) }
+export function headerCloseAction(id: string, userRolePicker: boolean): 'dismiss' | 'close' | 'cancel' {
+  if (userRolePicker) return 'cancel'
+  if (['kt_modal_add_auth_app', 'kt_modal_add_one_time_password', 'kt_modal_add_permission',
+    'kt_modal_update_permission', 'kt_modal_add_role', 'kt_modal_update_role'].includes(id)) return 'close'
+  if (id === 'kt_modal_add_product' || id === 'kt_modal_new_ticket' || !usesFeedback(id)) return 'dismiss'
+  return 'cancel'
+}
 export function validForm(form: HTMLFormElement, id: string) {
   const required = rules[id] || []
   let valid = true
@@ -36,17 +43,19 @@ export function validForm(form: HTMLFormElement, id: string) {
     const missing = required.includes(control.name) && !control.value.trim()
     const notificationsMissing = id === 'kt_modal_new_ticket' && control.name === 'notify_email' &&
       !form.querySelector('input[name^="notify_"]:checked')
-    const invalid = !control.validity.valid || missing || notificationsMissing
+    const passwordMismatch = id === 'kt_modal_update_password' && control.name === 'confirm_password' &&
+      control.value !== form.querySelector<HTMLInputElement>('[name="new_password"]')?.value
+    const invalid = !control.validity.valid || missing || notificationsMissing || passwordMismatch
     if (invalid) valid = false
     control.setAttribute('aria-invalid', String(invalid))
   }
   return valid
 }
-export function createDialogFeedback() {
+export function createDialogFeedback(host = 'dialog.app-modal[open]') {
   const owner = createAlertOwner()
   function fire(options: SweetAlertOptions) {
     return owner.dialog({
-      ...options, target: document.querySelector<HTMLElement>('dialog.app-modal[open]') || document.body,
+      ...options, target: document.querySelector<HTMLElement>(host) || document.body,
       customClass: { container: 'app-alert-layer', popup: 'app-alert', confirmButton: 'button u-btn-primary', cancelButton: 'button u-btn-light' },
       buttonsStyling: false, heightAuto: false, returnFocus: true, allowOutsideClick: false,
     })

@@ -69,7 +69,7 @@ const folderInput = useTemplateRef<HTMLInputElement>('folderInput'),
   input = useTemplateRef<HTMLInputElement>('input')
 const menu = shallowRef<{ item: FileEntry; anchor: HTMLElement; share: boolean }>()
 const shareReady = ref(false)
-const destination = ref(''), folders = ref<FileEntry[]>([])
+const destination = ref<string>(), folders = ref<FileEntry[]>([])
 let shareTimer: ReturnType<typeof setTimeout>
 function fileMenu(event: MouseEvent, item: FileEntry, share = false) {
   const anchor = event.currentTarget as HTMLElement
@@ -204,10 +204,10 @@ function show(kind: NonNullable<typeof form.value>, item?: FileEntry) {
     field?.select()
   })
   if (kind === 'move') {
-    destination.value = ''
+    destination.value = undefined
     folders.value = []
     void localEntries('').then(rows => {
-      const unique = new Map(rows.filter(row => row.type === 'folder' && row.name !== item?.name).map(row => [row.name,row]))
+      const unique = new Map(rows.filter(row => row.type === 'folder' && row.id !== item?.id).map(row => [row.name,row]))
       folders.value = [...unique.values()]
     }).catch(() => { error.value = 'Could not read the folder list.' })
   }
@@ -215,12 +215,14 @@ function show(kind: NonNullable<typeof form.value>, item?: FileEntry) {
 async function change() {
   if (!detail.value || busy.value) return
   const action = form.value
+  const parent = action === 'move' ? destination.value : detail.value.parent
+  if (parent === undefined) return
   busy.value = true
   try {
     const item = detail.value
     await changeEntry(item, action === 'delete' ? undefined : {
       name: action === 'rename' ? entryName.value : item.name,
-      parent: action === 'move' ? destination.value : item.parent,
+      parent,
     })
     await refresh()
     selected.value = []
@@ -494,14 +496,14 @@ watch(
         <button class="fm-danger" @click="show('delete',menu.item)">Delete</button>
       </template>
     </AppPopup>
-    <ShellDialog v-if="form === 'move'" variant="form" title="Move to folder" :busy="busy" @close="form = undefined">
+    <ShellDialog v-if="form === 'move'" variant="form" class="file-move-dialog" title="Move to folder" :busy="busy" @close="form = undefined">
       <form class="fm-move-form" @submit.prevent="change">
         <div class="fm-destinations">
-          <label v-if="directory"><input type="radio" name="move-destination" value="" v-model="destination" /><Folder :size="20" />html</label>
-          <label v-for="folder in folders" :key="folder.id"><input type="radio" name="move-destination" :value="folder.name" v-model="destination" /><Folder :size="20" />{{ folder.name }}</label>
+          <label v-for="folder in folders" :key="folder.id"><input type="radio" name="move-destination" :value="folder.name" v-model="destination" /><span><Folder aria-hidden="true" />{{ folder.name }}</span></label>
+          <label v-if="directory"><input type="radio" name="move-destination" value="" v-model="destination" /><span><Folder aria-hidden="true" />html</span></label>
         </div>
         <p v-if="error" role="alert">{{ error }}</p>
-        <button class="fm-btn fm-primary" :disabled="busy || destination === directory">Save</button>
+        <button class="fm-btn fm-primary" :disabled="busy || destination === undefined || destination === directory">Save</button>
       </form>
     </ShellDialog>
     <ShellDialog v-else-if="form === 'delete' && detail" title="Delete item" :busy="busy" @close="form = undefined">

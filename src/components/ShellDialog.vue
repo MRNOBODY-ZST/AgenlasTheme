@@ -4,25 +4,25 @@ import { X } from '@lucide/vue'
 
 defineOptions({ inheritAttrs: false })
 const props = defineProps<{ title: string; drawer?: boolean; variant?: 'form'; hideTitle?: boolean; busy?: boolean }>()
-const emit = defineEmits<{ close: [] }>()
+const emit = defineEmits<{ close: [source: 'button' | 'backdrop' | 'escape'] }>()
 const element = ref<HTMLDialogElement>()
 onMounted(() => element.value?.showModal())
 onBeforeUnmount(() => element.value?.close())
 const titleId = useId()
-function dismiss() {
-  if (!props.busy) emit('close')
+function dismiss(source: 'button' | 'backdrop' | 'escape') {
+  if (!props.busy) emit('close', source)
 }
 </script>
 
 <template>
   <Teleport to="body">
     <dialog ref="element" v-bind="$attrs" class="shell-dialog" :class="{ drawer, 'form-dialog': variant === 'form' }" :aria-labelledby="titleId"
-      @cancel.prevent="dismiss" @click="($event.target === element) && dismiss()">
+      @cancel.prevent="dismiss('escape')" @click="($event.target === element) && dismiss('backdrop')">
       <div class="dialog-surface">
         <header>
           <h2 :id="titleId" :class="{ 'sr-only': hideTitle }">{{ title }}</h2>
           <slot name="tools" />
-          <button type="button" class="plain-icon" aria-label="Close" :disabled="busy" @click="dismiss"><X :size="20" /></button>
+          <button type="button" class="plain-icon" aria-label="Close" :disabled="busy" @click="dismiss('button')"><X :size="20" /></button>
         </header>
         <div class="dialog-content"><slot /></div>
         <footer v-if="$slots.footer" class="dialog-footer"><slot name="footer" /></footer>
@@ -75,8 +75,8 @@ function dismiss() {
 .form-dialog .dialog-surface > header .plain-icon {
   display: grid;
   place-items: center;
-  width: calc(2.675 * var(--dialog-unit));
-  height: calc(2.675 * var(--dialog-unit));
+  width: calc(2.525 * var(--dialog-unit) + 2px);
+  height: calc(2.525 * var(--dialog-unit) + 2px);
   padding: 0;
   color: var(--icon);
 }
@@ -97,6 +97,9 @@ function dismiss() {
 }
 @media (max-width: 575.98px) {
   .shell-dialog.form-dialog { --dialog-gap: calc(.5 * var(--dialog-unit)); }
+}
+@media (min-width: 576px) {
+  .shell-dialog.form-dialog { padding-inline: 0; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .form-dialog[open] > .dialog-surface { animation: shell-form-enter .3s ease-out; }

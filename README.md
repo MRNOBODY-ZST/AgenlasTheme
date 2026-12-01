@@ -4,7 +4,7 @@
 
 下载版文档见 [中文 Word 手册](docs/电商仪表盘开发与使用手册.docx)。按菜单查页请参阅 [162 页目录](docs/PAGES.md)。
 
-按钮、可点击标题、表格行、抽屉及表单的实际响应见[交互对照与复测指南](docs/INTERACTIONS.md)，含工单弹窗三版截图和可重复运行的测试。页面尺寸与换行记录见[手机与桌面复测](docs/RESPONSIVE-AUDIT.md)、[逐页数据](docs/route-fidelity.csv)、[长页面区块校准](docs/LONG-PAGES.md)和[全站视觉对照](docs/VISUAL-AUDIT.md)。
+验证器扫码与手动输入、工单表单、关闭确认和菜单的使用步骤，连同手机对照截图、逐弹窗测量和可运行的点击测试，见[交互对照与复测指南](docs/INTERACTIONS.md)。页面尺寸与换行记录见[手机与桌面复测](docs/RESPONSIVE-AUDIT.md)、[逐页数据](docs/route-fidelity.csv)、[长页面区块校准](docs/LONG-PAGES.md)和[全站视觉对照](docs/VISUAL-AUDIT.md)。
 
 ## 启动模板
 

@@ -18,6 +18,50 @@ def dialog(page):
     return page.locator("dialog[open]")
 
 
+def authenticator(page):
+    for route, tab in (
+        ("apps/user-management/users/view", "Security"),
+        ("apps/ecommerce/customers/details", "Advanced Settings"),
+    ):
+        app(page, route)
+        button(page, tab).click()
+        button(page, "Add Authentication Step").click()
+        button(page, "Use authenticator app").click()
+        form = dialog(page)
+        expect(form.get_by_role("heading")).to_have_text("Add Authenticator App")
+        image = form.get_by_role("img", name="Scan this QR code")
+        for _ in range(2):
+            expect(image).to_be_visible()
+            assert image.evaluate("""async img => {
+                await img.decode();
+                const r = img.getBoundingClientRect();
+                const panel = img.closest('.app-modal-surface').getBoundingClientRect();
+                return r.width > 0 && Math.abs(r.height - r.width * img.naturalHeight / img.naturalWidth) < 1
+                    && r.left >= panel.left && r.right <= panel.right
+                    && [img.closest('.app-modal-body'), img.closest('dialog'), document.documentElement]
+                        .every(el => el.scrollWidth <= el.clientWidth);
+            }"""), "QR image must fit at its intrinsic aspect ratio without horizontal scrolling"
+            button(form, "Enter code manually").click()
+            expect(image).to_have_count(0)
+            expect(form).to_contain_text("enter this code")
+            assert form.locator(".auth-code").inner_text().strip()
+            button(form, "Scan barcode instead").press("Enter")
+        expect(image).to_be_visible()
+        button(form, "Enter code manually").click()
+        button(form, "Close").click()
+        expect(page.locator(".swal2-popup")).to_contain_text("Are you sure you would like to close?")
+        button(page, "No, return").click()
+        expect(button(form, "Scan barcode instead")).to_be_visible()
+        button(form, "Close").click()
+        button(page, "Yes, close it!").click()
+        expect(form).to_have_count(0)
+        button(page, "Add Authentication Step").click()
+        button(page, "Use authenticator app").click()
+        expect(button(form, "Scan barcode instead")).to_be_visible()
+        page.keyboard.press("Escape")
+        expect(form).to_have_count(0)
+
+
 def header(page, width):
     app(page, "apps/support-center/overview")
     page.get_by_role("button", name="Notifications,").click()
@@ -106,26 +150,40 @@ def calendar(page):
     button(page, "Add Event").click()
     form = dialog(page)
     expect(form.get_by_role("heading")).to_have_text("Add a New Event")
+    button(form, "Submit").click()
+    expect(page.locator(".swal2-popup")).to_contain_text("errors detected")
+    button(page, "Ok, got it!").click()
+    button(form, "Cancel").click()
+    button(page, "No, return").click()
+    expect(page.locator(".swal2-popup")).to_contain_text("Your form has not been cancelled")
+    button(page, "Ok, got it!").click()
     expect(form.locator("input[type=time]")).to_have_count(2)
     form.get_by_role("checkbox", name="All Day").check()
     expect(form.locator("input[type=time]")).to_have_count(0)
     form.get_by_role("textbox", name="Event Name").fill("Template interaction test")
     button(form, "Submit").click()
+    expect(page.locator(".swal2-popup")).to_contain_text("New event added to calendar!")
+    button(page, "Ok, got it!").click()
     expect(page.locator(".calendar-status")).to_have_text("Event added.")
     button(page, "List").click()
     page.get_by_text("Template interaction test", exact=True).click()
     expect(dialog(page)).to_contain_text("All Day")
+    expect(dialog(page).get_by_text("--", exact=True)).to_have_count(2)
     button(dialog(page), "Edit Event").click()
     name = dialog(page).get_by_role("textbox", name="Event Name")
     expect(name).to_have_value("Template interaction test")
     name.fill("Updated interaction test")
     button(dialog(page), "Submit").click()
+    button(page, "Ok, got it!").click()
     page.get_by_text("Updated interaction test", exact=True).click()
     button(dialog(page), "Delete event").click()
-    button(dialog(page), "Cancel").click()
+    expect(page.locator(".swal2-popup")).to_contain_text("Are you sure you would like to delete this event?")
+    button(page, "No, return").click()
+    expect(page.locator(".swal2-popup")).to_contain_text("Your event was not deleted")
+    button(page, "Ok, got it!").click()
     expect(dialog(page)).to_contain_text("Updated interaction test")
     button(dialog(page), "Delete event").click()
-    button(dialog(page), "Delete event").click()
+    button(page, "Yes, delete it!").click()
     expect(page.locator(".calendar-status")).to_have_text("Event deleted.")
     expect(page.get_by_text("Updated interaction test", exact=True)).to_have_count(0)
 
@@ -206,14 +264,14 @@ BASE = (sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:5173").rstrip("/
 if urlsplit(BASE).scheme not in ("http", "https"):
     raise ValueError("Pass an HTTP or HTTPS preview URL.")
 with sync_playwright() as playwright:
-    browser = playwright.chromium.launch(executable_path=os.getenv("BROWSER_BIN"))
+    browser = playwright.chromium.launch(executable_path=os.getenv("BROWSER_BIN"), ignore_default_args=["--hide-scrollbars"])
     for width, height in ((1868, 893), (390, 844)):
         context = browser.new_context(viewport={"width": width, "height": height}, has_touch=width < 992, accept_downloads=True)
         page = context.new_page()
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
         try:
-            for case in (ticket, header, navigation, billing_history, calendar, files):
+            for case in (authenticator, ticket, header, navigation, billing_history, calendar, files):
                 if case in (header, navigation):
                     case(page, width)
                 else:

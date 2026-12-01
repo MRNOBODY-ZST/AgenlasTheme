@@ -139,8 +139,8 @@ async function showModal(nodes: ContentNode[] = [], title = '', body = '', image
   photo.value = image
   await nextTick()
   if (!modal.value) return
-  if (!modal.value.open) modal.value.showModal()
   prepare(modal.value)
+  if (!modal.value.open) modal.value.showModal()
   modal.value.scrollTop = 0
   modal.value.focus({ preventScroll: true })
 }

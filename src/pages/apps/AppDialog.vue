@@ -3,8 +3,8 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { X } from '@lucide/vue'
 import DialogAuthenticator from './DialogAuthenticator.vue'
 
-const props = defineProps<{ title: string; modalId: string; actions?: boolean }>()
-const emit = defineEmits<{ close: []; discard: []; submit: [HTMLFormElement | null] }>()
+const props = defineProps<{ title: string; modalId: string; actions?: boolean; userRolePicker?: boolean }>()
+const emit = defineEmits<{ close: []; dismiss: []; discard: []; submit: [HTMLFormElement | null] }>()
 const element = ref<HTMLDialogElement>()
 const layout = computed(() => {
   switch (props.modalId) {
@@ -20,8 +20,8 @@ const layout = computed(() => {
     case 'kt_modal_update_address':
     case 'kt_modal_update_details':
     case 'kt_modal_add_product': return 'footer-form'
-    case 'kt_modal_add_role':
-    case 'kt_modal_update_role': return 'roles'
+    case 'kt_modal_add_role': return 'roles'
+    case 'kt_modal_update_role': return props.userRolePicker ? 'standard' : 'roles'
     case 'kt_modal_add_user': return 'user'
     default: return 'standard'
   }
@@ -39,8 +39,8 @@ onBeforeUnmount(() => element.value?.close())
 <template>
   <Teleport to="body">
     <dialog ref="element" tabindex="-1" class="app-modal app-view" :class="[layout, { wide, 'top-aligned': topAligned }]" :data-modal-id="modalId" :aria-label="title"
-      @cancel.prevent="!element?.querySelector('.app-alert-layer') && emit('close')" @click.self="emit('close')">
-      <div class="app-modal-frame" @click.self="emit('close')">
+      @cancel.prevent="!element?.querySelector('.app-alert-layer') && emit('dismiss')" @click.self="emit('dismiss')">
+      <div class="app-modal-frame" @click.self="emit('dismiss')">
         <div class="app-modal-surface">
           <header class="app-modal-header" :class="{ quiet: bodyTitle }">
             <h2 v-if="!bodyTitle">{{ title }}</h2>

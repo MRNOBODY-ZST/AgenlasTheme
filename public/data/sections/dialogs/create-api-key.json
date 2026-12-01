@@ -118,27 +118,27 @@
                       "children": [
                         {
                           "tag": "div",
-                          "class": "u-w-100",
+                          "class": "sc-method-options u-w-100",
                           "children": [
                             {
                               "tag": "label",
                               "class": "sc-action sc-outline sc-btn-color-muted",
-                              "children": [{"tag":"input","attrs":{"name":"method","value":"1","type":"radio","aria-label":"Method"},"class":"sc-btn-check"}," Open API "]
-                            },
-                            {
-                              "tag": "label",
-                              "class": "sc-action sc-outline sc-active sc-btn-color-muted",
-                              "children": [{"tag":"input","attrs":{"name":"method","value":"2","type":"radio","checked":true,"aria-label":"Open API"},"class":"sc-btn-check"}," SQL Call "]
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"1","type":"radio"},"class":"sc-btn-check"}," Open API "]
                             },
                             {
                               "tag": "label",
                               "class": "sc-action sc-outline sc-btn-color-muted",
-                              "children": [{"tag":"input","attrs":{"name":"method","value":"3","type":"radio","aria-label":"SQL Call"},"class":"sc-btn-check"}," UI/UX "]
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"2","type":"radio","checked":true},"class":"sc-btn-check"}," SQL Call "]
                             },
                             {
                               "tag": "label",
                               "class": "sc-action sc-outline sc-btn-color-muted",
-                              "children": [{"tag":"input","attrs":{"name":"method","value":"4","type":"radio","aria-label":"UI/UX"},"class":"sc-btn-check"}," Docs "]
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"3","type":"radio"},"class":"sc-btn-check"}," UI/UX "]
+                            },
+                            {
+                              "tag": "label",
+                              "class": "sc-action sc-outline sc-btn-color-muted",
+                              "children": [{"tag":"input","attrs":{"name":"method","value":"4","type":"radio"},"class":"sc-btn-check"}," Docs "]
                             }
                           ]
                         }

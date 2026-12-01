@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { computed, nextTick, ref, useId, watch } from 'vue';
+import { computed, nextTick, onBeforeUnmount, ref, useId, watch } from 'vue';
 import { CalendarDays, ChevronLeft, ChevronRight, MapPin, Pencil, Plus, Trash2 } from '@lucide/vue';
 import ShellDialog from '../../components/ShellDialog.vue';
 import { readLocal, saveLocal } from './model';
+import { createDialogFeedback } from './dialogFeedback';
 
 interface EventItem {
   key: string;
@@ -25,10 +26,12 @@ const key = 'good.apps.calendar.v1',
 const editing = ref<EventItem>(),
   detail = ref<EventItem>(),
   more = ref(''),
-  removing = ref(false),
+  awaitingResponse = ref(false),
   status = ref(''),
   formError = ref('');
 const eventFormId = useId();
+const feedback = createDialogFeedback('dialog.calendar-edit-dialog[open], dialog.calendar-detail-dialog[open]');
+onBeforeUnmount(() => feedback.owner.close());
 const timeScroll = ref<HTMLElement>(),
   weekdays = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const colors = {
@@ -51,6 +54,18 @@ const shortTime = (time: string) => {
 };
 const formatDay = (s: string, opts: Intl.DateTimeFormatOptions) =>
   parseDay(s).toLocaleDateString('en-US', opts);
+const ordinal = new Intl.PluralRules('en', { type: 'ordinal' });
+const suffix = { one: 'st', two: 'nd', few: 'rd', other: 'th', zero: 'th', many: 'th' };
+function eventBoundary(event: EventItem, end = false) {
+  const day = parseDay(end ? event.endDay : event.day);
+  // The grid stores the last occupied day. An all-day event ends at the following midnight.
+  const date = end && event.allDay ? shift(day, 1) : day;
+  const n = date.getDate();
+  const stamp = `${n}${suffix[ordinal.select(n)]} ${date.toLocaleString('en-US', { month: 'short' })}, ${date.getFullYear()}`;
+  if (event.allDay) return stamp;
+  const [hour, minute] = (end ? event.end : event.start).split(':').map(Number);
+  return `${stamp} - ${hour % 12 || 12}:${pad(minute)} ${hour < 12 ? 'am' : 'pm'}`;
+}
 function defaults(): EventItem[] {
   const month = (n: number) => dateKey(new Date(today.getFullYear(), today.getMonth(), n));
   const relative = (n: number) => dateKey(shift(today, n));
@@ -320,7 +335,6 @@ function newEvent(day: string, allDay = false, time = '09:00') {
 function selectEvent(e: EventItem) {
   detail.value = e;
   more.value = '';
-  removing.value = false;
   status.value = '';
 }
 function editEvent() {
@@ -345,24 +359,45 @@ function commit(items: EventItem[]) {
     return false;
   }
 }
-function save() {
+async function discardEvent(source: 'button' | 'backdrop' | 'escape') {
+  if (awaitingResponse.value) return;
+  if (source !== 'button') { editing.value = undefined; return; }
+  awaitingResponse.value = true;
+  try {
+    if (await feedback.confirmFormCancel()) editing.value = undefined;
+  } finally { awaitingResponse.value = false; }
+}
+async function save(submission: SubmitEvent) {
   const e = editing.value;
-  if (!e || !e.title.trim()) return;
-  if (e.endDay < e.day || (!e.allDay && e.day === e.endDay && e.end <= e.start)) {
-    formError.value = 'End must be after the start.';
-    return;
-  }
+  if (!e || awaitingResponse.value) return;
+  const fields = submission.currentTarget as HTMLFormElement;
+  const invalidRange = e.endDay < e.day || (!e.allDay && e.day === e.endDay && e.end <= e.start);
+  formError.value = invalidRange ? 'End must be after the start.' : '';
+  awaitingResponse.value = true;
+  try {
+    if (!e.title.trim() || !fields.checkValidity() || invalidRange) {
+      await feedback.acknowledge('Sorry, looks like there are some errors detected, please try again.', 'error');
+      return;
+    }
+    if (!await feedback.acknowledge('New event added to calendar!', 'success')) return;
+  } finally { awaitingResponse.value = false; }
   const existing = events.value.some((v) => v.key === e.key);
   const ok = commit([...events.value.filter((v) => v.key !== e.key), { ...e, title: e.title.trim() }]);
   focused.value = parseDay(e.day);
   editing.value = undefined;
   status.value = ok ? (existing ? 'Event updated.' : 'Event added.') : 'Event saved for this session only.';
 }
-function remove() {
-  if (!detail.value) return;
+async function remove() {
+  if (!detail.value || awaitingResponse.value) return;
+  awaitingResponse.value = true;
+  try {
+    if (!await feedback.confirmChange('Are you sure you would like to delete this event?', 'Yes, delete it!')) {
+      if (feedback.owner.active) await feedback.acknowledge('Your event was not deleted!.', 'error');
+      return;
+    }
+  } finally { awaitingResponse.value = false; }
   const ok = commit(events.value.filter((v) => v.key !== detail.value!.key));
   detail.value = undefined;
-  removing.value = false;
   status.value = ok ? 'Event deleted.' : 'Event deleted for this session only.';
 }
 function showDay(day: string) {
@@ -549,40 +584,37 @@ function showDay(day: string) {
       v-if="detail"
       variant="form"
       class="calendar-detail-dialog"
-      :hide-title="!removing"
-      :title="removing ? 'Delete event' : detail.title"
-      @close="() => {
-        detail = undefined;
-        removing = false;
-      }"
+      hide-title
+      :title="detail.title"
+      :busy="awaitingResponse"
+      @close="detail = undefined"
     >
-      <template v-if="!removing" #tools>
-        <button type="button" class="plain-icon" aria-label="Edit Event" @click="editEvent"><Pencil :size="17" /></button>
-        <button type="button" class="plain-icon" aria-label="Delete event" @click="removing = true"><Trash2 :size="17" /></button>
+      <template #tools>
+        <button type="button" class="plain-icon" aria-label="Edit Event" :disabled="awaitingResponse" @click="editEvent"><Pencil :size="17" /></button>
+        <button type="button" class="plain-icon" aria-label="Delete event" :disabled="awaitingResponse" @click="remove"><Trash2 :size="17" /></button>
       </template>
-      <div v-if="removing" class="event-details">
-        <p>Delete “{{ detail.title }}” from your calendar?</p>
-        <div class="modal-actions">
-          <button class="calendar-secondary" @click="removing = false">Cancel</button
-          ><button class="calendar-danger" @click="remove">Delete event</button>
+      <div class="calendar-event-summary">
+        <div class="calendar-event-title">
+          <CalendarDays aria-hidden="true" />
+          <div>
+            <div class="event-heading"><h3>{{ detail.title }}</h3><span v-if="detail.allDay" class="event-all-day">All Day</span></div>
+            <p>{{ detail.description || '--' }}</p>
+          </div>
         </div>
-      </div>
-      <div v-else class="calendar-event-summary">
-        <div class="calendar-event-title"><CalendarDays aria-hidden="true" /><div><h3>{{ detail.title }}</h3>
-          <span v-if="detail.allDay" class="event-all-day">All Day</span>
-          <p v-if="detail.description">{{ detail.description }}</p></div></div>
-        <p class="summary-date"><i aria-hidden="true"></i><span><b>Starts</b> {{ formatDay(detail.day, { month: 'long', day: 'numeric', year: 'numeric' }) }} {{ detail.allDay ? '' : shortTime(detail.start) }}</span></p>
-        <p class="summary-date end-date"><i aria-hidden="true"></i><span><b>Ends</b> {{ formatDay(detail.endDay, { month: 'long', day: 'numeric', year: 'numeric' }) }} {{ detail.allDay ? '' : shortTime(detail.end) }}</span></p>
-        <p v-if="detail.location" class="event-place"><MapPin aria-hidden="true" />{{ detail.location }}</p>
+        <p class="summary-date"><i aria-hidden="true"></i><span><b>Starts</b> {{ eventBoundary(detail) }}</span></p>
+        <p class="summary-date end-date"><i aria-hidden="true"></i><span><b>Ends</b> {{ eventBoundary(detail, true) }}</span></p>
+        <p class="event-place"><MapPin aria-hidden="true" /><span>{{ detail.location || '--' }}</span></p>
       </div>
     </ShellDialog>
     <ShellDialog
       v-if="editing"
       variant="form"
-      :title="events.some((e) => e.key === editing?.key) ? 'Edit Event' : 'Add a New Event'"
-      @close="editing = undefined"
+      class="calendar-edit-dialog"
+      :busy="awaitingResponse"
+      :title="events.some((e) => e.key === editing?.key) ? 'Edit an Event' : 'Add a New Event'"
+      @close="discardEvent"
     >
-      <form :id="eventFormId" class="event-form" @submit.prevent="save">
+      <form :id="eventFormId" class="event-form" novalidate @submit.prevent="save">
         <label><span>Event Name <em>*</em></span><input v-model="editing.title" required maxlength="150" /></label
         ><label>Event Description<input v-model="editing.description" /></label
         ><label>Event Location<input v-model="editing.location" /></label>
@@ -608,8 +640,8 @@ function showDay(day: string) {
         <p v-if="formError" role="alert" class="error">{{ formError }}</p>
       </form>
       <template #footer>
-        <button type="button" class="calendar-secondary event-action" @click="editing = undefined">Cancel</button>
-        <button type="submit" :form="eventFormId" class="calendar-primary event-action">Submit</button>
+        <button type="button" class="calendar-secondary event-action" :disabled="awaitingResponse" @click="discardEvent('button')">Cancel</button>
+        <button type="submit" :form="eventFormId" class="calendar-primary event-action" :disabled="awaitingResponse">Submit</button>
       </template>
     </ShellDialog>
   </section>
@@ -641,8 +673,7 @@ function showDay(day: string) {
 }
 .good-calendar .calendar-primary,
 .calendar-primary,
-.calendar-secondary,
-.calendar-danger {
+.calendar-secondary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -662,14 +693,9 @@ function showDay(day: string) {
   background: var(--soft);
   color: var(--text);
 }
-.calendar-danger {
-  background: var(--danger);
-  color: white;
-}
 .calendar-toolbar,
 .period-tools,
-.button-strip,
-.modal-actions {
+.button-strip {
   display: flex;
   align-items: center;
 }
@@ -994,19 +1020,6 @@ function showDay(day: string) {
 .overflow-events .calendar-primary {
   margin-top: 1rem;
 }
-.event-details p {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin: 0 0 1rem;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-.event-details p svg {
-  width: 19px;
-  color: var(--icon);
-  flex: none;
-}
 .event-form {
   display: grid;
   gap: calc(2.25 * var(--dialog-unit));
@@ -1050,22 +1063,28 @@ function showDay(day: string) {
   gap: calc(2.5 * var(--dialog-unit));
 }
 .event-action { padding: calc(.775 * var(--dialog-unit)) calc(1.5 * var(--dialog-unit)); border: 1px solid transparent; font-size: var(--dialog-unit); line-height: 1.5; border-radius: calc(.95 * var(--dialog-unit)); font-weight: 500; }
-.calendar-event-summary { display: grid; gap: calc(.5 * var(--dialog-unit)); }
+.calendar-event-summary {
+  --event-icon: calc(1.3 * var(--dialog-unit) + .6vw);
+  --event-heading: calc(1.26 * var(--dialog-unit) + .12vw);
+  font-size: calc(1.075 * var(--dialog-unit));
+  overflow-wrap: anywhere;
+}
+@media (min-width:1200px) {
+  .calendar-event-summary { --event-icon:calc(1.75 * var(--dialog-unit)); --event-heading:calc(1.35 * var(--dialog-unit)); }
+}
+.calendar-event-summary p { margin: 0; line-height: 1.5; }
 .calendar-event-title, .summary-date, .event-place { display: flex; align-items: center; gap: calc(1.25 * var(--dialog-unit)); }
-.calendar-event-title { align-items: flex-start; margin-bottom: calc(1.75 * var(--dialog-unit)); }
-.calendar-event-title h3 { display: inline; font-size: calc(1.35 * var(--dialog-unit)); }
-.calendar-event-title svg,.event-place svg { color: var(--icon); }
-.event-all-day { margin-inline-start: .75em; border-radius: .45em; background: var(--selected); color: var(--focus); padding: .25em .5em; }
-.summary-date i { flex: 0 0 10px; height: 10px; margin-inline: 6px; border-radius: 50%; background: var(--lime); }
-.end-date { margin-bottom: calc(1.75 * var(--dialog-unit)); }
+.calendar-event-title { align-items: flex-start; margin-bottom: calc(2.25 * var(--dialog-unit)); }
+.event-heading { display:flex; align-items:center; flex-wrap:wrap; gap:calc(.75 * var(--dialog-unit)); margin-bottom:calc(.5 * var(--dialog-unit)); }
+.calendar-event-title h3 { margin:0; font-size:var(--event-heading); font-weight:600; line-height:1.5; }
+.calendar-event-title svg,.event-place svg { flex:none; width:var(--event-icon); height:var(--event-icon); color:var(--icon); }
+.event-all-day { border-radius:.45em; background:var(--selected); color:var(--focus); padding:.3em .6em; font-size:calc(.85 * var(--dialog-unit)); line-height:1; }
+.calendar-event-summary .summary-date { gap:calc(1.75 * var(--dialog-unit)); margin-bottom:calc(.5 * var(--dialog-unit)); }
+.summary-date i { flex: 0 0 10px; height: 10px; margin-inline-start: calc(.5 * var(--dialog-unit)); border-radius: 50%; background: var(--lime); }
+.calendar-event-summary .end-date { margin-bottom:calc(2.25 * var(--dialog-unit)); }
 .end-date i { background: var(--danger); }
 :global(.calendar-detail-dialog .dialog-surface header:has(.sr-only)) { border: 0; justify-content: flex-end; }
 :global(.calendar-detail-dialog .dialog-surface:has(.sr-only) .dialog-content) { padding-block: 0 calc(5 * var(--dialog-unit)); }
-.modal-actions {
-  justify-content: flex-end;
-  gap: 0.65rem;
-  margin-top: 0.5rem;
-}
 .error {
   color: var(--danger);
   margin: 0;

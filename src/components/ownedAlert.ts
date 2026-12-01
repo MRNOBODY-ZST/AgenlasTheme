@@ -18,7 +18,16 @@ export function createAlertOwner(): AlertOwner {
       if (!active) return dismissed
       const { default: Swal } = await import('sweetalert2')
       if (!active) return dismissed
-      const response = Swal.fire(options)
+      // SweetAlert resolves its result before the exit animation restores the page.
+      // Keep the host dialog mounted until that cleanup has finished.
+      let finish!: () => void
+      const restored = new Promise<void>(resolve => { finish = resolve })
+      const response = Swal.fire({
+        ...options,
+        didDestroy() {
+          try { options.didDestroy?.() } finally { finish() }
+        },
+      })
       const popup = Swal.getPopup()
       dismissPopup = () => {
         if (!popup || Swal.getPopup() !== popup) return
@@ -28,6 +37,7 @@ export function createAlertOwner(): AlertOwner {
         if (popup.isConnected) popup.dispatchEvent(new Event('animationend'))
       }
       const result = await response
+      await restored
       return active ? result : dismissed
     },
     close() {

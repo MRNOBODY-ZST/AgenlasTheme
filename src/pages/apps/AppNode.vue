@@ -45,6 +45,7 @@ import TicketCodeExample from './TicketCodeExample.vue'
 import TicketAttachments from './TicketAttachments.vue'
 import TicketDate from './TicketDate.vue'
 import DialogSelect from './DialogSelect.vue'
+import DialogPassword from './DialogPassword.vue'
 import DialogTags from './DialogTags.vue'
 import GoodIcon from '../../components/GoodIcon.vue'
 import AppPopup from './AppPopup.vue'
@@ -57,6 +58,15 @@ const ctx = inject(viewContext)!
 const item = computed(() => (typeof props.node === 'string' ? null : props.node))
 const base = import.meta.env.BASE_URL
 const fieldKey = computed(() => item.value?.name || item.value?.ident || props.scope)
+const dialogDateMode = computed(() => {
+  if (!props.scope.startsWith('dialog.')) return
+  if (item.value?.field === 'date-range') return 'range'
+  switch (item.value?.name) {
+    case 'due_date': return 'due'
+    case 'event_datetime': return 'schedule'
+    case 'task_duedate': return 'day'
+  }
+})
 const stateKey = computed(() => item.value?.field === 'checkbox' && item.value.name === 'payment_type'
   ? fieldKey.value + '[' + item.value.value + ']' : fieldKey.value)
 const parentScope = computed(() => props.scope.substring(0, props.scope.lastIndexOf('.')))
@@ -117,6 +127,19 @@ const textModel = computed({
     model.value = v
   },
 })
+function formatBalance(amount: number) {
+  return 'US$ ' + amount.toLocaleString('en-US', { minimumFractionDigits:2, maximumFractionDigits:2 })
+}
+const balancePreview = computed(() => {
+  const delta = ctx.fields.balance_delta
+  return delta === undefined ? '--' : formatBalance(Number(item.value?.value) + Number(delta))
+})
+function updateBalance() {
+  const amount = Number(textModel.value.replace(/[^\d.-]/g, ''))
+  if (!Number.isFinite(amount)) return
+  ctx.fields.balance_delta = String(amount)
+  if (textModel.value.trim()) textModel.value = formatBalance(amount)
+}
 const tags: Record<string, string> = {
   paragraph: 'p',
   inline: 'span',
@@ -235,7 +258,9 @@ function toggleRolePermissions(event: Event) {
 <template>
   <template v-if="typeof node === 'string'">{{ node + ' ' }}</template>
   <template v-else-if="item">
-    <strong v-if="item.ident === 'kt_ecommerce_edit_order_total_price' && ctx.fields.order_total != null">{{
+    <DialogPassword v-if="item.kind === 'password-meter'" v-model="textModel" :name="fieldKey" :placeholder="item.text" />
+    <div v-else-if="item.kind === 'balance-preview'" :class="item.look" aria-live="polite">{{ balancePreview }}</div>
+    <strong v-else-if="item.ident === 'kt_ecommerce_edit_order_total_price' && ctx.fields.order_total != null">{{
       ctx.fields.order_total
     }}</strong>
     <div v-else-if="item.ident === 'kt_ecommerce_edit_order_selected_products' && ctx.fields.order_lines !== undefined" :id="item.ident" :class="item.look">
@@ -312,8 +337,10 @@ function toggleRolePermissions(event: Event) {
         :required="item.required"
         :rows="item.lines ?? (scope.startsWith('dialog.') ? 2 : 4)"
       />
-      <TicketDate v-else-if="item.field === 'date' && item.name === 'due_date' && scope.startsWith('dialog.')"
+      <TicketDate v-else-if="dialogDateMode" :mode="dialogDateMode"
         v-model="textModel" :id="item.ident" :name="fieldKey" :placeholder="item.text" :look="item.look" :required="item.required" />
+      <input v-else-if="item.ident === 'kt_modal_inputmask'" v-model="textModel" type="text" inputmode="decimal" :id="item.ident" :name="fieldKey"
+        :placeholder="item.text" :aria-label="item.text" :class="['control', item.look]" @blur="updateBalance" />
       <input
         v-else-if="item.field === 'checkbox'"
         v-model="model"

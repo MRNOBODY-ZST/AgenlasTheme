@@ -61,7 +61,7 @@
             },
             {
               "tag": "div",
-              "class": "u-d-flex",
+              "class": "sc-referral-channels u-d-flex",
               "children": [
                 {
                   "tag": "a",

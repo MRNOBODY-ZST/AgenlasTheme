@@ -9,7 +9,7 @@ const FileManagerPage = defineAsyncComponent(() => import('./FileManagerPage.vue
 const AppCalendar = defineAsyncComponent(() => import('./AppCalendar.vue'))
 import ShellDialog from '../../components/ShellDialog.vue'
 import AppDialog from './AppDialog.vue'
-import { createDialogFeedback, validForm, usesFeedback } from './dialogFeedback'
+import { createDialogFeedback, headerCloseAction, validForm, usesFeedback } from './dialogFeedback'
 import { viewContext, type TableRow } from './context'
 import {
   plain,
@@ -27,7 +27,7 @@ import './layout.css'
 import './long-pages.css'
 import './app-dialog.css'
 const props = defineProps<{ path: string }>()
-const { owner, acknowledge, confirmFormCancel, confirmChange } = createDialogFeedback()
+let dialogFeedback = createDialogFeedback()
 const route = useRoute(),
   router = useRouter()
 const data = ref<ApplicationPage>(),
@@ -71,6 +71,7 @@ async function exportFrom(scope: string, format: string, row?: TableRow) {
 }
 const dialogId = ref(''),
   editingRow = ref<TableRow>()
+const userRolePicker = computed(() => dialogId.value === 'kt_modal_update_role' && props.path === 'apps/user-management/users/view')
 const dialogNeedsSave = computed(
   () =>
     !!dialogId.value &&
@@ -120,18 +121,30 @@ async function load() {
       fields.product_name = itemName
     if (item && props.path === 'apps/ecommerce/sales/details') applyOrderDetails(response.data, item.fields)
     data.value = response.data
-    const requested = typeof route.query.modal === 'string' ? route.query.modal : ''
-    const requestedDialog = Object.hasOwn(response.data.dialogs, requested) && response.data.dialogs[requested]
-    if (requestedDialog) show(requestedDialog.title, requestedDialog.children, requested)
   } catch (e) {
     if (!req.signal.aborted) error.value = true
   }
 }
 watch(refresh, load, { immediate: true })
+const requestedModal = computed(() => typeof route.query.modal === 'string' ? route.query.modal : '')
+watch([requestedModal, data], ([id, page], [previousId]) => {
+  if (!page) return
+  if (id !== previousId) {
+    dialogFeedback.owner.close()
+    dialogFeedback = createDialogFeedback()
+    editingRow.value = undefined
+  }
+  if (Object.hasOwn(page.dialogs, id)) {
+    const requested = page.dialogs[id]
+    show(requested.title, requested.children, id)
+  } else if (id !== previousId) {
+    dialog.value = null
+  }
+})
 watch(dialog, (next, previous) => {
   if (!next && previous && route.query.modal === dialogId.value) {
     const { modal: _modal, ...query } = route.query
-    void router.replace({ path: route.path, query })
+    void router.replace({ path: route.path, query, hash: route.hash })
   }
 })
 function show(title: string, children: Content[], id = '') {
@@ -150,18 +163,24 @@ onMounted(() => {
   document.addEventListener('keydown', closeOnEscape)
 })
 onBeforeUnmount(() => {
-  owner.close()
+  dialogFeedback.owner.close()
   request?.abort()
   clearTimeout(timer)
   document.removeEventListener('pointerdown', clickOutside)
   document.removeEventListener('keydown', closeOnEscape)
 })
 async function discard() {
-  if (!usesFeedback(dialogId.value) || await confirmFormCancel()) dialog.value = null
+  if (!usesFeedback(dialogId.value) || await dialogFeedback.confirmFormCancel()) dialog.value = null
+}
+async function closeFromHeader() {
+  const action = headerCloseAction(dialogId.value, userRolePicker.value)
+  if (action === 'cancel') return discard()
+  if (action === 'dismiss' || await dialogFeedback.confirmChange('Are you sure you would like to close?', 'Yes, close it!')) dialog.value = null
 }
 const saving = ref(false)
 async function save(form?: HTMLFormElement | null) {
   if (saving.value) return
+  const { owner, acknowledge } = dialogFeedback
   const feedback = !!dialog.value && usesFeedback(dialogId.value)
   form ??= document.querySelector<HTMLFormElement>('dialog.app-modal[open] form')
   saving.value = true
@@ -252,6 +271,7 @@ function act(n: Block, scope: string, row?: TableRow) {
     return
   }
   if (policy === 'set-default' && n.name && target) {
+    const { confirmChange, acknowledge } = dialogFeedback
     const preference = n.name
     const subject = title === 'Set as Primary' ? 'this card as primary' : 'this address as default'
     void confirmChange('Are you sure you would like to set ' + subject + '?', 'Yes, set it!').then(async confirmed => {
@@ -330,8 +350,8 @@ const isCalendar = computed(() => props.path === 'apps/calendar')
     <FileManagerPage v-if="path.startsWith('apps/file-manager/')" :path="path" :data="data" />
     <AppCalendar v-else-if="isCalendar" />
     <AppNode v-else v-for="(n, i) in data.body" :key="i" :node="n" :scope="'page.' + i" />
-    <AppDialog v-if="dialog && dialogId" :key="dialogId" :title="dialog.title" :modal-id="dialogId" :actions="dialogNeedsSave"
-      @close="dialog = null" @discard="discard" @submit="save">
+    <AppDialog v-if="dialog && dialogId" :key="dialogId" :title="dialog.title" :modal-id="dialogId" :actions="dialogNeedsSave" :user-role-picker="userRolePicker"
+        @close="closeFromHeader" @dismiss="dialog = null" @discard="discard" @submit="save">
       <AppNode v-for="(n, i) in dialog.children" :key="i" :node="n" :scope="'dialog.' + dialogId + '.' + i" />
     </AppDialog>
     <ShellDialog v-else-if="dialog" :title="dialog.title" @close="dialog = null">

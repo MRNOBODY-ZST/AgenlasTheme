@@ -43,6 +43,10 @@ const route = useRoute(),
   router = useRouter()
 const ecommerce = 'dashboards/ecommerce'
 const current = computed(() => String(route.query.page || 'landing').replace(/\/+$/, ''))
+const appsPageKey = computed(() => {
+  const { modal: _modal, ...query } = route.query
+  return router.resolve({ path: route.path, query, hash: route.hash }).fullPath
+})
 const isEcom = computed(() => current.value === ecommerce)
 const isLayout = computed(() => current.value.startsWith('layouts/'))
 const singleColumn = ref(false),
@@ -294,7 +298,7 @@ onUnmounted(() => {
           />
           <ConversationPage v-else-if="current.startsWith('apps/chat/')" :path="current" />
           <MailboxPage v-else-if="current.startsWith('apps/inbox/')" :path="current" />
-          <AppsPage v-else-if="pageType === 'apps'" :key="route.fullPath" :path="current" />
+          <AppsPage v-else-if="pageType === 'apps'" :key="appsPageKey" :path="current" />
           <SectionPage v-else-if="!isEcom" :key="current" :path="current" />
           <div v-else-if="failure" class="panel load-state" role="alert">
             <h2>Dashboard unavailable</h2>
